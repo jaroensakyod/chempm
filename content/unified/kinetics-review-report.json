@@ -1,0 +1,37 @@
+{
+  "unit_id": "kinetics",
+  "files": [
+    "2026-08-03-kinetics-b01.intake.json",
+    "2026-08-03-kinetics-b02.intake.json",
+    "2026-08-03-kinetics-b03.intake.json",
+    "2026-08-03-kinetics-b04.intake.json",
+    "2026-08-03-kinetics-b05.intake.json"
+  ],
+  "total": 100,
+  "response_types": {
+    "multiple_choice": 50,
+    "numeric": 20,
+    "short_answer": 10,
+    "written_solution": 20
+  },
+  "difficulty": {
+    "1": 10,
+    "2": 20,
+    "3": 30,
+    "4": 20,
+    "5": 20
+  },
+  "subtopics": {
+    "rate-definition-stoichiometry": 10,
+    "rate-law-order-units": 10,
+    "initial-rate-method": 10,
+    "integrated-rate-half-life": 10,
+    "arrhenius-temperature": 10,
+    "collision-factors": 10,
+    "mechanism-elementary-step": 10,
+    "energy-profile-catalyst": 10,
+    "experimental-data-graphs": 10,
+    "kinetic-synthesis-design": 10
+  },
+  "errors": []
+}

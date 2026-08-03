@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" font-family="Sarabun, Leelawadee UI, sans-serif">
+  <rect width="1000" height="500" fill="#fffefa"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#c86543"/></marker></defs>
+  <style>.h{font-size:27px;font-weight:700;fill:#203b4d}.k{font-size:15px;font-weight:700;fill:#c86543}.t{font-size:19px;fill:#203b4d}.s{font-size:15px;fill:#687077}.rx{stroke:#c86543;stroke-width:3;marker-end:url(#a)}.line{stroke:#d6d0c5;stroke-width:2}</style>
+  <text x="52" y="48" class="k">ALKENE REACTION MAP</text><text x="52" y="82" class="h">เริ่มจากพันธะ π แล้วถามว่า “เติมอะไรลงบน C สองตัว”</text>
+  <text x="75" y="270" class="h">CH₃–CH=CH₂</text><text x="140" y="302" class="s">propene</text>
+  <line x1="300" y1="250" x2="490" y2="135" class="rx"/><text x="355" y="168" class="k">HBr</text><text x="520" y="126" class="t">CH₃–CHBr–CH₃</text><text x="520" y="151" class="s">Markovnikov: Br ไป C ที่แทนที่มากกว่า</text>
+  <line x1="300" y1="260" x2="490" y2="245" class="rx"/><text x="370" y="238" class="k">Br₂</text><text x="520" y="245" class="t">CH₃–CHBr–CH₂Br</text><text x="520" y="270" class="s">vicinal dibromide · สีโบรมีนจาง</text>
+  <line x1="300" y1="275" x2="490" y2="355" class="rx"/><text x="350" y="338" class="k">H₂O / H⁺</text><text x="520" y="356" class="t">CH₃–CHOH–CH₃</text><text x="520" y="381" class="s">เติม H และ OH ตาม regioselectivity</text>
+  <line x1="300" y1="288" x2="490" y2="445" class="rx"/><text x="345" y="430" class="k">KMnO₄ เย็น</text><text x="520" y="443" class="t">CH₃–CHOH–CH₂OH</text><text x="520" y="468" class="s">oxidation อ่อน: vicinal diol</text>
+  <line x1="52" y1="105" x2="948" y2="105" class="line"/>
+</svg>

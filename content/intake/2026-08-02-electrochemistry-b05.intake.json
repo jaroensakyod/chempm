@@ -1,0 +1,767 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-electrochemistry-b05",
+    "title": "เคมีไฟฟ้า — Batch 05 ข้อ 081–100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีไฟฟ้า 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ECN-081",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "aqueous-electrolysis",
+      "subtopic": "อิเล็กโทรลิซิสในสารละลายน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "ผ่านกระแส 5.00 A ใน NaCl เข้มข้น 3860 s ถ้าประสิทธิภาพ 100% จงหาปริมาตร Cl₂ ที่ STP",
+      "explanation": "$Q=19300$ C =0.200 mol e− และ 2e− ให้ Cl₂ 1 mol จึงได้ 2.24 L",
+      "misconception": "ใช้ 1e− ต่อ Cl₂ หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2.24,
+        "unit": "L",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "electrolysis_gas_stp",
+        "current": 5,
+        "time": 3860,
+        "z": 2,
+        "vm": 22.4
+      }
+    },
+    {
+      "id": "ECN-082",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "aqueous-electrolysis",
+      "subtopic": "อิเล็กโทรลิซิสในสารละลายน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "ผ่านกระแส 1.00 A ใน CuSO₄ ด้วยขั้วเฉื่อย 19300 s จงหามวล Cu ที่แคโทด กำหนด Cu=63.5",
+      "explanation": "ประจุเท่ากับ 0.200 mol e− จึงให้ Cu 0.100 mol หรือ 6.35 g",
+      "misconception": "ลืมแข่งขันกับน้ำหรือหารจำนวนอิเล็กตรอนผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 6.35,
+        "unit": "g",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "electrolysis_mass",
+        "current": 1,
+        "time": 19300,
+        "z": 2,
+        "molar": 63.5
+      }
+    },
+    {
+      "id": "ECN-083",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "plating-refining",
+      "subtopic": "การชุบและทำโลหะให้บริสุทธิ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "ชุบ Ni ด้วยกระแส 3.00 A เป็นเวลา 19300 s กำหนด $\\mathrm{Ni^{2+}}$, Ni=58.7 จงหามวลที่เกาะ",
+      "explanation": "$n(e^-)=0.600$ mol จึงได้ Ni 0.300 mol หรือ 17.61 g",
+      "misconception": "ลืมหารด้วย 2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 17.61,
+        "unit": "g",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "electrolysis_mass",
+        "current": 3,
+        "time": 19300,
+        "z": 2,
+        "molar": 58.7
+      }
+    },
+    {
+      "id": "ECN-084",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "plating-refining",
+      "subtopic": "การชุบและทำโลหะให้บริสุทธิ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "ชุบ Ag 10.8 g สม่ำเสมอบนพื้นที่ 100 cm² กำหนดความหนาแน่น Ag=10.8 g/cm³ จงหาความหนาเป็น mm",
+      "explanation": "ปริมาตร Ag =1.00 cm³ ความหนา =1/100=0.0100 cm=0.100 mm",
+      "misconception": "ลืมแปลง cm เป็น mm",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.1,
+        "unit": "mm",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "coating_thickness_mm",
+        "mass": 10.8,
+        "density": 10.8,
+        "area": 100
+      }
+    },
+    {
+      "id": "ECN-085",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "batteries-fuel-cells",
+      "subtopic": "แบตเตอรี่และเซลล์เชื้อเพลิง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "แบตเตอรี่ตะกั่ว–กรดมีครึ่งเซลล์ที่ $E^\\circ=1.69$ V และ $-0.36$ V จงหาแรงดันมาตรฐานต่อเซลล์",
+      "explanation": "$E^\\circ=1.69-(-0.36)=2.05$ V",
+      "misconception": "ลบเครื่องหมายผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2.05,
+        "unit": "V",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "cell_potential",
+        "cathode": 1.69,
+        "anode": -0.36
+      }
+    },
+    {
+      "id": "ECN-086",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "batteries-fuel-cells",
+      "subtopic": "แบตเตอรี่และเซลล์เชื้อเพลิง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "เซลล์เชื้อเพลิงใช้ H₂ 5.00 mol โดย H₂ 1 mol ให้ 2 mol e− จงหาประจุรวมเชิงทฤษฎี",
+      "explanation": "ได้ 10.0 mol e− จึงมีประจุ $10F=9.65\\times10^5$ C",
+      "misconception": "ใช้ 1 mol e− ต่อ H₂",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 965000,
+        "unit": "C",
+        "tolerance": 1000
+      },
+      "verification": {
+        "kind": "charge_from_moles",
+        "moles": 5,
+        "z": 2
+      }
+    },
+    {
+      "id": "ECN-087",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "corrosion-protection",
+      "subtopic": "การกัดกร่อนและการป้องกัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "โลหะ Zn สละตัวให้ประจุรวม 193000 C โดย $\\mathrm{Zn\\rightarrow Zn^{2+}+2e^-}$ จงหามวล Zn ที่สูญเสีย กำหนด Zn=65.4",
+      "explanation": "ประจุเท่ากับ 2 mol e− จึงใช้ Zn 1 mol หรือ 65.4 g",
+      "misconception": "ใช้ 2 mol Zn ต่อ 2 mol e−",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 65.4,
+        "unit": "g",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "electrolysis_mass",
+        "current": 1,
+        "time": 193000,
+        "z": 2,
+        "molar": 65.4
+      }
+    },
+    {
+      "id": "ECN-088",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "corrosion-protection",
+      "subtopic": "การกัดกร่อนและการป้องกัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "เหล็กสูญเสียประจุ 96500 C ตาม $\\mathrm{Fe\\rightarrow Fe^{2+}+2e^-}$ จงหามวล Fe ที่ละลาย กำหนด Fe=55.8",
+      "explanation": "1 mol e− สัมพันธ์กับ Fe 0.5 mol จึงมวล 27.9 g",
+      "misconception": "ใช้ 1 mol Fe ต่อ 1 mol e−",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 27.9,
+        "unit": "g",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "electrolysis_mass",
+        "current": 1,
+        "time": 96500,
+        "z": 2,
+        "molar": 55.8
+      }
+    },
+    {
+      "id": "ECN-089",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "data-experiment-synthesis",
+      "subtopic": "ข้อมูลทดลองและโจทย์สังเคราะห์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "ขั้ว X เทียบกับ SHE ให้ศักย์รีดักชัน +0.760 V ภายใต้สภาวะมาตรฐาน จงรายงาน E° ของ X",
+      "explanation": "SHE มี E°=0 จึงค่าที่วัดตรงกับ E° ของ X เมื่อ X เป็นขั้วบวกของมิเตอร์",
+      "misconception": "ใส่เครื่องหมายลบโดยไม่ดูการต่อขั้ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.76,
+        "unit": "V",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.76
+      }
+    },
+    {
+      "id": "ECN-090",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "data-experiment-synthesis",
+      "subtopic": "ข้อมูลทดลองและโจทย์สังเคราะห์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "ขั้ว Cu²⁺/Cu วัดได้ E=0.310 V เมื่อ E°=0.340 V ที่ 25 °C จงหา [Cu²⁺] โดยใช้ $E=E^\\circ+(0.05916/2)\\log[Cu^{2+}]$",
+      "explanation": "$\\log[Cu^{2+}]=2(0.310-0.340)/0.05916$ จึงได้ประมาณ 0.0968 M",
+      "misconception": "กลับเครื่องหมายในสมการเนิร์นสต์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.096783476,
+        "unit": "M",
+        "tolerance": 0.003
+      },
+      "verification": {
+        "kind": "electrode_concentration",
+        "e": 0.31,
+        "e0": 0.34,
+        "n": 2
+      }
+    },
+    {
+      "id": "ECS-091",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "oxidation-numbers",
+      "subtopic": "เลขออกซิเดชันและสารรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "อธิบายสั้น ๆ ว่าเหตุใดตัวรีดิวซ์จึงถูกออกซิไดส์",
+      "explanation": "ชื่อเรียกบอกหน้าที่ต่อสารอื่น ส่วนตัวมันเองถูกออกซิไดส์",
+      "misconception": "คิดว่าชื่อรีดิวซ์หมายถึงตัวมันถูกรีดิวซ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ตัวรีดิวซ์ให้อิเล็กตรอนแก่สารอื่น จึงสูญเสียอิเล็กตรอนและมีเลขออกซิเดชันเพิ่ม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-092",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "redox-balancing",
+      "subtopic": "การดุลสมการรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "เหตุใดจึงต้องทำจำนวนอิเล็กตรอนของสองครึ่งปฏิกิริยาให้เท่ากันก่อนรวม",
+      "explanation": "ปฏิกิริยารวมต้องอนุรักษ์ประจุและไม่มีอิเล็กตรอนค้าง",
+      "misconception": "รวมครึ่งปฏิกิริยาโดยไม่ปรับตัวคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "เพราะอิเล็กตรอนที่เสียต้องเท่ากับอิเล็กตรอนที่รับและต้องตัดกันจากสมการรวม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-093",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "galvanic-cells",
+      "subtopic": "เซลล์กัลวานิกและสัญกรณ์เซลล์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "ในเซลล์ Zn/Cu แอนไอออนจากสะพานเกลือเคลื่อนไปครึ่งเซลล์ใด เพราะเหตุใด",
+      "explanation": "ออกซิเดชันที่แอโนดทำให้แคตไอออนสะสม",
+      "misconception": "ส่งแอนไอออนไปแคโทดตามทิศอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ไปครึ่งเซลล์ Zn ซึ่งเป็นแอโนด เพื่อชดเชยประจุบวกจาก Zn²⁺ ที่เพิ่มขึ้น",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-094",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "standard-potentials",
+      "subtopic": "ศักย์รีดักชันมาตรฐาน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "เหตุใดค่า E° จึงไม่ถูกคูณเมื่อคูณสัมประสิทธิ์ครึ่งปฏิกิริยา",
+      "explanation": "ΔG ต่างหากที่เป็นสมบัติปริมาณและถูกคูณตามสมการ",
+      "misconception": "ปฏิบัติต่อ E° เหมือนเอนทัลปี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "E° เป็นศักย์ต่อหน่วยประจุและเป็นสมบัติเข้ม จึงไม่ขึ้นกับจำนวนโมลของสมการ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-095",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "nernst-concentration",
+      "subtopic": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "เหตุใดเซลล์ความเข้มข้นจึงให้แรงดันได้ทั้งที่ใช้โลหะชนิดเดียวกัน",
+      "explanation": "E° ของทั้งสองขั้วหักล้าง แต่พจน์เนิร์นสต์ไม่หักล้าง",
+      "misconception": "คิดว่าโลหะต่างชนิดเท่านั้นจึงเกิดแรงดัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ความต่างศักย์เกิดจากความต่างศักย์เคมีของไอออนที่ความเข้มข้นต่างกัน ระบบขับเคลื่อนไปลดความต่างนั้น",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-096",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "thermodynamics-equilibrium",
+      "subtopic": "E, ΔG และ K",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "อธิบายว่าเหตุใด E° บวกจึงสัมพันธ์กับ K มากกว่า 1",
+      "explanation": "เชื่อมสมการสองชุดผ่าน ΔG°",
+      "misconception": "จำความสัมพันธ์โดยไม่ติดตามเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "E° บวกทำให้ ΔG° ลบ และจาก ΔG°=−RT ln K จึงต้องมี ln K บวกหรือ K>1",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-097",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "faraday-stoichiometry",
+      "subtopic": "กฎของฟาราเดย์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "เขียนลำดับหน่วยจากกระแสและเวลาไปสู่มวลโลหะ",
+      "explanation": "ตรวจหน่วยทุกด่านช่วยกันลืม z",
+      "misconception": "ข้ามจากคูลอมบ์ไปกรัมโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "A×s → C → mol e− โดยหาร F → mol โลหะโดยหาร z → g โดยคูณมวลโมลาร์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-098",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "faraday-stoichiometry",
+      "subtopic": "กฎของฟาราเดย์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "ถ้าประสิทธิภาพกระแส 80% ต้องปรับการคำนวณมวลอย่างไร",
+      "explanation": "ประสิทธิภาพบอกสัดส่วนประจุที่ให้ผลิตภัณฑ์เป้าหมาย",
+      "misconception": "หารมวลด้วย 0.80 ทั้งที่ถามมวลจริง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "คูณมวลเชิงทฤษฎีด้วย 0.80 หรือใช้ประจุที่เกิดผลิตภัณฑ์เท่ากับ 0.80It",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-099",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "aqueous-electrolysis",
+      "subtopic": "อิเล็กโทรลิซิสในสารละลายน้ำ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "เหตุใดการทำนายผลิตภัณฑ์อิเล็กโทรลิซิสในน้ำจึงดูเฉพาะไอออนไม่ได้",
+      "explanation": "ต้องเปรียบเทียบครึ่งปฏิกิริยาที่เป็นไปได้ทั้งหมด",
+      "misconception": "สมมติว่าไอออนทุกชนิดคายประจุได้ง่ายกว่าน้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "เพราะน้ำสามารถถูกรีดิวซ์หรือออกซิไดส์ได้ และผลจริงยังขึ้นกับศักย์ ความเข้มข้น และ overpotential",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-100",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "plating-refining",
+      "subtopic": "การชุบและทำโลหะให้บริสุทธิ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "ในการชุบ Ag ชิ้นงานและแผ่น Ag ต่อกับขั้วใดตามลำดับ",
+      "explanation": "Ag⁺ เกาะชิ้นงานที่แคโทดและแผ่น Ag เติม Ag⁺ ที่แอโนด",
+      "misconception": "สลับเพราะคิดว่ากระแสไหลจากบวกไปลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ชิ้นงานต่อขั้วลบเป็นแคโทด ส่วนแผ่น Ag ต่อขั้วบวกเป็นแอโนด",
+        "unit": ""
+      }
+    }
+  ]
+}

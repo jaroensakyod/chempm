@@ -1,0 +1,3306 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-nine-biomolecules",
+    "title": "9 วิชาสามัญ — สารชีวโมเลกุล",
+    "created_by": "CHEM P'M admission exam pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตามโครงสร้างข้อสอบทางการ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "ใช้เอกสารทางการเฉพาะจำนวนข้อ รูปแบบ เวลา และขอบเขตทักษะ; สถานการณ์ ตัวเลข ตัวเลือก และเฉลยเขียนใหม่ทั้งหมด"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "BIO-001",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-condensation",
+      "subtopic": "carbohydrate-condensation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "สร้าง oligosaccharide สายตรงจาก monosaccharide 3 หน่วย จะเกิดน้ำกี่โมเลกุล",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "1",
+        "4"
+      ],
+      "correct_index": 0,
+      "explanation": "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล",
+      "misconception": "นับน้ำเท่าจำนวนหน่วยน้ำตาล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-002",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-condensation",
+      "subtopic": "carbohydrate-condensation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "สร้าง oligosaccharide สายตรงจาก monosaccharide 4 หน่วย จะเกิดน้ำกี่โมเลกุล",
+      "choices": [
+        "4",
+        "5",
+        "2",
+        "6",
+        "3"
+      ],
+      "correct_index": 4,
+      "explanation": "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล",
+      "misconception": "นับน้ำเท่าจำนวนหน่วยน้ำตาล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-003",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-condensation",
+      "subtopic": "carbohydrate-condensation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "สร้าง oligosaccharide สายตรงจาก monosaccharide 5 หน่วย จะเกิดน้ำกี่โมเลกุล",
+      "choices": [
+        "6",
+        "3",
+        "8",
+        "4",
+        "5"
+      ],
+      "correct_index": 3,
+      "explanation": "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล",
+      "misconception": "นับน้ำเท่าจำนวนหน่วยน้ำตาล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-004",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-condensation",
+      "subtopic": "carbohydrate-condensation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "สร้าง oligosaccharide สายตรงจาก monosaccharide 6 หน่วย จะเกิดน้ำกี่โมเลกุล",
+      "choices": [
+        "4",
+        "10",
+        "5",
+        "6",
+        "7"
+      ],
+      "correct_index": 2,
+      "explanation": "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล",
+      "misconception": "นับน้ำเท่าจำนวนหน่วยน้ำตาล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-005",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-condensation",
+      "subtopic": "carbohydrate-condensation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "สร้าง oligosaccharide สายตรงจาก monosaccharide 7 หน่วย จะเกิดน้ำกี่โมเลกุล",
+      "choices": [
+        "12",
+        "6",
+        "7",
+        "8",
+        "5"
+      ],
+      "correct_index": 1,
+      "explanation": "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล",
+      "misconception": "นับน้ำเท่าจำนวนหน่วยน้ำตาล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-006",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-condensation",
+      "subtopic": "carbohydrate-condensation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "สร้าง oligosaccharide สายตรงจาก monosaccharide 8 หน่วย จะเกิดน้ำกี่โมเลกุล",
+      "choices": [
+        "7",
+        "8",
+        "9",
+        "6",
+        "14"
+      ],
+      "correct_index": 0,
+      "explanation": "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล",
+      "misconception": "นับน้ำเท่าจำนวนหน่วยน้ำตาล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-007",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-condensation",
+      "subtopic": "carbohydrate-condensation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "สร้าง oligosaccharide สายตรงจาก monosaccharide 9 หน่วย จะเกิดน้ำกี่โมเลกุล",
+      "choices": [
+        "9",
+        "10",
+        "7",
+        "16",
+        "8"
+      ],
+      "correct_index": 4,
+      "explanation": "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล",
+      "misconception": "นับน้ำเท่าจำนวนหน่วยน้ำตาล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-008",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-condensation",
+      "subtopic": "carbohydrate-condensation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "สร้าง oligosaccharide สายตรงจาก monosaccharide 10 หน่วย จะเกิดน้ำกี่โมเลกุล",
+      "choices": [
+        "11",
+        "8",
+        "18",
+        "9",
+        "10"
+      ],
+      "correct_index": 3,
+      "explanation": "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล",
+      "misconception": "นับน้ำเท่าจำนวนหน่วยน้ำตาล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-009",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-condensation",
+      "subtopic": "carbohydrate-condensation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "สร้าง oligosaccharide สายตรงจาก monosaccharide 11 หน่วย จะเกิดน้ำกี่โมเลกุล",
+      "choices": [
+        "9",
+        "20",
+        "10",
+        "11",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล",
+      "misconception": "นับน้ำเท่าจำนวนหน่วยน้ำตาล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-010",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-condensation",
+      "subtopic": "carbohydrate-condensation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "สร้าง oligosaccharide สายตรงจาก monosaccharide 12 หน่วย จะเกิดน้ำกี่โมเลกุล",
+      "choices": [
+        "22",
+        "11",
+        "12",
+        "13",
+        "10"
+      ],
+      "correct_index": 1,
+      "explanation": "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล",
+      "misconception": "นับน้ำเท่าจำนวนหน่วยน้ำตาล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-011",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-tests",
+      "subtopic": "carbohydrate-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับกลูโคส",
+      "choices": [
+        "ให้ผลบวกกับ Benedict เมื่อให้ความร้อน",
+        "ให้สีน้ำเงินดำกับไอโอดีน",
+        "ไม่เป็น reducing sugar ก่อน hydrolysis",
+        "ประกอบด้วยกลูโคสเชื่อมแบบเบตา",
+        "แตกกิ่งมากกว่าอะไมโลเพกทิน"
+      ],
+      "correct_index": 0,
+      "explanation": "กลูโคส: ให้ผลบวกกับ Benedict เมื่อให้ความร้อน",
+      "misconception": "จำชื่อการทดสอบสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-012",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-tests",
+      "subtopic": "carbohydrate-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับแป้ง",
+      "choices": [
+        "ให้ผลบวกกับ Benedict เมื่อให้ความร้อน",
+        "ไม่เป็น reducing sugar ก่อน hydrolysis",
+        "ประกอบด้วยกลูโคสเชื่อมแบบเบตา",
+        "แตกกิ่งมากกว่าอะไมโลเพกทิน",
+        "ให้สีน้ำเงินดำกับไอโอดีน"
+      ],
+      "correct_index": 4,
+      "explanation": "แป้ง: ให้สีน้ำเงินดำกับไอโอดีน",
+      "misconception": "จำชื่อการทดสอบสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-013",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-tests",
+      "subtopic": "carbohydrate-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับซูโครส",
+      "choices": [
+        "ให้สีน้ำเงินดำกับไอโอดีน",
+        "ประกอบด้วยกลูโคสเชื่อมแบบเบตา",
+        "แตกกิ่งมากกว่าอะไมโลเพกทิน",
+        "ไม่เป็น reducing sugar ก่อน hydrolysis",
+        "ให้ผลบวกกับ Benedict เมื่อให้ความร้อน"
+      ],
+      "correct_index": 3,
+      "explanation": "ซูโครส: ไม่เป็น reducing sugar ก่อน hydrolysis",
+      "misconception": "จำชื่อการทดสอบสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-014",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-tests",
+      "subtopic": "carbohydrate-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเซลลูโลส",
+      "choices": [
+        "ไม่เป็น reducing sugar ก่อน hydrolysis",
+        "แตกกิ่งมากกว่าอะไมโลเพกทิน",
+        "ประกอบด้วยกลูโคสเชื่อมแบบเบตา",
+        "ให้ผลบวกกับ Benedict เมื่อให้ความร้อน",
+        "ให้สีน้ำเงินดำกับไอโอดีน"
+      ],
+      "correct_index": 2,
+      "explanation": "เซลลูโลส: ประกอบด้วยกลูโคสเชื่อมแบบเบตา",
+      "misconception": "จำชื่อการทดสอบสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-015",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-tests",
+      "subtopic": "carbohydrate-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับไกลโคเจน",
+      "choices": [
+        "ประกอบด้วยกลูโคสเชื่อมแบบเบตา",
+        "แตกกิ่งมากกว่าอะไมโลเพกทิน",
+        "ให้ผลบวกกับ Benedict เมื่อให้ความร้อน",
+        "ให้สีน้ำเงินดำกับไอโอดีน",
+        "ไม่เป็น reducing sugar ก่อน hydrolysis"
+      ],
+      "correct_index": 1,
+      "explanation": "ไกลโคเจน: แตกกิ่งมากกว่าอะไมโลเพกทิน",
+      "misconception": "จำชื่อการทดสอบสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-016",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-tests",
+      "subtopic": "carbohydrate-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "คาร์โบไฮเดรตชนิดใดมีสมบัติ “ให้ผลบวกกับ Benedict เมื่อให้ความร้อน”",
+      "choices": [
+        "กลูโคส",
+        "แป้ง",
+        "ซูโครส",
+        "เซลลูโลส",
+        "ไกลโคเจน"
+      ],
+      "correct_index": 0,
+      "explanation": "สมบัตินี้ใช้จำแนกกลูโคส",
+      "misconception": "จับคู่โครงสร้างและผลทดสอบสลับชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-017",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-tests",
+      "subtopic": "carbohydrate-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "คาร์โบไฮเดรตชนิดใดมีสมบัติ “ให้สีน้ำเงินดำกับไอโอดีน”",
+      "choices": [
+        "กลูโคส",
+        "ซูโครส",
+        "เซลลูโลส",
+        "ไกลโคเจน",
+        "แป้ง"
+      ],
+      "correct_index": 4,
+      "explanation": "สมบัตินี้ใช้จำแนกแป้ง",
+      "misconception": "จับคู่โครงสร้างและผลทดสอบสลับชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-018",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-tests",
+      "subtopic": "carbohydrate-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "คาร์โบไฮเดรตชนิดใดมีสมบัติ “ไม่เป็น reducing sugar ก่อน hydrolysis”",
+      "choices": [
+        "แป้ง",
+        "เซลลูโลส",
+        "ไกลโคเจน",
+        "ซูโครส",
+        "กลูโคส"
+      ],
+      "correct_index": 3,
+      "explanation": "สมบัตินี้ใช้จำแนกซูโครส",
+      "misconception": "จับคู่โครงสร้างและผลทดสอบสลับชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-019",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-tests",
+      "subtopic": "carbohydrate-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "คาร์โบไฮเดรตชนิดใดมีสมบัติ “ประกอบด้วยกลูโคสเชื่อมแบบเบตา”",
+      "choices": [
+        "ซูโครส",
+        "ไกลโคเจน",
+        "เซลลูโลส",
+        "กลูโคส",
+        "แป้ง"
+      ],
+      "correct_index": 2,
+      "explanation": "สมบัตินี้ใช้จำแนกเซลลูโลส",
+      "misconception": "จับคู่โครงสร้างและผลทดสอบสลับชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-020",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "carbohydrate-tests",
+      "subtopic": "carbohydrate-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "คาร์โบไฮเดรตชนิดใดมีสมบัติ “แตกกิ่งมากกว่าอะไมโลเพกทิน”",
+      "choices": [
+        "เซลลูโลส",
+        "ไกลโคเจน",
+        "กลูโคส",
+        "แป้ง",
+        "ซูโครส"
+      ],
+      "correct_index": 1,
+      "explanation": "สมบัตินี้ใช้จำแนกไกลโคเจน",
+      "misconception": "จับคู่โครงสร้างและผลทดสอบสลับชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-021",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "peptide-bond-count",
+      "subtopic": "peptide-bond-count",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "เพปไทด์สายตรงประกอบด้วยกรดอะมิโน 4 หน่วย มีพันธะเพปไทด์กี่พันธะ",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "2"
+      ],
+      "correct_index": 0,
+      "explanation": "สายตรง n residues มี peptide bonds n−1",
+      "misconception": "นับพันธะเท่าจำนวนกรดอะมิโน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-022",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "peptide-bond-count",
+      "subtopic": "peptide-bond-count",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "เพปไทด์สายตรงประกอบด้วยกรดอะมิโน 5 หน่วย มีพันธะเพปไทด์กี่พันธะ",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "3",
+        "4"
+      ],
+      "correct_index": 4,
+      "explanation": "สายตรง n residues มี peptide bonds n−1",
+      "misconception": "นับพันธะเท่าจำนวนกรดอะมิโน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-023",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "peptide-bond-count",
+      "subtopic": "peptide-bond-count",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เพปไทด์สายตรงประกอบด้วยกรดอะมิโน 6 หน่วย มีพันธะเพปไทด์กี่พันธะ",
+      "choices": [
+        "7",
+        "10",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct_index": 3,
+      "explanation": "สายตรง n residues มี peptide bonds n−1",
+      "misconception": "นับพันธะเท่าจำนวนกรดอะมิโน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-024",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "peptide-bond-count",
+      "subtopic": "peptide-bond-count",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "เพปไทด์สายตรงประกอบด้วยกรดอะมิโน 7 หน่วย มีพันธะเพปไทด์กี่พันธะ",
+      "choices": [
+        "12",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correct_index": 2,
+      "explanation": "สายตรง n residues มี peptide bonds n−1",
+      "misconception": "นับพันธะเท่าจำนวนกรดอะมิโน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-025",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "peptide-bond-count",
+      "subtopic": "peptide-bond-count",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "เพปไทด์สายตรงประกอบด้วยกรดอะมิโน 8 หน่วย มีพันธะเพปไทด์กี่พันธะ",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "14"
+      ],
+      "correct_index": 1,
+      "explanation": "สายตรง n residues มี peptide bonds n−1",
+      "misconception": "นับพันธะเท่าจำนวนกรดอะมิโน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-026",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "peptide-bond-count",
+      "subtopic": "peptide-bond-count",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "เพปไทด์สายตรงประกอบด้วยกรดอะมิโน 9 หน่วย มีพันธะเพปไทด์กี่พันธะ",
+      "choices": [
+        "8",
+        "9",
+        "10",
+        "16",
+        "7"
+      ],
+      "correct_index": 0,
+      "explanation": "สายตรง n residues มี peptide bonds n−1",
+      "misconception": "นับพันธะเท่าจำนวนกรดอะมิโน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-027",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "peptide-bond-count",
+      "subtopic": "peptide-bond-count",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "เพปไทด์สายตรงประกอบด้วยกรดอะมิโน 10 หน่วย มีพันธะเพปไทด์กี่พันธะ",
+      "choices": [
+        "10",
+        "11",
+        "18",
+        "8",
+        "9"
+      ],
+      "correct_index": 4,
+      "explanation": "สายตรง n residues มี peptide bonds n−1",
+      "misconception": "นับพันธะเท่าจำนวนกรดอะมิโน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-028",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "peptide-bond-count",
+      "subtopic": "peptide-bond-count",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เพปไทด์สายตรงประกอบด้วยกรดอะมิโน 11 หน่วย มีพันธะเพปไทด์กี่พันธะ",
+      "choices": [
+        "12",
+        "20",
+        "9",
+        "10",
+        "11"
+      ],
+      "correct_index": 3,
+      "explanation": "สายตรง n residues มี peptide bonds n−1",
+      "misconception": "นับพันธะเท่าจำนวนกรดอะมิโน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-029",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "peptide-bond-count",
+      "subtopic": "peptide-bond-count",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "เพปไทด์สายตรงประกอบด้วยกรดอะมิโน 12 หน่วย มีพันธะเพปไทด์กี่พันธะ",
+      "choices": [
+        "22",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "correct_index": 2,
+      "explanation": "สายตรง n residues มี peptide bonds n−1",
+      "misconception": "นับพันธะเท่าจำนวนกรดอะมิโน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-030",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "peptide-bond-count",
+      "subtopic": "peptide-bond-count",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "เพปไทด์สายตรงประกอบด้วยกรดอะมิโน 13 หน่วย มีพันธะเพปไทด์กี่พันธะ",
+      "choices": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "24"
+      ],
+      "correct_index": 1,
+      "explanation": "สายตรง n residues มี peptide bonds n−1",
+      "misconception": "นับพันธะเท่าจำนวนกรดอะมิโน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-031",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "protein-structure",
+      "subtopic": "protein-structure",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "primary structure ของโปรตีนหมายถึงข้อใด",
+      "choices": [
+        "ลำดับกรดอะมิโน",
+        "alpha helix และ beta sheet",
+        "การพับสามมิติของหนึ่งสาย",
+        "การรวมหลายสายย่อย",
+        "รบกวนโครงสร้างระดับสูงโดยไม่จำเป็นต้องตัดทุก peptide bond"
+      ],
+      "correct_index": 0,
+      "explanation": "primary หมายถึง ลำดับกรดอะมิโน",
+      "misconception": "สลับระดับโครงสร้างโปรตีน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-032",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "protein-structure",
+      "subtopic": "protein-structure",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "secondary structure ของโปรตีนหมายถึงข้อใด",
+      "choices": [
+        "ลำดับกรดอะมิโน",
+        "การพับสามมิติของหนึ่งสาย",
+        "การรวมหลายสายย่อย",
+        "รบกวนโครงสร้างระดับสูงโดยไม่จำเป็นต้องตัดทุก peptide bond",
+        "alpha helix และ beta sheet"
+      ],
+      "correct_index": 4,
+      "explanation": "secondary หมายถึง alpha helix และ beta sheet",
+      "misconception": "สลับระดับโครงสร้างโปรตีน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-033",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "protein-structure",
+      "subtopic": "protein-structure",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "tertiary structure ของโปรตีนหมายถึงข้อใด",
+      "choices": [
+        "alpha helix และ beta sheet",
+        "การรวมหลายสายย่อย",
+        "รบกวนโครงสร้างระดับสูงโดยไม่จำเป็นต้องตัดทุก peptide bond",
+        "การพับสามมิติของหนึ่งสาย",
+        "ลำดับกรดอะมิโน"
+      ],
+      "correct_index": 3,
+      "explanation": "tertiary หมายถึง การพับสามมิติของหนึ่งสาย",
+      "misconception": "สลับระดับโครงสร้างโปรตีน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-034",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "protein-structure",
+      "subtopic": "protein-structure",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "quaternary structure ของโปรตีนหมายถึงข้อใด",
+      "choices": [
+        "การพับสามมิติของหนึ่งสาย",
+        "รบกวนโครงสร้างระดับสูงโดยไม่จำเป็นต้องตัดทุก peptide bond",
+        "การรวมหลายสายย่อย",
+        "ลำดับกรดอะมิโน",
+        "alpha helix และ beta sheet"
+      ],
+      "correct_index": 2,
+      "explanation": "quaternary หมายถึง การรวมหลายสายย่อย",
+      "misconception": "สลับระดับโครงสร้างโปรตีน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-035",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "protein-structure",
+      "subtopic": "protein-structure",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "denaturation structure ของโปรตีนหมายถึงข้อใด",
+      "choices": [
+        "การรวมหลายสายย่อย",
+        "รบกวนโครงสร้างระดับสูงโดยไม่จำเป็นต้องตัดทุก peptide bond",
+        "ลำดับกรดอะมิโน",
+        "alpha helix และ beta sheet",
+        "การพับสามมิติของหนึ่งสาย"
+      ],
+      "correct_index": 1,
+      "explanation": "denaturation หมายถึง รบกวนโครงสร้างระดับสูงโดยไม่จำเป็นต้องตัดทุก peptide bond",
+      "misconception": "สลับระดับโครงสร้างโปรตีน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-036",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "protein-structure",
+      "subtopic": "protein-structure",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "คำอธิบาย “ลำดับกรดอะมิโน” ตรงกับระดับโครงสร้างหรือกระบวนการใดของโปรตีน",
+      "choices": [
+        "primary",
+        "secondary",
+        "tertiary",
+        "quaternary",
+        "denaturation"
+      ],
+      "correct_index": 0,
+      "explanation": "คำอธิบายนี้ตรงกับ primary",
+      "misconception": "จำลำดับระดับโครงสร้างสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-037",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "protein-structure",
+      "subtopic": "protein-structure",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "คำอธิบาย “alpha helix และ beta sheet” ตรงกับระดับโครงสร้างหรือกระบวนการใดของโปรตีน",
+      "choices": [
+        "primary",
+        "tertiary",
+        "quaternary",
+        "denaturation",
+        "secondary"
+      ],
+      "correct_index": 4,
+      "explanation": "คำอธิบายนี้ตรงกับ secondary",
+      "misconception": "จำลำดับระดับโครงสร้างสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-038",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "protein-structure",
+      "subtopic": "protein-structure",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "คำอธิบาย “การพับสามมิติของหนึ่งสาย” ตรงกับระดับโครงสร้างหรือกระบวนการใดของโปรตีน",
+      "choices": [
+        "secondary",
+        "quaternary",
+        "denaturation",
+        "tertiary",
+        "primary"
+      ],
+      "correct_index": 3,
+      "explanation": "คำอธิบายนี้ตรงกับ tertiary",
+      "misconception": "จำลำดับระดับโครงสร้างสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-039",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "protein-structure",
+      "subtopic": "protein-structure",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "คำอธิบาย “การรวมหลายสายย่อย” ตรงกับระดับโครงสร้างหรือกระบวนการใดของโปรตีน",
+      "choices": [
+        "tertiary",
+        "denaturation",
+        "quaternary",
+        "primary",
+        "secondary"
+      ],
+      "correct_index": 2,
+      "explanation": "คำอธิบายนี้ตรงกับ quaternary",
+      "misconception": "จำลำดับระดับโครงสร้างสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-040",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "protein-structure",
+      "subtopic": "protein-structure",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "คำอธิบาย “รบกวนโครงสร้างระดับสูงโดยไม่จำเป็นต้องตัดทุก peptide bond” ตรงกับระดับโครงสร้างหรือกระบวนการใดของโปรตีน",
+      "choices": [
+        "quaternary",
+        "denaturation",
+        "primary",
+        "secondary",
+        "tertiary"
+      ],
+      "correct_index": 1,
+      "explanation": "คำอธิบายนี้ตรงกับ denaturation",
+      "misconception": "จำลำดับระดับโครงสร้างสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-041",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "lipid-saponification",
+      "subtopic": "lipid-saponification",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "สะพอนิฟิเคชันไตรกลีเซอไรด์ 1.2 mol ต้องใช้ $OH^-$ ตามสัดส่วนอย่างน้อยกี่โมล",
+      "choices": [
+        "3.6 mol",
+        "1.2 mol",
+        "2.4 mol",
+        "1.8 mol",
+        "4.8 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ไตรกลีเซอไรด์มีพันธะเอสเทอร์สามตำแหน่ง จึงใช้เบสสามโมลต่อหนึ่งโมล",
+      "misconception": "นับเอสเทอร์เพียงหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-042",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "lipid-saponification",
+      "subtopic": "lipid-saponification",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "สะพอนิฟิเคชันไตรกลีเซอไรด์ 1.4 mol ต้องใช้ $OH^-$ ตามสัดส่วนอย่างน้อยกี่โมล",
+      "choices": [
+        "1.4 mol",
+        "2.8 mol",
+        "2.1 mol",
+        "5.6 mol",
+        "4.2 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "ไตรกลีเซอไรด์มีพันธะเอสเทอร์สามตำแหน่ง จึงใช้เบสสามโมลต่อหนึ่งโมล",
+      "misconception": "นับเอสเทอร์เพียงหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-043",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "lipid-saponification",
+      "subtopic": "lipid-saponification",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "สะพอนิฟิเคชันไตรกลีเซอไรด์ 1.6 mol ต้องใช้ $OH^-$ ตามสัดส่วนอย่างน้อยกี่โมล",
+      "choices": [
+        "3.2 mol",
+        "2.4 mol",
+        "6.4 mol",
+        "4.8 mol",
+        "1.6 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "ไตรกลีเซอไรด์มีพันธะเอสเทอร์สามตำแหน่ง จึงใช้เบสสามโมลต่อหนึ่งโมล",
+      "misconception": "นับเอสเทอร์เพียงหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-044",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "lipid-saponification",
+      "subtopic": "lipid-saponification",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "สะพอนิฟิเคชันไตรกลีเซอไรด์ 1.8 mol ต้องใช้ $OH^-$ ตามสัดส่วนอย่างน้อยกี่โมล",
+      "choices": [
+        "2.7 mol",
+        "7.2 mol",
+        "5.4 mol",
+        "1.8 mol",
+        "3.6 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "ไตรกลีเซอไรด์มีพันธะเอสเทอร์สามตำแหน่ง จึงใช้เบสสามโมลต่อหนึ่งโมล",
+      "misconception": "นับเอสเทอร์เพียงหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-045",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "lipid-saponification",
+      "subtopic": "lipid-saponification",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "สะพอนิฟิเคชันไตรกลีเซอไรด์ 2 mol ต้องใช้ $OH^-$ ตามสัดส่วนอย่างน้อยกี่โมล",
+      "choices": [
+        "8 mol",
+        "6 mol",
+        "2 mol",
+        "4 mol",
+        "3 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "ไตรกลีเซอไรด์มีพันธะเอสเทอร์สามตำแหน่ง จึงใช้เบสสามโมลต่อหนึ่งโมล",
+      "misconception": "นับเอสเทอร์เพียงหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-046",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "lipid-saponification",
+      "subtopic": "lipid-saponification",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "สะพอนิฟิเคชันไตรกลีเซอไรด์ 2.2 mol ต้องใช้ $OH^-$ ตามสัดส่วนอย่างน้อยกี่โมล",
+      "choices": [
+        "6.6 mol",
+        "2.2 mol",
+        "4.4 mol",
+        "3.3 mol",
+        "8.8 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ไตรกลีเซอไรด์มีพันธะเอสเทอร์สามตำแหน่ง จึงใช้เบสสามโมลต่อหนึ่งโมล",
+      "misconception": "นับเอสเทอร์เพียงหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-047",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "lipid-saponification",
+      "subtopic": "lipid-saponification",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "สะพอนิฟิเคชันไตรกลีเซอไรด์ 2.4 mol ต้องใช้ $OH^-$ ตามสัดส่วนอย่างน้อยกี่โมล",
+      "choices": [
+        "2.4 mol",
+        "4.8 mol",
+        "3.6 mol",
+        "9.6 mol",
+        "7.2 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "ไตรกลีเซอไรด์มีพันธะเอสเทอร์สามตำแหน่ง จึงใช้เบสสามโมลต่อหนึ่งโมล",
+      "misconception": "นับเอสเทอร์เพียงหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-048",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "lipid-saponification",
+      "subtopic": "lipid-saponification",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "สะพอนิฟิเคชันไตรกลีเซอไรด์ 2.6 mol ต้องใช้ $OH^-$ ตามสัดส่วนอย่างน้อยกี่โมล",
+      "choices": [
+        "5.2 mol",
+        "3.9 mol",
+        "10.4 mol",
+        "7.8 mol",
+        "2.6 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "ไตรกลีเซอไรด์มีพันธะเอสเทอร์สามตำแหน่ง จึงใช้เบสสามโมลต่อหนึ่งโมล",
+      "misconception": "นับเอสเทอร์เพียงหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-049",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "lipid-saponification",
+      "subtopic": "lipid-saponification",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "สะพอนิฟิเคชันไตรกลีเซอไรด์ 2.8 mol ต้องใช้ $OH^-$ ตามสัดส่วนอย่างน้อยกี่โมล",
+      "choices": [
+        "4.2 mol",
+        "11.2 mol",
+        "8.4 mol",
+        "2.8 mol",
+        "5.6 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "ไตรกลีเซอไรด์มีพันธะเอสเทอร์สามตำแหน่ง จึงใช้เบสสามโมลต่อหนึ่งโมล",
+      "misconception": "นับเอสเทอร์เพียงหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-050",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "lipid-saponification",
+      "subtopic": "lipid-saponification",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "สะพอนิฟิเคชันไตรกลีเซอไรด์ 3 mol ต้องใช้ $OH^-$ ตามสัดส่วนอย่างน้อยกี่โมล",
+      "choices": [
+        "12 mol",
+        "9 mol",
+        "3 mol",
+        "6 mol",
+        "4.5 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "ไตรกลีเซอไรด์มีพันธะเอสเทอร์สามตำแหน่ง จึงใช้เบสสามโมลต่อหนึ่งโมล",
+      "misconception": "นับเอสเทอร์เพียงหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-051",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "nucleic-acid-hbond",
+      "subtopic": "nucleic-acid-hbond",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "DNA ช่วงหนึ่งมีคู่เบส A–T 5 คู่ และ G–C 4 คู่ มีพันธะไฮโดรเจนรวมกี่พันธะ",
+      "choices": [
+        "22",
+        "9",
+        "18",
+        "27",
+        "21"
+      ],
+      "correct_index": 0,
+      "explanation": "A–T มี 2 และ G–C มี 3 จึงได้ $2(5)+3(4)=22$",
+      "misconception": "ใช้จำนวนพันธะเท่ากันสำหรับทุกคู่เบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-052",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "nucleic-acid-hbond",
+      "subtopic": "nucleic-acid-hbond",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "DNA ช่วงหนึ่งมีคู่เบส A–T 6 คู่ และ G–C 5 คู่ มีพันธะไฮโดรเจนรวมกี่พันธะ",
+      "choices": [
+        "11",
+        "22",
+        "33",
+        "26",
+        "27"
+      ],
+      "correct_index": 4,
+      "explanation": "A–T มี 2 และ G–C มี 3 จึงได้ $2(6)+3(5)=27$",
+      "misconception": "ใช้จำนวนพันธะเท่ากันสำหรับทุกคู่เบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-053",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "nucleic-acid-hbond",
+      "subtopic": "nucleic-acid-hbond",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "DNA ช่วงหนึ่งมีคู่เบส A–T 7 คู่ และ G–C 6 คู่ มีพันธะไฮโดรเจนรวมกี่พันธะ",
+      "choices": [
+        "26",
+        "39",
+        "31",
+        "32",
+        "13"
+      ],
+      "correct_index": 3,
+      "explanation": "A–T มี 2 และ G–C มี 3 จึงได้ $2(7)+3(6)=32$",
+      "misconception": "ใช้จำนวนพันธะเท่ากันสำหรับทุกคู่เบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-054",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "nucleic-acid-hbond",
+      "subtopic": "nucleic-acid-hbond",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "DNA ช่วงหนึ่งมีคู่เบส A–T 8 คู่ และ G–C 7 คู่ มีพันธะไฮโดรเจนรวมกี่พันธะ",
+      "choices": [
+        "45",
+        "36",
+        "37",
+        "15",
+        "30"
+      ],
+      "correct_index": 2,
+      "explanation": "A–T มี 2 และ G–C มี 3 จึงได้ $2(8)+3(7)=37$",
+      "misconception": "ใช้จำนวนพันธะเท่ากันสำหรับทุกคู่เบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-055",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "nucleic-acid-hbond",
+      "subtopic": "nucleic-acid-hbond",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "DNA ช่วงหนึ่งมีคู่เบส A–T 9 คู่ และ G–C 3 คู่ มีพันธะไฮโดรเจนรวมกี่พันธะ",
+      "choices": [
+        "26",
+        "27",
+        "12",
+        "24",
+        "36"
+      ],
+      "correct_index": 1,
+      "explanation": "A–T มี 2 และ G–C มี 3 จึงได้ $2(9)+3(3)=27$",
+      "misconception": "ใช้จำนวนพันธะเท่ากันสำหรับทุกคู่เบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-056",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "nucleic-acid-hbond",
+      "subtopic": "nucleic-acid-hbond",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "DNA ช่วงหนึ่งมีคู่เบส A–T 10 คู่ และ G–C 4 คู่ มีพันธะไฮโดรเจนรวมกี่พันธะ",
+      "choices": [
+        "32",
+        "14",
+        "28",
+        "42",
+        "31"
+      ],
+      "correct_index": 0,
+      "explanation": "A–T มี 2 และ G–C มี 3 จึงได้ $2(10)+3(4)=32$",
+      "misconception": "ใช้จำนวนพันธะเท่ากันสำหรับทุกคู่เบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-057",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "nucleic-acid-hbond",
+      "subtopic": "nucleic-acid-hbond",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "DNA ช่วงหนึ่งมีคู่เบส A–T 11 คู่ และ G–C 5 คู่ มีพันธะไฮโดรเจนรวมกี่พันธะ",
+      "choices": [
+        "16",
+        "32",
+        "48",
+        "36",
+        "37"
+      ],
+      "correct_index": 4,
+      "explanation": "A–T มี 2 และ G–C มี 3 จึงได้ $2(11)+3(5)=37$",
+      "misconception": "ใช้จำนวนพันธะเท่ากันสำหรับทุกคู่เบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-058",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "nucleic-acid-hbond",
+      "subtopic": "nucleic-acid-hbond",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "DNA ช่วงหนึ่งมีคู่เบส A–T 12 คู่ และ G–C 6 คู่ มีพันธะไฮโดรเจนรวมกี่พันธะ",
+      "choices": [
+        "36",
+        "54",
+        "41",
+        "42",
+        "18"
+      ],
+      "correct_index": 3,
+      "explanation": "A–T มี 2 และ G–C มี 3 จึงได้ $2(12)+3(6)=42$",
+      "misconception": "ใช้จำนวนพันธะเท่ากันสำหรับทุกคู่เบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-059",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "nucleic-acid-hbond",
+      "subtopic": "nucleic-acid-hbond",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "DNA ช่วงหนึ่งมีคู่เบส A–T 13 คู่ และ G–C 7 คู่ มีพันธะไฮโดรเจนรวมกี่พันธะ",
+      "choices": [
+        "60",
+        "46",
+        "47",
+        "20",
+        "40"
+      ],
+      "correct_index": 2,
+      "explanation": "A–T มี 2 และ G–C มี 3 จึงได้ $2(13)+3(7)=47$",
+      "misconception": "ใช้จำนวนพันธะเท่ากันสำหรับทุกคู่เบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-060",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "nucleic-acid-hbond",
+      "subtopic": "nucleic-acid-hbond",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "DNA ช่วงหนึ่งมีคู่เบส A–T 14 คู่ และ G–C 3 คู่ มีพันธะไฮโดรเจนรวมกี่พันธะ",
+      "choices": [
+        "36",
+        "37",
+        "17",
+        "34",
+        "51"
+      ],
+      "correct_index": 1,
+      "explanation": "A–T มี 2 และ G–C มี 3 จึงได้ $2(14)+3(3)=37$",
+      "misconception": "ใช้จำนวนพันธะเท่ากันสำหรับทุกคู่เบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-061",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "enzyme-principles",
+      "subtopic": "enzyme-principles",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ 1",
+      "choices": [
+        "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล",
+        "เพิ่มพลังงานอิสระของผลิตภัณฑ์",
+        "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น",
+        "ถูกใช้หมดตามปริมาณสารตั้งต้น",
+        "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ"
+      ],
+      "correct_index": 0,
+      "explanation": "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium",
+      "misconception": "สับสนอัตราเร็วกับตำแหน่งสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-062",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "enzyme-principles",
+      "subtopic": "enzyme-principles",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ 2",
+      "choices": [
+        "เพิ่มพลังงานอิสระของผลิตภัณฑ์",
+        "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น",
+        "ถูกใช้หมดตามปริมาณสารตั้งต้น",
+        "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ",
+        "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล"
+      ],
+      "correct_index": 4,
+      "explanation": "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium",
+      "misconception": "สับสนอัตราเร็วกับตำแหน่งสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-063",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "enzyme-principles",
+      "subtopic": "enzyme-principles",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ 3",
+      "choices": [
+        "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น",
+        "ถูกใช้หมดตามปริมาณสารตั้งต้น",
+        "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ",
+        "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล",
+        "เพิ่มพลังงานอิสระของผลิตภัณฑ์"
+      ],
+      "correct_index": 3,
+      "explanation": "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium",
+      "misconception": "สับสนอัตราเร็วกับตำแหน่งสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-064",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "enzyme-principles",
+      "subtopic": "enzyme-principles",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ 4",
+      "choices": [
+        "ถูกใช้หมดตามปริมาณสารตั้งต้น",
+        "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ",
+        "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล",
+        "เพิ่มพลังงานอิสระของผลิตภัณฑ์",
+        "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น"
+      ],
+      "correct_index": 2,
+      "explanation": "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium",
+      "misconception": "สับสนอัตราเร็วกับตำแหน่งสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-065",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "enzyme-principles",
+      "subtopic": "enzyme-principles",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ 5",
+      "choices": [
+        "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ",
+        "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล",
+        "เพิ่มพลังงานอิสระของผลิตภัณฑ์",
+        "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น",
+        "ถูกใช้หมดตามปริมาณสารตั้งต้น"
+      ],
+      "correct_index": 1,
+      "explanation": "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium",
+      "misconception": "สับสนอัตราเร็วกับตำแหน่งสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-066",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "enzyme-principles",
+      "subtopic": "enzyme-principles",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ 6",
+      "choices": [
+        "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล",
+        "เพิ่มพลังงานอิสระของผลิตภัณฑ์",
+        "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น",
+        "ถูกใช้หมดตามปริมาณสารตั้งต้น",
+        "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ"
+      ],
+      "correct_index": 0,
+      "explanation": "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium",
+      "misconception": "สับสนอัตราเร็วกับตำแหน่งสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-067",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "enzyme-principles",
+      "subtopic": "enzyme-principles",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ 7",
+      "choices": [
+        "เพิ่มพลังงานอิสระของผลิตภัณฑ์",
+        "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น",
+        "ถูกใช้หมดตามปริมาณสารตั้งต้น",
+        "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ",
+        "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล"
+      ],
+      "correct_index": 4,
+      "explanation": "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium",
+      "misconception": "สับสนอัตราเร็วกับตำแหน่งสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-068",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "enzyme-principles",
+      "subtopic": "enzyme-principles",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ 8",
+      "choices": [
+        "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น",
+        "ถูกใช้หมดตามปริมาณสารตั้งต้น",
+        "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ",
+        "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล",
+        "เพิ่มพลังงานอิสระของผลิตภัณฑ์"
+      ],
+      "correct_index": 3,
+      "explanation": "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium",
+      "misconception": "สับสนอัตราเร็วกับตำแหน่งสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-069",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "enzyme-principles",
+      "subtopic": "enzyme-principles",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ 9",
+      "choices": [
+        "ถูกใช้หมดตามปริมาณสารตั้งต้น",
+        "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ",
+        "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล",
+        "เพิ่มพลังงานอิสระของผลิตภัณฑ์",
+        "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น"
+      ],
+      "correct_index": 2,
+      "explanation": "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium",
+      "misconception": "สับสนอัตราเร็วกับตำแหน่งสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-070",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "enzyme-principles",
+      "subtopic": "enzyme-principles",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ 10",
+      "choices": [
+        "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ",
+        "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล",
+        "เพิ่มพลังงานอิสระของผลิตภัณฑ์",
+        "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น",
+        "ถูกใช้หมดตามปริมาณสารตั้งต้น"
+      ],
+      "correct_index": 1,
+      "explanation": "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium",
+      "misconception": "สับสนอัตราเร็วกับตำแหน่งสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-071",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "biomolecule-tests",
+      "subtopic": "biomolecule-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "การทดสอบ Benedict ใช้เป็นหลักฐานของสารกลุ่มใด",
+      "choices": [
+        "reducing sugar",
+        "starch",
+        "peptide bonds",
+        "lipid",
+        "amino acids"
+      ],
+      "correct_index": 0,
+      "explanation": "Benedict ใช้ตรวจ reducing sugar",
+      "misconception": "จับคู่รีเอเจนต์กับสารเป้าหมายสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-072",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "biomolecule-tests",
+      "subtopic": "biomolecule-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "การทดสอบ iodine ใช้เป็นหลักฐานของสารกลุ่มใด",
+      "choices": [
+        "reducing sugar",
+        "peptide bonds",
+        "lipid",
+        "amino acids",
+        "starch"
+      ],
+      "correct_index": 4,
+      "explanation": "iodine ใช้ตรวจ starch",
+      "misconception": "จับคู่รีเอเจนต์กับสารเป้าหมายสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-073",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "biomolecule-tests",
+      "subtopic": "biomolecule-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "การทดสอบ Biuret ใช้เป็นหลักฐานของสารกลุ่มใด",
+      "choices": [
+        "starch",
+        "lipid",
+        "amino acids",
+        "peptide bonds",
+        "reducing sugar"
+      ],
+      "correct_index": 3,
+      "explanation": "Biuret ใช้ตรวจ peptide bonds",
+      "misconception": "จับคู่รีเอเจนต์กับสารเป้าหมายสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-074",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "biomolecule-tests",
+      "subtopic": "biomolecule-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "การทดสอบ Sudan/emulsion ใช้เป็นหลักฐานของสารกลุ่มใด",
+      "choices": [
+        "peptide bonds",
+        "amino acids",
+        "lipid",
+        "reducing sugar",
+        "starch"
+      ],
+      "correct_index": 2,
+      "explanation": "Sudan/emulsion ใช้ตรวจ lipid",
+      "misconception": "จับคู่รีเอเจนต์กับสารเป้าหมายสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-075",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "biomolecule-tests",
+      "subtopic": "biomolecule-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "การทดสอบ ninhydrin ใช้เป็นหลักฐานของสารกลุ่มใด",
+      "choices": [
+        "lipid",
+        "amino acids",
+        "reducing sugar",
+        "starch",
+        "peptide bonds"
+      ],
+      "correct_index": 1,
+      "explanation": "ninhydrin ใช้ตรวจ amino acids",
+      "misconception": "จับคู่รีเอเจนต์กับสารเป้าหมายสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-076",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "biomolecule-tests",
+      "subtopic": "biomolecule-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ควรเลือกการทดสอบใดเพื่อตรวจหา reducing sugar",
+      "choices": [
+        "Benedict",
+        "iodine",
+        "Biuret",
+        "Sudan/emulsion",
+        "ninhydrin"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ Benedict เพื่อตรวจ reducing sugar",
+      "misconception": "เลือกรีเอเจนต์จากสีที่จำได้โดยไม่ดูสารเป้าหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-077",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "biomolecule-tests",
+      "subtopic": "biomolecule-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ควรเลือกการทดสอบใดเพื่อตรวจหา starch",
+      "choices": [
+        "Benedict",
+        "Biuret",
+        "Sudan/emulsion",
+        "ninhydrin",
+        "iodine"
+      ],
+      "correct_index": 4,
+      "explanation": "ใช้ iodine เพื่อตรวจ starch",
+      "misconception": "เลือกรีเอเจนต์จากสีที่จำได้โดยไม่ดูสารเป้าหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-078",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "biomolecule-tests",
+      "subtopic": "biomolecule-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ควรเลือกการทดสอบใดเพื่อตรวจหา peptide bonds",
+      "choices": [
+        "iodine",
+        "Sudan/emulsion",
+        "ninhydrin",
+        "Biuret",
+        "Benedict"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ Biuret เพื่อตรวจ peptide bonds",
+      "misconception": "เลือกรีเอเจนต์จากสีที่จำได้โดยไม่ดูสารเป้าหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-079",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "biomolecule-tests",
+      "subtopic": "biomolecule-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ควรเลือกการทดสอบใดเพื่อตรวจหา lipid",
+      "choices": [
+        "Biuret",
+        "ninhydrin",
+        "Sudan/emulsion",
+        "Benedict",
+        "iodine"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้ Sudan/emulsion เพื่อตรวจ lipid",
+      "misconception": "เลือกรีเอเจนต์จากสีที่จำได้โดยไม่ดูสารเป้าหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "BIO-080",
+      "unit_id": "biomolecules",
+      "topic": "สารชีวโมเลกุล",
+      "blueprint_subtopic_id": "biomolecule-tests",
+      "subtopic": "biomolecule-tests",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "biomolecules",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ควรเลือกการทดสอบใดเพื่อตรวจหา amino acids",
+      "choices": [
+        "Sudan/emulsion",
+        "ninhydrin",
+        "Benedict",
+        "iodine",
+        "Biuret"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้ ninhydrin เพื่อตรวจ amino acids",
+      "misconception": "เลือกรีเอเจนต์จากสีที่จำได้โดยไม่ดูสารเป้าหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    }
+  ]
+}

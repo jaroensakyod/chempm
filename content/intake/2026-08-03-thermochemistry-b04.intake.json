@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-thermochemistry-b04",
+    "title": "เทอร์โมเคมี — Batch 04",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เทอร์โมเคมี 100 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเทอร์โมเคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "THM-061",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "bond-enthalpy",
+      "subtopic": "พลังงานพันธะและการประมาณเอนทัลปี",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "สูตรประมาณ $\\Delta H$ จากพลังงานพันธะคือข้อใด",
+      "explanation": "การแตกพันธะดูดพลังงาน ส่วนการเกิดพันธะคายพลังงาน จึงใช้แตก−เกิด",
+      "misconception": "สลับลำดับกับสูตรเอนทัลปีการเกิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "พลังงานพันธะที่แตก ลบ ที่เกิด",
+        "ที่เกิด ลบ ที่แตก",
+        "ผลรวมทั้งหมด",
+        "เฉพาะผลิตภัณฑ์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-062",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "bond-enthalpy",
+      "subtopic": "พลังงานพันธะและการประมาณเอนทัลปี",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุใดค่าจากพลังงานพันธะมักเป็นค่าประมาณ",
+      "explanation": "ค่าพันธะเฉลี่ยขึ้นกับสภาพแวดล้อมในโมเลกุล",
+      "misconception": "คิดว่าพันธะชนิดเดียวมีค่าเท่ากันสมบูรณ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เป็นค่าเฉลี่ยจากหลายโมเลกุล",
+        "ไม่มีหน่วย",
+        "ใช้เฉพาะของแข็ง",
+        "ไม่เกี่ยวกับโครงสร้าง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-063",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "bond-enthalpy",
+      "subtopic": "พลังงานพันธะและการประมาณเอนทัลปี",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ขั้นใดดูดพลังงานในการวิเคราะห์พันธะ",
+      "explanation": "ต้องใส่พลังงานเพื่อแยกอะตอมที่ยึดกัน",
+      "misconception": "ใส่เครื่องหมายลบให้พันธะที่แตก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "แตกพันธะสารตั้งต้น",
+        "เกิดพันธะผลิตภัณฑ์",
+        "สร้างพันธะทั้งหมด",
+        "ควบแน่นเสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-064",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "bond-enthalpy",
+      "subtopic": "พลังงานพันธะและการประมาณเอนทัลปี",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ถ้าพันธะที่เกิดแข็งแรงกว่าพันธะที่แตกมาก ปฏิกิริยามักเป็นอย่างไร",
+      "explanation": "การสร้างพันธะแข็งแรงคายพลังงานมาก ทำให้ผลแตก−เกิดเป็นลบ",
+      "misconception": "คิดว่าพันธะแข็งแรงต้องใช้พลังงานสร้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "คายความร้อน",
+        "ดูดความร้อน",
+        "ไม่มีพลังงานเปลี่ยน",
+        "สรุปไม่ได้"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-065",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "bond-enthalpy",
+      "subtopic": "พลังงานพันธะและการประมาณเอนทัลปี",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ก่อนนับพันธะควรทำสิ่งใด",
+      "explanation": "โครงสร้างบอกชนิดและจำนวนพันธะ ส่วนสมการดุลบอกจำนวนโมเลกุล",
+      "misconception": "นับจากสูตรโมเลกุลอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ดุลสมการและเขียนโครงสร้าง",
+        "รวมค่าตารางทั้งหมด",
+        "ลบจำนวนอะตอม",
+        "ตัดสถานะ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-066",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "bond-enthalpy",
+      "subtopic": "พลังงานพันธะและการประมาณเอนทัลปี",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ต้องแตกพันธะรวม $820\\ \\mathrm{kJ}$ และเกิดพันธะรวม $1040\\ \\mathrm{kJ}$ จงประมาณ $\\Delta H$",
+      "explanation": "ใช้ $\\Delta H\\approx\\sum D_{broken}-\\sum D_{formed}$\n\n$820-1040=-220\\ \\mathrm{kJ}$",
+      "misconception": "นำพลังงานที่เกิดลบที่แตก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -220,
+        "unit": "kJ mol^-1 reaction",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -220
+      }
+    },
+    {
+      "id": "THM-067",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "bond-enthalpy",
+      "subtopic": "พลังงานพันธะและการประมาณเอนทัลปี",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "แตกพันธะ X 2 พันธะ ค่า 300 และเกิดพันธะ Y 3 พันธะ ค่า $250\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $\\Delta H$",
+      "explanation": "พลังงานแตก $=2(300)=600$ และพลังงานเกิด $=3(250)=750$\n\n$\\Delta H=600-750=-150\\ \\mathrm{kJ}$",
+      "misconception": "ลืมคูณจำนวนพันธะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -150,
+        "unit": "kJ mol^-1 reaction",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -150
+      }
+    },
+    {
+      "id": "THM-068",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "bond-enthalpy",
+      "subtopic": "พลังงานพันธะและการประมาณเอนทัลปี",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "ข้อจำกัดของพลังงานพันธะเฉลี่ยเมื่อสารเป็นของเหลวคืออะไร",
+      "explanation": "หากไม่ใช่เฟสแก๊สต้องระวังพลังงานระหว่างโมเลกุลและเลือกข้อมูลจำเพาะเมื่อมี",
+      "misconception": "อ้างว่าเป็นค่าทดลองแม่นยำทุกกรณี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ค่ามักอ้างถึงพันธะในเฟสแก๊สและไม่รวมแรงยึดเหนี่ยวระหว่างโมเลกุลกับการเปลี่ยนสถานะโดยตรง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-069",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "bond-enthalpy",
+      "subtopic": "พลังงานพันธะและการประมาณเอนทัลปี",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "วางขั้นตอนประมาณ $\\Delta H$ จากโครงสร้างลิวอิส",
+      "explanation": "ดุลสมการ วาดโครงสร้าง นับพันธะที่แตกและเกิด คูณค่าพลังงาน แล้วคำนวณแตก−เกิด\n\nเกณฑ์ตรวจคำตอบ: ดุลจำนวนอะตอม\n\nวาดพันธะทั้งสองฝั่ง\n\nนับชนิดและจำนวนพันธะ\n\nคำนวณ $\\sum D_{broken}-\\sum D_{formed}$",
+      "misconception": "นับจากเลขใต้สูตรโดยไม่ดูชนิดพันธะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ดุลสมการ วาดโครงสร้าง นับพันธะที่แตกและเกิด คูณค่าพลังงาน แล้วคำนวณแตก−เกิด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-070",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "bond-enthalpy",
+      "subtopic": "พลังงานพันธะและการประมาณเอนทัลปี",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เปรียบเทียบวิธีพลังงานพันธะกับเอนทัลปีการเกิด",
+      "explanation": "พลังงานพันธะให้ค่าประมาณเชิงโครงสร้าง ส่วนเอนทัลปีการเกิดใช้ข้อมูลจำเพาะของสารและสถานะ จึงมักแม่นกว่า\n\nเกณฑ์ตรวจคำตอบ: พลังงานพันธะอธิบายต้นเหตุจากพันธะ แต่เป็นค่าเฉลี่ย\n\nเอนทัลปีการเกิดรวมผลโครงสร้างและสถานะจริง\n\nเลือกวิธีตามข้อมูลและความแม่นที่ต้องการ",
+      "misconception": "ถือว่าสองวิธีต้องเท่ากันทุกหลัก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "พลังงานพันธะให้ค่าประมาณเชิงโครงสร้าง ส่วนเอนทัลปีการเกิดใช้ข้อมูลจำเพาะของสารและสถานะ จึงมักแม่นกว่า",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-071",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "phase-change-heating-curve",
+      "subtopic": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "บนช่วงราบของกราฟการให้ความร้อน พลังงานถูกใช้หลัก ๆ เพื่ออะไร",
+      "explanation": "พลังงานเพิ่มศักย์ระหว่างอนุภาคระหว่างการเปลี่ยนสถานะ",
+      "misconception": "ใช้ $mc\\Delta T$ กับช่วงราบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เปลี่ยนสถานะและเอาชนะแรงยึดเหนี่ยว",
+        "เพิ่มอุณหภูมิเร็ว",
+        "ลดมวลอะตอม",
+        "เปลี่ยนธาตุ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-072",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "phase-change-heating-curve",
+      "subtopic": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "สมการใดใช้หาความร้อนของการหลอม",
+      "explanation": "ช่วงเปลี่ยนสถานะที่อุณหภูมิคงที่ใช้จำนวนโมลคูณเอนทัลปีการเปลี่ยนสถานะ",
+      "misconception": "ใช้ความร้อนสัมผัสกับช่วงเปลี่ยนสถานะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$q=n\\Delta H_{fus}$",
+        "$q=mc\\Delta T$ เท่านั้น",
+        "$q=PV$",
+        "$q=k[A]$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-073",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "phase-change-heating-curve",
+      "subtopic": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เครื่องหมายของ $\\Delta H_{vap}$ เป็นอย่างไร",
+      "explanation": "การกลายเป็นไอต้องรับพลังงานเพื่อแยกอนุภาค",
+      "misconception": "คิดว่าการกระจายตัวคายพลังงาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "บวก",
+        "ลบ",
+        "ศูนย์",
+        "ขึ้นกับมวลเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-074",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "phase-change-heating-curve",
+      "subtopic": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "การควบแน่นสัมพันธ์กับการกลายเป็นไออย่างไร",
+      "explanation": "เป็นกระบวนการย้อนกลับ จึงมี $\\Delta H_{cond}=-\\Delta H_{vap}$",
+      "misconception": "ไม่กลับเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ขนาดเท่ากัน เครื่องหมายตรงข้าม",
+        "ขนาดและเครื่องหมายเท่ากัน",
+        "ไม่สัมพันธ์",
+        "ศูนย์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-075",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "phase-change-heating-curve",
+      "subtopic": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "อุ่นน้ำแข็งต่ำกว่า 0°C จนเป็นไอน้ำ ต้องแบ่งการคำนวณอย่างไร",
+      "explanation": "ต้องรวมความร้อนสัมผัสในแต่ละเฟสและความร้อนแฝงในสองช่วง",
+      "misconception": "ใช้ $mc\\Delta T$ คร่อมทุกสถานะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ช่วงเพิ่มอุณหภูมิและช่วงเปลี่ยนสถานะ",
+        "สมการเดียวตลอด",
+        "เฉพาะการหลอม",
+        "เฉพาะการกลายเป็นไอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-076",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "phase-change-heating-curve",
+      "subtopic": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "หลอมของแข็ง 2.00 mol โดย $\\Delta H_{fus}=6.00\\ \\mathrm{kJ\\,mol^{-1}}$ ต้องใช้ความร้อนเท่าใด",
+      "explanation": "ใช้ $q=n\\Delta H_{fus}$\n\n$q=(2.00)(6.00)=12.0\\ \\mathrm{kJ}$",
+      "misconception": "ใช้มวลของสารแทนจำนวนโมลโดยไม่แปลงหน่วย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 12,
+        "unit": "kJ",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 12
+      }
+    },
+    {
+      "id": "THM-077",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "phase-change-heating-curve",
+      "subtopic": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "ไอ 0.500 mol ควบแน่น โดย $\\Delta H_{vap}=40.0\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $q$ ของสาร",
+      "explanation": "การควบแน่นใช้ $-\\Delta H_{vap}$\n\n$q=(0.500)(-40.0)=-20.0\\ \\mathrm{kJ}$",
+      "misconception": "ใช้เครื่องหมายบวกจากค่าตาราง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -20,
+        "unit": "kJ",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -20
+      }
+    },
+    {
+      "id": "THM-078",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "phase-change-heating-curve",
+      "subtopic": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "ทำไมอุณหภูมิไม่เพิ่มระหว่างการเดือดที่ความดันคงที่",
+      "explanation": "อุณหภูมิสะท้อนพลังงานจลน์เฉลี่ย แต่ช่วงเดือดพลังงานไปเพิ่มพลังงานศักย์",
+      "misconception": "คิดว่าสารหยุดรับความร้อน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "พลังงานใช้เอาชนะแรงยึดเหนี่ยวและเปลี่ยนของเหลวเป็นไอ ไม่ได้เพิ่มพลังงานจลน์เฉลี่ย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-079",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "phase-change-heating-curve",
+      "subtopic": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เขียนสมการรวมสำหรับอุ่นของแข็งจาก $T_1$ ถึงจุดหลอม หลอม และอุ่นของเหลวถึง $T_2$",
+      "explanation": "$q=m c_s(T_m-T_1)+n\\Delta H_{fus}+m c_l(T_2-T_m)$\n\nเกณฑ์ตรวจคำตอบ: ของแข็งอุ่นด้วย $mc_s\\Delta T$\n\nหลอมด้วย $n\\Delta H_{fus}$\n\nของเหลวอุ่นด้วย $mc_l\\Delta T$\n\nรวมด้วยหน่วยเดียวกัน",
+      "misconception": "ข้ามพจน์ความร้อนแฝง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "$q=m c_s(T_m-T_1)+n\\Delta H_{fus}+m c_l(T_2-T_m)$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-080",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "phase-change-heating-curve",
+      "subtopic": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "อธิบายวิธีอ่านความชันและช่วงราบของกราฟอุณหภูมิกับความร้อน",
+      "explanation": "ช่วงเอียงสัมพันธ์กับความจุความร้อน ส่วนช่วงราบคือการเปลี่ยนสถานะและความยาวสัมพันธ์กับความร้อนแฝง\n\nเกณฑ์ตรวจคำตอบ: ช่วงเอียงบอกการเปลี่ยนอุณหภูมิต่อพลังงาน\n\nช่วงราบรับพลังงานแต่อุณหภูมิคงที่\n\nต้องพิจารณามวลและแกนก่อนเปรียบเทียบ",
+      "misconception": "ตีความช่วงราบว่าไม่มีการรับพลังงาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ช่วงเอียงสัมพันธ์กับความจุความร้อน ส่วนช่วงราบคือการเปลี่ยนสถานะและความยาวสัมพันธ์กับความร้อนแฝง",
+        "unit": ""
+      }
+    }
+  ]
+}

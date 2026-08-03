@@ -1,0 +1,819 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-electrochemistry-b04",
+    "title": "เคมีไฟฟ้า — Batch 04 ข้อ 061–080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีไฟฟ้า 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ECN-061",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "oxidation-numbers",
+      "subtopic": "เลขออกซิเดชันและสารรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "จงหาเลขออกซิเดชันของ Mn ใน $\\mathrm{KMnO_4}$",
+      "explanation": "$1+x+4(-2)=0$ จึงได้ $x=+7$",
+      "misconception": "ลืมรวมเลขออกซิเดชันของ K",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 7,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 7
+      }
+    },
+    {
+      "id": "ECN-062",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "oxidation-numbers",
+      "subtopic": "เลขออกซิเดชันและสารรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "จงหาเลขออกซิเดชันของ Cr ใน $\\mathrm{K_2Cr_2O_7}$",
+      "explanation": "$2(+1)+2x+7(-2)=0$ จึงได้ $x=+6$",
+      "misconception": "หารเลขออกซิเดชันรวมของ Cr สองอะตอมไม่ถูก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 6,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 6
+      }
+    },
+    {
+      "id": "ECN-063",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "oxidation-numbers",
+      "subtopic": "เลขออกซิเดชันและสารรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "เลขออกซิเดชันเฉลี่ยของ S ใน $\\mathrm{S_2O_3^{2-}}$ เท่ากับเท่าใด",
+      "explanation": "$2x+3(-2)=-2$ จึงได้ค่าเฉลี่ย $x=+2$",
+      "misconception": "คิดว่า S ทั้งสองอะตอมจำเป็นต้องมีค่าเท่ากันเชิงโครงสร้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "ECN-064",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "redox-balancing",
+      "subtopic": "การดุลสมการรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "เมื่อดุล $\\mathrm{MnO_4^-+Fe^{2+}\\rightarrow Mn^{2+}+Fe^{3+}}$ ในกรด สัมประสิทธิ์ของ $\\mathrm{Fe^{2+}}$ เท่ากับเท่าใด",
+      "explanation": "ครึ่งปฏิกิริยา Mn รับ 5e− ส่วน Fe ให้ 1e− จึงต้องใช้ Fe²⁺ 5 ตัว",
+      "misconception": "ดุลอะตอมโดยไม่ดุลอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 5
+      }
+    },
+    {
+      "id": "ECN-065",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "redox-balancing",
+      "subtopic": "การดุลสมการรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "เมื่อดุล $\\mathrm{Cr_2O_7^{2-}+I^-\\rightarrow Cr^{3+}+I_2}$ ในกรด มีอิเล็กตรอนถ่ายโอนกี่โมลต่อสมการหนึ่งชุด",
+      "explanation": "ไดโครเมตรับรวม 6e− และไอโอไดด์ให้รวม 6e−",
+      "misconception": "นับ 3e− ต่อ Cr แล้วลืมว่ามี Cr สองอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 6,
+        "unit": "mol e−",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 6
+      }
+    },
+    {
+      "id": "ECN-066",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "redox-balancing",
+      "subtopic": "การดุลสมการรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "ในสมการดุล $\\mathrm{Cl_2+OH^-\\rightarrow Cl^-+ClO^-+H_2O}$ สารละลายเบส สัมประสิทธิ์ของ $\\mathrm{OH^-}$ เท่ากับเท่าใด",
+      "explanation": "สมการดุลคือ $\\mathrm{Cl_2+2OH^-\\rightarrow Cl^-+ClO^-+H_2O}$",
+      "misconception": "ใส่ OH− เพียงหนึ่งตัวทำให้ H และประจุไม่ดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "ECN-067",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "galvanic-cells",
+      "subtopic": "เซลล์กัลวานิกและสัญกรณ์เซลล์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "กำหนด $E^\\circ_{Cu^{2+}/Cu}=0.34$ V และ $E^\\circ_{Zn^{2+}/Zn}=-0.76$ V จงหา $E^\\circ_{cell}$",
+      "explanation": "$E^\\circ_{cell}=0.34-(-0.76)=1.10$ V",
+      "misconception": "บวกเครื่องหมายลบผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1.1,
+        "unit": "V",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "cell_potential",
+        "cathode": 0.34,
+        "anode": -0.76
+      }
+    },
+    {
+      "id": "ECN-068",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "galvanic-cells",
+      "subtopic": "เซลล์กัลวานิกและสัญกรณ์เซลล์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "กำหนด $E^\\circ_{Ag^+/Ag}=0.80$ V และ $E^\\circ_{Mg^{2+}/Mg}=-2.37$ V จงหาแรงเคลื่อนไฟฟ้ามาตรฐาน",
+      "explanation": "Ag เป็นแคโทดและ Mg เป็นแอโนด จึงได้ $0.80-(-2.37)=3.17$ V",
+      "misconception": "เลือก Mg เป็นแคโทดเพราะมีค่าขนาดใหญ่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 3.17,
+        "unit": "V",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "cell_potential",
+        "cathode": 0.8,
+        "anode": -2.37
+      }
+    },
+    {
+      "id": "ECN-069",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "galvanic-cells",
+      "subtopic": "เซลล์กัลวานิกและสัญกรณ์เซลล์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "เซลล์ Al/Cu ที่ดุลเป็น $\\mathrm{2Al+3Cu^{2+}\\rightarrow2Al^{3+}+3Cu}$ ถ่ายโอนอิเล็กตรอนกี่โมลต่อสมการหนึ่งชุด",
+      "explanation": "Al สองโมลให้รวม 6e− และ Cu²⁺ สามโมลรับรวม 6e−",
+      "misconception": "ตอบ 2 หรือ 3 จากสัมประสิทธิ์โลหะเพียงชนิดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 6,
+        "unit": "mol e−",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 6
+      }
+    },
+    {
+      "id": "ECN-070",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "standard-potentials",
+      "subtopic": "ศักย์รีดักชันมาตรฐาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "กำหนด $E^\\circ_{Cu^{2+}/Cu}=0.34$ V และ $E^\\circ_{Fe^{2+}/Fe}=-0.44$ V จงหา $E^\\circ_{cell}$ ของเซลล์ที่เกิดเอง",
+      "explanation": "$E^\\circ_{cell}=0.34-(-0.44)=0.78$ V",
+      "misconception": "เลือก Fe เป็นแคโทด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.78,
+        "unit": "V",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "cell_potential",
+        "cathode": 0.34,
+        "anode": -0.44
+      }
+    },
+    {
+      "id": "ECN-071",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "standard-potentials",
+      "subtopic": "ศักย์รีดักชันมาตรฐาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "กำหนด $E^\\circ_{Ag^+/Ag}=0.80$ V และ $E^\\circ_{Cu^{2+}/Cu}=0.34$ V จงหา $E^\\circ_{cell}$",
+      "explanation": "$E^\\circ_{cell}=0.80-0.34=0.46$ V",
+      "misconception": "คูณค่า Cu ด้วย 2 เพราะต้องดุลอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.46,
+        "unit": "V",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "cell_potential",
+        "cathode": 0.8,
+        "anode": 0.34
+      }
+    },
+    {
+      "id": "ECN-072",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "standard-potentials",
+      "subtopic": "ศักย์รีดักชันมาตรฐาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "กำหนด $E^\\circ_{Cl_2/Cl^-}=1.36$ V และ $E^\\circ_{I_2/I^-}=0.54$ V จงหา E° ของปฏิกิริยาที่ $\\mathrm{Cl_2}$ ออกซิไดส์ $\\mathrm{I^-}$",
+      "explanation": "$E^\\circ=1.36-0.54=0.82$ V",
+      "misconception": "กลับทิศถูกแต่ลืมลบศักย์แอโนด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.82,
+        "unit": "V",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "cell_potential",
+        "cathode": 1.36,
+        "anode": 0.54
+      }
+    },
+    {
+      "id": "ECN-073",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "nernst-concentration",
+      "subtopic": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "เซลล์ Daniell มี $E^\\circ=1.10$ V, $n=2$ และ $Q=100$ ที่ 25 °C จงหา E",
+      "explanation": "$E=1.10-(0.05916/2)\\log100=1.041$ V",
+      "misconception": "ใช้ ln กับค่าคงที่ฐานสิบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1.04084,
+        "unit": "V",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "nernst",
+        "e0": 1.1,
+        "n": 2,
+        "q": 100
+      }
+    },
+    {
+      "id": "ECN-074",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "nernst-concentration",
+      "subtopic": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "เซลล์ความเข้มข้น Cu/Cu²⁺ มีความเข้มข้น 1.00 M และ 0.0100 M ที่ 25 °C จงหา E",
+      "explanation": "$E=(0.05916/2)\\log(1.00/0.0100)=0.05916$ V",
+      "misconception": "ใส่อัตราส่วนกลับด้านแล้วได้ค่าลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.05916,
+        "unit": "V",
+        "tolerance": 0.0005
+      },
+      "verification": {
+        "kind": "nernst",
+        "e0": 0,
+        "n": 2,
+        "q": 0.01
+      }
+    },
+    {
+      "id": "ECN-075",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "nernst-concentration",
+      "subtopic": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "ครึ่งเซลล์ $\\mathrm{Ag^+/Ag}$ มี $E^\\circ=0.80$ V และ $[Ag^+]=1.00\\times10^{-3}$ M ที่ 25 °C จงหา E ของขั้ว",
+      "explanation": "$E=0.80-0.05916\\log(1/[Ag^+])=0.623$ V",
+      "misconception": "ใช้ Q=[Ag+] แทน Q=1/[Ag+] สำหรับสมการรีดักชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.62252,
+        "unit": "V",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "nernst",
+        "e0": 0.8,
+        "n": 1,
+        "q": 1000
+      }
+    },
+    {
+      "id": "ECN-076",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "thermodynamics-equilibrium",
+      "subtopic": "E, ΔG และ K",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "เซลล์หนึ่งมี $n=2$ และ $E^\\circ=1.10$ V จงหา $\\Delta G^\\circ$",
+      "explanation": "$\\Delta G^\\circ=-2(96500)(1.10)=-212$ kJ/mol",
+      "misconception": "ลืมหาร 1000 หรือเครื่องหมายลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": -212.3,
+        "unit": "kJ/mol",
+        "tolerance": 1
+      },
+      "verification": {
+        "kind": "delta_g_kj",
+        "n": 2,
+        "e": 1.1
+      }
+    },
+    {
+      "id": "ECN-077",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "thermodynamics-equilibrium",
+      "subtopic": "E, ΔG และ K",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "ที่ 25 °C เซลล์มี $n=2$ และ $E^\\circ=1.10$ V จงประมาณ K",
+      "explanation": "$\\log K=2(1.10)/0.05916=37.19$ จึง $K\\approx1.55\\times10^{37}$",
+      "misconception": "ใช้ ln โดยไม่เปลี่ยนค่าคงที่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1.5391775e+37,
+        "unit": "",
+        "tolerance": 1e+35
+      },
+      "verification": {
+        "kind": "equilibrium_k",
+        "n": 2,
+        "e": 1.1
+      }
+    },
+    {
+      "id": "ECN-078",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "thermodynamics-equilibrium",
+      "subtopic": "E, ΔG และ K",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "ที่ 25 °C ปฏิกิริยามี $K=1.00\\times10^{10}$ และ $n=2$ จงหา $E^\\circ$",
+      "explanation": "$E^\\circ=(0.05916/2)\\log(10^{10})=0.2958$ V",
+      "misconception": "ลืมหารด้วย n",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.2958,
+        "unit": "V",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "e_from_k",
+        "k": 10000000000,
+        "n": 2
+      }
+    },
+    {
+      "id": "ECN-079",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "faraday-stoichiometry",
+      "subtopic": "กฎของฟาราเดย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "ผ่านกระแส 2.00 A ในสารละลาย Cu²⁺ เป็นเวลา 9650 s จงหามวล Cu ที่เกาะ กำหนด Cu=63.5",
+      "explanation": "$n(e^-)=It/F=0.200$ mol จึงได้ Cu 0.100 mol หรือ 6.35 g",
+      "misconception": "ลืมหารด้วย 2e− ต่อ Cu",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 6.35,
+        "unit": "g",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "electrolysis_mass",
+        "current": 2,
+        "time": 9650,
+        "z": 2,
+        "molar": 63.5
+      }
+    },
+    {
+      "id": "ECN-080",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "faraday-stoichiometry",
+      "subtopic": "กฎของฟาราเดย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "ต้องการชุบ Ag 10.8 g ด้วยกระแส 2.00 A ต้องใช้เวลากี่วินาที กำหนด Ag=108",
+      "explanation": "Ag 0.100 mol ต้องใช้ 0.100 mol e− หรือ 9650 C จึงใช้เวลา 4825 s",
+      "misconception": "ใช้มวลแทนจำนวนโมลโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4825,
+        "unit": "s",
+        "tolerance": 5
+      },
+      "verification": {
+        "kind": "electrolysis_time",
+        "mass": 10.8,
+        "molar": 108,
+        "z": 1,
+        "current": 2
+      }
+    }
+  ]
+}

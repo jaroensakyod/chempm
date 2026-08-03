@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-kinetics-b05",
+    "title": "อัตราการเกิดปฏิกิริยาเคมี — Batch 05",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint อัตราการเกิดปฏิกิริยาเคมี 100 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักจลน์เคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "KIN-081",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "experimental-data-graphs",
+      "subtopic": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ติดตามปฏิกิริยาที่เกิดแก๊สแบบต่อเนื่องได้อย่างไร",
+      "explanation": "ปริมาตรหรือความดันตามเวลาสร้างกราฟและหาอัตราจากความชันได้",
+      "misconception": "ใช้ค่าปลายทางค่าเดียวหาอัตราขณะหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "วัดปริมาตรหรือความดันตามเวลา",
+        "ชั่งครั้งเดียว",
+        "วัดจุดหลอมเหลว",
+        "นับอะตอมด้วยตา"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-082",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "experimental-data-graphs",
+      "subtopic": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ใช้สีติดตามอัตราต้องมีเงื่อนไขใด",
+      "explanation": "ต้องเลือกความยาวคลื่นและยืนยันช่วงเชิงเส้นของ Beer–Lambert",
+      "misconception": "ถือว่า absorbance เป็นความเข้มข้นโดยไม่สอบเทียบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "absorbance สัมพันธ์กับความเข้มข้นในช่วงวัด",
+        "สารทุกชนิดไม่มีสี",
+        "T เปลี่ยนตลอด",
+        "ใช้ความยาวคลื่นใดก็ได้"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-083",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "experimental-data-graphs",
+      "subtopic": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุใดต้องควบคุมอุณหภูมิ",
+      "explanation": "k เปลี่ยนแบบเอ็กซ์โพเนนเชียลกับอุณหภูมิ จึงต้องตรึง T",
+      "misconception": "มองอุณหภูมิเป็นเพียงปัจจัยความเข้มข้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "k ไวต่ออุณหภูมิ",
+        "อันดับรวมเท่ากับ T",
+        "หน่วยเวลาเปลี่ยน",
+        "สัมประสิทธิ์เปลี่ยน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-084",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "experimental-data-graphs",
+      "subtopic": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อมูลซ้ำหนึ่งจุดเบี่ยงมากควรทำอย่างไร",
+      "explanation": "ค่าผิดปกติต้องตรวจโปร่งใสและใช้เกณฑ์ที่กำหนดก่อนเห็นผล",
+      "misconception": "คัดข้อมูลให้สวยโดยไม่บันทึกเหตุผล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ตรวจสาเหตุ ทำซ้ำ และใช้เกณฑ์ outlier",
+        "ลบทันที",
+        "เปลี่ยนให้ตรงทฤษฎี",
+        "เฉลี่ยเฉพาะค่าที่ชอบ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-085",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "experimental-data-graphs",
+      "subtopic": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ความชันเริ่มต้นของกราฟผลิตภัณฑ์กับเวลาบอกอะไร",
+      "explanation": "ความชันเส้นสัมผัสใกล้เวลาเริ่มต้นคือ $d[P]/dt$",
+      "misconception": "อ่านความสูงกราฟเป็นอัตรา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "อัตราการเกิดผลิตภัณฑ์เริ่มต้น",
+        "ครึ่งชีวิต",
+        "K",
+        "$E_a$ โดยตรง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-086",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "experimental-data-graphs",
+      "subtopic": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ผลิตภัณฑ์เพิ่ม 0.012 เป็น 0.030 M ระหว่าง 20–50 s จงหาอัตราเฉลี่ย",
+      "explanation": "ใช้ผลต่างสองแกน\n\n$$\\frac{0.030-0.012}{50-20}=6.0\\times10^{-4}\\ \\mathrm{M\\,s^{-1}}$$",
+      "misconception": "หารด้วยเวลา 50 แทนช่วง 30 s",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.0006,
+        "unit": "mol L^-1 s^-1",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.0006
+      }
+    },
+    {
+      "id": "KIN-087",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "experimental-data-graphs",
+      "subtopic": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "กราฟ $\\ln[A]$ กับ t มีความชัน $-0.0180\\ \\mathrm{s^{-1}}$ จงหา k",
+      "explanation": "สำหรับลำดับหนึ่งความชันเท่ากับ $-k$\n\n$$k=0.0180\\ \\mathrm{s^{-1}}$$",
+      "misconception": "รายงาน k เป็นค่าลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.018,
+        "unit": "s^-1",
+        "tolerance": 0.0001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.018
+      }
+    },
+    {
+      "id": "KIN-088",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "experimental-data-graphs",
+      "subtopic": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "blank ในสเปกโทรโฟโตเมตรีมีหน้าที่อะไร",
+      "explanation": "blank มีองค์ประกอบพื้นฐานเหมือนตัวอย่างแต่ไม่มีชนิดที่วัด",
+      "misconception": "ใช้ blank เป็นการทดลองซ้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "หักสัญญาณพื้นฐานจากตัวทำละลาย คิวเวต และรีเอเจนต์ที่ไม่ใช่สารวิเคราะห์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-089",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "experimental-data-graphs",
+      "subtopic": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ออกแบบการเก็บข้อมูลเพื่อแยกลำดับศูนย์ หนึ่ง และสอง",
+      "explanation": "วัด [A] หลายเวลาพร้อมซ้ำ สร้างกราฟ [A], $\\ln[A]$, $1/[A]$ กับเวลา เปรียบเทียบเส้นตรง เศษเหลือ และความคงที่ของ k\n\nเกณฑ์ตรวจคำตอบ: มีการแปลงกราฟ การทำซ้ำ และตรวจแบบจำลอง",
+      "misconception": "เลือกจาก $R^2$ อย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "วัด [A] หลายเวลาพร้อมซ้ำ สร้างกราฟ [A], $\\ln[A]$, $1/[A]$ กับเวลา เปรียบเทียบเส้นตรง เศษเหลือ และความคงที่ของ k",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-090",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "experimental-data-graphs",
+      "subtopic": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "จะป้องกัน dead time เมื่อปฏิกิริยาเร็วหลังผสมอย่างไร",
+      "explanation": "ใช้การผสมเร็วหรือ stopped-flow เริ่มจับเวลาด้วย trigger เดียว ลดเวลาขนย้าย และประเมินช่วงตอบสนองเครื่องมือ\n\nเกณฑ์ตรวจคำตอบ: ระบุการผสม การเริ่มเวลา และการตอบสนองเครื่องมือ",
+      "misconception": "ถือว่าเวลาผสมเป็นศูนย์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ใช้การผสมเร็วหรือ stopped-flow เริ่มจับเวลาด้วย trigger เดียว ลดเวลาขนย้าย และประเมินช่วงตอบสนองเครื่องมือ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-091",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "kinetic-synthesis-design",
+      "subtopic": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ต้องการเพิ่มอัตราแต่ไม่เปลี่ยนสมดุลควรทำอย่างไร",
+      "explanation": "ตัวเร่งเปลี่ยนเส้นทางจลน์โดยไม่เปลี่ยน K ที่อุณหภูมิเดิม",
+      "misconception": "เลือกวิธีเลื่อนสมดุลแล้วเรียกว่าเพิ่มอัตราอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เติมตัวเร่ง",
+        "เพิ่มผลิตภัณฑ์",
+        "เปลี่ยนความดัน",
+        "กำจัดสารตั้งต้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-092",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "kinetic-synthesis-design",
+      "subtopic": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "กระบวนการมีขั้นช้าหนึ่งขั้น ควรปรับสิ่งใดก่อน",
+      "explanation": "อัตรารวมถูกจำกัดด้วยคอขวด จึงต้องแยกจลน์เคมีกับการถ่ายเท",
+      "misconception": "ปรับทุกขั้นเท่ากันโดยไม่หาคอขวด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ขั้นคอขวด",
+        "ขั้นที่เร็วอยู่แล้ว",
+        "สีผลิตภัณฑ์",
+        "ฉลากภาชนะ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-093",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "kinetic-synthesis-design",
+      "subtopic": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เพิ่มอุณหภูมิอาจลด selectivity เพราะเหตุใด",
+      "explanation": "เส้นทางที่ $E_a$ สูงกว่าไวต่ออุณหภูมิมากกว่า จึงเปลี่ยนอัตราส่วนผลิตภัณฑ์",
+      "misconception": "คิดว่าทุกทางเร่งด้วยตัวคูณเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ทางข้างเคียงอาจมี $E_a$ สูงกว่า",
+        "ทุกทางมี k เท่ากัน",
+        "อะตอมเปลี่ยน",
+        "ผลิตภัณฑ์ไม่มีพลังงาน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-094",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "kinetic-synthesis-design",
+      "subtopic": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ขยายสเกลปฏิกิริยาคายความร้อนเร็วต้องมีข้อมูลใด",
+      "explanation": "สเกลใหญ่ระบายความร้อนยากขึ้น ต้องเชื่อมอัตราเกิดความร้อนกับการถ่ายเทและการผสม",
+      "misconception": "ใช้ผลหลอดทดลองตรง ๆ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "จลน์ การถ่ายเทความร้อน และอัตราเติม",
+        "สีฉลาก",
+        "มวลโมลาร์อย่างเดียว",
+        "K อย่างเดียว"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-095",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "kinetic-synthesis-design",
+      "subtopic": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "แบบจำลองจลน์ควรตรวจอย่างไร",
+      "explanation": "การตรวจนอกชุดฟิตและเศษเหลือช่วยทดสอบความสามารถถ่ายโอน",
+      "misconception": "ตัดสินจากความพอดีในชุดสร้างอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ทำนายข้อมูลนอกชุดฟิตและตรวจเศษเหลือ",
+        "เพิ่มพารามิเตอร์จนผ่าน",
+        "เลือกซับซ้อนสุด",
+        "ใช้จุดเดียว"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-096",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "kinetic-synthesis-design",
+      "subtopic": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ผลิตภัณฑ์เป้าหมายเกิด 0.080 และข้างเคียง 0.020 M min$^{-1}$ จงหา selectivity เชิงอัตรา",
+      "explanation": "หารด้วยอัตราผลิตภัณฑ์รวม\n\n$$S=\\frac{0.080}{0.080+0.020}=0.80$$",
+      "misconception": "หารเป้าหมายด้วยผลข้างเคียง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.8,
+        "unit": "fraction",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.8
+      }
+    },
+    {
+      "id": "KIN-097",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "kinetic-synthesis-design",
+      "subtopic": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "รอบเดิมมีขั้นคอขวด 45 s และขั้นอื่น 15 s หลังปรับคอขวดเหลือ 30 s throughput เพิ่มกี่เท่า",
+      "explanation": "รอบเดิม 60 s รอบใหม่ 45 s\n\n$$throughput\\ ratio=60/45=1.33$$",
+      "misconception": "คิดจากเวลาคอขวดอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 1.333,
+        "unit": "times",
+        "tolerance": 0.005
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 1.333
+      }
+    },
+    {
+      "id": "KIN-098",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "kinetic-synthesis-design",
+      "subtopic": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "อัตราไม่เพิ่มตามความเข้มข้นที่คาด ควรตรวจอะไร",
+      "explanation": "ความเบี่ยงเบนอาจมาจากข้อจำกัดทางกายภาพหรือเครื่องมือ",
+      "misconception": "สรุปกลไกใหม่จากจุดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตรวจการถ่ายเทมวล การอิ่มตัวตัวเร่ง อุณหภูมิ การผสม และความคลาดเคลื่อน ก่อนสรุปว่ากลไกเปลี่ยน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-099",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "kinetic-synthesis-design",
+      "subtopic": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "วางแผนเลือกระหว่างเพิ่มอุณหภูมิกับเพิ่มตัวเร่งเมื่อมีผลิตภัณฑ์ข้างเคียง",
+      "explanation": "วัดจลน์และ Arrhenius ของทั้งสองทาง ประเมิน selectivity ทดลองตัวเร่ง ตรวจความปลอดภัย เสถียรภาพ และต้นทุน แล้วเลือกจาก productivity พร้อมคุณภาพ\n\nเกณฑ์ตรวจคำตอบ: เปรียบเทียบอัตราเป้าหมาย ข้างเคียง ความปลอดภัย และเศรษฐศาสตร์",
+      "misconception": "เลือกอัตรารวมสูงสุดโดยไม่สนผลข้างเคียง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "วัดจลน์และ Arrhenius ของทั้งสองทาง ประเมิน selectivity ทดลองตัวเร่ง ตรวจความปลอดภัย เสถียรภาพ และต้นทุน แล้วเลือกจาก productivity พร้อมคุณภาพ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-100",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "kinetic-synthesis-design",
+      "subtopic": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ถ้า $\\ln[A]$ กับ t และ $1/[A]$ กับ t ดูตรงทั้งคู่ในช่วงสั้น จะตัดสินอย่างไร",
+      "explanation": "เพิ่มช่วงเวลาและ [A] เริ่มต้น ทำซ้ำ เปรียบเทียบเศษเหลือและ k ใช้ข้อมูลตรวจทำนาย และรายงานความไม่แน่นอนถ้ายังแยกไม่ได้\n\nเกณฑ์ตรวจคำตอบ: เพิ่มข้อมูลที่มีอำนาจจำแนกและไม่บังคับเลือก",
+      "misconception": "เลือก $R^2$ ที่มากกว่าเล็กน้อย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เพิ่มช่วงเวลาและ [A] เริ่มต้น ทำซ้ำ เปรียบเทียบเศษเหลือและ k ใช้ข้อมูลตรวจทำนาย และรายงานความไม่แน่นอนถ้ายังแยกไม่ได้",
+        "unit": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-kinetics-b01",
+    "title": "อัตราการเกิดปฏิกิริยาเคมี — Batch 01",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint อัตราการเกิดปฏิกิริยาเคมี 100 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักจลน์เคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "KIN-001",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-definition-stoichiometry",
+      "subtopic": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ข้อใดคือนิยามของอัตราการเกิดปฏิกิริยาเฉลี่ย",
+      "explanation": "อัตราเฉลี่ยวัดการเปลี่ยนความเข้มข้นของสารในช่วงเวลาที่กำหนด และรายงานอัตราปฏิกิริยาเป็นค่าบวก",
+      "misconception": "ใช้ค่าความเข้มข้นจุดเดียวแทนการเปลี่ยนแปลงต่อเวลา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "การเปลี่ยนความเข้มข้นต่อช่วงเวลา",
+        "ความเข้มข้นสุดท้ายเพียงค่าเดียว",
+        "พลังงานก่อกัมมันต์หารด้วยเวลา",
+        "จำนวนโมลรวมของระบบ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-002",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-definition-stoichiometry",
+      "subtopic": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "สำหรับสารตั้งต้น A นิพจน์ใดให้อัตราการหายไปเป็นค่าบวก",
+      "explanation": "ความเข้มข้นสารตั้งต้นลดลงจึงมี $\\Delta[A]<0$ ต้องเติมเครื่องหมายลบเพื่อรายงานอัตราการหายไปเป็นบวก",
+      "misconception": "ลืมว่าการเปลี่ยนความเข้มข้นของสารตั้งต้นมีเครื่องหมายลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$-\\Delta[A]/\\Delta t$",
+        "$\\Delta[A]/\\Delta t$",
+        "$[A]\\Delta t$",
+        "$\\Delta t/\\Delta[A]$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-003",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-definition-stoichiometry",
+      "subtopic": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ปฏิกิริยา $2A\\rightarrow B$ ถ้า B เกิดด้วยอัตรา $0.020\\ \\mathrm{M\\,s^{-1}}$ A หายไปด้วยอัตราเท่าใด",
+      "explanation": "A ถูกใช้ 2 โมลต่อ B 1 โมล อัตราการหายไปของ A จึงเป็นสองเท่าของอัตราการเกิด B",
+      "misconception": "เทียบอัตราโดยไม่ใช้สัมประสิทธิ์ในสมการเคมี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$0.010$",
+        "$0.020$",
+        "$0.040$",
+        "$0.080\\ \\mathrm{M\\,s^{-1}}$"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "KIN-004",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-definition-stoichiometry",
+      "subtopic": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "หน่วยใดเหมาะกับอัตราการเปลี่ยนความเข้มข้น",
+      "explanation": "อัตราการเปลี่ยนความเข้มข้นมีมิติความเข้มข้นหารด้วยเวลา จึงใช้ M s$^{-1}$",
+      "misconception": "ตัดหน่วยความเข้มข้นออกจนเหลือเฉพาะส่วนกลับของเวลา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$\\mathrm{mol\\,L^{-1}s^{-1}}$",
+        "$\\mathrm{mol\\,L^{-1}}$",
+        "$\\mathrm{s^{-1}}$",
+        "$\\mathrm{J\\,mol^{-1}}$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-005",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-definition-stoichiometry",
+      "subtopic": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ความต่างสำคัญระหว่างอัตราเฉลี่ยกับอัตราขณะหนึ่งคือข้อใด",
+      "explanation": "อัตราเฉลี่ยเป็นความชันเส้นเชื่อมสองจุด ส่วนอัตราขณะหนึ่งอ่านจากความชันเส้นสัมผัส",
+      "misconception": "สับสนความชันเส้นเชื่อมกับความชันเส้นสัมผัส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "อัตราขณะหนึ่งได้จากความชันเส้นสัมผัส ณ เวลานั้น",
+        "อัตราเฉลี่ยใช้ได้เฉพาะลำดับศูนย์",
+        "อัตราขณะหนึ่งไม่ขึ้นกับเวลา",
+        "อัตราเฉลี่ยไม่มีหน่วย"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-006",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-definition-stoichiometry",
+      "subtopic": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ความเข้มข้น A ลดจาก 0.80 เป็น 0.50 M ใน 60 s จงหาอัตราการหายไปเฉลี่ยของ A",
+      "explanation": "คำนวณผลต่างก่อน\n\n$$-\\frac{\\Delta[A]}{\\Delta t}=-\\frac{0.50-0.80}{60}=5.0\\times10^{-3}\\ \\mathrm{M\\,s^{-1}}$$",
+      "misconception": "ใช้ความเข้มข้นสุดท้ายหารเวลาโดยไม่หาผลต่าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.005,
+        "unit": "mol L^-1 s^-1",
+        "tolerance": 0.00001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.005
+      }
+    },
+    {
+      "id": "KIN-007",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-definition-stoichiometry",
+      "subtopic": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "สำหรับ $2\\mathrm{N_2O_5}\\rightarrow4\\mathrm{NO_2}+\\mathrm{O_2}$ ถ้า NO$_2$ เกิด $0.012\\ \\mathrm{M\\,s^{-1}}$ จงหาอัตราปฏิกิริยา",
+      "explanation": "หารด้วยสัมประสิทธิ์ของ NO$_2$\n\n$$r=\\frac{1}{4}(0.012)=0.003\\ \\mathrm{M\\,s^{-1}}$$",
+      "misconception": "รายงานอัตราการเกิดผลิตภัณฑ์โดยไม่หารสัมประสิทธิ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.003,
+        "unit": "mol L^-1 s^-1",
+        "tolerance": 0.00001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.003
+      }
+    },
+    {
+      "id": "KIN-008",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-definition-stoichiometry",
+      "subtopic": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "เขียนความสัมพันธ์ของอัตราสำหรับ $aA+bB\\rightarrow cC+dD$",
+      "explanation": "หารอัตราการเปลี่ยนความเข้มข้นด้วยสัมประสิทธิ์ และใส่ลบเฉพาะสารตั้งต้น",
+      "misconception": "เขียนอัตราของทุกชนิดเท่ากันโดยไม่ปรับสัมประสิทธิ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "$r=-\\frac{1}{a}\\frac{d[A]}{dt}=-\\frac{1}{b}\\frac{d[B]}{dt}=\\frac{1}{c}\\frac{d[C]}{dt}=\\frac{1}{d}\\frac{d[D]}{dt}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-009",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-definition-stoichiometry",
+      "subtopic": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "จากกราฟ [A] กับเวลา อธิบายวิธีหาอัตราการหายไปของ A ที่ $t=40$ s",
+      "explanation": "ลากเส้นสัมผัสที่ 40 s เลือกสองจุดบนเส้น คำนวณ $\\Delta[A]/\\Delta t$ แล้วใส่เครื่องหมายลบ\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุเส้นสัมผัส จุดสองจุด และเครื่องหมายของสารตั้งต้น",
+      "misconception": "ใช้เส้นจากจุดกำเนิดซึ่งให้อัตราเฉลี่ย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ลากเส้นสัมผัสที่ 40 s เลือกสองจุดบนเส้น คำนวณ $\\Delta[A]/\\Delta t$ แล้วใส่เครื่องหมายลบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-010",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-definition-stoichiometry",
+      "subtopic": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ปฏิกิริยา $2A+3B\\rightarrow C$ มี B ลด 0.090 M ใน 30 s จงหาอัตราปฏิกิริยาและการเพิ่มของ C",
+      "explanation": "$-\\Delta[B]/\\Delta t=0.0030$ M s$^{-1}$ ดังนั้น $r=0.0010$ M s$^{-1}$ และ $\\Delta[C]=0.030$ M\n\nเกณฑ์ตรวจคำตอบ: แสดงอัตรา B หารด้วย 3 แล้วแปลงเป็นการเปลี่ยน C",
+      "misconception": "เทียบการเปลี่ยน B กับ C แบบหนึ่งต่อหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "$-\\Delta[B]/\\Delta t=0.0030$ M s$^{-1}$ ดังนั้น $r=0.0010$ M s$^{-1}$ และ $\\Delta[C]=0.030$ M",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-011",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-law-order-units",
+      "subtopic": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ถ้ากฎอัตราเป็น $r=k[A]^2[B]$ อันดับรวมเท่าใด",
+      "explanation": "อันดับรวมคือผลรวมเลขชี้กำลังในกฎอัตรา $2+1=3$",
+      "misconception": "อ่านอันดับจากสัมประสิทธิ์สมการรวมแทนกฎอัตรา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "KIN-012",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-law-order-units",
+      "subtopic": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เพิ่ม [A] สองเท่าแล้วอัตราเพิ่มสี่เท่า โดยอย่างอื่นคงที่ อันดับต่อ A เท่าใด",
+      "explanation": "อัตราส่วนให้สมการ $2^m=4$ จึงแก้เลขชี้กำลังได้ $m=2$ และเป็นลำดับสองต่อ A",
+      "misconception": "นำตัวคูณอัตรามาตอบเป็นอันดับโดยไม่แก้เลขชี้กำลัง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "KIN-013",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-law-order-units",
+      "subtopic": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ปฏิกิริยาลำดับศูนย์ต่อ A มีลักษณะใด",
+      "explanation": "เพราะ $[A]^0=1$ อัตราจึงไม่ขึ้นกับ [A] ในช่วงสภาวะที่กำหนด และไม่ได้แปลว่าอัตราของปฏิกิริยาเป็นศูนย์",
+      "misconception": "ตีความลำดับศูนย์ว่าไม่มีปฏิกิริยาเกิดขึ้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "อัตราไม่เปลี่ยนเมื่อ [A] เปลี่ยนในช่วงที่กฎใช้ได้",
+        "อัตราเป็นศูนย์เสมอ",
+        "ไม่มี A ในระบบ",
+        "k ไม่มีหน่วย"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-014",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-law-order-units",
+      "subtopic": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "กฎอัตราของปฏิกิริยาทั่วไปควรได้มาจากวิธีใด",
+      "explanation": "เลขชี้กำลังในกฎอัตรามาจากกลไกและต้องหาเชิงทดลอง ยกเว้นขั้นมูลฐานที่ระบุชัด",
+      "misconception": "คัดสัมประสิทธิ์สมการรวมมาเป็นเลขชี้กำลังเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "การทดลอง",
+        "ดุลสมการรวม",
+        "มวลโมลาร์",
+        "สีของสาร"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-015",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-law-order-units",
+      "subtopic": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ถ้า $r=k[A]$ หน่วยของ k คือข้อใด",
+      "explanation": "$k=r/[A]$ จึงมีหน่วย $(\\mathrm{M\\,s^{-1}})/\\mathrm{M}=\\mathrm{s^{-1}}$",
+      "misconception": "จำหน่วย k โดยไม่พิจารณาอันดับรวม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$\\mathrm{s^{-1}}$",
+        "$\\mathrm{M\\,s^{-1}}$",
+        "$\\mathrm{M^{-1}s^{-1}}$",
+        "$\\mathrm{M^2s^{-1}}$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-016",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-law-order-units",
+      "subtopic": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ให้ $r=k[A]^2$, $k=0.50\\ \\mathrm{M^{-1}s^{-1}}$ และ [A]=0.20 M จงหาอัตรา",
+      "explanation": "ยกกำลังความเข้มข้นก่อน\n\n$$r=(0.50)(0.20)^2=0.020\\ \\mathrm{M\\,s^{-1}}$$",
+      "misconception": "คูณความเข้มข้นเพียงกำลังหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.02,
+        "unit": "mol L^-1 s^-1",
+        "tolerance": 0.0001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.02
+      }
+    },
+    {
+      "id": "KIN-017",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-law-order-units",
+      "subtopic": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "ให้ $r=k[A][B]$, [A]=0.10 M, [B]=0.40 M และ $r=0.0080$ M s$^{-1}$ จงหา k",
+      "explanation": "จัดรูปกฎอัตรา\n\n$$k=\\frac{0.0080}{(0.10)(0.40)}=0.20\\ \\mathrm{M^{-1}s^{-1}}$$",
+      "misconception": "หารอัตราด้วยผลบวกความเข้มข้นแทนผลคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.2,
+        "unit": "L mol^-1 s^-1",
+        "tolerance": 0.0001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.2
+      }
+    },
+    {
+      "id": "KIN-018",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-law-order-units",
+      "subtopic": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "กฎ $r=k[A]^2[B]$ ทำให้ k มีหน่วยใด",
+      "explanation": "อันดับรวม 3 จึงมี $[k]=\\mathrm{M^{1-3}s^{-1}}$",
+      "misconception": "ใช้หน่วย s$^{-1}$ กับทุกอันดับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "$\\mathrm{M^{-2}s^{-1}}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-019",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-law-order-units",
+      "subtopic": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เหตุใดสมการรวม $2A+B\\rightarrow P$ ไม่พอสรุปว่า $r=k[A]^2[B]$",
+      "explanation": "สมการรวมบอกปริมาณสัมพันธ์สุทธิแต่ไม่บอกกลไกหรือขั้นช้า กฎอัตราต้องมาจากข้อมูลทดลอง เว้นแต่ระบุว่าเป็นขั้นมูลฐาน\n\nเกณฑ์ตรวจคำตอบ: แยกข้อมูลปริมาณสัมพันธ์ออกจากข้อมูลเชิงจลน์",
+      "misconception": "ถือว่าสัมประสิทธิ์ทุกตัวเป็นอันดับเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "สมการรวมบอกปริมาณสัมพันธ์สุทธิแต่ไม่บอกกลไกหรือขั้นช้า กฎอัตราต้องมาจากข้อมูลทดลอง เว้นแต่ระบุว่าเป็นขั้นมูลฐาน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-020",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "rate-law-order-units",
+      "subtopic": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เจือจางให้ [A] และ [B] เหลือครึ่งหนึ่ง ปฏิกิริยา $r=k[A]^2[B]$ เปลี่ยนอัตราอย่างไร",
+      "explanation": "อัตราใหม่ต่อเดิมเท่ากับ $(1/2)^2(1/2)=1/8$ จึงเหลือหนึ่งในแปด\n\nเกณฑ์ตรวจคำตอบ: คูณผลของการเปลี่ยนทั้งสองสารตามเลขชี้กำลัง",
+      "misconception": "คิดผลของสารแยกกันแล้วลืมคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "อัตราใหม่ต่อเดิมเท่ากับ $(1/2)^2(1/2)=1/8$ จึงเหลือหนึ่งในแปด",
+        "unit": ""
+      }
+    }
+  ]
+}

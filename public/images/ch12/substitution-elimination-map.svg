@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" font-family="Sarabun, Leelawadee UI, sans-serif">
+  <rect width="1000" height="520" fill="#fffefa"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#c86543"/></marker></defs>
+  <style>.h{font-size:27px;font-weight:700;fill:#203b4d}.k{font-size:15px;font-weight:700;fill:#c86543}.t{font-size:18px;fill:#203b4d}.s{font-size:15px;fill:#687077}.a{stroke:#c86543;stroke-width:3;fill:none;marker-end:url(#a)}.n{stroke:#203b4d;stroke-width:2;fill:none}</style>
+  <text x="52" y="48" class="k">SUBSTITUTION vs ELIMINATION</text><text x="52" y="82" class="h">ตัดสินจากโครงสร้างสารตั้งต้น + ความแรงและขนาดของตัวทำปฏิกิริยา</text>
+  <text x="500" y="135" class="t" text-anchor="middle">R–X เป็น 1° หรือ methyl?</text><path d="M500 150 V195 H265 V225" class="a"/><path d="M500 195 H735 V225" class="a"/><text x="310" y="190" class="s">ใช่</text><text x="685" y="190" class="s">ไม่ใช่: 2° / 3°</text>
+  <text x="265" y="257" class="t" text-anchor="middle">nucleophile แรง แต่เบสไม่เทอะทะ</text><path d="M265 275 V325" class="a"/><text x="265" y="365" class="h" text-anchor="middle">SN2</text><text x="265" y="392" class="s" text-anchor="middle">โจมตีด้านหลัง · ขั้นเดียว · inversion</text>
+  <text x="735" y="257" class="t" text-anchor="middle">เบสแรง หรือให้ความร้อน?</text><path d="M735 275 V320 H600 V350" class="a"/><path d="M735 320 H870 V350" class="a"/><text x="635" y="315" class="s">เบสแรง</text><text x="825" y="315" class="s">nucleophile อ่อน / protic</text>
+  <text x="600" y="388" class="h" text-anchor="middle">E2</text><text x="600" y="415" class="s" text-anchor="middle">ดึง Hβ พร้อม X หลุด · ขั้นเดียว</text>
+  <text x="870" y="388" class="h" text-anchor="middle">SN1 / E1</text><text x="870" y="415" class="s" text-anchor="middle">ผ่าน carbocation · rearrangement ได้</text>
+  <line x1="52" y1="455" x2="948" y2="455" class="n"/><text x="52" y="490" class="s">เช็กสุดท้าย: เบสเทอะทะมักดัน E2 · ตัวทำละลาย polar aprotic ช่วย SN2 · 3° ขวาง SN2</text>
+</svg>

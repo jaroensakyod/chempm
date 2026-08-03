@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-label="การกลั่นลำดับส่วน">
+  <rect width="900" height="440" fill="#fffefa"/>
+  <text x="44" y="58" font-family="Leelawadee UI, sans-serif" font-size="28" font-weight="700" fill="#203b4d">การกลั่นลำดับส่วน</text>
+  <text x="44" y="91" font-family="Leelawadee UI, sans-serif" font-size="18" fill="#6d7478">แยกตามช่วงจุดเดือดโดยไม่เปลี่ยนพันธะ</text>
+  <line x1="44" y1="112" x2="856" y2="112" stroke="#c86543" stroke-width="4"/>
+  <g font-family="Leelawadee UI, sans-serif" font-size="21" text-anchor="middle">
+    <rect x="70" y="180" width="200" height="110" fill="#f8f5ee" stroke="#203b4d" stroke-width="3"/>
+    <rect x="350" y="180" width="200" height="110" fill="#f3e5bd" stroke="#203b4d" stroke-width="3"/>
+    <rect x="630" y="180" width="200" height="110" fill="#f8f5ee" stroke="#203b4d" stroke-width="3"/>
+    <text x="170" y="244" fill="#203b4d">น้ำมันดิบ</text><text x="450" y="244" fill="#203b4d">หอกลั่นร้อน→เย็น</text><text x="730" y="244" fill="#203b4d">ส่วนกลั่น</text>
+    <path d="M275 235h65m215 0h65" stroke="#c86543" stroke-width="6"/>
+    <path d="m328 222 22 13-22 13m280-26 22 13-22 13" fill="none" stroke="#c86543" stroke-width="6"/>
+  </g>
+</svg>

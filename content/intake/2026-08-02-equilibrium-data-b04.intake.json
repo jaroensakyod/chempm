@@ -1,0 +1,865 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-equilibrium-data-b04",
+    "title": "สมดุลเคมี — Batch 04 ข้อมูล กราฟ และตารางทดลอง 20 ข้อ",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint สมดุลเคมี 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ทั้งหมด"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    "distribution": {
+      "count": 20,
+      "response": {
+        "multiple_choice": 12,
+        "numeric": 3,
+        "short_answer": 3,
+        "written_solution": 2
+      },
+      "difficulty": {
+        "1": 4,
+        "2": 3,
+        "3": 5,
+        "4": 5,
+        "5": 3
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "EQM-061",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "สมดุลไดนามิกและกราฟอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1,
+      "stem": "เมื่อระบบเข้าสู่สมดุลไดนามิก ข้อใดต้องเป็นจริง",
+      "explanation": "ที่สมดุลอัตราสองทิศเท่ากันจึงไม่มีการเปลี่ยนแปลงสุทธิ แต่ปฏิกิริยายังคงเกิดและความเข้มข้นไม่จำเป็นต้องเท่ากัน",
+      "misconception": "สับสนระหว่างอัตราเท่ากันกับความเข้มข้นเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ความเข้มข้นทุกชนิดเท่ากัน",
+        "อัตราไปข้างหน้าเท่ากับอัตราย้อนกลับ",
+        "จำนวนโมลรวมเท่ากับศูนย์",
+        "ปฏิกิริยาทั้งสองทิศหยุด"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "EQM-062",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "การเขียนนิพจน์ Kc และ Kp",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1,
+      "stem": "สำหรับ $\\mathrm{CaCO_3(s)\\rightleftharpoons CaO(s)+CO_2(g)}$ นิพจน์ $K_p$ คือข้อใด",
+      "explanation": "ของแข็งบริสุทธิ์มีสถานะมาตรฐานและไม่ปรากฏในนิพจน์ จึงเหลือเพียง $K_p=P_{CO_2}$",
+      "misconception": "ใส่ของแข็งบริสุทธิ์ลงในนิพจน์ K",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$P_{CO_2}$",
+        "$P_{CaO}P_{CO_2}/P_{CaCO_3}$",
+        "$1/P_{CO_2}$",
+        "$[CaO]P_{CO_2}$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-063",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "การเขียนนิพจน์ Kc และ Kp",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1,
+      "stem": "สำหรับ $\\mathrm{A(g)\\rightleftharpoons2B(g)}$ นิพจน์ $K_c$ คือข้อใด",
+      "explanation": "ผลิตภัณฑ์ B อยู่ด้านบนและมีเลขชี้กำลัง 2 ตามสัมประสิทธิ์ ส่วน A มีเลขชี้กำลัง 1 จึงได้ $K_c=[B]^2/[A]$",
+      "misconception": "ใช้สัมประสิทธิ์เป็นตัวคูณหรือกลับด้านนิพจน์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$[B]^2/[A]$",
+        "$2[B]/[A]$",
+        "$[A]/[B]^2$",
+        "$[B]/[A]^2$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-064",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "สมดุลต่างวัฏภาค",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.5,
+      "stem": "เหตุใดของแข็งบริสุทธิ์จึงไม่ปรากฏในนิพจน์ค่าคงที่สมดุล",
+      "explanation": "กิจกรรมของของแข็งบริสุทธิ์ถูกกำหนดเป็นหนึ่งและคงที่ ตราบใดที่วัฏภาคนั้นยังมีอยู่ จึงถูกรวมไว้ในค่าคงที่แล้ว",
+      "misconception": "เข้าใจว่าของแข็งถูกตัดเพราะไม่ทำปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เพราะของแข็งไม่เกิดปฏิกิริยา",
+        "เพราะกิจกรรมของของแข็งบริสุทธิ์มีค่าคงที่และรวมอยู่ใน K แล้ว",
+        "เพราะมวลของของแข็งเป็นศูนย์",
+        "เพราะของแข็งไม่มีอนุภาค"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "EQM-065",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "การเขียนนิพจน์ Kc และ Kp",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 1.5,
+      "stem": "สำหรับ $\\mathrm{2NO_2(g)\\rightleftharpoons N_2O_4(g)}$ นิพจน์ $K_p$ ที่ถูกต้องคือข้อใด",
+      "explanation": "ผลิตภัณฑ์อยู่ด้านบนและเลขชี้กำลังเท่ากับสัมประสิทธิ์ จึงได้ $K_p=P_{N_2O_4}/P_{NO_2}^2$",
+      "misconception": "กลับด้านนิพจน์หรือใช้สัมประสิทธิ์เป็นตัวคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$P_{N_2O_4}/P_{NO_2}^2$",
+        "$P_{N_2O_4}^2/P_{NO_2}$",
+        "$2P_{NO_2}/P_{N_2O_4}$",
+        "$P_{NO_2}^2/P_{N_2O_4}$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-066",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "Reaction quotient Q และทิศทางปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 1.5,
+      "stem": "ถ้าสภาวะหนึ่งของระบบมี $Q<K$ ระบบจะเปลี่ยนอย่างไร",
+      "explanation": "เมื่อ Q ต่ำกว่า K อัตราส่วนผลิตภัณฑ์ต่อสารตั้งต้นยังน้อยเกินไป ระบบจึงเกิดปฏิกิริยาไปข้างหน้าจน Q เพิ่มเป็น K",
+      "misconception": "คิดว่าระบบเปลี่ยน K แทนการเปลี่ยนองค์ประกอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "สร้างผลิตภัณฑ์เพิ่มจน Q สูงขึ้นเข้าใกล้ K",
+        "สร้างสารตั้งต้นเพิ่มจน Q ต่ำลง",
+        "ไม่เปลี่ยนเพราะ K คงที่",
+        "เปลี่ยน K ให้เท่ากับ Q"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-067",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ผลของความเข้มข้นต่อสมดุล",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 1.5,
+      "stem": "ระบบ $\\mathrm{A(aq)+B(aq)\\rightleftharpoons C(aq)}$ อยู่ที่สมดุล หากดึง C ออกทันทีโดยอุณหภูมิคงที่ ผลแรกคือข้อใด",
+      "explanation": "การลด C ทำให้ตัวเศษของ Q ลด จึงมี Q<K และระบบสร้าง C เพิ่มทางขวา ส่วน K ไม่เปลี่ยนเพราะอุณหภูมิคงที่",
+      "misconception": "คิดว่าการเปลี่ยนความเข้มข้นเปลี่ยนค่า K",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "Q ลดและระบบเลื่อนไปขวา",
+        "Q เพิ่มและระบบเลื่อนไปซ้าย",
+        "K ลดและระบบเลื่อนไปขวา",
+        "K เพิ่มและระบบไม่เลื่อน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-068",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "สมดุลไดนามิกและกราฟความเข้มข้น",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "กราฟความเข้มข้นกับเวลาแบนราบหลังเวลา $t_e$ ข้อใดตีความได้ถูกต้องที่สุด",
+      "explanation": "เส้นแบนหมายถึงความเข้มข้นไม่เปลี่ยนสุทธิ จึงมีอัตราไปและย้อนกลับเท่ากัน ไม่ได้หมายความว่าแต่ละอัตราเป็นศูนย์หรือ K ต้องเท่ากับหนึ่ง",
+      "misconception": "ใช้ความชันศูนย์ของความเข้มข้นแทนอัตราจุลภาคของแต่ละทิศ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "อัตราทั้งสองเป็นศูนย์",
+        "อัตราสุทธิเป็นศูนย์ แต่อัตราไปและย้อนกลับเท่ากันและไม่เป็นศูนย์",
+        "ความเข้มข้นทุกชนิดเท่ากัน",
+        "K เท่ากับหนึ่ง"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "EQM-069",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ความสัมพันธ์ระหว่าง Kp และ Kc",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "สำหรับ $\\mathrm{A(g)\\rightleftharpoons2B(g)}$ ข้อใดถูกต้อง",
+      "explanation": "ใช้ $K_p=K_c(RT)^{\\Delta n}$ โดย $\\Delta n=2-1=1$ จึงได้ $K_p=K_cRT$",
+      "misconception": "คำนวณเดลตา n สลับด้านหรือใช้จำนวนโมลรวมทั้งหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$K_p=K_c/(RT)$",
+        "$K_p=K_cRT$",
+        "$K_p=K_c(RT)^2$",
+        "$K_p=K_c$ ทุกอุณหภูมิ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "EQM-070",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ผลของความดันและปริมาตรต่อสมดุลแก๊ส",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "ระบบ $\\mathrm{A(g)\\rightleftharpoons2B(g)}$ อยู่ที่สมดุลในกระบอกสูบที่ความดันคงที่ เมื่อเติมแก๊สเฉื่อยที่อุณหภูมิคงที่ ข้อใดถูกต้อง",
+      "explanation": "ที่ความดันรวมคงที่ การเติมแก๊สเฉื่อยทำให้ปริมาตรขยาย ความดันย่อยของสารสมดุลลดลง ผลเหมือนลดความดัน จึงเอื้อด้านที่มีโมลแก๊สมากกว่าคือ B",
+      "misconception": "นำผลกรณีปริมาตรคงที่มาใช้กับกรณีความดันคงที่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ปริมาตรเพิ่ม ความดันย่อยลด และสมดุลเอื้อด้าน B",
+        "ปริมาตรคงที่จึงไม่เลื่อน",
+        "K เพิ่มและสมดุลเอื้อ A",
+        "ความดันย่อยเพิ่มและสมดุลเอื้อ A"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-071",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "การเขียนนิพจน์ Kc และ Kp",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "สำหรับ $\\mathrm{2A(g)+B(aq)\\rightleftharpoons3C(aq)+D(s)}$ นิพจน์ $K_c$ คือข้อใด",
+      "explanation": "D เป็นของแข็งบริสุทธิ์จึงไม่อยู่ในนิพจน์ ส่วน A, B และ C ใช้ความเข้มข้นยกกำลังตามสัมประสิทธิ์ ได้ $[C]^3/([A]^2[B])$",
+      "misconception": "ใส่ของแข็งหรือใช้สัมประสิทธิ์เป็นตัวคูณแทนเลขชี้กำลัง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$[C]^3/([A]^2[B])$",
+        "$[C]^3[D]/([A]^2[B])$",
+        "$[C]^3/([A][B])$",
+        "$3[C]/(2[A]+[B])$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-072",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "Reaction quotient Q จากตารางข้อมูล",
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "สำหรับ $\\mathrm{A+B\\rightleftharpoons2C}$ มี $K_c=4.00$ พิจารณาสภาวะ II: $[A]=0.250$, $[B]=0.250$, $[C]=0.500$ M และสภาวะ IV: $[A]=0.250$, $[B]=0.500$, $[C]=1.000$ M ข้อใดถูกต้อง",
+      "explanation": "สภาวะ II มี $Q=0.500^2/(0.250^2)=4.00$ จึงสมดุล ส่วน IV มี $Q=1.000^2/(0.250\\times0.500)=8.00>K$ จึงเลื่อนไปซ้าย",
+      "misconception": "เปรียบเทียบความเข้มข้นทีละตัวแทนการคำนวณ Q ทั้งนิพจน์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "II ไปขวา และ IV ไปขวา",
+        "II สมดุล และ IV ไปซ้าย",
+        "II ไปซ้าย และ IV สมดุล",
+        "ทั้งสองอยู่สมดุล"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "EQN-073",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ความสัมพันธ์ระหว่าง Kp และ Kc",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3,
+      "stem": "สำหรับ $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons2SO_3(g)}$ มี $K_c=2.00$ ที่ 500 K จงหา $K_p$ โดยใช้ $R=0.08206$ L atm mol$^{-1}$ K$^{-1}$",
+      "explanation": "$\\Delta n=2-3=-1$ ดังนั้น $K_p=K_c(RT)^{-1}=2.00/(0.08206\\times500)=0.04875$",
+      "misconception": "ใช้เดลตา n เป็น +1 หรือรวมสัมประสิทธิ์ของทุกวัฏภาค",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.04875,
+        "unit": "",
+        "tolerance": 0.0005
+      }
+    },
+    {
+      "id": "EQN-074",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "Ksp และความสามารถละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3,
+      "stem": "$K_{sp}$ ของ $\\mathrm{BaSO_4}$ เท่ากับ $1.10\\times10^{-10}$ จงหาสภาพละลายได้เชิงโมลในน้ำบริสุทธิ์",
+      "explanation": "BaSO4 แตกตัว 1:1 จึงมี $K_{sp}=s^2$ และ $s=\\sqrt{1.10\\times10^{-10}}=1.049\\times10^{-5}$ M",
+      "misconception": "อ่าน Ksp เป็นสภาพละลายได้โดยตรงโดยไม่ถอดราก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.00001049,
+        "unit": "M",
+        "tolerance": 1.5e-7
+      }
+    },
+    {
+      "id": "EQN-075",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ตาราง ICE และการคำนวณองค์ประกอบสมดุล",
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5,
+      "stem": "สำหรับ $\\mathrm{A+B\\rightleftharpoons C}$ มี $K_c=9.00$ เริ่มต้น $[A]=[B]=0.500$ M และ $[C]=0.100$ M จงหา $[C]$ ที่สมดุล",
+      "explanation": "เริ่มด้วย $Q=0.100/0.250=0.400<K$ จึงไปขวา ตั้ง $(0.100+x)/(0.500-x)^2=9.00$ ได้ $9x^2-10x+2.15=0$ รากที่ใช้ได้คือ x=0.2915 จึง $[C]=0.3915$ M",
+      "misconception": "กำหนดทิศ ICE โดยไม่หา Q หรือเลือกรากที่ทำให้ A และ B ติดลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.3915,
+        "unit": "M",
+        "tolerance": 0.002
+      }
+    },
+    {
+      "id": "EQS-076",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "สมดุลไดนามิกและการติดตามไอโซโทป",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3,
+      "stem": "ถ้าระบบอยู่ที่สมดุลแล้วเติมสารชนิดเดียวกันที่ติดฉลากไอโซโทปในปริมาณน้อย เหตุใดจึงยังตรวจพบฉลากเคลื่อนไปยังอีกด้านของสมการได้",
+      "explanation": "สมดุลเป็นสภาวะไดนามิก การติดฉลากติดตามอนุภาคแต่ละกลุ่มได้ จึงเผยให้เห็นการแลกเปลี่ยนที่กราฟความเข้มข้นรวมมองไม่เห็น",
+      "misconception": "คิดว่าที่สมดุลอนุภาคหยุดเปลี่ยนชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "เพราะปฏิกิริยาไปและย้อนกลับยังเกิดตลอดเวลา แม้อัตราทั้งสองเท่ากันและองค์ประกอบรวมไม่เปลี่ยนสุทธิ ฉลากจึงแลกเปลี่ยนตำแหน่งได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "EQS-077",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ผลของอุณหภูมิต่อสมดุลและค่า K",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "อธิบายความแตกต่างระหว่างผลของการเพิ่มอุณหภูมิกับผลของการเติมตัวเร่งต่อค่า K และเวลาเข้าสู่สมดุล",
+      "explanation": "อุณหภูมิเปลี่ยนเทอร์โมไดนามิกและจลนพลศาสตร์ ส่วนตัวเร่งเปลี่ยนเส้นทางจลนพลศาสตร์เท่านั้น จึงต้องแยกตำแหน่งสมดุลออกจากความเร็ว",
+      "misconception": "เหมารวมสิ่งที่ทำให้ปฏิกิริยาเร็วขึ้นว่าต้องทำให้ได้ผลิตภัณฑ์เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "อุณหภูมิเปลี่ยนค่า K และองค์ประกอบสมดุลตามเครื่องหมายของเอนทัลปี พร้อมทั้งเปลี่ยนอัตรา ส่วนตัวเร่งเพิ่มอัตราทั้งสองทิศและลดเวลาเข้าสู่สมดุล แต่ไม่เปลี่ยน K หรือองค์ประกอบสมดุล",
+        "unit": ""
+      }
+    },
+    {
+      "id": "EQS-078",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "สมดุลต่างวัฏภาคและเงื่อนไขของวัฏภาค",
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "ในสมดุลที่ตัดของแข็งบริสุทธิ์ออกจากนิพจน์ K เหตุใดจึงยังต้องตรวจว่าของแข็งวัฏภาคนั้นเหลืออยู่หลังการรบกวน",
+      "explanation": "การไม่ปรากฏในนิพจน์ไม่ได้แปลว่าปริมาณของแข็งไม่สำคัญต่อการมีอยู่ของสมดุล ต้องมีทุกวัฏภาคที่สมการกำหนด",
+      "misconception": "คิดว่าของแข็งจะมีหรือหมดก็ไม่กระทบเพราะไม่อยู่ใน K",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "เพราะการกำหนดกิจกรรมของของแข็งเป็นหนึ่งใช้ได้เมื่อวัฏภาคของแข็งนั้นมีอยู่ หากของแข็งชนิดหนึ่งถูกใช้หมด ระบบจะไม่อยู่ภายใต้สมดุลต่างวัฏภาคชุดเดิมและสมการ K เพียงอย่างเดียวไม่บังคับองค์ประกอบเดิม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "EQS-079",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ผลของความเข้มข้นต่อสมดุล",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "ระบบสารละลาย $\\mathrm{A+B\\rightleftharpoons C}$ อยู่ที่สมดุล จากนั้นเติมน้ำให้ปริมาตรเป็นสองเท่าทันทีโดยอุณหภูมิคงที่ จงใช้ Q อธิบายทิศการเลื่อนสมดุล",
+      "explanation": "ต้องแทนผลการเจือจางในนิพจน์ทั้งชุด ไม่ใช่เพียงกล่าวว่าระบบไปด้านที่มีอนุภาคมากกว่า เมื่อคำนวณได้ Q'=2K จึงยืนยันการเลื่อนไปซ้าย",
+      "misconception": "คิดว่าการเจือจางลดทุกความเข้มข้นเท่ากันจึงไม่เปลี่ยน Q",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "หลังเจือจางทุกความเข้มข้นเหลือครึ่งหนึ่ง ทำให้ $Q'=(C/2)/[(A/2)(B/2)]=2Q=2K$ ดังนั้น Q'>K และระบบเลื่อนไปซ้าย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "EQS-080",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "Ksp และความสามารถละลาย",
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "$\\mathrm{PbI_2(s)\\rightleftharpoons Pb^{2+}+2I^-}$ มี $K_{sp}=7.10\\times10^{-9}$ จงหาสภาพละลายได้เชิงโมลในน้ำบริสุทธิ์ พร้อมแสดงการตั้งนิพจน์",
+      "explanation": "สัมประสิทธิ์ 2 ทำให้ความเข้มข้น I− เป็น 2s และยังถูกยกกำลังสอง จึงต้องแก้สมการ 4s^3 ไม่ใช่ s^2",
+      "misconception": "ใช้สูตรเกลือ 1:1 หรือไม่คูณ 2 ก่อนยกกำลัง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "ให้สภาพละลายได้เป็น s: [Pb2+]=s, [I−]=2s, $K_{sp}=s(2s)^2=4s^3$ จึงได้ $s=(7.10\\times10^{-9}/4)^{1/3}=1.21\\times10^{-3}$ M",
+        "unit": ""
+      }
+    }
+  ]
+}

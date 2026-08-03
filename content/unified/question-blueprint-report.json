@@ -1,0 +1,2841 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T11:15:13.906Z",
+  "policy": "verified คือโจทย์ในคลังหลักที่ผ่านกระบวนการแล้ว; staged คือโจทย์ในห้องพักที่ยังต้องให้ครูตรวจ จึงไม่นับแทนกัน",
+  "summary": {
+    "blueprint_count": 9,
+    "target_questions": 1030,
+    "verified_questions": 0,
+    "staged_questions": 1144,
+    "remaining_to_target": 0
+  },
+  "blueprints": [
+    {
+      "schema_version": 1,
+      "unit_id": "acid-base",
+      "title": "Blueprint คลังโจทย์กรด–เบส",
+      "target_questions": 120,
+      "copyright_policy": "ใช้หลักสูตรและทักษะเป็นแผนที่ เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+      "subtopic_quotas": [
+        {
+          "id": "theories-conjugates",
+          "label": "ทฤษฎีกรด–เบสและคู่กรด–เบส",
+          "target": 10
+        },
+        {
+          "id": "strength-ka-kb",
+          "label": "ความแรง Ka, Kb, pKa และ pKb",
+          "target": 10
+        },
+        {
+          "id": "strong-ph",
+          "label": "pH กรด–เบสแก่",
+          "target": 10
+        },
+        {
+          "id": "weak-equilibria",
+          "label": "สมดุลกรด–เบสอ่อน",
+          "target": 10
+        },
+        {
+          "id": "polyprotic-amphiprotic",
+          "label": "กรดหลายโปรตอนและสารแอมฟิโพรติก",
+          "target": 10
+        },
+        {
+          "id": "buffers",
+          "label": "สารละลายบัฟเฟอร์",
+          "target": 10
+        },
+        {
+          "id": "titration",
+          "label": "การไทเทรตและกราฟไทเทรต",
+          "target": 10
+        },
+        {
+          "id": "indicators",
+          "label": "อินดิเคเตอร์และการเลือกช่วงเปลี่ยนสี",
+          "target": 10
+        },
+        {
+          "id": "salts-hydrolysis",
+          "label": "เกลือและไฮโดรลิซิส",
+          "target": 10
+        },
+        {
+          "id": "neutralization-mixing",
+          "label": "การผสมและปริมาณสัมพันธ์กรด–เบส",
+          "target": 10
+        },
+        {
+          "id": "data-experiment",
+          "label": "ข้อมูลทดลอง ตาราง และกราฟ",
+          "target": 10
+        },
+        {
+          "id": "mixed-synthesis",
+          "label": "โจทย์ผสม วิเคราะห์ข้อผิดพลาด และประยุกต์",
+          "target": 10
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 12
+        },
+        {
+          "difficulty": 2,
+          "target": 24
+        },
+        {
+          "difficulty": 3,
+          "target": 36
+        },
+        {
+          "difficulty": 4,
+          "target": 30
+        },
+        {
+          "difficulty": 5,
+          "target": 18
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 60
+        },
+        {
+          "response_type": "numeric",
+          "target": 30
+        },
+        {
+          "response_type": "short_answer",
+          "target": 15
+        },
+        {
+          "response_type": "written_solution",
+          "target": 15
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "purpose": "ทฤษฎี ความแรง และ pH พื้นฐาน",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "purpose": "กรด–เบสอ่อนและกรดหลายโปรตอน",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "purpose": "บัฟเฟอร์ ไทเทรต และอินดิเคเตอร์",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "purpose": "คำนวณเชิงปริมาณและไฮโดรลิซิส",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "purpose": "คำตอบสั้นและแสดงวิธีทำ",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "purpose": "ข้อมูลทดลอง ข้อผสม และระดับยาก",
+          "status": "created"
+        }
+      ],
+      "unit_title": "กรด–เบส บัฟเฟอร์ และไทเทรต",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 134,
+        "pipeline_questions": 134,
+        "remaining_to_target": 0,
+        "pipeline_percent": 112
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กรดแก่ส่วนเกิน": 1,
+          "กรดแก่หลายโปรตอนแบบกำหนดสมมติฐาน": 1,
+          "กรดซัลฟิวริกขั้นที่สอง": 1,
+          "กรดสองโปรตอนขั้นแรก": 1,
+          "กรดหลายโปรตอน": 1,
+          "กรดหลายโปรตอนกับเบสแก่": 1,
+          "กรดอ่อนสมการเต็ม": 1,
+          "กราฟ pH กับความเข้มข้น": 1,
+          "การเจือจางกรดแก่": 2,
+          "การเจือจางบัฟเฟอร์": 1,
+          "การเจือจางหลังผสม": 1,
+          "การตรวจสมมติฐาน": 1,
+          "การตรวจ small-x": 1,
+          "การทำนาย pH ของเกลือ": 1,
+          "การแบ่งช่วงไทเทรต": 1,
+          "การเลือกอินดิเคเตอร์": 1,
+          "การสร้างบัฟเฟอร์ด้วยการสะเทินบางส่วน": 1,
+          "เกลือกรดอ่อน–เบสอ่อน": 3,
+          "เกลือของกรดอ่อน": 1,
+          "เกลือเป็นกลาง": 1,
+          "เกลือแอมโมเนียม": 1,
+          "ขอบเขตสมการบัฟเฟอร์": 1,
+          "ขอบเขต pH+pOH": 1,
+          "ขอบบนช่วงอินดิเคเตอร์": 1,
+          "ขอบล่างช่วงอินดิเคเตอร์": 1,
+          "ข้อมูลการนำไฟฟ้า": 1,
+          "ข้อมูลอินดิเคเตอร์": 1,
+          "ครึ่งจุดสมมูล": 2,
+          "ความจุบัฟเฟอร์": 1,
+          "ความเป็นกลางต่างอุณหภูมิ": 1,
+          "ความแรงกับความเข้มข้น": 2,
+          "ความแรงและ Ka": 1,
+          "คำนวณ Kb จาก Ka": 1,
+          "คำนวณ pKa": 1,
+          "คู่กรด–เบส": 1,
+          "คู่กรด–เบสสัมพันธุ์": 2,
+          "คู่สัมพันธุ์ KaKb": 1,
+          "แคตไอออนโลหะและไฮโดรลิซิส": 1,
+          "จำนวนโปรตอนของกรดหลายโปรตอน": 1,
+          "จุดยุติกับจุดสมมูล": 1,
+          "จุดยุติและจุดสมมูล": 1,
+          "จุดสมมูลกรดแก่–เบสแก่": 1,
+          "จุดสมมูลกรดอ่อน": 1,
+          "จุดสมมูลกรดอ่อน–เบสแก่": 1,
+          "จุดสมมูลเชิงโมล": 1,
+          "ช่วงเปลี่ยนสี": 1,
+          "ตรวจความสอดคล้องของ Ka": 1,
+          "ตรวจคำตอบ pH": 1,
+          "ตรวจ pH ต่างอุณหภูมิ": 1,
+          "ทฤษฎีบรอนสเตด–ลาวรี": 1,
+          "ทฤษฎีลิวอิส": 1,
+          "ทฤษฎีอาร์เรเนียส": 1,
+          "ไทเทรตกรดอ่อนก่อนจุดสมมูล": 1,
+          "บรอนสเตดกับลิวอิส": 1,
+          "บัฟเฟอร์รับกรด": 1,
+          "บัฟเฟอร์หลังเติมกรดแก่": 1,
+          "บัฟเฟอร์หลังเติมสารแก่": 1,
+          "เบสแก่ส่วนเกิน": 1,
+          "เบสแก่หลายไฮดรอกไซด์": 1,
+          "ประจุของคู่กรด": 1,
+          "ประจุของคู่เบส": 1,
+          "ปริมาณสัมพันธ์ไทเทรต": 1,
+          "ปริมาตรจุดสมมูล": 1,
+          "ปริมาตรรวม": 1,
+          "เปรียบเทียบกรดจากข้อมูล": 1,
+          "ผลไอออนร่วมต่อกรดอ่อน": 1,
+          "ผสมกรดแก่–เบสแก่": 1,
+          "ผสมกรดแก่สองสาร": 1,
+          "แผนภาพการกระจายชนิด": 1,
+          "ร้อยละการแตกตัว": 2,
+          "ร้อยละการแตกตัวจาก pH": 1,
+          "ลำดับคำนวณการผสม": 1,
+          "ลำดับทำโจทย์ผสม": 1,
+          "ลำดับ Ka": 1,
+          "เลือกแบบจำลองหลายช่วง": 1,
+          "เลือกอินดิเคเตอร์จากกราฟ": 1,
+          "วิเคราะห์เกลือ": 1,
+          "วิเคราะห์ข้อผิดพลาด pH": 1,
+          "วิเคราะห์วิธีทำบัฟเฟอร์ผิด": 1,
+          "สมการกำลังสอง": 1,
+          "สมการบัฟเฟอร์": 1,
+          "สมดุลกรดอ่อน": 1,
+          "สร้างบัฟเฟอร์ด้วยการสะเทินบางส่วน": 1,
+          "สารแอมฟิโพรติก": 2,
+          "หลังจุดสมมูล": 1,
+          "หา Ka จากข้อมูล pH": 1,
+          "หา Ka จาก pH": 1,
+          "หา Ka และตรวจสมมติฐานจากข้อมูล": 1,
+          "องค์ประกอบบัฟเฟอร์": 1,
+          "ออกแบบบัฟเฟอร์": 1,
+          "อัตราส่วนความแรงจาก pKa": 1,
+          "อัตราส่วนชนิดในกรดหลายโปรตอน": 1,
+          "อัตราส่วนสีของอินดิเคเตอร์": 1,
+          "อ่านกราฟไทเทรต": 2,
+          "อินดิเคเตอร์กรดแก่–เบสอ่อน": 1,
+          "อินดิเคเตอร์กรดอ่อน–เบสแก่": 1,
+          "อุณหภูมิและ pKw": 1,
+          "Ka จากหลายความเข้มข้น": 1,
+          "official-strong-acid-ph": 13,
+          "official-weak-acid-ph": 1,
+          "pH กรดแก่": 2,
+          "pH กรดอ่อนแบบสมการเต็ม": 1,
+          "pH กับความจุบัฟเฟอร์": 1,
+          "pH เกลือฟลูออไรด์": 1,
+          "pH เกลือแอมโมเนียม": 1,
+          "pH ของสารแอมฟิโพรติก": 1,
+          "pH บัฟเฟอร์": 1,
+          "pH เบสแก่": 1,
+          "pH เบสแก่หลายไฮดรอกไซด์": 1,
+          "pH เบสอ่อน": 1,
+          "pH สารแอมฟิโพรติก": 1,
+          "pKa และความแรง": 1
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 15,
+          "2": 27,
+          "3": 39,
+          "4": 32,
+          "5": 21
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 72,
+          "numeric": 32,
+          "short_answer": 15,
+          "written_solution": 15
+        },
+        "quota_counts": {
+          "buffers": 10,
+          "data-experiment": 10,
+          "indicators": 10,
+          "mixed-synthesis": 10,
+          "neutralization-mixing": 10,
+          "official-strong-acid-ph": 13,
+          "official-weak-acid-ph": 1,
+          "polyprotic-amphiprotic": 10,
+          "salts-hydrolysis": 10,
+          "strength-ka-kb": 10,
+          "strong-ph": 10,
+          "theories-conjugates": 10,
+          "titration": 10,
+          "weak-equilibria": 10
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "theories-conjugates",
+          "label": "ทฤษฎีกรด–เบสและคู่กรด–เบส",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "strength-ka-kb",
+          "label": "ความแรง Ka, Kb, pKa และ pKb",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "strong-ph",
+          "label": "pH กรด–เบสแก่",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "weak-equilibria",
+          "label": "สมดุลกรด–เบสอ่อน",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "polyprotic-amphiprotic",
+          "label": "กรดหลายโปรตอนและสารแอมฟิโพรติก",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "buffers",
+          "label": "สารละลายบัฟเฟอร์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "titration",
+          "label": "การไทเทรตและกราฟไทเทรต",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "indicators",
+          "label": "อินดิเคเตอร์และการเลือกช่วงเปลี่ยนสี",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "salts-hydrolysis",
+          "label": "เกลือและไฮโดรลิซิส",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "neutralization-mixing",
+          "label": "การผสมและปริมาณสัมพันธ์กรด–เบส",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "data-experiment",
+          "label": "ข้อมูลทดลอง ตาราง และกราฟ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "mixed-synthesis",
+          "label": "โจทย์ผสม วิเคราะห์ข้อผิดพลาด และประยุกต์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": {
+        "questions": 120,
+        "files": 6,
+        "passed_first_review": 120,
+        "needs_fix": 0,
+        "numeric_checks_passed": 30,
+        "numeric_checks_total": 30,
+        "exact_duplicate_groups": 0,
+        "near_duplicate_candidates": 0,
+        "distribution_pass": true,
+        "sequence_complete": true,
+        "blocking_count": 0,
+        "first_pass_complete": true,
+        "owner_approval_required": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "analytical-chemistry",
+      "title": "Blueprint คลังโจทย์เคมีวิเคราะห์เชิงปริมาณ",
+      "target_questions": 120,
+      "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตารางข้อมูล ตัวเลือก และเฉลยใหม่ทั้งหมด โดยใช้ขอบเขตทักษะมาตรฐานเป็นแผนที่เท่านั้น",
+      "subtopic_quotas": [
+        {
+          "id": "measurement-uncertainty-statistics",
+          "label": "การวัด เลขนัยสำคัญ ความไม่แน่นอน และสถิติ",
+          "target": 10
+        },
+        {
+          "id": "sampling-preparation-dilution",
+          "label": "การสุ่มตัวอย่าง เตรียมตัวอย่าง และการเจือจาง",
+          "target": 10
+        },
+        {
+          "id": "gravimetric-analysis",
+          "label": "การวิเคราะห์โดยน้ำหนักและ gravimetric factor",
+          "target": 10
+        },
+        {
+          "id": "acid-base-titration",
+          "label": "ไทเทรตกรด–เบสและกราฟไทเทรต",
+          "target": 10
+        },
+        {
+          "id": "redox-titration",
+          "label": "ไทเทรตรีดอกซ์และปริมาณสัมพันธ์อิเล็กตรอน",
+          "target": 10
+        },
+        {
+          "id": "complexometric-edta",
+          "label": "ไทเทรตเชิงซ้อนด้วย EDTA และการเลือกสภาวะ",
+          "target": 10
+        },
+        {
+          "id": "precipitation-titration",
+          "label": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+          "target": 10
+        },
+        {
+          "id": "calibration-standard-addition",
+          "label": "กราฟมาตรฐาน external calibration และ standard addition",
+          "target": 10
+        },
+        {
+          "id": "spectrophotometry-beer-lambert",
+          "label": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+          "target": 10
+        },
+        {
+          "id": "chromatography-separation",
+          "label": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+          "target": 10
+        },
+        {
+          "id": "potentiometry-electroanalysis",
+          "label": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+          "target": 10
+        },
+        {
+          "id": "method-validation-quality-control",
+          "label": "validation, blank, recovery, LOD/LOQ และ quality control",
+          "target": 10
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 12
+        },
+        {
+          "difficulty": 2,
+          "target": 24
+        },
+        {
+          "difficulty": 3,
+          "target": 36
+        },
+        {
+          "difficulty": 4,
+          "target": 24
+        },
+        {
+          "difficulty": 5,
+          "target": 24
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 60
+        },
+        {
+          "response_type": "numeric",
+          "target": 24
+        },
+        {
+          "response_type": "short_answer",
+          "target": 12
+        },
+        {
+          "response_type": "written_solution",
+          "target": 24
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "purpose": "คุณภาพการวัด การสุ่ม และการเตรียมตัวอย่าง",
+          "status": "planned"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "purpose": "การวิเคราะห์โดยน้ำหนักและไทเทรตกรด–เบส",
+          "status": "planned"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "purpose": "ไทเทรตรีดอกซ์และเชิงซ้อน",
+          "status": "planned"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "purpose": "การตกตะกอนและกราฟมาตรฐาน",
+          "status": "planned"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "purpose": "สเปกโทรโฟโตเมตรีและโครมาโทกราฟี",
+          "status": "planned"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "purpose": "โพเทนชิโอเมตรี validation และ quality control",
+          "status": "planned"
+        }
+      ],
+      "unit_title": "เคมีวิเคราะห์เชิงปริมาณ",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กราฟมาตรฐาน external calibration และ standard addition": 10,
+          "การวัด เลขนัยสำคัญ ความไม่แน่นอน และสถิติ": 10,
+          "การวิเคราะห์โดยน้ำหนักและ gravimetric factor": 10,
+          "การสุ่มตัวอย่าง เตรียมตัวอย่าง และการเจือจาง": 10,
+          "โครมาโทกราฟี การแยก resolution และการหาปริมาณ": 10,
+          "ไทเทรตกรด–เบสและกราฟไทเทรต": 10,
+          "ไทเทรตเชิงซ้อนด้วย EDTA และการเลือกสภาวะ": 10,
+          "ไทเทรตแบบตกตะกอนและจุดยุติ": 10,
+          "ไทเทรตรีดอกซ์และปริมาณสัมพันธ์อิเล็กตรอน": 10,
+          "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ": 10,
+          "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert": 10,
+          "validation, blank, recovery, LOD/LOQ และ quality control": 10
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 12,
+          "2": 24,
+          "3": 36,
+          "4": 24,
+          "5": 24
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 60,
+          "numeric": 24,
+          "short_answer": 12,
+          "written_solution": 24
+        },
+        "quota_counts": {
+          "acid-base-titration": 10,
+          "calibration-standard-addition": 10,
+          "chromatography-separation": 10,
+          "complexometric-edta": 10,
+          "gravimetric-analysis": 10,
+          "measurement-uncertainty-statistics": 10,
+          "method-validation-quality-control": 10,
+          "potentiometry-electroanalysis": 10,
+          "precipitation-titration": 10,
+          "redox-titration": 10,
+          "sampling-preparation-dilution": 10,
+          "spectrophotometry-beer-lambert": 10
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "measurement-uncertainty-statistics",
+          "label": "การวัด เลขนัยสำคัญ ความไม่แน่นอน และสถิติ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "sampling-preparation-dilution",
+          "label": "การสุ่มตัวอย่าง เตรียมตัวอย่าง และการเจือจาง",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "gravimetric-analysis",
+          "label": "การวิเคราะห์โดยน้ำหนักและ gravimetric factor",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "acid-base-titration",
+          "label": "ไทเทรตกรด–เบสและกราฟไทเทรต",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "redox-titration",
+          "label": "ไทเทรตรีดอกซ์และปริมาณสัมพันธ์อิเล็กตรอน",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "complexometric-edta",
+          "label": "ไทเทรตเชิงซ้อนด้วย EDTA และการเลือกสภาวะ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "precipitation-titration",
+          "label": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "calibration-standard-addition",
+          "label": "กราฟมาตรฐาน external calibration และ standard addition",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "spectrophotometry-beer-lambert",
+          "label": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "chromatography-separation",
+          "label": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "potentiometry-electroanalysis",
+          "label": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "method-validation-quality-control",
+          "label": "validation, blank, recovery, LOD/LOQ และ quality control",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "electrochemistry",
+      "title": "Blueprint คลังโจทย์เคมีไฟฟ้า",
+      "target_questions": 120,
+      "copyright_policy": "ใช้หลักสูตรและทักษะเป็นแผนที่ เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+      "subtopic_quotas": [
+        {
+          "id": "oxidation-numbers",
+          "label": "เลขออกซิเดชัน ตัวออกซิไดส์ และตัวรีดิวซ์",
+          "target": 10
+        },
+        {
+          "id": "redox-balancing",
+          "label": "การดุลสมการรีดอกซ์ในกรดและเบส",
+          "target": 10
+        },
+        {
+          "id": "galvanic-cells",
+          "label": "เซลล์กัลวานิก ขั้วไฟฟ้า และสัญกรณ์เซลล์",
+          "target": 10
+        },
+        {
+          "id": "standard-potentials",
+          "label": "ศักย์รีดักชันมาตรฐานและความเกิดเอง",
+          "target": 10
+        },
+        {
+          "id": "nernst-concentration",
+          "label": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+          "target": 10
+        },
+        {
+          "id": "thermodynamics-equilibrium",
+          "label": "ความสัมพันธ์ E, ΔG และ K",
+          "target": 10
+        },
+        {
+          "id": "faraday-stoichiometry",
+          "label": "กฎของฟาราเดย์และปริมาณสัมพันธ์อิเล็กโทรลิซิส",
+          "target": 10
+        },
+        {
+          "id": "aqueous-electrolysis",
+          "label": "ผลิตภัณฑ์อิเล็กโทรลิซิสในสารละลายน้ำ",
+          "target": 10
+        },
+        {
+          "id": "plating-refining",
+          "label": "การชุบ การทำโลหะให้บริสุทธิ์ และอุตสาหกรรม",
+          "target": 10
+        },
+        {
+          "id": "batteries-fuel-cells",
+          "label": "แบตเตอรี่ เซลล์ทุติยภูมิ และเซลล์เชื้อเพลิง",
+          "target": 10
+        },
+        {
+          "id": "corrosion-protection",
+          "label": "การกัดกร่อนและการป้องกัน",
+          "target": 10
+        },
+        {
+          "id": "data-experiment-synthesis",
+          "label": "ข้อมูลทดลอง กราฟ และโจทย์สังเคราะห์",
+          "target": 10
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 12
+        },
+        {
+          "difficulty": 2,
+          "target": 24
+        },
+        {
+          "difficulty": 3,
+          "target": 36
+        },
+        {
+          "difficulty": 4,
+          "target": 30
+        },
+        {
+          "difficulty": 5,
+          "target": 18
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 60
+        },
+        {
+          "response_type": "numeric",
+          "target": 30
+        },
+        {
+          "response_type": "short_answer",
+          "target": 15
+        },
+        {
+          "response_type": "written_solution",
+          "target": 15
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "purpose": "เลขออกซิเดชัน การดุล และเซลล์พื้นฐาน",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "purpose": "ศักย์มาตรฐาน เนิร์นสต์ และอุณหพลศาสตร์",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "purpose": "อิเล็กโทรลิซิส การชุบ แบตเตอรี่ และการกัดกร่อน",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "purpose": "คำนวณเชิงปริมาณระดับพื้นฐานถึงกลาง",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "purpose": "คำนวณขั้นสูงและคำตอบสั้น",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "purpose": "วิเคราะห์ข้อมูล แสดงวิธีทำ และโจทย์สังเคราะห์",
+          "status": "created"
+        }
+      ],
+      "unit_title": "เคมีไฟฟ้า",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 134,
+        "pipeline_questions": 134,
+        "remaining_to_target": 0,
+        "pipeline_percent": 112
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กฎของฟาราเดย์": 10,
+          "การกัดกร่อนและการป้องกัน": 10,
+          "การชุบและทำโลหะให้บริสุทธิ์": 10,
+          "การดุลสมการรีดอกซ์": 10,
+          "ข้อมูลทดลองและโจทย์สังเคราะห์": 10,
+          "เซลล์กัลวานิกและสัญกรณ์เซลล์": 10,
+          "แบตเตอรี่และเซลล์เชื้อเพลิง": 10,
+          "เลขออกซิเดชันและสารรีดอกซ์": 10,
+          "ศักย์รีดักชันมาตรฐาน": 10,
+          "สมการเนิร์นสต์และเซลล์ความเข้มข้น": 10,
+          "อิเล็กโทรลิซิสในสารละลายน้ำ": 10,
+          "E, ΔG และ K": 10,
+          "official-cell-potential": 13,
+          "official-faraday-electrolysis": 1
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 15,
+          "2": 27,
+          "3": 39,
+          "4": 32,
+          "5": 21
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 72,
+          "numeric": 32,
+          "short_answer": 15,
+          "written_solution": 15
+        },
+        "quota_counts": {
+          "aqueous-electrolysis": 10,
+          "batteries-fuel-cells": 10,
+          "corrosion-protection": 10,
+          "data-experiment-synthesis": 10,
+          "faraday-stoichiometry": 10,
+          "galvanic-cells": 10,
+          "nernst-concentration": 10,
+          "official-cell-potential": 13,
+          "official-faraday-electrolysis": 1,
+          "oxidation-numbers": 10,
+          "plating-refining": 10,
+          "redox-balancing": 10,
+          "standard-potentials": 10,
+          "thermodynamics-equilibrium": 10
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "oxidation-numbers",
+          "label": "เลขออกซิเดชัน ตัวออกซิไดส์ และตัวรีดิวซ์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "redox-balancing",
+          "label": "การดุลสมการรีดอกซ์ในกรดและเบส",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "galvanic-cells",
+          "label": "เซลล์กัลวานิก ขั้วไฟฟ้า และสัญกรณ์เซลล์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "standard-potentials",
+          "label": "ศักย์รีดักชันมาตรฐานและความเกิดเอง",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "nernst-concentration",
+          "label": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "thermodynamics-equilibrium",
+          "label": "ความสัมพันธ์ E, ΔG และ K",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "faraday-stoichiometry",
+          "label": "กฎของฟาราเดย์และปริมาณสัมพันธ์อิเล็กโทรลิซิส",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "aqueous-electrolysis",
+          "label": "ผลิตภัณฑ์อิเล็กโทรลิซิสในสารละลายน้ำ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "plating-refining",
+          "label": "การชุบ การทำโลหะให้บริสุทธิ์ และอุตสาหกรรม",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "batteries-fuel-cells",
+          "label": "แบตเตอรี่ เซลล์ทุติยภูมิ และเซลล์เชื้อเพลิง",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "corrosion-protection",
+          "label": "การกัดกร่อนและการป้องกัน",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "data-experiment-synthesis",
+          "label": "ข้อมูลทดลอง กราฟ และโจทย์สังเคราะห์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": {
+        "questions": 120,
+        "files": 6,
+        "passed_first_review": 120,
+        "needs_fix": 0,
+        "numeric_checks_passed": 30,
+        "numeric_checks_total": 30,
+        "exact_duplicate_groups": 0,
+        "near_duplicate_candidates": 0,
+        "distribution_pass": true,
+        "sequence_complete": true,
+        "blocking_count": 0,
+        "first_pass_complete": true,
+        "owner_approval_required": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "equilibrium",
+      "title": "Blueprint คลังโจทย์สมดุลเคมี",
+      "target_questions": 120,
+      "copyright_policy": "ใช้หลักสูตรและแนวทักษะเป็นแผนที่ เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+      "subtopic_quotas": [
+        {
+          "id": "dynamic-equilibrium",
+          "label": "สมดุลไดนามิกและกราฟ",
+          "target": 8
+        },
+        {
+          "id": "kc-kp-expression",
+          "label": "การเขียนนิพจน์ Kc และ Kp",
+          "target": 12
+        },
+        {
+          "id": "equation-transform",
+          "label": "การแปลงสมการและค่า K",
+          "target": 8
+        },
+        {
+          "id": "reaction-quotient",
+          "label": "Q และทิศทางปฏิกิริยา",
+          "target": 10
+        },
+        {
+          "id": "ice-table",
+          "label": "ตาราง ICE และองค์ประกอบสมดุล",
+          "target": 20
+        },
+        {
+          "id": "concentration-shift",
+          "label": "ผลของความเข้มข้น",
+          "target": 8
+        },
+        {
+          "id": "pressure-volume",
+          "label": "ความดัน ปริมาตร และแก๊สเฉื่อย",
+          "target": 10
+        },
+        {
+          "id": "temperature",
+          "label": "อุณหภูมิและการเปลี่ยนค่า K",
+          "target": 8
+        },
+        {
+          "id": "kp-kc-relation",
+          "label": "ความสัมพันธ์ Kp และ Kc",
+          "target": 8
+        },
+        {
+          "id": "heterogeneous",
+          "label": "สมดุลต่างวัฏภาค",
+          "target": 6
+        },
+        {
+          "id": "ksp-solubility",
+          "label": "Ksp และความสามารถละลาย",
+          "target": 10
+        },
+        {
+          "id": "common-ion-precipitation",
+          "label": "ไอออนร่วมและการเกิดตะกอน",
+          "target": 6
+        },
+        {
+          "id": "mixed-synthesis",
+          "label": "โจทย์ผสมหลายแนวคิดและวิเคราะห์ข้อผิดพลาด",
+          "target": 6
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 12
+        },
+        {
+          "difficulty": 2,
+          "target": 24
+        },
+        {
+          "difficulty": 3,
+          "target": 36
+        },
+        {
+          "difficulty": 4,
+          "target": 30
+        },
+        {
+          "difficulty": 5,
+          "target": 18
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 60
+        },
+        {
+          "response_type": "numeric",
+          "target": 30
+        },
+        {
+          "response_type": "short_answer",
+          "target": 15
+        },
+        {
+          "response_type": "written_solution",
+          "target": 15
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-015",
+          "purpose": "แกนแนวคิดและการคำนวณพื้นฐาน",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "016-040",
+          "purpose": "ขยาย K, Q, ความดัน, Kp/Kc, Ksp และคำตอบเขียน",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "purpose": "ICE หลายขั้นและสมดุลผสม",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "purpose": "โจทย์ข้อมูลทดลอง กราฟ และตาราง",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "purpose": "A-Level และคัดเลือก สอวน. แบบแต่งใหม่",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "purpose": "ระดับยาก ข้ามบท และ remediation",
+          "status": "created"
+        }
+      ],
+      "unit_title": "สมดุลเคมีและสมดุลการละลาย",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 134,
+        "pipeline_questions": 134,
+        "remaining_to_target": 0,
+        "pipeline_percent": 112
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กฎ 5 เปอร์เซ็นต์และการแก้สมการเต็ม": 1,
+          "การกำหนดเครื่องหมายในตาราง ICE": 1,
+          "การเขียนนิพจน์ K และการย่อสมการ": 1,
+          "การเขียนนิพจน์ Kc และ Kp": 11,
+          "การคำนวณองค์ประกอบสมดุลจากค่า K": 1,
+          "การตกตะกอนแบบเลือกชนิด": 1,
+          "การตกตะกอนหลังผสมและสมดุลคงเหลือ": 1,
+          "การตรวจสมมติฐาน small-x": 1,
+          "การแปลงสมการและค่าคงที่สมดุล": 7,
+          "การรบกวนหลายปัจจัยและสิ่งที่สรุปได้แน่นอน": 1,
+          "แก๊สเฉื่อยกับสมดุล": 2,
+          "แก๊สเฉื่อยที่ปริมาตรคงที่": 1,
+          "ความสัมพันธ์ระหว่าง Kp และ Kc": 8,
+          "ค่าคงที่ของสมการรวมหลายขั้น": 1,
+          "โจทย์ผสมอุณหภูมิและองค์ประกอบสมดุล": 1,
+          "ตัวเร่งปฏิกิริยาและสมดุล": 1,
+          "ตาราง ICE จากสภาวะที่มีสารทุกชนิด": 2,
+          "ตาราง ICE และการคำนวณองค์ประกอบสมดุล": 3,
+          "ตาราง ICE และการคำนวณ Kc": 2,
+          "ตาราง ICE และการตรวจราก": 1,
+          "ตาราง ICE และการตั้งตัวแปร": 1,
+          "ตาราง ICE และร้อยละการแตกตัว": 1,
+          "ตาราง ICE และสมดุลต่อเนื่อง": 1,
+          "ผลของความเข้มข้นต่อสมดุล": 8,
+          "ผลของความเข้มข้นในสมดุลต่อเนื่อง": 1,
+          "ผลของความดันและปริมาตรต่อสมดุลแก๊ส": 5,
+          "ผลของอุณหภูมิต่อสมดุลและค่า K": 5,
+          "ผลของอุณหภูมิต่อสมดุลและสมการ van't Hoff": 2,
+          "ผลของไอออนร่วม": 1,
+          "ระดับการแตกตัวและความดันย่อย": 1,
+          "ระดับการแตกตัวและ Kc": 1,
+          "วิเคราะห์ข้อผิดพลาด Ksp": 1,
+          "สมดุลไดนามิกและกราฟความเข้มข้น": 2,
+          "สมดุลไดนามิกและกราฟอัตรา": 2,
+          "สมดุลไดนามิกและการติดตามไอโซโทป": 1,
+          "สมดุลไดนามิกและความเข้มข้น": 1,
+          "สมดุลไดนามิกและหลักฐานระดับอนุภาค": 1,
+          "สมดุลไดนามิกและอัตราจุลภาค": 1,
+          "สมดุลต่อเนื่องและสมดุลมวล": 1,
+          "สมดุลต่อเนื่องสามชนิด": 1,
+          "สมดุลต่างวัฏภาค": 4,
+          "สมดุลต่างวัฏภาคและเงื่อนไขของวัฏภาค": 1,
+          "สมดุลต่างวัฏภาคและปริมาณของแข็ง": 1,
+          "หลักเลอชาเตอลีเยและตัวเร่งปฏิกิริยา": 1,
+          "ไอออนร่วมและการเกิดตะกอน": 2,
+          "ICE กับสัมประสิทธิ์สองต่อหนึ่ง": 1,
+          "ICE สมการกำลังสอง": 1,
+          "ICE หลังเติมผลิตภัณฑ์ลงในระบบที่สมดุล": 1,
+          "ICE หลังอัดปริมาตรของสมดุลแก๊ส": 1,
+          "ICE อัตราส่วนหนึ่งต่อหนึ่ง": 1,
+          "Ksp กับไอออนร่วมและการตรวจสมมติฐาน": 1,
+          "Ksp และการตกตะกอนคงเหลือ": 1,
+          "Ksp และความสามารถละลาย": 7,
+          "Ksp และสโตอิชิโอเมทรีการละลาย": 1,
+          "official-kc": 1,
+          "official-kc-expression": 12,
+          "official-kp": 1,
+          "Reaction quotient และทิศทางก่อนตั้ง ICE": 1,
+          "Reaction quotient Q จากความดันย่อย": 1,
+          "Reaction quotient Q จากตารางข้อมูล": 1,
+          "Reaction quotient Q และค่าคงที่ K": 1,
+          "Reaction quotient Q และทิศทางปฏิกิริยา": 5,
+          "Reaction quotient Q หลังเปลี่ยนปริมาตร": 1
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 15,
+          "2": 27,
+          "3": 39,
+          "4": 33,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 72,
+          "numeric": 32,
+          "short_answer": 15,
+          "written_solution": 15
+        },
+        "quota_counts": {
+          "common-ion-precipitation": 6,
+          "concentration-shift": 8,
+          "dynamic-equilibrium": 8,
+          "equation-transform": 8,
+          "heterogeneous": 6,
+          "ice-table": 20,
+          "kc-kp-expression": 12,
+          "kp-kc-relation": 8,
+          "ksp-solubility": 10,
+          "mixed-synthesis": 6,
+          "official-kc": 1,
+          "official-kc-expression": 12,
+          "official-kp": 1,
+          "pressure-volume": 10,
+          "reaction-quotient": 10,
+          "temperature": 8
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "dynamic-equilibrium",
+          "label": "สมดุลไดนามิกและกราฟ",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "kc-kp-expression",
+          "label": "การเขียนนิพจน์ Kc และ Kp",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "equation-transform",
+          "label": "การแปลงสมการและค่า K",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "reaction-quotient",
+          "label": "Q และทิศทางปฏิกิริยา",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "ice-table",
+          "label": "ตาราง ICE และองค์ประกอบสมดุล",
+          "target": 20,
+          "actual": 20,
+          "remaining": 0
+        },
+        {
+          "id": "concentration-shift",
+          "label": "ผลของความเข้มข้น",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "pressure-volume",
+          "label": "ความดัน ปริมาตร และแก๊สเฉื่อย",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "temperature",
+          "label": "อุณหภูมิและการเปลี่ยนค่า K",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "kp-kc-relation",
+          "label": "ความสัมพันธ์ Kp และ Kc",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "heterogeneous",
+          "label": "สมดุลต่างวัฏภาค",
+          "target": 6,
+          "actual": 6,
+          "remaining": 0
+        },
+        {
+          "id": "ksp-solubility",
+          "label": "Ksp และความสามารถละลาย",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "common-ion-precipitation",
+          "label": "ไอออนร่วมและการเกิดตะกอน",
+          "target": 6,
+          "actual": 6,
+          "remaining": 0
+        },
+        {
+          "id": "mixed-synthesis",
+          "label": "โจทย์ผสมหลายแนวคิดและวิเคราะห์ข้อผิดพลาด",
+          "target": 6,
+          "actual": 6,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": {
+        "questions": 120,
+        "files": 6,
+        "passed_first_review": 120,
+        "needs_fix": 0,
+        "numeric_checks_passed": 30,
+        "numeric_checks_total": 30,
+        "exact_duplicate_groups": 0,
+        "near_duplicate_candidates": 0,
+        "distribution_pass": true,
+        "sequence_complete": true,
+        "blocking_count": 0,
+        "first_pass_complete": true,
+        "owner_approval_required": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "inorganic-advanced",
+      "title": "Blueprint คลังโจทย์เคมีอนินทรีย์และสารประกอบเชิงซ้อน",
+      "target_questions": 150,
+      "copyright_policy": "เขียนสถานการณ์ สูตรสาร ตารางข้อมูล ตัวเลือก และเฉลยใหม่ทั้งหมด โดยใช้ขอบเขตทักษะมาตรฐานเป็นแผนที่เท่านั้น",
+      "subtopic_quotas": [
+        {
+          "id": "periodic-inorganic-trends",
+          "label": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+          "target": 10
+        },
+        {
+          "id": "lattice-born-haber",
+          "label": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+          "target": 10
+        },
+        {
+          "id": "transition-oxidation-states",
+          "label": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+          "target": 10
+        },
+        {
+          "id": "coordination-formula-naming",
+          "label": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+          "target": 10
+        },
+        {
+          "id": "coordination-number-geometry",
+          "label": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+          "target": 10
+        },
+        {
+          "id": "coordination-isomerism",
+          "label": "ไอโซเมอริซึมเชิงเรขาคณิต เชิงแสง linkage และ ionization",
+          "target": 10
+        },
+        {
+          "id": "crystal-field-splitting",
+          "label": "การแยกระดับพลังงานสนามผลึก octahedral และ tetrahedral",
+          "target": 10
+        },
+        {
+          "id": "high-low-spin-cfse",
+          "label": "high/low spin การจัดอิเล็กตรอน pairing และ CFSE",
+          "target": 10
+        },
+        {
+          "id": "magnetism-unpaired-electrons",
+          "label": "สมบัติแม่เหล็ก จำนวนอิเล็กตรอนไม่จับคู่ และ magnetic moment",
+          "target": 10
+        },
+        {
+          "id": "color-spectrochemical-series",
+          "label": "สี การดูดกลืน และ spectrochemical series",
+          "target": 10
+        },
+        {
+          "id": "formation-stability-chelate",
+          "label": "ค่าคงที่การเกิด เสถียรภาพ chelate effect และ conditional equilibria",
+          "target": 10
+        },
+        {
+          "id": "ligand-substitution-kinetics",
+          "label": "จลนพลศาสตร์การแทนที่ลิแกนด์ labile/inert และกลไก",
+          "target": 10
+        },
+        {
+          "id": "organometallic-electron-counting",
+          "label": "พื้นฐาน organometallic และการนับอิเล็กตรอน",
+          "target": 10
+        },
+        {
+          "id": "qualitative-inorganic-reactions",
+          "label": "ปฏิกิริยาอนินทรีย์ การแยกไอออน และหลักฐานเชิงคุณภาพ",
+          "target": 10
+        },
+        {
+          "id": "inorganic-synthesis-data",
+          "label": "การสังเคราะห์สารเชิงซ้อน ผลได้ สเปกตรัม และโจทย์บูรณาการ",
+          "target": 10
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 15
+        },
+        {
+          "difficulty": 2,
+          "target": 30
+        },
+        {
+          "difficulty": 3,
+          "target": 45
+        },
+        {
+          "difficulty": 4,
+          "target": 30
+        },
+        {
+          "difficulty": 5,
+          "target": 30
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 75
+        },
+        {
+          "response_type": "numeric",
+          "target": 30
+        },
+        {
+          "response_type": "short_answer",
+          "target": 15
+        },
+        {
+          "response_type": "written_solution",
+          "target": 30
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "purpose": "แนวโน้มอนินทรีย์ โครงผลึก และ Born–Haber",
+          "status": "planned"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "purpose": "เลขออกซิเดชัน สูตร และการเรียกชื่อเชิงซ้อน",
+          "status": "planned"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "purpose": "เลขโคออร์ดิเนชัน รูปร่าง และไอโซเมอร์",
+          "status": "planned"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "purpose": "สนามผลึกและ high/low spin",
+          "status": "planned"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "purpose": "แม่เหล็ก สี และ spectrochemical series",
+          "status": "planned"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "purpose": "เสถียรภาพและจลนพลศาสตร์การแทนที่",
+          "status": "planned"
+        },
+        {
+          "batch": 7,
+          "range": "121-140",
+          "purpose": "organometallic และปฏิกิริยาเชิงคุณภาพ",
+          "status": "planned"
+        },
+        {
+          "batch": 8,
+          "range": "141-150",
+          "purpose": "การสังเคราะห์และโจทย์ข้อมูลบูรณาการ",
+          "status": "planned"
+        }
+      ],
+      "unit_title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 150,
+        "pipeline_questions": 150,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "การแยกระดับพลังงานสนามผลึก": 10,
+          "การสังเคราะห์และโจทย์ข้อมูลบูรณาการ": 10,
+          "จลนพลศาสตร์การแทนที่ลิแกนด์": 10,
+          "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์": 10,
+          "ปฏิกิริยาเชิงคุณภาพและการแยกไอออน": 10,
+          "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก": 10,
+          "เลขโคออร์ดิเนชัน รูปร่าง และ denticity": 10,
+          "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์": 10,
+          "สมบัติแม่เหล็กและ magnetic moment": 10,
+          "สี การดูดกลืน และ spectrochemical series": 10,
+          "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน": 10,
+          "เสถียรภาพและ chelate effect": 10,
+          "ไอโซเมอริซึมของสารเชิงซ้อน": 10,
+          "high/low spin และ CFSE": 10,
+          "organometallic และการนับอิเล็กตรอน": 10
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 15,
+          "2": 30,
+          "3": 45,
+          "4": 30,
+          "5": 30
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 75,
+          "numeric": 30,
+          "short_answer": 15,
+          "written_solution": 30
+        },
+        "quota_counts": {
+          "color-spectrochemical-series": 10,
+          "coordination-formula-naming": 10,
+          "coordination-isomerism": 10,
+          "coordination-number-geometry": 10,
+          "crystal-field-splitting": 10,
+          "formation-stability-chelate": 10,
+          "high-low-spin-cfse": 10,
+          "inorganic-synthesis-data": 10,
+          "lattice-born-haber": 10,
+          "ligand-substitution-kinetics": 10,
+          "magnetism-unpaired-electrons": 10,
+          "organometallic-electron-counting": 10,
+          "periodic-inorganic-trends": 10,
+          "qualitative-inorganic-reactions": 10,
+          "transition-oxidation-states": 10
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "periodic-inorganic-trends",
+          "label": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "lattice-born-haber",
+          "label": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "transition-oxidation-states",
+          "label": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "coordination-formula-naming",
+          "label": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "coordination-number-geometry",
+          "label": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "coordination-isomerism",
+          "label": "ไอโซเมอริซึมเชิงเรขาคณิต เชิงแสง linkage และ ionization",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "crystal-field-splitting",
+          "label": "การแยกระดับพลังงานสนามผลึก octahedral และ tetrahedral",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "high-low-spin-cfse",
+          "label": "high/low spin การจัดอิเล็กตรอน pairing และ CFSE",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "magnetism-unpaired-electrons",
+          "label": "สมบัติแม่เหล็ก จำนวนอิเล็กตรอนไม่จับคู่ และ magnetic moment",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "color-spectrochemical-series",
+          "label": "สี การดูดกลืน และ spectrochemical series",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "formation-stability-chelate",
+          "label": "ค่าคงที่การเกิด เสถียรภาพ chelate effect และ conditional equilibria",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "ligand-substitution-kinetics",
+          "label": "จลนพลศาสตร์การแทนที่ลิแกนด์ labile/inert และกลไก",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "organometallic-electron-counting",
+          "label": "พื้นฐาน organometallic และการนับอิเล็กตรอน",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "qualitative-inorganic-reactions",
+          "label": "ปฏิกิริยาอนินทรีย์ การแยกไอออน และหลักฐานเชิงคุณภาพ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "inorganic-synthesis-data",
+          "label": "การสังเคราะห์สารเชิงซ้อน ผลได้ สเปกตรัม และโจทย์บูรณาการ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "kinetics",
+      "title": "Blueprint คลังโจทย์อัตราการเกิดปฏิกิริยาเคมี",
+      "target_questions": 100,
+      "copyright_policy": "ใช้ขอบเขตทักษะตามหลักสูตรเป็นแผนที่ และเขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+      "subtopic_quotas": [
+        {
+          "id": "rate-definition-stoichiometry",
+          "label": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+          "target": 10
+        },
+        {
+          "id": "rate-law-order-units",
+          "label": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+          "target": 10
+        },
+        {
+          "id": "initial-rate-method",
+          "label": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+          "target": 10
+        },
+        {
+          "id": "integrated-rate-half-life",
+          "label": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+          "target": 10
+        },
+        {
+          "id": "arrhenius-temperature",
+          "label": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+          "target": 10
+        },
+        {
+          "id": "collision-factors",
+          "label": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+          "target": 10
+        },
+        {
+          "id": "mechanism-elementary-step",
+          "label": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+          "target": 10
+        },
+        {
+          "id": "energy-profile-catalyst",
+          "label": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+          "target": 10
+        },
+        {
+          "id": "experimental-data-graphs",
+          "label": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+          "target": 10
+        },
+        {
+          "id": "kinetic-synthesis-design",
+          "label": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+          "target": 10
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 20
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 50
+        },
+        {
+          "response_type": "numeric",
+          "target": 20
+        },
+        {
+          "response_type": "short_answer",
+          "target": 10
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "purpose": "นิยามอัตรา กฎอัตรา และอันดับปฏิกิริยา",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "purpose": "อัตราเริ่มต้น กฎอินทิเกรต และครึ่งชีวิต",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "purpose": "อาร์เรเนียส ทฤษฎีการชน และปัจจัยต่ออัตรา",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "purpose": "กลไก แผนภาพพลังงาน และตัวเร่ง",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "purpose": "ข้อมูลทดลอง กราฟ และโจทย์สังเคราะห์",
+          "status": "created"
+        }
+      ],
+      "unit_title": "อัตราการเกิดปฏิกิริยาเคมี",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 114,
+        "pipeline_questions": 114,
+        "remaining_to_target": 0,
+        "pipeline_percent": 114
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k": 10,
+          "กฎอัตราอินทิเกรตและครึ่งชีวิต": 10,
+          "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา": 10,
+          "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์": 10,
+          "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์": 10,
+          "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา": 10,
+          "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์": 10,
+          "แผนภาพพลังงานและตัวเร่งปฏิกิริยา": 10,
+          "วิธีอัตราเริ่มต้นและการหากฎอัตรา": 10,
+          "สมการอาร์เรเนียสและผลของอุณหภูมิ": 10,
+          "official-first-order-half-life": 1,
+          "official-rate-order": 1,
+          "official-rate-stoichiometry": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 13,
+          "2": 23,
+          "3": 32,
+          "4": 24,
+          "5": 22
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 62,
+          "numeric": 22,
+          "short_answer": 10,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "arrhenius-temperature": 10,
+          "collision-factors": 10,
+          "energy-profile-catalyst": 10,
+          "experimental-data-graphs": 10,
+          "initial-rate-method": 10,
+          "integrated-rate-half-life": 10,
+          "kinetic-synthesis-design": 10,
+          "mechanism-elementary-step": 10,
+          "official-first-order-half-life": 1,
+          "official-rate-order": 1,
+          "official-rate-stoichiometry": 12,
+          "rate-definition-stoichiometry": 10,
+          "rate-law-order-units": 10
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "rate-definition-stoichiometry",
+          "label": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "rate-law-order-units",
+          "label": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "initial-rate-method",
+          "label": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "integrated-rate-half-life",
+          "label": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "arrhenius-temperature",
+          "label": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "collision-factors",
+          "label": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "mechanism-elementary-step",
+          "label": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "energy-profile-catalyst",
+          "label": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "experimental-data-graphs",
+          "label": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "kinetic-synthesis-design",
+          "label": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "organic-chemistry",
+      "title": "Blueprint คลังโจทย์เคมีอินทรีย์",
+      "target_questions": 120,
+      "copyright_policy": "ใช้หลักสูตรและแนวทักษะเป็นแผนที่ เขียนโครงสร้าง สถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+      "subtopic_quotas": [
+        {
+          "id": "bonding-functional-groups",
+          "label": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+          "target": 10
+        },
+        {
+          "id": "nomenclature",
+          "label": "การเรียกชื่อสารอินทรีย์",
+          "target": 10
+        },
+        {
+          "id": "isomerism",
+          "label": "ไอโซเมอร์และสเตอริโอเคมี",
+          "target": 10
+        },
+        {
+          "id": "alkanes-cycloalkanes",
+          "label": "แอลเคนและไซโคลแอลเคน",
+          "target": 10
+        },
+        {
+          "id": "alkenes-alkynes",
+          "label": "แอลคีนและแอลไคน์",
+          "target": 10
+        },
+        {
+          "id": "aromatic",
+          "label": "สารอะโรมาติก",
+          "target": 10
+        },
+        {
+          "id": "haloalkanes",
+          "label": "แฮโลแอลเคนและการแข่งขันแทนที่–กำจัด",
+          "target": 10
+        },
+        {
+          "id": "alcohols-ethers",
+          "label": "แอลกอฮอล์และอีเทอร์",
+          "target": 10
+        },
+        {
+          "id": "aldehydes-ketones",
+          "label": "แอลดีไฮด์และคีโตน",
+          "target": 10
+        },
+        {
+          "id": "carboxylic-derivatives",
+          "label": "กรดคาร์บอกซิลิกและอนุพันธ์",
+          "target": 10
+        },
+        {
+          "id": "amines",
+          "label": "เอมีนและสมบัติกรด–เบส",
+          "target": 10
+        },
+        {
+          "id": "analysis-synthesis",
+          "label": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+          "target": 10
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 12
+        },
+        {
+          "difficulty": 2,
+          "target": 24
+        },
+        {
+          "difficulty": 3,
+          "target": 36
+        },
+        {
+          "difficulty": 4,
+          "target": 30
+        },
+        {
+          "difficulty": 5,
+          "target": 18
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 60
+        },
+        {
+          "response_type": "numeric",
+          "target": 30
+        },
+        {
+          "response_type": "short_answer",
+          "target": 15
+        },
+        {
+          "response_type": "written_solution",
+          "target": 15
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "purpose": "โครงสร้าง หมู่ฟังก์ชัน และการเรียกชื่อ",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "purpose": "ไอโซเมอร์ แอลเคน และไซโคลแอลเคน",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "purpose": "แอลคีน แอลไคน์ และอะโรมาติก",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "purpose": "แฮโลแอลเคน แอลกอฮอล์ และอีเทอร์",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "purpose": "คาร์บอนิล กรดคาร์บอกซิลิก และอนุพันธ์",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "purpose": "เอมีน การพิสูจน์เอกลักษณ์ และการสังเคราะห์",
+          "status": "created"
+        }
+      ],
+      "unit_title": "เคมีอินทรีย์",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 164,
+        "pipeline_questions": 164,
+        "remaining_to_target": 0,
+        "pipeline_percent": 137
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กรดคาร์บอกซิลิกและอนุพันธ์": 10,
+          "การเรียกชื่อสารอินทรีย์": 10,
+          "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์": 10,
+          "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน": 10,
+          "สารอะโรมาติก": 10,
+          "เอมีนและสมบัติกรด–เบส": 10,
+          "แอลกอฮอล์และอีเทอร์": 10,
+          "แอลคีนและแอลไคน์": 10,
+          "แอลเคนและไซโคลแอลเคน": 10,
+          "แอลดีไฮด์และคีโตน": 10,
+          "ไอโซเมอร์และสเตอริโอเคมี": 10,
+          "แฮโลแอลเคนและการแข่งขันแทนที่–กำจัด": 10,
+          "acid base extraction": 1,
+          "acid derivatives": 2,
+          "alcohol oxidation": 3,
+          "alkene addition": 1,
+          "alkene cleavage": 1,
+          "alkene hydration": 1,
+          "alkene reduction": 1,
+          "alkene stereochemistry": 1,
+          "amine basicity": 1,
+          "aromatic substitution": 2,
+          "carbonyl tests": 2,
+          "degree of unsaturation": 2,
+          "directing effects": 2,
+          "elimination mechanism": 1,
+          "elimination selectivity": 1,
+          "ester hydrolysis": 1,
+          "esterification": 1,
+          "functional group tests": 1,
+          "official-combustion-carbon": 1,
+          "official-dbe": 1,
+          "official-functional-group": 12,
+          "organic acidity": 1,
+          "organic spectroscopy": 1,
+          "solvent effects": 1,
+          "substitution mechanism": 2
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 15,
+          "2": 38,
+          "3": 48,
+          "4": 43,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 100,
+          "numeric": 32,
+          "short_answer": 15,
+          "written_solution": 17
+        },
+        "quota_counts": {
+          "acid-base-extraction": 1,
+          "acid-derivatives": 2,
+          "alcohol-oxidation": 3,
+          "alcohols-ethers": 10,
+          "aldehydes-ketones": 10,
+          "alkanes-cycloalkanes": 10,
+          "alkene-addition": 1,
+          "alkene-cleavage": 1,
+          "alkene-hydration": 1,
+          "alkene-reduction": 1,
+          "alkenes-alkynes": 10,
+          "alkene-stereochemistry": 1,
+          "amine-basicity": 1,
+          "amines": 10,
+          "analysis-synthesis": 10,
+          "aromatic": 10,
+          "aromatic-substitution": 2,
+          "bonding-functional-groups": 10,
+          "carbonyl-tests": 2,
+          "carboxylic-derivatives": 10,
+          "degree-of-unsaturation": 2,
+          "directing-effects": 2,
+          "elimination-mechanism": 1,
+          "elimination-selectivity": 1,
+          "ester-hydrolysis": 1,
+          "esterification": 1,
+          "functional-group-tests": 1,
+          "haloalkanes": 10,
+          "isomerism": 10,
+          "nomenclature": 10,
+          "official-combustion-carbon": 1,
+          "official-dbe": 1,
+          "official-functional-group": 12,
+          "organic-acidity": 1,
+          "organic-spectroscopy": 1,
+          "solvent-effects": 1,
+          "substitution-mechanism": 2
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "bonding-functional-groups",
+          "label": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "nomenclature",
+          "label": "การเรียกชื่อสารอินทรีย์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "isomerism",
+          "label": "ไอโซเมอร์และสเตอริโอเคมี",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "alkanes-cycloalkanes",
+          "label": "แอลเคนและไซโคลแอลเคน",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "alkenes-alkynes",
+          "label": "แอลคีนและแอลไคน์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "aromatic",
+          "label": "สารอะโรมาติก",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "haloalkanes",
+          "label": "แฮโลแอลเคนและการแข่งขันแทนที่–กำจัด",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "alcohols-ethers",
+          "label": "แอลกอฮอล์และอีเทอร์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "aldehydes-ketones",
+          "label": "แอลดีไฮด์และคีโตน",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "carboxylic-derivatives",
+          "label": "กรดคาร์บอกซิลิกและอนุพันธ์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "amines",
+          "label": "เอมีนและสมบัติกรด–เบส",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "analysis-synthesis",
+          "label": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": {
+        "questions": 120,
+        "files": 6,
+        "passed_first_review": 120,
+        "needs_fix": 0,
+        "numeric_checks_passed": 30,
+        "numeric_checks_total": 30,
+        "exact_duplicate_groups": 0,
+        "near_duplicate_candidates": 0,
+        "distribution_pass": true,
+        "sequence_complete": true,
+        "blocking_count": 0,
+        "first_pass_complete": true,
+        "owner_approval_required": true
+      }
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "polymers",
+      "title": "Blueprint คลังโจทย์พอลิเมอร์",
+      "target_questions": 80,
+      "copyright_policy": "ใช้หลักสูตรและแนวทักษะเป็นแผนที่ เขียนโครงสร้าง สถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+      "subtopic_quotas": [
+        {
+          "id": "fundamentals-repeat-unit",
+          "label": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+          "target": 8
+        },
+        {
+          "id": "addition-polymerization",
+          "label": "พอลิเมอไรเซชันแบบเติม",
+          "target": 8
+        },
+        {
+          "id": "condensation-polymerization",
+          "label": "พอลิเมอไรเซชันแบบควบแน่น",
+          "target": 8
+        },
+        {
+          "id": "chain-architecture",
+          "label": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+          "target": 8
+        },
+        {
+          "id": "molar-mass-distribution",
+          "label": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย",
+          "target": 8
+        },
+        {
+          "id": "thermal-properties",
+          "label": "Tg Tm และพฤติกรรมเชิงกล",
+          "target": 8
+        },
+        {
+          "id": "copolymer-architecture",
+          "label": "โคพอลิเมอร์และลำดับหน่วย",
+          "target": 8
+        },
+        {
+          "id": "natural-biopolymers",
+          "label": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+          "target": 8
+        },
+        {
+          "id": "materials-circularity",
+          "label": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้",
+          "target": 8
+        },
+        {
+          "id": "data-material-design",
+          "label": "วิเคราะห์ข้อมูลและออกแบบวัสดุ",
+          "target": 8
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 20
+        },
+        {
+          "difficulty": 4,
+          "target": 20
+        },
+        {
+          "difficulty": 5,
+          "target": 10
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 20
+        },
+        {
+          "response_type": "short_answer",
+          "target": 10
+        },
+        {
+          "response_type": "written_solution",
+          "target": 10
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "purpose": "ภาษา หน่วยซ้ำ แบบเติม และแบบควบแน่น",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "purpose": "สถาปัตยกรรมสายและมวลโมเลกุลเฉลี่ย",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "purpose": "สมบัติเชิงความร้อน โคพอลิเมอร์ และชีวพอลิเมอร์",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "purpose": "การเลือกใช้ วงจรวัสดุ และโจทย์ออกแบบจากข้อมูล",
+          "status": "created"
+        }
+      ],
+      "unit_title": "พอลิเมอร์",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 94,
+        "pipeline_questions": 94,
+        "remaining_to_target": 0,
+        "pipeline_percent": 118
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้": 8,
+          "โคพอลิเมอร์และลำดับหน่วย": 8,
+          "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์": 8,
+          "พอลิเมอไรเซชันแบบควบแน่น": 8,
+          "พอลิเมอไรเซชันแบบเติม": 8,
+          "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย": 8,
+          "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์": 8,
+          "วิเคราะห์ข้อมูลและออกแบบวัสดุ": 8,
+          "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห": 8,
+          "official-condensation-water": 1,
+          "official-degree-polymerization": 13,
+          "Tg Tm และพฤติกรรมเชิงกล": 8
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 13,
+          "2": 23,
+          "3": 23,
+          "4": 23,
+          "5": 12
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 52,
+          "numeric": 22,
+          "short_answer": 10,
+          "written_solution": 10
+        },
+        "quota_counts": {
+          "addition-polymerization": 8,
+          "chain-architecture": 8,
+          "condensation-polymerization": 8,
+          "copolymer-architecture": 8,
+          "data-material-design": 8,
+          "fundamentals-repeat-unit": 8,
+          "materials-circularity": 8,
+          "molar-mass-distribution": 8,
+          "natural-biopolymers": 8,
+          "official-condensation-water": 1,
+          "official-degree-polymerization": 13,
+          "thermal-properties": 8
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "fundamentals-repeat-unit",
+          "label": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "addition-polymerization",
+          "label": "พอลิเมอไรเซชันแบบเติม",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "condensation-polymerization",
+          "label": "พอลิเมอไรเซชันแบบควบแน่น",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "chain-architecture",
+          "label": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "molar-mass-distribution",
+          "label": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "thermal-properties",
+          "label": "Tg Tm และพฤติกรรมเชิงกล",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "copolymer-architecture",
+          "label": "โคพอลิเมอร์และลำดับหน่วย",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "natural-biopolymers",
+          "label": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "materials-circularity",
+          "label": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        },
+        {
+          "id": "data-material-design",
+          "label": "วิเคราะห์ข้อมูลและออกแบบวัสดุ",
+          "target": 8,
+          "actual": 8,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "thermochemistry",
+      "title": "Blueprint คลังโจทย์เทอร์โมเคมี",
+      "target_questions": 100,
+      "copyright_policy": "ใช้ขอบเขตทักษะตามหลักสูตรเป็นแผนที่ และเขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+      "subtopic_quotas": [
+        {
+          "id": "system-surroundings-sign",
+          "label": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+          "target": 10
+        },
+        {
+          "id": "solution-calorimetry",
+          "label": "แคลอริเมตรีของสารละลาย",
+          "target": 10
+        },
+        {
+          "id": "calorimeter-constant",
+          "label": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+          "target": 10
+        },
+        {
+          "id": "thermochemical-equations",
+          "label": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+          "target": 10
+        },
+        {
+          "id": "hess-law",
+          "label": "กฎของเฮสส์",
+          "target": 10
+        },
+        {
+          "id": "standard-formation-enthalpy",
+          "label": "เอนทัลปีมาตรฐานของการเกิด",
+          "target": 10
+        },
+        {
+          "id": "bond-enthalpy",
+          "label": "พลังงานพันธะและการประมาณเอนทัลปี",
+          "target": 10
+        },
+        {
+          "id": "phase-change-heating-curve",
+          "label": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+          "target": 10
+        },
+        {
+          "id": "fuel-energy-sustainability",
+          "label": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+          "target": 10
+        },
+        {
+          "id": "thermochemistry-synthesis-lab",
+          "label": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+          "target": 10
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 20
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 50
+        },
+        {
+          "response_type": "numeric",
+          "target": 20
+        },
+        {
+          "response_type": "short_answer",
+          "target": 10
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "purpose": "ระบบ เครื่องหมาย และแคลอริเมตรีสารละลาย",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "purpose": "แคลอริมิเตอร์และสมการเทอร์โมเคมี",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "purpose": "กฎของเฮสส์และเอนทัลปีการเกิด",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "purpose": "พลังงานพันธะและการเปลี่ยนสถานะ",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "purpose": "เชื้อเพลิง การทดลอง และโจทย์สังเคราะห์",
+          "status": "created"
+        }
+      ],
+      "unit_title": "เทอร์โมเคมีและอุณหพลศาสตร์",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 100,
+        "pipeline_questions": 100,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กฎของเฮสส์": 10,
+          "การเปลี่ยนสถานะและกราฟการให้ความร้อน": 10,
+          "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ": 10,
+          "แคลอริเมตรีของสารละลาย": 10,
+          "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน": 10,
+          "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ": 10,
+          "พลังงานพันธะและการประมาณเอนทัลปี": 10,
+          "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย": 10,
+          "สมการเทอร์โมเคมีและปริมาณสัมพันธ์": 10,
+          "เอนทัลปีมาตรฐานของการเกิด": 10
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 20,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 50,
+          "numeric": 20,
+          "short_answer": 10,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "bond-enthalpy": 10,
+          "calorimeter-constant": 10,
+          "fuel-energy-sustainability": 10,
+          "hess-law": 10,
+          "phase-change-heating-curve": 10,
+          "solution-calorimetry": 10,
+          "standard-formation-enthalpy": 10,
+          "system-surroundings-sign": 10,
+          "thermochemical-equations": 10,
+          "thermochemistry-synthesis-lab": 10
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "system-surroundings-sign",
+          "label": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "solution-calorimetry",
+          "label": "แคลอริเมตรีของสารละลาย",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "calorimeter-constant",
+          "label": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "thermochemical-equations",
+          "label": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "hess-law",
+          "label": "กฎของเฮสส์",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "standard-formation-enthalpy",
+          "label": "เอนทัลปีมาตรฐานของการเกิด",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "bond-enthalpy",
+          "label": "พลังงานพันธะและการประมาณเอนทัลปี",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "phase-change-heating-curve",
+          "label": "การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "fuel-energy-sustainability",
+          "label": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        },
+        {
+          "id": "thermochemistry-synthesis-lab",
+          "label": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+          "target": 10,
+          "actual": 10,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    }
+  ]
+}

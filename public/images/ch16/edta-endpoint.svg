@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430">
+<rect width="960" height="430" rx="28" fill="#F8F6F0"/>
+<g font-family="Arial,sans-serif" text-anchor="middle"><text x="480" y="62" font-size="28" font-weight="700" fill="#123C46">EDTA ชิงจับโลหะจากอินดิเคเตอร์เมื่อถึงจุดยุติ</text>
+<circle cx="220" cy="205" r="58" fill="#D96848"/><text x="220" y="214" font-size="26" font-weight="700" fill="#FFF">M–In</text>
+<path d="M310 205H435" stroke="#D96848" stroke-width="7" marker-end="url(#a)"/><text x="372" y="180" font-size="22" fill="#62717A">+ EDTA</text>
+<circle cx="575" cy="205" r="62" fill="#176B5B"/><text x="575" y="214" font-size="25" font-weight="700" fill="#FFF">M–EDTA</text>
+<circle cx="770" cy="205" r="45" fill="#E8B44D"/><text x="770" y="214" font-size="24" fill="#123C46">In</text>
+<text x="480" y="340" font-size="23" fill="#62717A">pH ควบคุมสัดส่วน Y⁴⁻ และค่า K′f · buffer จึงเป็นส่วนของสมดุล</text></g>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#D96848"/></marker></defs>
+</svg>

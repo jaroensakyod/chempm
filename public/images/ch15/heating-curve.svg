@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+<rect width="960" height="440" rx="28" fill="#F8F6F0"/>
+<path d="M110 350V70M110 350H880" stroke="#123C46" stroke-width="4"/>
+<path d="M140 330L290 270H450L610 180H770L855 95" fill="none" stroke="#176B5B" stroke-width="8" stroke-linejoin="round"/>
+<g font-family="Arial,sans-serif" font-size="20" fill="#62717A"><text x="34" y="215" transform="rotate(-90 34 215)">อุณหภูมิ</text><text x="735" y="402">ความร้อนที่ป้อน</text><text x="180" y="306">อุ่นของแข็ง</text><text x="330" y="254">หลอม</text><text x="500" y="215">อุ่นของเหลว</text><text x="670" y="164">เดือด</text><text x="780" y="120">อุ่นไอ</text></g>
+<path d="M300 300V245M460 300V245M620 210V155M780 210V155" stroke="#D96848" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="480" y="50" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#123C46">ช่วงเอียง: mcΔT · ช่วงราบ: nΔHphase</text>
+</svg>

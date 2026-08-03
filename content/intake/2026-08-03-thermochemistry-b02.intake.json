@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-thermochemistry-b02",
+    "title": "เทอร์โมเคมี — Batch 02",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เทอร์โมเคมี 100 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเทอร์โมเคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "THM-021",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "calorimeter-constant",
+      "subtopic": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "สมการใดใช้กับแคลอริมิเตอร์ที่ทราบ $C_{cal}$",
+      "explanation": "ค่าคงที่แคลอริมิเตอร์มีหน่วยพลังงานต่ออุณหภูมิ จึงคูณกับ $\\Delta T$",
+      "misconception": "หารด้วย $\\Delta T$ เพราะจัดรูปผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$q_{cal}=C_{cal}\\Delta T$",
+        "$q_{cal}=C_{cal}/\\Delta T$",
+        "$q_{cal}=nC_{cal}$",
+        "$q_{cal}=RT/C_{cal}$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-022",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "calorimeter-constant",
+      "subtopic": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "หน่วยที่เหมาะสมของ $C_{cal}$ คือข้อใด",
+      "explanation": "จาก $C_{cal}=q/\\Delta T$ หน่วยคือจูลต่อเคลวิน",
+      "misconception": "สับสนกับความร้อนจำเพาะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$\\mathrm{J\\,K^{-1}}$",
+        "$\\mathrm{J\\,g^{-1}}$",
+        "$\\mathrm{mol\\,K}$",
+        "$\\mathrm{K\\,J}$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-023",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "calorimeter-constant",
+      "subtopic": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุผลหลักของการสอบเทียบแคลอริมิเตอร์คืออะไร",
+      "explanation": "การสอบเทียบหา heat capacity รวมของอุปกรณ์เพื่อแปลง $\\Delta T$ เป็นความร้อน",
+      "misconception": "คิดว่าการสอบเทียบกำจัดความคลาดเคลื่อนทั้งหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "หามวลสารตั้งต้น",
+        "รวมผลการรับความร้อนของอุปกรณ์จริง",
+        "ทำให้ปฏิกิริยาเร็วขึ้น",
+        "กำจัดความคลาดเคลื่อนทุกชนิด"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "THM-024",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "calorimeter-constant",
+      "subtopic": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "บอมบ์แคลอริมิเตอร์ทำงานใกล้เงื่อนไขใด",
+      "explanation": "ภาชนะบอมบ์แข็งและมีปริมาตรแทบคงที่",
+      "misconception": "สับสนกับแก้วโฟมที่ความดันคงที่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ปริมาตรคงที่",
+        "ความดันคงที่และเปิด",
+        "อุณหภูมิคงที่",
+        "ไม่มีออกซิเจน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-025",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "calorimeter-constant",
+      "subtopic": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ถ้าไม่รวมความร้อนที่ภาชนะรับ ค่า $|q_{rxn}|$ มักเป็นอย่างไร",
+      "explanation": "ความร้อนบางส่วนไปยังภาชนะ การละเลยจึงนับพลังงานไม่ครบ",
+      "misconception": "คิดว่าภาชนะรับความร้อนแล้วทำให้ค่าสูงขึ้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สูงเกินจริง",
+        "ต่ำเกินจริง",
+        "ไม่เปลี่ยน",
+        "เป็นศูนย์"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "THM-026",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "calorimeter-constant",
+      "subtopic": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "$C_{cal}=2.50\\ \\mathrm{kJ\\,K^{-1}}$ และอุณหภูมิเพิ่ม $3.20\\ \\mathrm{K}$ จงหา $q_{cal}$",
+      "explanation": "ใช้ $q_{cal}=C_{cal}\\Delta T$\n\n$q_{cal}=(2.50)(3.20)=8.00\\ \\mathrm{kJ}$",
+      "misconception": "ใช้หน่วยจูลกับกิโลจูลปนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 8,
+        "unit": "kJ",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 8
+      }
+    },
+    {
+      "id": "THM-027",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "calorimeter-constant",
+      "subtopic": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "การสอบเทียบปล่อยความร้อน $5.40\\ \\mathrm{kJ}$ ทำให้อุณหภูมิเพิ่ม $2.00\\ \\mathrm{K}$ จงหา $C_{cal}$",
+      "explanation": "จัดรูป $C_{cal}=q/\\Delta T$\n\n$C_{cal}=5.40/2.00=2.70\\ \\mathrm{kJ\\,K^{-1}}$",
+      "misconception": "คูณความร้อนกับอุณหภูมิแทนการหาร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2.7,
+        "unit": "kJ K^-1",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2.7
+      }
+    },
+    {
+      "id": "THM-028",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "calorimeter-constant",
+      "subtopic": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "แยกความหมายของ $c$ กับ $C_{cal}$",
+      "explanation": "ทั้งสองเชื่อมความร้อนกับอุณหภูมิ แต่ $c$ ต้องคูณมวล ขณะที่ $C_{cal}$ ใช้กับทั้งชุด",
+      "misconception": "ใช้สองสัญลักษณ์แทนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "$c$ คือความจุความร้อนต่อหน่วยมวล ส่วน $C_{cal}$ คือความจุความร้อนรวมของชุดแคลอริมิเตอร์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-029",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "calorimeter-constant",
+      "subtopic": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เผาตัวอย่างในแคลอริมิเตอร์ $C_{cal}=4.80\\ \\mathrm{kJ\\,K^{-1}}$ แล้วอุณหภูมิเพิ่ม $2.25\\ \\mathrm{K}$ จงหา $q_{rxn}$",
+      "explanation": "แคลอริมิเตอร์รับ $10.8\\ \\mathrm{kJ}$ ดังนั้น $q_{rxn}=-10.8\\ \\mathrm{kJ}$\n\nเกณฑ์ตรวจคำตอบ: $q_{cal}=(4.80)(2.25)=10.8\\ \\mathrm{kJ}$\n\nใช้ $q_{rxn}+q_{cal}=0$\n\nจึงได้ $q_{rxn}=-10.8\\ \\mathrm{kJ}$",
+      "misconception": "รายงาน $q_{cal}$ โดยไม่กลับเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "แคลอริมิเตอร์รับ $10.8\\ \\mathrm{kJ}$ ดังนั้น $q_{rxn}=-10.8\\ \\mathrm{kJ}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-030",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "calorimeter-constant",
+      "subtopic": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "จะตรวจความน่าเชื่อถือของ $C_{cal}$ จากการสอบเทียบอย่างไร",
+      "explanation": "ทำซ้ำด้วยพลังงานมาตรฐานหลายระดับ ตรวจความเป็นเส้นตรงของ $q$ กับ $\\Delta T$ และการกระจายของ $C_{cal}$\n\nเกณฑ์ตรวจคำตอบ: ใช้แหล่งพลังงานที่ทราบค่า\n\nทำซ้ำและคำนวณ $C_{cal}$ ทุกครั้ง\n\nตรวจ outlier, drift และความไม่แน่นอน",
+      "misconception": "เชื่อค่าจากครั้งเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ทำซ้ำด้วยพลังงานมาตรฐานหลายระดับ ตรวจความเป็นเส้นตรงของ $q$ กับ $\\Delta T$ และการกระจายของ $C_{cal}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-031",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemical-equations",
+      "subtopic": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "เมื่อกลับทิศสมการเทอร์โมเคมี ต้องทำอย่างไรกับ $\\Delta H$",
+      "explanation": "กระบวนการย้อนกลับมีทิศการถ่ายเทพลังงานตรงข้าม",
+      "misconception": "กลับสมการแต่คงเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เปลี่ยนเครื่องหมาย",
+        "คูณสอง",
+        "หารสอง",
+        "ไม่เปลี่ยน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-032",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemical-equations",
+      "subtopic": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เมื่อคูณสัมประสิทธิ์สมการทั้งหมดด้วย 3 ค่า $\\Delta H$ เป็นอย่างไร",
+      "explanation": "เอนทัลปีเป็นสมบัติ extensive จึงแปรตามปริมาณปฏิกิริยา",
+      "misconception": "คิดว่าเอนทัลปีไม่ขึ้นกับจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "คูณ 3",
+        "หาร 3",
+        "ยกกำลัง 3",
+        "ไม่เปลี่ยน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-033",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemical-equations",
+      "subtopic": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "การเกิดน้ำ 1 mol มี $\\Delta H=-286\\ \\mathrm{kJ}$ แล้วการเกิด 2 mol มีค่าใด",
+      "explanation": "ปริมาณเพิ่มสองเท่าจึงคูณเอนทัลปีด้วยสอง",
+      "misconception": "หารเมื่อจำนวนโมลเพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$-143$",
+        "$-286$",
+        "$-572$",
+        "$+572\\ \\mathrm{kJ}$"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "THM-034",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemical-equations",
+      "subtopic": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เหตุใดสถานะของสารต้องอยู่ในสมการเทอร์โมเคมี",
+      "explanation": "สารสูตรเดียวกันแต่ต่างสถานะมีเอนทัลปีต่างกัน เช่น น้ำของเหลวกับไอน้ำ จึงต้องระบุสถานะทุกครั้ง",
+      "misconception": "มองสถานะเป็นเพียงรูปแบบการเขียนสมการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "มีผลต่อค่า $\\Delta H$",
+        "ใช้ดุลประจุเท่านั้น",
+        "มีผลเฉพาะแก๊ส",
+        "ละเว้นได้เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-035",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemical-equations",
+      "subtopic": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ปฏิกิริยามี $\\Delta H>0$ หมายความว่าอย่างไร",
+      "explanation": "ที่ความดันคงที่ระบบรับความร้อนและเอนทัลปีเพิ่ม",
+      "misconception": "ใช้เครื่องหมายสรุปอัตราหรือสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "คายความร้อน",
+        "ดูดความร้อน",
+        "เกิดเร็ว",
+        "สมดุลไปขวาเสมอ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "THM-036",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemical-equations",
+      "subtopic": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "$\\Delta H=-92.0\\ \\mathrm{kJ}$ ต่อผลิตภัณฑ์ 2.00 mol ถ้าเกิด 0.750 mol จงหาความร้อน",
+      "explanation": "อัตราส่วนคือ $-46.0\\ \\mathrm{kJ\\,mol^{-1}}$\n\n$q=(-46.0)(0.750)=-34.5\\ \\mathrm{kJ}$",
+      "misconception": "ไม่เทียบจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -34.5,
+        "unit": "kJ",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -34.5
+      }
+    },
+    {
+      "id": "THM-037",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemical-equations",
+      "subtopic": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "การสลายสาร 1.50 mol ต้องใช้ $48.0\\ \\mathrm{kJ\\,mol^{-1}}$ จงหาความร้อนรวม",
+      "explanation": "เป็นกระบวนการดูดความร้อน\n\n$q=(1.50)(48.0)=72.0\\ \\mathrm{kJ}$",
+      "misconception": "ไม่คูณจำนวนโมลของสารที่สลายจริง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 72,
+        "unit": "kJ",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 72
+      }
+    },
+    {
+      "id": "THM-038",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemical-equations",
+      "subtopic": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "ทำไมต้องดุลสมการก่อนใช้ $\\Delta H$ ทำปริมาณสัมพันธ์",
+      "explanation": "สัมประสิทธิ์คืออัตราส่วนโมลที่เชื่อมปริมาณสารกับพลังงาน",
+      "misconception": "ถือว่า $\\Delta H$ เป็นค่าต่อโมลของทุกสาร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ค่าเอนทัลปีอ้างถึงปริมาณสารตามสัมประสิทธิ์ของสมการที่ดุลแล้ว",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-039",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemical-equations",
+      "subtopic": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เชื้อเพลิงมี $\\Delta H=-890\\ \\mathrm{kJ\\,mol^{-1}}$ จงหาพลังงานจาก 8.00 g เมื่อมวลโมลาร์ 16.0 g/mol",
+      "explanation": "เชื้อเพลิงมี 0.500 mol จึงได้ $q=-445\\ \\mathrm{kJ}$\n\nเกณฑ์ตรวจคำตอบ: $n=8.00/16.0=0.500\\ \\mathrm{mol}$\n\n$q=(0.500)(-890)=-445\\ \\mathrm{kJ}$\n\nสิ่งแวดล้อมรับพลังงานขนาด 445 kJ",
+      "misconception": "คูณกรัมกับกิโลจูลต่อโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เชื้อเพลิงมี 0.500 mol จึงได้ $q=-445\\ \\mathrm{kJ}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-040",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemical-equations",
+      "subtopic": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เขียนความสัมพันธ์เอนทัลปีของการหลอมกับการแข็งตัว",
+      "explanation": "การหลอมมี $\\Delta H_{fus}>0$ ส่วนการแข็งตัวเป็นกระบวนการย้อนกลับจึงมี $-\\Delta H_{fus}$\n\nเกณฑ์ตรวจคำตอบ: ระบุสถานะของแข็งและของเหลว\n\nการหลอมดูดความร้อน\n\nกลับสมการเพื่อได้การแข็งตัวพร้อมกลับเครื่องหมาย",
+      "misconception": "ให้ทั้งสองกระบวนการเป็นบวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "การหลอมมี $\\Delta H_{fus}>0$ ส่วนการแข็งตัวเป็นกระบวนการย้อนกลับจึงมี $-\\Delta H_{fus}$",
+        "unit": ""
+      }
+    }
+  ]
+}

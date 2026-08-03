@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-kinetics-b03",
+    "title": "อัตราการเกิดปฏิกิริยาเคมี — Batch 03",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint อัตราการเกิดปฏิกิริยาเคมี 100 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักจลน์เคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "KIN-041",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "arrhenius-temperature",
+      "subtopic": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "สมการอาร์เรเนียสคือข้อใด",
+      "explanation": "$k=Ae^{-E_a/RT}$ แสดงว่า k เพิ่มเมื่อ T เพิ่มหรือ $E_a$ ลด",
+      "misconception": "ลืมเครื่องหมายลบในเลขชี้กำลัง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$k=Ae^{-E_a/RT}$",
+        "$k=AE_aRT$",
+        "$k=Ae^{E_aT/R}$",
+        "$k=RT/E_a$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-042",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "arrhenius-temperature",
+      "subtopic": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "กราฟ $\\ln k$ กับ $1/T$ มีความชันเท่าใด",
+      "explanation": "$\\ln k=\\ln A-(E_a/R)(1/T)$ จึงมีความชัน $-E_a/R$",
+      "misconception": "อ่านความชันเป็น Ea โดยไม่คูณ R",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$-E_a/R$",
+        "$E_a/R$",
+        "$-R/E_a$",
+        "$A$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-043",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "arrhenius-temperature",
+      "subtopic": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุใดอัตรามักเพิ่มมากเมื่ออุณหภูมิสูงขึ้น",
+      "explanation": "อุณหภูมิสูงขึ้นเพิ่มสัดส่วนอนุภาคเหนือ $E_a$ อย่างไว จึงมีการชนสำเร็จมากขึ้น",
+      "misconception": "คิดว่าอุณหภูมิเพิ่มจำนวนโมเลกุลทั้งหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สัดส่วนโมเลกุลที่มีพลังงานเกิน $E_a$ เพิ่ม",
+        "มวลโมลาร์ลด",
+        "R เพิ่ม",
+        "สัมประสิทธิ์เปลี่ยน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-044",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "arrhenius-temperature",
+      "subtopic": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ตัวเร่งส่งผลเด่นชัดอย่างไร",
+      "explanation": "ตัวเร่งให้กลไกทางเลือกที่มีอุปสรรคต่ำ แต่ไม่เปลี่ยนพลังงานต้นและปลาย",
+      "misconception": "คิดว่าตัวเร่งทำให้คายความร้อนมากขึ้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ให้เส้นทางที่มี $E_a$ ต่ำลง",
+        "เพิ่ม $\\Delta H$",
+        "เปลี่ยน K",
+        "เพิ่มมวลสาร"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-045",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "arrhenius-temperature",
+      "subtopic": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ถ้า $E_a$ เป็น kJ mol$^{-1}$ ก่อนใช้ R หน่วย J ต้องทำอย่างไร",
+      "explanation": "ต้องใช้หน่วยพลังงานสอดคล้องกับ R และใช้อุณหภูมิเคลวิน",
+      "misconception": "ผสม kJ กับ J และใช้เซลเซียส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "แปลงเป็น J mol$^{-1}$",
+        "แปลง T เป็น °C",
+        "หาร 1000",
+        "ไม่ต้องแปลง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-046",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "arrhenius-temperature",
+      "subtopic": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "กราฟ $\\ln k$ กับ $1/T$ มีความชัน $-9.62\\times10^3$ K จงหา $E_a$ เมื่อ R=8.314",
+      "explanation": "$E_a=-mR$\n\n$$E_a=(9.62\\times10^3)(8.314)=80.0\\ \\mathrm{kJ\\,mol^{-1}}$$",
+      "misconception": "ลืมแปลงจูลเป็นกิโลจูล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 80,
+        "unit": "kJ/mol",
+        "tolerance": 0.2
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 80
+      }
+    },
+    {
+      "id": "KIN-047",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "arrhenius-temperature",
+      "subtopic": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "ให้ $E_a=50.0$ kJ mol$^{-1}$ เพิ่ม T จาก 300 เป็น 310 K จงหา $\\ln(k_2/k_1)$",
+      "explanation": "ใช้สมการสองอุณหภูมิ\n\n$$\\ln\\frac{k_2}{k_1}=\\frac{50000}{8.314}\\left(\\frac1{300}-\\frac1{310}\\right)=0.647$$",
+      "misconception": "กลับลำดับส่วนกลับอุณหภูมิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.647,
+        "unit": "",
+        "tolerance": 0.005
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.647
+      }
+    },
+    {
+      "id": "KIN-048",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "arrhenius-temperature",
+      "subtopic": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "A ในสมการอาร์เรเนียสหมายถึงอะไร",
+      "explanation": "A รวมข้อจำกัดด้านการชนและการจัดแนวของกลไก",
+      "misconception": "เรียก A ว่าพลังงานก่อกัมมันต์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ปัจจัยก่อนเอ็กซ์โพเนนเชียล สะท้อนความถี่การชนและการจัดแนวที่เหมาะสม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-049",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "arrhenius-temperature",
+      "subtopic": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "อธิบายวิธีหา $E_a$ จากค่า k หลายอุณหภูมิ",
+      "explanation": "แปลง T เป็น K สร้างกราฟ $\\ln k$ กับ $1/T$ ฟิตเส้นตรง แล้วหา $E_a=-mR$ พร้อมตรวจเศษเหลือและการเปลี่ยนกลไก\n\nเกณฑ์ตรวจคำตอบ: ระบุการแปลงแกน ความชัน และการตรวจเศษเหลือ",
+      "misconception": "ใช้สองจุดแล้วสรุปกลไกโดยไม่ตรวจแนว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "แปลง T เป็น K สร้างกราฟ $\\ln k$ กับ $1/T$ ฟิตเส้นตรง แล้วหา $E_a=-mR$ พร้อมตรวจเศษเหลือและการเปลี่ยนกลไก",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-050",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "arrhenius-temperature",
+      "subtopic": "สมการอาร์เรเนียสและผลของอุณหภูมิ",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "จะประมาณอายุอาหารจากการเร่งอุณหภูมิอย่างไร",
+      "explanation": "วัด k หลายอุณหภูมิ ฟิต Arrhenius ตรวจว่ากลไกไม่เปลี่ยน คำนวณ k ที่อุณหภูมิเก็บ แล้วใช้กฎอินทิเกรตถึงเกณฑ์คุณภาพ\n\nเกณฑ์ตรวจคำตอบ: แยกแบบจำลองจลน์ เกณฑ์หมดอายุ และความเสี่ยง extrapolation",
+      "misconception": "ใช้กฎเพิ่มสิบองศาคูณสองเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "วัด k หลายอุณหภูมิ ฟิต Arrhenius ตรวจว่ากลไกไม่เปลี่ยน คำนวณ k ที่อุณหภูมิเก็บ แล้วใช้กฎอินทิเกรตถึงเกณฑ์คุณภาพ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-051",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "collision-factors",
+      "subtopic": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "การชนที่ทำให้เกิดปฏิกิริยาต้องมีเงื่อนไขใด",
+      "explanation": "การชนสำเร็จต้องมีพลังงานอย่างน้อย $E_a$ และมีการจัดแนวที่ทำให้พันธะเปลี่ยนได้",
+      "misconception": "คิดว่าจำนวนการชนทั้งหมดเท่ากับการชนสำเร็จ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "พลังงานพอและการจัดแนวเหมาะสม",
+        "ชนทุกครั้ง",
+        "มวลเท่ากัน",
+        "ที่ 1 atm เท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-052",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "collision-factors",
+      "subtopic": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "การบดของแข็งให้ละเอียดมักเพิ่มอัตราเพราะเหตุใด",
+      "explanation": "พื้นที่ผิวรวมมากขึ้นเพิ่มตำแหน่งที่อนุภาคต่างเฟสเข้าชน",
+      "misconception": "คิดว่าการบดลด $E_a$ เหมือนตัวเร่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เพิ่มพื้นที่ผิวสัมผัส",
+        "เพิ่ม K",
+        "ลดจำนวนอนุภาค",
+        "เปลี่ยน $\\Delta H$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-053",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "collision-factors",
+      "subtopic": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เพิ่มความดันสารตั้งต้นแก๊สที่ T คงที่มักเพิ่มอัตราเพราะเหตุใด",
+      "explanation": "อนุภาคต่อปริมาตรเพิ่มจึงชนถี่ขึ้น ผลจริงขึ้นกับกฎอัตรา",
+      "misconception": "สรุปว่าเพิ่มความดันเพิ่มอัตราทุกระบบเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ความถี่การชนเพิ่ม",
+        "โมเลกุลหนักขึ้น",
+        "$E_a=0$",
+        "เปลี่ยนเป็นคายความร้อน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-054",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "collision-factors",
+      "subtopic": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อใดไม่ถูกต้องเกี่ยวกับตัวเร่ง",
+      "explanation": "ตัวเร่งเปลี่ยนเส้นทางแต่ไม่เปลี่ยนพลังงานต้นและปลาย",
+      "misconception": "คิดว่าเร็วขึ้นเพราะปล่อยพลังงานเพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ทำให้ $\\Delta H$ เปลี่ยน",
+        "ให้เส้นทางใหม่",
+        "ลด $E_a$",
+        "เร่งทั้งสองทิศ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-055",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "collision-factors",
+      "subtopic": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เติมตัวเร่งในระบบสมดุลให้ผลใด",
+      "explanation": "ตัวเร่งลดอุปสรรคทั้งสองทิศ จึงไม่เปลี่ยน K",
+      "misconception": "สับสนความเร็วเพิ่มกับผลได้สมดุลเพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สมดุลเดิมแต่ถึงเร็วขึ้น",
+        "เลื่อนไปผลิตภัณฑ์",
+        "K เพิ่ม",
+        "K ลด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-056",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "collision-factors",
+      "subtopic": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ถ้าอัตราแปรตรงกับพื้นที่ผิว และพื้นที่เพิ่ม 12 เป็น 30 cm$^2$ อัตราเพิ่มกี่เท่า",
+      "explanation": "ใช้อัตราส่วน\n\n$$r_2/r_1=30/12=2.5$$",
+      "misconception": "ใช้ผลต่างพื้นที่ผิวเป็นตัวคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2.5,
+        "unit": "times",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2.5
+      }
+    },
+    {
+      "id": "KIN-057",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "collision-factors",
+      "subtopic": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "ปฏิกิริยาลำดับสองต่อ A ถ้า [A] เพิ่ม 1.50 เท่า อัตราเพิ่มกี่เท่า",
+      "explanation": "ใช้เลขชี้กำลัง\n\n$$r_2/r_1=(1.50)^2=2.25$$",
+      "misconception": "มองความสัมพันธ์เป็นเชิงเส้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2.25,
+        "unit": "times",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2.25
+      }
+    },
+    {
+      "id": "KIN-058",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "collision-factors",
+      "subtopic": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "เหตุใดการกวนต่างเฟสอาจเร่งอัตราแต่ไม่เปลี่ยน k",
+      "explanation": "แยกการขนส่งมวลออกจากค่าคงที่อัตรา",
+      "misconception": "เรียกการกวนว่าการลดพลังงานก่อกัมมันต์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "การกวนลดชั้นแพร่และเพิ่มการขนส่งมวลถึงผิว ส่วน k ของขั้นเคมีที่อุณหภูมิเดิมอาจคงเดิม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-059",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "collision-factors",
+      "subtopic": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เปรียบเทียบผลของเพิ่มอุณหภูมิกับเพิ่มความเข้มข้น",
+      "explanation": "เพิ่มความเข้มข้นเพิ่มความถี่การชน ส่วนเพิ่มอุณหภูมิทั้งเพิ่มความถี่และสัดส่วนอนุภาคเหนือ $E_a$ จึงเปลี่ยน k ชัดเจน\n\nเกณฑ์ตรวจคำตอบ: แยกความถี่การชนออกจากสัดส่วนเหนือ $E_a$",
+      "misconception": "อธิบายว่าทั้งสองลด $E_a$",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เพิ่มความเข้มข้นเพิ่มความถี่การชน ส่วนเพิ่มอุณหภูมิทั้งเพิ่มความถี่และสัดส่วนอนุภาคเหนือ $E_a$ จึงเปลี่ยน k ชัดเจน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-060",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "collision-factors",
+      "subtopic": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ออกแบบทดลองผลของพื้นที่ผิว CaCO$_3$ ต่ออัตรากับ HCl",
+      "explanation": "ใช้มวล CaCO$_3$ เท่ากันแต่ต่างขนาด ควบคุม [HCl] ปริมาตร T และการกวน วัด CO$_2$ ตามเวลา เปรียบเทียบความชันต้นและทำซ้ำ\n\nเกณฑ์ตรวจคำตอบ: ระบุตัวแปรต้น ตัวควบคุม ตัววัด และการทำซ้ำ",
+      "misconception": "ใช้ผงมากกว่าก้อนทั้งมวลและพื้นที่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ใช้มวล CaCO$_3$ เท่ากันแต่ต่างขนาด ควบคุม [HCl] ปริมาตร T และการกวน วัด CO$_2$ ตามเวลา เปรียบเทียบความชันต้นและทำซ้ำ",
+        "unit": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-acid-base-b04",
+    "title": "กรด–เบส — Batch 04 ข้อ 061–080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint กรด–เบส 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ABN-061",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "theories-conjugates",
+      "subtopic": "ประจุของคู่เบส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 2.65,
+      "stem": "ไอออน $\\mathrm{H_2PO_4^-}$ เสียโปรตอนหนึ่งตัว ประจุของคู่เบสที่ได้เท่ากับเท่าใด",
+      "explanation": "การเสีย $\\mathrm{H^{+}}$ ทำให้ประจุลดลงหนึ่งหน่วย จาก −1 เป็น −2",
+      "misconception": "ลบอะตอม H แต่ไม่ปรับประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": -2,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "deprotonate_charge",
+        "charge": -1
+      }
+    },
+    {
+      "id": "ABN-062",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "theories-conjugates",
+      "subtopic": "ประจุของคู่กรด",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 2.65,
+      "stem": "ไอออน $\\mathrm{SO_4^{2-}}$ รับโปรตอนหนึ่งตัว ประจุของคู่กรดที่ได้เท่ากับเท่าใด",
+      "explanation": "การรับ $\\mathrm{H^{+}}$ เพิ่มประจุหนึ่งหน่วย จาก −2 เป็น −1",
+      "misconception": "เปลี่ยนประจุไปทางลบมากขึ้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": -1,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "protonate_charge",
+        "charge": -2
+      }
+    },
+    {
+      "id": "ABN-063",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "theories-conjugates",
+      "subtopic": "จำนวนโปรตอนของกรดหลายโปรตอน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.3,
+      "stem": "กรด $\\mathrm{H_3PO_4}$ สามารถให้โปรตอนได้สูงสุดกี่ตัวต่อหนึ่งโมเลกุลตามแบบจำลองบรอนสเตด",
+      "explanation": "$\\mathrm{H_3PO_4}$ มีโปรตอนที่แตกตัวได้เป็นขั้นรวมสามตัว",
+      "misconception": "นับอะตอมออกซิเจนแทนโปรตอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 3,
+        "unit": "โปรตอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 3
+      }
+    },
+    {
+      "id": "ABN-064",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strength-ka-kb",
+      "subtopic": "คำนวณ Kb จาก Ka",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.3,
+      "stem": "กรด HA มี $K_a=1.00\\times10^{-5}$ ที่ 25 °C จงหา $K_b$ ของ $A^-$ โดยใช้ $K_w=1.00\\times10^{-14}$",
+      "explanation": "$K_b=K_w/K_a=10^{-14}/10^{-5}=10^{-9}$",
+      "misconception": "คูณ Ka กับ Kw",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1e-9,
+        "unit": "",
+        "tolerance": 1e-11
+      },
+      "verification": {
+        "kind": "conjugate_constant",
+        "kw": 1e-14,
+        "k": 0.00001
+      }
+    },
+    {
+      "id": "ABN-065",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strength-ka-kb",
+      "subtopic": "คำนวณ pKa",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.3,
+      "stem": "กรดชนิดหนึ่งมี $K_a=1.00\\times10^{-4}$ จงหา pKa",
+      "explanation": "$pK_a=-\\log(10^{-4})=4.00$",
+      "misconception": "ไม่ใส่เครื่องหมายลบหน้าลอการิทึม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "negative_log",
+        "value": 0.0001
+      }
+    },
+    {
+      "id": "ABN-066",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strength-ka-kb",
+      "subtopic": "อัตราส่วนความแรงจาก pKa",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.95,
+      "stem": "กรด A มี pKa=2.0 และกรด B มี pKa=5.0 ค่า Ka ของ A มากกว่าของ B กี่เท่า",
+      "explanation": "ผลต่าง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ เท่ากับ 3 จึงมีอัตราส่วน @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@ เท่ากับ $10^3=1000$",
+      "misconception": "ตอบว่าต่างกันสามเท่าเพราะสเกลลอการิทึม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1000,
+        "unit": "เท่า",
+        "tolerance": 5
+      },
+      "verification": {
+        "kind": "pka_ratio",
+        "pka_strong": 2,
+        "pka_weak": 5
+      }
+    },
+    {
+      "id": "ABN-067",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strong-ph",
+      "subtopic": "pH กรดแก่",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.3,
+      "stem": "สารละลาย HCl $2.00\\times10^{-3}$ M มี pH เท่าใด",
+      "explanation": "$pH=-\\log(2.00\\times10^{-3})=2.699$",
+      "misconception": "ปัดเป็น 3 โดยไม่รักษาแมนทิสซา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2.699,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "strong_acid_ph",
+        "concentration": 0.002,
+        "protons": 1
+      }
+    },
+    {
+      "id": "ABN-068",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strong-ph",
+      "subtopic": "pH เบสแก่หลายไฮดรอกไซด์",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.95,
+      "stem": "สารละลาย $\\mathrm{Ca(OH)_2}$ 0.0150 M ที่ 25 °C มี pH เท่าใด โดยถือว่าแตกตัวสมบูรณ์",
+      "explanation": "$[OH^-]=0.0300$ M, @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=1.523 และ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=12.477",
+      "misconception": "ลืมคูณ OH− สองตัว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 12.477,
+        "unit": "",
+        "tolerance": 0.015
+      },
+      "verification": {
+        "kind": "strong_base_ph",
+        "concentration": 0.015,
+        "hydroxides": 2,
+        "pkw": 14
+      }
+    },
+    {
+      "id": "ABN-069",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strong-ph",
+      "subtopic": "การเจือจางกรดแก่",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.95,
+      "stem": "นำ HNO3 0.100 M ปริมาตร 10.0 mL เติมน้ำจนมีปริมาตร 250.0 mL จงหา pH",
+      "explanation": "ความเข้มข้นใหม่ $=0.100(10.0/250.0)=0.00400$ M จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=2.398",
+      "misconception": "ใช้ความเข้มข้นเดิมหลังเจือจาง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2.398,
+        "unit": "",
+        "tolerance": 0.015
+      },
+      "verification": {
+        "kind": "diluted_strong_acid_ph",
+        "concentration": 0.1,
+        "initial_volume": 10,
+        "final_volume": 250
+      }
+    },
+    {
+      "id": "ABN-070",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "weak-equilibria",
+      "subtopic": "pH กรดอ่อนแบบสมการเต็ม",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.3,
+      "stem": "กรดอ่อน HA 0.100 M มี $K_a=1.00\\times10^{-5}$ จงหา $[H^+]$ โดยแก้สมการกำลังสอง",
+      "explanation": "กำหนดให้ $x=[H^+]$ แล้วเขียนสมการสมดุล\n\n$$\nK_a=\\frac{x^2}{C-x}=\\frac{x^2}{0.100-x}=1.00\\times10^{-5}\n$$\n\nจัดรูปเป็นสมการกำลังสอง\n\n$$\nx^2+K_ax-K_aC=0\n$$\n\nเลือกเฉพาะรากบวกที่เป็นไปได้ทางเคมี\n\n$$\n\\begin{aligned}x&=\\frac{-K_a+\\sqrt{K_a^2+4K_aC}}{2}\\\\[3pt]&=9.95\\times10^{-4}\\ \\mathrm{M}\\end{aligned}\n$$\n\nดังนั้น $[H^+]=9.95\\times10^{-4}\\ \\mathrm{M}$",
+      "misconception": "ใช้ $x=K_aC$ แทนราก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.000995,
+        "unit": "M",
+        "tolerance": 0.00001
+      },
+      "verification": {
+        "kind": "weak_acid_h",
+        "concentration": 0.1,
+        "ka": 0.00001
+      }
+    },
+    {
+      "id": "ABN-071",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "weak-equilibria",
+      "subtopic": "pH เบสอ่อน",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.95,
+      "stem": "NH3 0.200 M มี $K_b=1.80\\times10^{-5}$ ที่ 25 °C จงหา pH โดยใช้สมการกำลังสอง",
+      "explanation": "แก้หา $[OH^-]=1.888\\times10^{-3}$ M ได้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=2.724 และ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=11.276",
+      "misconception": "นำ [OH−] ไปหา pH โดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 11.276,
+        "unit": "",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "weak_base_ph",
+        "concentration": 0.2,
+        "kb": 0.000018,
+        "pkw": 14
+      }
+    },
+    {
+      "id": "ABN-072",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "weak-equilibria",
+      "subtopic": "หา Ka จาก pH",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.95,
+      "stem": "กรดอ่อน HA 0.100 M มี pH=3.000 จงคำนวณ Ka โดยละเลยการแตกตัวของน้ำ",
+      "explanation": "$x=[H^+]=10^{-3}$ M และ $K_a=x^2/(0.100-x)=1.010\\times10^{-5}$",
+      "misconception": "ใช้ความเข้มข้นเริ่มต้นในตัวเศษ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.0000101,
+        "unit": "",
+        "tolerance": 2e-7
+      },
+      "verification": {
+        "kind": "ka_from_ph",
+        "concentration": 0.1,
+        "ph": 3
+      }
+    },
+    {
+      "id": "ABN-073",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "polyprotic-amphiprotic",
+      "subtopic": "pH สารแอมฟิโพรติก",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.3,
+      "stem": "ไอออนกึ่งกลางของกรดสองโปรตอนมี $pK_{a1}=2.0$ และ $pK_{a2}=7.0$ จงประมาณ pH ของสารละลายไอออนนี้",
+      "explanation": "$pH\\approx(pK_{a1}+pK_{a2})/2=4.50$",
+      "misconception": "ใช้ผลบวกโดยไม่หารสอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4.5,
+        "unit": "",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "amphiprotic_ph",
+        "pka1": 2,
+        "pka2": 7
+      }
+    },
+    {
+      "id": "ABN-074",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "polyprotic-amphiprotic",
+      "subtopic": "กรดสองโปรตอนขั้นแรก",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.95,
+      "stem": "กรดสองโปรตอน $\\mathrm{H_2A}$ 0.100 M มี $K_{a1}=1.00\\times10^{-3}$ และ $K_{a2}$ เล็กมาก จงประมาณ pH จากขั้นแรกโดยแก้สมการเต็ม",
+      "explanation": "ขั้นแรกให้ $[H^+]=9.51\\times10^{-3}$ M จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=2.021",
+      "misconception": "สมมติแตกตัวสมบูรณ์เพราะมีสองโปรตอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2.021,
+        "unit": "",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "weak_acid_ph",
+        "concentration": 0.1,
+        "ka": 0.001
+      }
+    },
+    {
+      "id": "ABN-075",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "polyprotic-amphiprotic",
+      "subtopic": "อัตราส่วนชนิดในกรดหลายโปรตอน",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.6,
+      "stem": "สำหรับคู่ $\\mathrm{H_2A/HA^-}$ ถ้า pH สูงกว่า $pK_{a1}$ อยู่ 1.00 หน่วย อัตราส่วน $[HA^-]/[H_2A]$ เท่าใด",
+      "explanation": "จาก $pH-pK_a=\\log([HA^-]/[H_2A])$ ได้อัตราส่วน $10^1=10$",
+      "misconception": "ใช้ผลต่าง pH เป็นอัตราส่วนโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 10,
+        "unit": "",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "henderson_ratio",
+        "delta_ph": 1
+      }
+    },
+    {
+      "id": "ABN-076",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "buffers",
+      "subtopic": "pH บัฟเฟอร์",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.95,
+      "stem": "บัฟเฟอร์มี pKa=4.76 และ $[A^-]/[HA]=2.00$ จงหา pH",
+      "explanation": "$pH=4.76+\\log2.00=5.061$",
+      "misconception": "สลับอัตราส่วนกรดกับเบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 5.061,
+        "unit": "",
+        "tolerance": 0.015
+      },
+      "verification": {
+        "kind": "buffer_ph",
+        "pka": 4.76,
+        "base": 2,
+        "acid": 1
+      }
+    },
+    {
+      "id": "ABN-077",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "buffers",
+      "subtopic": "บัฟเฟอร์หลังเติมกรดแก่",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.95,
+      "stem": "บัฟเฟอร์มี HA 0.100 mol และ A− 0.100 mol เติม HCl 0.0100 mol โดยปริมาตรเปลี่ยนเล็กน้อย ถ้า pKa=4.76 จงหา pH",
+      "explanation": "หลังปฏิกิริยา $\\mathrm{A^{-}}$=0.0900 mol และ $\\mathrm{HA}$=0.110 mol จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=4.76+log(0.0900/0.110)=4.673",
+      "misconception": "ใส่จำนวนโมลก่อน HCl ทำปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4.673,
+        "unit": "",
+        "tolerance": 0.015
+      },
+      "verification": {
+        "kind": "buffer_after_acid",
+        "pka": 4.76,
+        "acid": 0.1,
+        "base": 0.1,
+        "strong_acid": 0.01
+      }
+    },
+    {
+      "id": "ABN-078",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "titration",
+      "subtopic": "ปริมาตรจุดสมมูล",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.95,
+      "stem": "ไทเทรต HCl 0.100 M ปริมาตร 25.0 mL ด้วย NaOH 0.0500 M จงหาปริมาตร NaOH ที่จุดสมมูล",
+      "explanation": "โมล $\\mathrm{HCl}$=0.00250 mol ต้องใช้ $\\mathrm{NaOH}$ เท่ากัน จึง V=0.00250/0.0500=0.0500 L",
+      "misconception": "ตั้งปริมาตรเท่ากันโดยไม่ดูความเข้มข้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 50,
+        "unit": "mL",
+        "tolerance": 0.2
+      },
+      "verification": {
+        "kind": "equivalence_volume",
+        "acid_c": 0.1,
+        "acid_v": 25,
+        "base_c": 0.05,
+        "ratio": 1
+      }
+    },
+    {
+      "id": "ABN-079",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "titration",
+      "subtopic": "ครึ่งจุดสมมูล",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.6,
+      "stem": "กรดอ่อนมี pKa=4.76 ถูกไทเทรตด้วยเบสแก่ จงหา pH ที่ครึ่งจุดสมมูล",
+      "explanation": "ครึ่งจุดสมมูลมี $\\mathrm{HA}$ และ $\\mathrm{A^{-}}$ เท่ากันจึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@",
+      "misconception": "ตอบ pH 7",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4.76,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4.76
+      }
+    },
+    {
+      "id": "ABN-080",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "indicators",
+      "subtopic": "ขอบล่างช่วงอินดิเคเตอร์",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.95,
+      "stem": "อินดิเคเตอร์มี pKa=5.20 จงประมาณขอบล่างของช่วงเปลี่ยนสี",
+      "explanation": "ช่วงเปลี่ยนสีประมาณ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@±1 ขอบล่างจึง 4.20",
+      "misconception": "ใช้ pKa เป็นขอบล่าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4.2,
+        "unit": "",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "indicator_lower",
+        "pka": 5.2
+      }
+    }
+  ]
+}

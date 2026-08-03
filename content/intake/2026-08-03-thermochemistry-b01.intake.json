@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-thermochemistry-b01",
+    "title": "เทอร์โมเคมี — Batch 01",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เทอร์โมเคมี 100 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเทอร์โมเคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "THM-001",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "system-surroundings-sign",
+      "subtopic": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ศึกษาการละลายเกลือในน้ำภายในแก้วโฟม ข้อใดเป็นระบบ",
+      "explanation": "ระบบคือส่วนที่เลือกศึกษา ในกรณีนี้คือสารที่กำลังเกิดกระบวนการละลาย",
+      "misconception": "คิดว่าอุปกรณ์ทุกชิ้นต้องเป็นระบบเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เกลือและน้ำที่เกิดการเปลี่ยนแปลง",
+        "แก้วโฟมกับอากาศ",
+        "โต๊ะทดลอง",
+        "ห้องทั้งห้อง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-002",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "system-surroundings-sign",
+      "subtopic": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ระบบคายความร้อนสู่สิ่งแวดล้อม เครื่องหมายของ $q_{system}$ เป็นอย่างไร",
+      "explanation": "ความร้อนออกจากระบบทำให้พลังงานของระบบลดลง จึงมี $q_{system}<0$",
+      "misconception": "ใช้เครื่องหมายจากมุมของสิ่งแวดล้อมแทนระบบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "บวก",
+        "ลบ",
+        "ศูนย์",
+        "กำหนดไม่ได้"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "THM-003",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "system-surroundings-sign",
+      "subtopic": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "น้ำรอบภาชนะร้อนขึ้นหลังปฏิกิริยา ข้อสรุปใดเหมาะสม",
+      "explanation": "น้ำเป็นสิ่งแวดล้อมและได้รับความร้อนจากระบบ จึงบ่งชี้ว่าปฏิกิริยาคายความร้อน",
+      "misconception": "กลับทิศการถ่ายเทจากอุณหภูมิของน้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ปฏิกิริยาดูดความร้อน",
+        "ปฏิกิริยาคายความร้อน",
+        "ไม่มีการถ่ายเทพลังงาน",
+        "สรุปอะไรไม่ได้"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "THM-004",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "system-surroundings-sign",
+      "subtopic": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ที่ความดันคงที่ ความร้อนของปฏิกิริยาสัมพันธ์กับปริมาณใด",
+      "explanation": "ที่ความดันคงที่ $q_p=\\Delta H$ ภายใต้เงื่อนไขงานความดัน–ปริมาตรทั่วไป",
+      "misconception": "สลับเอนทัลปีกับพลังงานก่อกัมมันต์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$\\Delta H$",
+        "$\\Delta S$",
+        "$E_a$",
+        "$K_c$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-005",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "system-surroundings-sign",
+      "subtopic": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อใดอธิบายระบบโดดเดี่ยวได้ถูกต้อง",
+      "explanation": "ระบบโดดเดี่ยวในแบบจำลองไม่แลกทั้งมวลและพลังงานกับสิ่งแวดล้อม",
+      "misconception": "สับสนระบบปิดกับระบบโดดเดี่ยว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "แลกทั้งมวลและพลังงาน",
+        "แลกพลังงานแต่ไม่แลกมวล",
+        "ไม่แลกทั้งมวลและพลังงาน",
+        "แลกมวลแต่ไม่แลกพลังงาน"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "THM-006",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "system-surroundings-sign",
+      "subtopic": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ระบบรับความร้อน $3.60\\ \\mathrm{kJ}$ และทำงานต่อสิ่งแวดล้อม $1.20\\ \\mathrm{kJ}$ จงหา $\\Delta U$",
+      "explanation": "กำหนด $q=+3.60\\ \\mathrm{kJ}$ และ $w=-1.20\\ \\mathrm{kJ}$\n\nดังนั้น $\\Delta U=q+w=2.40\\ \\mathrm{kJ}$",
+      "misconception": "ใส่เครื่องหมายงานเป็นบวกทั้งที่ระบบเป็นผู้ทำงาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2.4,
+        "unit": "kJ",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2.4
+      }
+    },
+    {
+      "id": "THM-007",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "system-surroundings-sign",
+      "subtopic": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "ระบบคายความร้อน $850\\ \\mathrm{J}$ และถูกอัดด้วยงาน $300\\ \\mathrm{J}$ จงหา $\\Delta U$",
+      "explanation": "กำหนด $q=-850\\ \\mathrm{J}$ และงานที่ทำต่อระบบ $w=+300\\ \\mathrm{J}$\n\nจึงได้ $\\Delta U=-850+300=-550\\ \\mathrm{J}$",
+      "misconception": "ใช้ขนาดความร้อนโดยไม่ใส่เครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -550,
+        "unit": "J",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -550
+      }
+    },
+    {
+      "id": "THM-008",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "system-surroundings-sign",
+      "subtopic": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "ทำไม $q_{system}=-q_{surroundings}$ ในแคลอริมิเตอร์อุดมคติ",
+      "explanation": "เป็นผลจากการอนุรักษ์พลังงาน เมื่อภายนอกไม่รับความร้อน ผลรวมความร้อนของระบบและสิ่งแวดล้อมเป็นศูนย์",
+      "misconception": "จำสมการโดยไม่ระบุสมมติฐานเรื่องความร้อนรั่ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "พลังงานที่ระบบเสียเท่ากับพลังงานที่สิ่งแวดล้อมรับ เพราะถือว่าไม่มีความร้อนรั่วออกนอกขอบเขต",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-009",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "system-surroundings-sign",
+      "subtopic": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "แก๊สรับความร้อนและขยายตัว จงวิเคราะห์เครื่องหมายของ $q,w,\\Delta U$ เมื่อยังไม่ทราบขนาด",
+      "explanation": "$q>0$ และ $w<0$ ส่วนเครื่องหมายของ $\\Delta U$ ต้องเปรียบเทียบขนาดของสองพจน์\n\nเกณฑ์ตรวจคำตอบ: รับความร้อนจึง $q>0$\n\nระบบขยายตัวและทำงานจึง $w<0$\n\nจาก $\\Delta U=q+w$ ผลอาจบวก ลบ หรือศูนย์ตามขนาด",
+      "misconception": "สรุปว่า $\\Delta U$ ต้องบวกเพียงเพราะรับความร้อน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "$q>0$ และ $w<0$ ส่วนเครื่องหมายของ $\\Delta U$ ต้องเปรียบเทียบขนาดของสองพจน์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-010",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "system-surroundings-sign",
+      "subtopic": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "กำหนดขอบเขตระบบสำหรับการเผาไหม้ในบอมบ์แคลอริมิเตอร์",
+      "explanation": "ระบบคือเชื้อเพลิงกับออกซิเจนที่ทำปฏิกิริยา ส่วนบอมบ์ น้ำ และตัวแคลอริมิเตอร์เป็นสิ่งแวดล้อมที่รับความร้อน\n\nเกณฑ์ตรวจคำตอบ: ระบุสารที่เปลี่ยนแปลงเป็นระบบ\n\nรวมส่วนที่วัดอุณหภูมิไว้ในสิ่งแวดล้อม\n\nจึงใช้ $q_{rxn}+q_{cal}=0$ ได้สอดคล้อง",
+      "misconception": "ย้ายขอบเขตระบบระหว่างคำนวณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ระบบคือเชื้อเพลิงกับออกซิเจนที่ทำปฏิกิริยา ส่วนบอมบ์ น้ำ และตัวแคลอริมิเตอร์เป็นสิ่งแวดล้อมที่รับความร้อน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-011",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "solution-calorimetry",
+      "subtopic": "แคลอริเมตรีของสารละลาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "สมการใดใช้หาความร้อนที่สารละลายรับเมื่อไม่มีการเปลี่ยนสถานะ",
+      "explanation": "ความร้อนสัมผัสคำนวณจากมวล ความร้อนจำเพาะ และการเปลี่ยนอุณหภูมิ",
+      "misconception": "นำสมการแก๊สมาใช้แทนแคลอริเมตรี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$q=mc\\Delta T$",
+        "$q=nRT$",
+        "$q=PV$",
+        "$q=E_a/RT$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-012",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "solution-calorimetry",
+      "subtopic": "แคลอริเมตรีของสารละลาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ผสมสารละลายแล้วอุณหภูมิสูงขึ้น ถ้าไม่คิดความร้อนรั่ว $q_{rxn}$ เป็นอย่างไร",
+      "explanation": "สารละลายรับความร้อน จึงมี $q_{rxn}=-q_{solution}<0$",
+      "misconception": "รายงานเครื่องหมายของสารละลายแทนปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "บวก",
+        "ลบ",
+        "ศูนย์",
+        "เท่ากับ $q_{solution}$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "THM-013",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "solution-calorimetry",
+      "subtopic": "แคลอริเมตรีของสารละลาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุใดมวลใน $q=mc\\Delta T$ มักใช้มวลรวมหลังผสม",
+      "explanation": "สารละลายทั้งหมดเป็นส่วนที่รับหรือคายความร้อนและเปลี่ยนอุณหภูมิร่วมกัน",
+      "misconception": "ใช้เฉพาะมวลสารกำหนดปริมาณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สารละลายทั้งหมดเปลี่ยนอุณหภูมิ",
+        "ตัวถูกละลายไม่มีมวล",
+        "ภาชนะไม่มีมวล",
+        "อุณหภูมิไม่ขึ้นกับมวล"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-014",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "solution-calorimetry",
+      "subtopic": "แคลอริเมตรีของสารละลาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ค่าความร้อนจำเพาะสูงหมายความว่าอย่างไร",
+      "explanation": "ความร้อนจำเพาะคือความร้อนต่อหน่วยมวลต่อการเปลี่ยนอุณหภูมิหนึ่งองศา",
+      "misconception": "แปลความหมายกลับทิศ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ใช้ความร้อนน้อยเพื่อเพิ่มอุณหภูมิ",
+        "ใช้ความร้อนมากเพื่อเพิ่มอุณหภูมิมวลเท่ากันหนึ่งองศา",
+        "สารคายความร้อนเสมอ",
+        "อุณหภูมิไม่เปลี่ยน"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "THM-015",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "solution-calorimetry",
+      "subtopic": "แคลอริเมตรีของสารละลาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "การใช้ $c=4.18\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$ กับสารละลายเจือจางคืออะไร",
+      "explanation": "เป็นสมมติฐานประมาณสำหรับสารละลายเจือจาง ไม่ใช่ค่าจริงของทุกสารละลาย",
+      "misconception": "ถือค่าของน้ำเป็นค่าจริงเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "นิยามที่ถูกเสมอ",
+        "ประมาณสมบัติให้ใกล้น้ำ",
+        "พิสูจน์ว่าไม่มีความร้อนรั่ว",
+        "เปลี่ยนโมลเป็นกรัม"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "THM-016",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "solution-calorimetry",
+      "subtopic": "แคลอริเมตรีของสารละลาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "สารละลาย $100.0\\ \\mathrm{g}$ มี $c=4.18\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$ อุณหภูมิเพิ่ม $5.00\\ \\mathrm{K}$ จงหา $q$",
+      "explanation": "ใช้ $q=mc\\Delta T$\n\n$q=(100.0)(4.18)(5.00)=2090\\ \\mathrm{J}$",
+      "misconception": "ลืมคูณมวลรวมของสารละลายทั้งหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2090,
+        "unit": "J",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2090
+      }
+    },
+    {
+      "id": "THM-017",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "solution-calorimetry",
+      "subtopic": "แคลอริเมตรีของสารละลาย",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "สารละลาย $80.0\\ \\mathrm{g}$ เย็นลง $3.00\\ \\mathrm{K}$ โดย $c=4.18$ จงหา $q_{rxn}$",
+      "explanation": "$q_{solution}=(80.0)(4.18)(-3.00)=-1003.2\\ \\mathrm{J}$\n\nดังนั้น $q_{rxn}=+1003.2\\ \\mathrm{J}$",
+      "misconception": "ลืมกลับเครื่องหมายจากสารละลายไปปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 1003.2,
+        "unit": "J",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 1003.2
+      }
+    },
+    {
+      "id": "THM-018",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "solution-calorimetry",
+      "subtopic": "แคลอริเมตรีของสารละลาย",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "ระบุสมมติฐานสำคัญสองข้อของการทดลองแก้วโฟม",
+      "explanation": "แบบจำลองนับพลังงานเฉพาะส่วนในขอบเขต และใช้สมบัติความร้อนของสารละลายที่ประมาณอย่างเหมาะสม",
+      "misconception": "รายงานตัวเลขโดยไม่กล่าวข้อจำกัด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ถือว่าความร้อนไม่รั่ว และประมาณความหนาแน่นกับความร้อนจำเพาะของสารละลายให้ใกล้น้ำ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-019",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "solution-calorimetry",
+      "subtopic": "แคลอริเมตรีของสารละลาย",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "กรด $50.0\\ \\mathrm{mL}$ ผสมเบส $50.0\\ \\mathrm{mL}$ อุณหภูมิเพิ่ม $6.50\\ ^\\circ\\mathrm{C}$ ให้ความหนาแน่น 1.00 และ $c=4.18$ จงหา $q_{rxn}$",
+      "explanation": "มวลรวม $100.0\\ \\mathrm{g}$ จึงได้ $q_{solution}=2.72\\ \\mathrm{kJ}$ และ $q_{rxn}=-2.72\\ \\mathrm{kJ}$\n\nเกณฑ์ตรวจคำตอบ: $m=(50.0+50.0)(1.00)=100.0\\ \\mathrm{g}$\n\n$q_{solution}=(100.0)(4.18)(6.50)=2717\\ \\mathrm{J}$\n\n$q_{rxn}=-2.72\\ \\mathrm{kJ}$",
+      "misconception": "ใช้ปริมาตรสารละลายชนิดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "มวลรวม $100.0\\ \\mathrm{g}$ จึงได้ $q_{solution}=2.72\\ \\mathrm{kJ}$ และ $q_{rxn}=-2.72\\ \\mathrm{kJ}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-020",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "solution-calorimetry",
+      "subtopic": "แคลอริเมตรีของสารละลาย",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ออกแบบตารางข้อมูลขั้นต่ำเพื่อหาเอนทัลปีต่อโมลจากแคลอริเมตรีสารละลาย",
+      "explanation": "ต้องมีปริมาตรหรือมวล ความเข้มข้น อุณหภูมิเริ่มต้น อุณหภูมิสูงสุดหรือต่ำสุด และข้อมูลหาสารกำหนดปริมาณ\n\nเกณฑ์ตรวจคำตอบ: เก็บข้อมูลหามวลรวมและ $\\Delta T$\n\nเก็บความเข้มข้นกับปริมาตรเพื่อหาโมล\n\nบันทึกความละเอียดเครื่องมือและความผิดปกติ",
+      "misconception": "เก็บเฉพาะอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ต้องมีปริมาตรหรือมวล ความเข้มข้น อุณหภูมิเริ่มต้น อุณหภูมิสูงสุดหรือต่ำสุด และข้อมูลหาสารกำหนดปริมาณ",
+        "unit": ""
+      }
+    }
+  ]
+}

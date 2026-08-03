@@ -1,0 +1,786 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-acid-base-b03",
+    "title": "กรด–เบส — Batch 03 ข้อ 041–060",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint กรด–เบส 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ABM-041",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "polyprotic-amphiprotic",
+      "subtopic": "กรดหลายโปรตอน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "โดยทั่วไปสำหรับกรดหลายโปรตอนข้อใดถูกต้อง",
+      "explanation": "การดึงโปรตอนออกจากอนุภาคที่มีประจุลบมากขึ้นยากขึ้น จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ ลดลงตามขั้น",
+      "misconception": "คิดว่าจำนวนโปรตอนมากทำให้ทุกขั้นแรงเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$K_{a1}>K_{a2}>K_{a3}$",
+        "$K_{a1}<K_{a2}<K_{a3}$",
+        "Ka ทุกขั้นเท่ากัน",
+        "มีเพียงขั้นสุดท้าย"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-042",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "polyprotic-amphiprotic",
+      "subtopic": "สารแอมฟิโพรติก",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "สารใดเป็นแอมฟิโพรติก",
+      "explanation": "$\\mathrm{HCO_3^{-}}$ ให้โปรตอนเป็น $\\mathrm{CO_3^{2-}}$ หรือรับโปรตอนเป็น $\\mathrm{H_2CO_3}$ ได้",
+      "misconception": "เลือกไอออนลบทุกชนิดเป็นแอมฟิโพรติก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "HCO3−",
+        "CO3^2−",
+        "HCl",
+        "Na+"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-043",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "polyprotic-amphiprotic",
+      "subtopic": "กรดซัลฟิวริกขั้นที่สอง",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เหตุใดโจทย์บางข้อจึงไม่ถือว่า H2SO4 ให้โปรตอนตัวที่สองสมบูรณ์",
+      "explanation": "การแตกตัวขั้นแรกแรงมาก แต่ขั้นที่สองมีสมดุลของ $\\mathrm{HSO_4^{-}}$ และอาจต้องคำนวณตามเงื่อนไข",
+      "misconception": "เหมารวมกรดสองโปรตอนว่าแตกตัวครบทั้งสองขั้นเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เพราะขั้นที่สองเป็นสมดุลที่มี Ka จำกัด",
+        "เพราะ H2SO4 ไม่ละลายน้ำ",
+        "เพราะโปรตอนตัวแรกไม่แตกตัว",
+        "เพราะ SO4^2− เป็นกรดแก่"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-044",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "polyprotic-amphiprotic",
+      "subtopic": "pH ของสารแอมฟิโพรติก",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.9,
+      "stem": "สำหรับสารกึ่งกลาง HA− ของกรดสองโปรตอน ภายใต้เงื่อนไขเหมาะสมใช้ค่าประมาณใด",
+      "explanation": "สมดุลการให้และรับโปรตอนของ $\\mathrm{HA^{-}}$ นำไปสู่ค่าเฉลี่ยของ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ สองขั้นเมื่อผลอื่นละเลยได้",
+      "misconception": "ใช้สูตรนี้กับเกลือทุกชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$pH=(pK_{a1}+pK_{a2})/2$",
+        "$pH=pK_{a1}+pK_{a2}$",
+        "$pH=7$ เสมอ",
+        "$pH=pK_w$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-045",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "polyprotic-amphiprotic",
+      "subtopic": "แผนภาพการกระจายชนิด",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3.25,
+      "stem": "ในระบบกรดสองโปรตอน เมื่อ $pH=pK_{a1}$ ชนิดใดมักมีความเข้มข้นเท่ากัน",
+      "explanation": "จากเฮนเดอร์สันสำหรับขั้นแรก เมื่อ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=pKa1 อัตราส่วน $\\mathrm{HA^{-}}$/$\\mathrm{H_2A}$ เท่ากับหนึ่ง",
+      "misconception": "สลับคู่ของขั้นที่หนึ่งกับขั้นที่สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "H2A และ HA−",
+        "HA− และ A^2−",
+        "H2A และ A^2−",
+        "H3O+ และ OH−"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-046",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "neutralization-mixing",
+      "subtopic": "ลำดับทำโจทย์ผสม",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เมื่อผสมกรดแก่กับเบสแก่ ขั้นแรกควรทำอะไร",
+      "explanation": "ปฏิกิริยาแก่เกิดเกือบสมบูรณ์ จึงทำปริมาณสัมพันธ์ก่อนหาความเข้มข้นส่วนเกิน",
+      "misconception": "นำลอการิทึมก่อนหาสารส่วนเกิน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "บวกค่า pH",
+        "หาจำนวนโมล H+ และ OH− แล้วสะเทิน",
+        "ตั้ง Ka",
+        "ใช้สมการบัฟเฟอร์"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-047",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "neutralization-mixing",
+      "subtopic": "จุดสมมูลเชิงโมล",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "HCl กับ NaOH ทำปฏิกิริยา 1:1 เงื่อนไขจุดสมมูลคือข้อใด",
+      "explanation": "สัมประสิทธิ์ 1:1 กำหนดโมลเท่ากัน ไม่ได้บังคับปริมาตรหรือความเข้มข้นเท่ากัน",
+      "misconception": "ใช้ปริมาตรแทนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ปริมาตรเท่ากันเสมอ",
+        "โมล HCl เท่ากับโมล NaOH",
+        "ความเข้มข้นเท่ากันเสมอ",
+        "pH เริ่มต้นเท่ากัน"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-048",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "neutralization-mixing",
+      "subtopic": "กรดแก่ส่วนเกิน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "หลังผสมพบโมล H+ มากกว่า OH− ข้อใดใช้หา pH",
+      "explanation": "ต้องหาส่วนเกินหลังสะเทินแล้วหารปริมาตรรวม",
+      "misconception": "ลืมหักโมลที่ทำปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "นำโมล H+ ส่วนเกินหารปริมาตรรวมแล้วหา −log",
+        "ใช้โมลเริ่มต้นของกรด",
+        "ใช้ pH เฉลี่ย",
+        "ใช้ Ka ของน้ำ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-049",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "neutralization-mixing",
+      "subtopic": "ปริมาตรรวม",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.9,
+      "stem": "เหตุใดต้องใช้ปริมาตรรวมหลังผสมในการหา pH",
+      "explanation": "ความเข้มข้นหลังปฏิกิริยาเท่ากับโมลส่วนเกินหารปริมาตรสุดท้ายทั้งหมด",
+      "misconception": "ใช้ปริมาตรของสารที่เหลือฝ่ายเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เพราะสารส่วนเกินกระจายในสารละลายทั้งหมด",
+        "เพราะ pH เท่ากับปริมาตร",
+        "เพราะ K เปลี่ยนตามปริมาตร",
+        "เพราะน้ำไม่เข้าร่วม"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-050",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "neutralization-mixing",
+      "subtopic": "การสร้างบัฟเฟอร์ด้วยการสะเทินบางส่วน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.9,
+      "stem": "เติม NaOH น้อยกว่าจุดสมมูลลงใน HA ปริมาณมากพอ หลังปฏิกิริยามักได้ระบบใด",
+      "explanation": "$\\mathrm{OH^{-}}$ เปลี่ยน $\\mathrm{HA}$ บางส่วนเป็น $\\mathrm{A^{-}}$ จึงเหลือกรดอ่อนกับคู่เบส",
+      "misconception": "ใช้สมการบัฟเฟอร์ก่อนทำโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "HA กับ A− เป็นบัฟเฟอร์",
+        "NaOH บริสุทธิ์",
+        "กรดแก่",
+        "เกลือกลางอย่างเดียว"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-051",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "data-experiment",
+      "subtopic": "กราฟ pH กับความเข้มข้น",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "สำหรับกรดแก่หนึ่งโปรตอน กราฟ pH กับ $-\\log C$ ในช่วงอุดมคติมีแนวโน้มใด",
+      "explanation": "เมื่อ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=C จะได้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=−log C โดยตรง",
+      "misconception": "คิดว่า pH แปรตรงกับ C",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ความชันประมาณ 1",
+        "ความชันประมาณ 0",
+        "พาราโบลาเสมอ",
+        "ไม่มีความสัมพันธ์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-052",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "data-experiment",
+      "subtopic": "Ka จากหลายความเข้มข้น",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ทดลองกรดอ่อนชนิดเดียวหลายความเข้มข้นที่อุณหภูมิเดียวกัน ค่าใดควรใกล้คงที่",
+      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ เป็นค่าคงที่ของสมดุลที่อุณหภูมิกำหนด ส่วน @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@ และร้อยละแตกตัวเปลี่ยนกับความเข้มข้น",
+      "misconception": "คิดว่าค่า pH คงที่สำหรับสารชนิดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "pH",
+        "ร้อยละการแตกตัว",
+        "Ka ที่คำนวณได้",
+        "[H+]"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ABM-053",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "data-experiment",
+      "subtopic": "อ่านกราฟไทเทรต",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.9,
+      "stem": "จากกราฟไทเทรตกรดอ่อนด้วยเบสแก่ ค่า pKa อ่านได้จากตำแหน่งใด",
+      "explanation": "ครึ่งจุดสมมูลมีกรดและคู่เบสเท่ากัน จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@",
+      "misconception": "ใช้ pH ที่จุดสมมูลเป็น pKa",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "จุดเริ่มต้น",
+        "ครึ่งปริมาตรสมมูล",
+        "หลังจุดสมมูลมาก ๆ",
+        "ตำแหน่ง pH=7 เสมอ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-054",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "data-experiment",
+      "subtopic": "ข้อมูลการนำไฟฟ้า",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.9,
+      "stem": "กรดสองสารมีความเข้มข้นเท่ากัน สาร X นำไฟฟ้ามากและมี pH ต่ำกว่า สรุปที่เหมาะสมคือข้อใด",
+      "explanation": "การแตกตัวมากเพิ่มจำนวนไอออนและ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ จึงสอดคล้องทั้งการนำไฟฟ้าและ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@",
+      "misconception": "ใช้การนำไฟฟ้าตัดสินมวลโมเลกุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "X มีการแตกตัวมากกว่าในเงื่อนไขทดลอง",
+        "X ต้องมีมวลโมเลกุลมากกว่า",
+        "X ต้องเป็นกรดหลายโปรตอน",
+        "สรุปว่า Ka เท่ากัน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-055",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "data-experiment",
+      "subtopic": "ข้อมูลอินดิเคเตอร์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3.25,
+      "stem": "สารละลายทำให้อินดิเคเตอร์ช่วง 4–6 เป็นสีรูปเบส แต่ทำให้อินดิเคเตอร์ช่วง 8–10 เป็นสีรูปกรด ช่วง pH ที่สอดคล้องที่สุดคือข้อใด",
+      "explanation": "ผลแรกบ่งชี้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ สูงกว่าช่วงแรก ส่วนผลที่สองบ่งชี้ต่ำกว่าช่วงหลัง จึงคั่นอยู่ราว 6–8",
+      "misconception": "ใช้ผลของอินดิเคเตอร์เพียงตัวเดียวเป็นค่า pH แม่นยำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ต่ำกว่า 4",
+        "ประมาณ 6–8",
+        "สูงกว่า 10",
+        "เท่ากับ 14"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-056",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "mixed-synthesis",
+      "subtopic": "วิเคราะห์ข้อผิดพลาด pH",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "นักเรียนผสมสาร pH 2 กับ pH 4 แล้วหาค่าเฉลี่ยเป็น pH 3 ข้อผิดพลาดหลักคืออะไร",
+      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ ไม่ใช่ปริมาณที่เฉลี่ยเชิงเส้น ต้องใช้โมลหรือความเข้มข้น $\\mathrm{H^{+}}$ พร้อมปริมาตร",
+      "misconception": "เฉลี่ยค่าลอการิทึมโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "pH เป็นลอการิทึม ต้องกลับเป็นความเข้มข้นและคิดปริมาตร",
+        "ต้องบวก pH เป็น 6",
+        "ต้องเลือกค่าต่ำกว่าเสมอ",
+        "ไม่มีข้อผิดพลาด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-057",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "mixed-synthesis",
+      "subtopic": "ขอบเขตสมการบัฟเฟอร์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.9,
+      "stem": "กรณีใดไม่ควรใช้สมการเฮนเดอร์สัน–แฮสเซลบัลช์โดยตรง",
+      "explanation": "สมการอัตราส่วนต้องมีทั้งกรดอ่อนและคู่เบสในปริมาณที่มีนัยสำคัญ",
+      "misconception": "ใช้สมการบัฟเฟอร์กับกรดอ่อนเดี่ยว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มี HA และ A− ปริมาณมาก",
+        "มี HA อย่างเดียวและยังไม่มี A−",
+        "บัฟเฟอร์หลังเติมกรดเล็กน้อยและทำโมลแล้ว",
+        "ครึ่งจุดสมมูล"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-058",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "mixed-synthesis",
+      "subtopic": "การเจือจางหลังผสม",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.9,
+      "stem": "ข้อผิดพลาดใดทำให้ pH หลังผสมกรด–เบสคลาดเคลื่อนบ่อย",
+      "explanation": "แม้โมลส่วนเกินถูกต้อง แต่ใช้ปริมาตรเดิมจะให้ความเข้มข้นผิด",
+      "misconception": "คิดว่าโมลส่วนเกินเท่ากับความเข้มข้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ใช้ปริมาตรรวม",
+        "ลืมหารโมลส่วนเกินด้วยปริมาตรรวม",
+        "ทำปริมาณสัมพันธ์ก่อน",
+        "ตรวจสารส่วนเกิน"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-059",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "mixed-synthesis",
+      "subtopic": "วิเคราะห์เกลือ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3.25,
+      "stem": "ข้อความว่า ‘สารละลายเกลือทุกชนิดมี pH 7’ ผิดเพราะเหตุใด",
+      "explanation": "ไอออนบางชนิดทำปฏิกิริยากับน้ำสร้าง $\\mathrm{H_3O^{+}}$ หรือ $\\mathrm{OH^{-}}$ จึงทำให้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ เบี่ยงจากกลาง",
+      "misconception": "จำกรณี NaCl แล้วขยายไปทุกเกลือ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไอออนที่เป็นคู่กรดหรือคู่เบสของสารอ่อนอาจไฮโดรลิซิส",
+        "เกลือไม่มีไอออน",
+        "น้ำไม่มีสมดุล",
+        "pH 7 เป็นกรดเสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-060",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "mixed-synthesis",
+      "subtopic": "อุณหภูมิและ pKw",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3.25,
+      "stem": "ที่อุณหภูมิซึ่ง $pK_w$ ไม่เท่ากับ 14 ข้อใดถูกต้อง",
+      "explanation": "ความเป็นกลางนิยามจากความเข้มข้นเท่ากัน จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_2@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@/2 ไม่จำเป็นต้องเป็น 7",
+      "misconception": "ยึดเลข 7 และ 14 โดยไม่ดูอุณหภูมิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "สารเป็นกลางต้องมี pH 7 เสมอ",
+        "สารเป็นกลางมี $[H^+]=[OH^-]$ และ pH เท่ากับ $pK_w/2$",
+        "pH+pOH ยังเท่ากับ 14 เสมอ",
+        "Kw ไม่ขึ้นกับอุณหภูมิ"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

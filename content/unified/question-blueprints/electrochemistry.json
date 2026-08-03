@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "unit_id": "electrochemistry",
+  "title": "Blueprint คลังโจทย์เคมีไฟฟ้า",
+  "target_questions": 120,
+  "copyright_policy": "ใช้หลักสูตรและทักษะเป็นแผนที่ เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+  "subtopic_quotas": [
+    { "id": "oxidation-numbers", "label": "เลขออกซิเดชัน ตัวออกซิไดส์ และตัวรีดิวซ์", "target": 10 },
+    { "id": "redox-balancing", "label": "การดุลสมการรีดอกซ์ในกรดและเบส", "target": 10 },
+    { "id": "galvanic-cells", "label": "เซลล์กัลวานิก ขั้วไฟฟ้า และสัญกรณ์เซลล์", "target": 10 },
+    { "id": "standard-potentials", "label": "ศักย์รีดักชันมาตรฐานและความเกิดเอง", "target": 10 },
+    { "id": "nernst-concentration", "label": "สมการเนิร์นสต์และเซลล์ความเข้มข้น", "target": 10 },
+    { "id": "thermodynamics-equilibrium", "label": "ความสัมพันธ์ E, ΔG และ K", "target": 10 },
+    { "id": "faraday-stoichiometry", "label": "กฎของฟาราเดย์และปริมาณสัมพันธ์อิเล็กโทรลิซิส", "target": 10 },
+    { "id": "aqueous-electrolysis", "label": "ผลิตภัณฑ์อิเล็กโทรลิซิสในสารละลายน้ำ", "target": 10 },
+    { "id": "plating-refining", "label": "การชุบ การทำโลหะให้บริสุทธิ์ และอุตสาหกรรม", "target": 10 },
+    { "id": "batteries-fuel-cells", "label": "แบตเตอรี่ เซลล์ทุติยภูมิ และเซลล์เชื้อเพลิง", "target": 10 },
+    { "id": "corrosion-protection", "label": "การกัดกร่อนและการป้องกัน", "target": 10 },
+    { "id": "data-experiment-synthesis", "label": "ข้อมูลทดลอง กราฟ และโจทย์สังเคราะห์", "target": 10 }
+  ],
+  "difficulty_quotas": [
+    { "difficulty": 1, "target": 12 },
+    { "difficulty": 2, "target": 24 },
+    { "difficulty": 3, "target": 36 },
+    { "difficulty": 4, "target": 30 },
+    { "difficulty": 5, "target": 18 }
+  ],
+  "response_type_quotas": [
+    { "response_type": "multiple_choice", "target": 60 },
+    { "response_type": "numeric", "target": 30 },
+    { "response_type": "short_answer", "target": 15 },
+    { "response_type": "written_solution", "target": 15 }
+  ],
+  "batch_plan": [
+    { "batch": 1, "range": "001-020", "purpose": "เลขออกซิเดชัน การดุล และเซลล์พื้นฐาน", "status": "created" },
+    { "batch": 2, "range": "021-040", "purpose": "ศักย์มาตรฐาน เนิร์นสต์ และอุณหพลศาสตร์", "status": "created" },
+    { "batch": 3, "range": "041-060", "purpose": "อิเล็กโทรลิซิส การชุบ แบตเตอรี่ และการกัดกร่อน", "status": "created" },
+    { "batch": 4, "range": "061-080", "purpose": "คำนวณเชิงปริมาณระดับพื้นฐานถึงกลาง", "status": "created" },
+    { "batch": 5, "range": "081-100", "purpose": "คำนวณขั้นสูงและคำตอบสั้น", "status": "created" },
+    { "batch": 6, "range": "101-120", "purpose": "วิเคราะห์ข้อมูล แสดงวิธีทำ และโจทย์สังเคราะห์", "status": "created" }
+  ]
+}

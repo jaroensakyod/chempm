@@ -1,0 +1,716 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-analytical-chemistry-b04",
+    "title": "เคมีวิเคราะห์เชิงปริมาณ — Batch 04",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีวิเคราะห์ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตาราง ตัวเลือก และเฉลยเขียนใหม่ ใช้หลักเคมีวิเคราะห์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ANA-061",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "precipitation-titration",
+      "subtopic": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "หลักของ precipitation titration คืออะไร",
+      "explanation": "ไอออนสองชนิดทำปฏิกิริยาตามปริมาณสัมพันธ์และผลิตภัณฑ์มีความสามารถละลายต่ำ จึงใช้ปริมาตรไทแทรนต์หาปริมาณ analyte",
+      "misconception": "สับสนไทเทรตแบบตกตะกอนกับ gravimetry",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ไทแทรนต์ทำปฏิกิริยาเกิดตะกอนที่ละลายน้อยกับ analyte",
+        "ไทแทรนต์ต้องเป็นกรดแก่เสมอ",
+        "ต้องเกิดแก๊สที่จุดสมมูล",
+        "วัดมวลตะกอนเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-062",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "precipitation-titration",
+      "subtopic": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "วิธี Mohr ใช้อินดิเคเตอร์ชนิดใดเพื่อบอก Ag+ ส่วนเกิน",
+      "explanation": "หลังคลอไรด์ตกตะกอนเกือบหมด Ag+ ส่วนเกินทำปฏิกิริยากับโครเมตเกิดสีของ silver chromate",
+      "misconception": "เลือกอินดิเคเตอร์กรด–เบสโดยไม่ดูปฏิกิริยาตกตะกอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "โครเมต",
+        "ฟีนอล์ฟทาลีน",
+        "แป้ง",
+        "EDTA"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-063",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "precipitation-titration",
+      "subtopic": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "เหตุใด pH มีผลต่อวิธี Mohr",
+      "explanation": "สภาวะกรดหรือเบสจัดเปลี่ยนสมดุลของอินดิเคเตอร์และอาจสร้างปฏิกิริยาข้างเคียง จึงต้องควบคุมช่วง pH",
+      "misconception": "ใช้วิธี Mohr ได้ทุก pH โดยไม่ตรวจสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "โครเมตเปลี่ยนรูปในกรดและ Ag+ อาจเกิดตะกอนอื่นในเบสจัด",
+        "pH เปลี่ยนมวลโมลาร์ของ AgCl",
+        "pH ทำให้ปริมาตรบิวเรตหาย",
+        "ไม่มีผลใด ๆ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-064",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "precipitation-titration",
+      "subtopic": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "ในวิธี Volhard มักทำ back titration เพราะเหตุใด",
+      "explanation": "ปริมาณ halide หาได้จาก Ag+ ที่เติมทั้งหมดลบ Ag+ ส่วนเกินซึ่งวัดด้วย thiocyanate",
+      "misconception": "ลืมหักไทแทรนต์ส่วนเกินออกจากปริมาณที่เติม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เติม Ag+ เกินพอแล้วไทเทรต Ag+ ที่เหลือด้วย SCN−",
+        "SCN− ไม่มีปฏิกิริยากับ Ag+",
+        "ต้องทำสารละลายเป็นเบสจัด",
+        "ตะกอนไม่มีผลต่อสมดุล"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-065",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "precipitation-titration",
+      "subtopic": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "หลังจุดสมมูลของ Ag+ กับ Cl− ความเข้มข้น Ag+ ถูกกำหนดหลักจากอะไร",
+      "explanation": "หลังหักโมล Cl− แล้ว Ag+ ที่เหลือในปริมาตรรวมเป็นตัวควบคุมหลัก ส่วนก่อนสมมูลต้องพิจารณา $K_{sp}$",
+      "misconception": "ใช้ความเข้มข้นไทแทรนต์เดิมโดยไม่หักปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "Ag+ ส่วนเกินหลังปริมาณสัมพันธ์และสมดุลที่เกี่ยวข้อง",
+        "Cl− เริ่มต้นทั้งหมด",
+        "สีของตะกอน",
+        "มวลตัวอย่างเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-066",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "precipitation-titration",
+      "subtopic": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ตัวอย่าง Cl− ใช้ AgNO3 0.0500 M ปริมาตร 12.40 mL ถึงสมมูล จงหาโมล Cl−",
+      "explanation": "ปฏิกิริยา $Ag^++Cl^-\\to AgCl(s)$ มีอัตราส่วน 1:1\n\n$n(Cl^-)=(0.0500)(0.01240)=6.20\\times10^{-4}$ mol",
+      "misconception": "คูณด้วยสองเพราะเห็นประจุบวกและลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.00062,
+        "unit": "mol",
+        "tolerance": 0.000002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.00062
+      }
+    },
+    {
+      "id": "ANA-067",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "precipitation-titration",
+      "subtopic": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "เติม Ag+ 1.00 mmol ลงตัวอย่าง แล้วไทเทรต Ag+ ส่วนเกินด้วย SCN− 0.250 mmol จงหา halide แบบ 1:1",
+      "explanation": "halide ทำปฏิกิริยากับ Ag+ ที่ถูกใช้ไป\n\n$n(halide)=1.00-0.250=0.750$ mmol",
+      "misconception": "นำปริมาณ Ag+ ทั้งหมดเป็น analyte โดยไม่หักส่วนเกิน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.75,
+        "unit": "mmol",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.75
+      }
+    },
+    {
+      "id": "ANA-068",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "precipitation-titration",
+      "subtopic": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "แยก direct titration กับ back titration ในการตกตะกอน",
+      "explanation": "back titration เหมาะเมื่อปฏิกิริยาโดยตรงช้า จุดยุติไม่ชัด หรือจำเป็นต้องควบคุมตะกอนและสภาวะ",
+      "misconception": "บวกปริมาณส่วนเกินแทนการลบจากปริมาณที่เติม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "direct titration เติมไทแทรนต์หาสารวิเคราะห์โดยตรง ส่วน back titration เติมรีเอเจนต์เกินพอแล้ววัดส่วนที่เหลือ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-069",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "precipitation-titration",
+      "subtopic": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วางขั้นตอนหาคลอไรด์เป็น mg/L จาก AgNO3 titration",
+      "explanation": "หาโมล AgNO3 ใช้อัตราส่วน 1:1 เป็นโมล Cl− แปลงเป็นมิลลิกรัมแล้วหารปริมาตรตัวอย่างเป็นลิตร\n\nเกณฑ์ตรวจคำตอบ: ทำ blank correction ก่อน\n\n$n(Ag^+)=CV$\n\n$n(Cl^-)=n(Ag^+)$\n\n$m=n(35.45\\ \\mathrm{g\\,mol^{-1}})$ แล้วแปลงเป็น mg/L",
+      "misconception": "ใช้มวลโมลาร์ AgCl เป็นมวลคลอไรด์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "หาโมล AgNO3 ใช้อัตราส่วน 1:1 เป็นโมล Cl− แปลงเป็นมิลลิกรัมแล้วหารปริมาตรตัวอย่างเป็นลิตร",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-070",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "precipitation-titration",
+      "subtopic": "ไทเทรตแบบตกตะกอนและจุดยุติ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ผล chloride สูงเกินจริงจาก Mohr titration จงวิเคราะห์สาเหตุ",
+      "explanation": "ตรวจการเติมเกินจุดยุติ blank, pH, ไอออนอื่นที่ตกตะกอนกับ Ag+ และความเข้มข้นไทแทรนต์\n\nเกณฑ์ตรวจคำตอบ: ทำ reagent blank\n\nมาตรฐาน AgNO3 ใหม่และป้องกันแสง\n\nควบคุม pH กับปริมาณ chromate\n\nตรวจ bromide iodide carbonate หรือไอออนรบกวน\n\nทำ spike recovery",
+      "misconception": "สรุปว่าเกิดจากสีอินดิเคเตอร์อย่างเดียวโดยไม่ตรวจ interference",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตรวจการเติมเกินจุดยุติ blank, pH, ไอออนอื่นที่ตกตะกอนกับ Ag+ และความเข้มข้นไทแทรนต์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-071",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "calibration-standard-addition",
+      "subtopic": "กราฟมาตรฐาน external calibration และ standard addition",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "สมการเส้นสอบเทียบทั่วไปเขียนอย่างไร",
+      "explanation": "สัญญาณตอบสนองเป็นแกน y ความเข้มข้นเป็นแกน x โดย slope คือ sensitivity และ intercept สะท้อน background บางส่วน",
+      "misconception": "สลับแกนโดยไม่ตรวจวัตถุประสงค์ของการทำนาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$y=mx+b$",
+        "$PV=nRT$",
+        "$q=mc\\Delta T$",
+        "$K_aK_b=K_w$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-072",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "calibration-standard-addition",
+      "subtopic": "กราฟมาตรฐาน external calibration และ standard addition",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "เหตุใดมาตรฐานควรครอบคลุมช่วงความเข้มข้นของตัวอย่าง",
+      "explanation": "การทำนายนอกช่วงสอบเทียบไม่มีหลักฐานว่าความสัมพันธ์เดิมยังใช้ได้และความไม่แน่นอนมักสูงขึ้น",
+      "misconception": "ใช้กราฟเส้นตรงต่อออกไปได้ไม่จำกัด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ลดการ extrapolate นอกช่วงที่พิสูจน์ความเป็นเส้นตรง",
+        "ทำให้ intercept เป็นศูนย์เสมอ",
+        "กำจัด matrix effect",
+        "ทำให้ไม่ต้องใช้ blank"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-073",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "calibration-standard-addition",
+      "subtopic": "กราฟมาตรฐาน external calibration และ standard addition",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "standard addition เหมาะเมื่อใด",
+      "explanation": "การเติมมาตรฐานลงใน aliquot ของตัวอย่างคง matrix ใกล้เคียงกัน จึงช่วยชดเชยผล matrix ต่อการตอบสนอง",
+      "misconception": "คิดว่า standard addition กำจัด interference เชิงสเปกตรัมทุกชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "matrix ของตัวอย่างมีผลต่อ sensitivity และเลียนแบบด้วยมาตรฐานภายนอกยาก",
+        "ไม่มีตัวอย่างจริง",
+        "เครื่องมือไม่มีสัญญาณ",
+        "ต้องการลดจำนวนจุดสอบเทียบเหลือหนึ่ง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-074",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "calibration-standard-addition",
+      "subtopic": "กราฟมาตรฐาน external calibration และ standard addition",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "reagent blank ใช้เพื่ออะไร",
+      "explanation": "blank ผ่านขั้นตอนเดียวกับตัวอย่างแต่ไม่มี analyte ช่วยตรวจ contamination และ background จากกระบวนการ",
+      "misconception": "ใช้ตัวทำละลายเปล่าแม้รีเอเจนต์อื่นก่อสัญญาณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ประเมินสัญญาณจากรีเอเจนต์และขั้นเตรียมโดยไม่มี analyte",
+        "เพิ่มความเข้มข้น analyte",
+        "ตั้ง slope ให้เป็นหนึ่ง",
+        "แทน standard reference material"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-075",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "calibration-standard-addition",
+      "subtopic": "กราฟมาตรฐาน external calibration และ standard addition",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "$R^2$ สูงมากเพียงพอยืนยัน calibration ดีหรือไม่",
+      "explanation": "ค่า $R^2$ สูงอาจเกิดแม้มี curvature หรือจุดปลายครอบงำ ต้องตรวจ residual และมาตรฐานอิสระร่วมด้วย",
+      "misconception": "ตัดสินความเป็นเส้นตรงจากตัวเลขเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ไม่พอ ต้องดู residual ช่วงเชิงเส้น มาตรฐาน และ QC",
+        "เพียงพอเสมอ",
+        "พอถ้า intercept เป็นศูนย์",
+        "พอเมื่อมีสองจุด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-076",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "calibration-standard-addition",
+      "subtopic": "กราฟมาตรฐาน external calibration และ standard addition",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "เส้นสอบเทียบ $y=2.50x+0.20$ ตัวอย่างให้ $y=5.20$ จงหา x",
+      "explanation": "จัดรูป $x=(y-b)/m$\n\n$x=(5.20-0.20)/2.50=2.00$",
+      "misconception": "ลืมหัก intercept ก่อนหารด้วย slope",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "concentration unit",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "ANA-077",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "calibration-standard-addition",
+      "subtopic": "กราฟมาตรฐาน external calibration และ standard addition",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "เติมมาตรฐานทำให้ความเข้มข้นเพิ่ม 2.00 หน่วย สัญญาณเพิ่มจาก 6.0 เป็น 10.0 โดย response เป็นเส้นตรงผ่านศูนย์สำหรับความเข้มข้นรวม จงหา analyte เดิม",
+      "explanation": "ให้ slope จากการเพิ่มมาตรฐาน $=(10.0-6.0)/2.00=2.0$\n\nความเข้มข้นเดิม $=6.0/2.0=3.00$",
+      "misconception": "ใช้สัญญาณสุดท้ายหารความเข้มข้นที่เติมโดยไม่ลบสัญญาณเดิม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "concentration unit",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 3
+      }
+    },
+    {
+      "id": "ANA-078",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "calibration-standard-addition",
+      "subtopic": "กราฟมาตรฐาน external calibration และ standard addition",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบาย sensitivity กับ selectivity",
+      "explanation": "วิธีอาจ sensitivity สูงแต่ selectivity ต่ำได้ จึงต้องประเมิน interference แยกจาก slope ของ calibration",
+      "misconception": "ใช้สองคำแทนกันเพราะสัญญาณสูง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "sensitivity คือการเปลี่ยนสัญญาณต่อการเปลี่ยนความเข้มข้น ส่วน selectivity คือความสามารถวัด analyte ท่ามกลางสารอื่น",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-079",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "calibration-standard-addition",
+      "subtopic": "กราฟมาตรฐาน external calibration และ standard addition",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วางแผน external calibration ที่ตรวจสอบได้",
+      "explanation": "เตรียม blank และมาตรฐานอิสระหลายระดับ ครอบคลุมตัวอย่าง ทำซ้ำ สุ่มลำดับ ตรวจ residual และวัด QC แทรกระหว่างตัวอย่าง\n\nเกณฑ์ตรวจคำตอบ: ใช้ stock ที่ traceable และเครื่องแก้วเหมาะสม\n\nมีอย่างน้อยหลายระดับรวม blank\n\nfit model หลังตรวจ outlier ด้วยเกณฑ์\n\nตรวจ back-calculated standard และ QC\n\nเจือจางตัวอย่างที่อยู่นอกช่วง",
+      "misconception": "สร้างเส้นจากสองจุดแล้วไม่ตรวจ QC",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เตรียม blank และมาตรฐานอิสระหลายระดับ ครอบคลุมตัวอย่าง ทำซ้ำ สุ่มลำดับ ตรวจ residual และวัด QC แทรกระหว่างตัวอย่าง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-080",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "calibration-standard-addition",
+      "subtopic": "กราฟมาตรฐาน external calibration และ standard addition",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "กราฟมาตรฐานมี residual โค้งเป็นรูป U จงวิเคราะห์",
+      "explanation": "รูปแบบเป็นระบบบ่งชี้ว่าโมเดลเส้นตรงไม่เหมาะหรือช่วงสูงเกิด nonlinearity ควรลดช่วง เปลี่ยนโมเดล หรือแก้สภาวะเครื่องมือ\n\nเกณฑ์ตรวจคำตอบ: ตรวจหน่วยและการเตรียมมาตรฐาน\n\nพล็อต residual กับความเข้มข้น\n\nทดสอบช่วงที่แคบลงหรือ weighted regression\n\nตรวจ saturation และ chemical equilibrium\n\nยืนยันด้วย QC อิสระ",
+      "misconception": "คงเส้นตรงเพราะ $R^2$ ยังสูง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "รูปแบบเป็นระบบบ่งชี้ว่าโมเดลเส้นตรงไม่เหมาะหรือช่วงสูงเกิด nonlinearity ควรลดช่วง เปลี่ยนโมเดล หรือแก้สภาวะเครื่องมือ",
+        "unit": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,2061 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-mole-stoichiometry-foundation-supplement",
+    "title": "โมลและปริมาณสัมพันธ์เสริมเป้าหมาย",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์เสริมแต่งใหม่เพื่อปิด target รายบท",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่จากหลักวิชามาตรฐาน ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "MOLS-001",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 5.0 g มีมวลโมลาร์ 40.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.125 mol",
+        "0.14 mol",
+        "0.11 mol",
+        "0.155 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $n=m/M=5/40=0.125 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.125 mol"
+    },
+    {
+      "id": "MOLS-002",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.125 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:3 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.42 mol",
+        "0.33 mol",
+        "0.465 mol",
+        "0.375 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.125\\times3=0.375 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.375 mol"
+    },
+    {
+      "id": "MOLS-003",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 8.4 g และ percent yield 72% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "5.324 g",
+        "7.502 g",
+        "6.05 g",
+        "6.776 g"
+      ],
+      "correct_index": 2,
+      "explanation": "มวลจริง $=72/100\\times8.4=6.05 \\mathrm{g}$\n\nจึงเลือกคำตอบ 6.05 g"
+    },
+    {
+      "id": "MOLS-004",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 56.5% และ H 43.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "11.458",
+        "9.24",
+        "10.349",
+        "8.131"
+      ],
+      "correct_index": 1,
+      "explanation": "mol C $=56.5/12=4.708$ และ mol H $=43.5/1=43.5$ ดังนั้น H:C $=43.5/4.708=9.24$\n\nจึงเลือกคำตอบ 9.24"
+    },
+    {
+      "id": "MOLS-005",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 5.4 g มีมวลโมลาร์ 80.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.0675 mol",
+        "0.0756 mol",
+        "0.0594 mol",
+        "0.0837 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $n=m/M=5.4/80=0.0675 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.0675 mol"
+    },
+    {
+      "id": "MOLS-006",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.225 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:4 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.9,
+        "unit": "mol",
+        "tolerance": 0.0054
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.9
+      },
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.225\\times4=0.9 \\mathrm{mol}$\n\nคำตอบ 0.9 mol"
+    },
+    {
+      "id": "MOLS-007",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 9.2 g และ percent yield 76% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 6.99,
+        "unit": "g",
+        "tolerance": 0.041940000000000005
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 6.99
+      },
+      "explanation": "มวลจริง $=76/100\\times9.2=6.99 \\mathrm{g}$\n\nคำตอบ 6.99 g"
+    },
+    {
+      "id": "MOLS-008",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 58.5% และ H 41.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 8.51,
+        "unit": "",
+        "tolerance": 0.05106
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 8.51
+      },
+      "explanation": "mol C $=58.5/12=4.875$ และ mol H $=41.5/1=41.5$ ดังนั้น H:C $=41.5/4.875=8.51$\n\nคำตอบ 8.51"
+    },
+    {
+      "id": "MOLS-009",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 5.8 g มีมวลโมลาร์ 60.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "0.0967 mol",
+        "unit": ""
+      },
+      "explanation": "ใช้ $n=m/M=5.8/60=0.0967 \\mathrm{mol}$"
+    },
+    {
+      "id": "MOLS-010",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.150 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:2 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "0.3 mol",
+        "unit": ""
+      },
+      "explanation": "0.3 mol\n\nเกณฑ์ตรวจคำตอบ: คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.150\\times2=0.3 \\mathrm{mol}$"
+    },
+    {
+      "id": "MOLS-011",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 10.0 g และ percent yield 80% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "7.04 g",
+        "9.92 g",
+        "8 g",
+        "8.96 g"
+      ],
+      "correct_index": 2,
+      "explanation": "มวลจริง $=80/100\\times10=8 \\mathrm{g}$\n\nจึงเลือกคำตอบ 8 g"
+    },
+    {
+      "id": "MOLS-012",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 60.5% และ H 39.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "9.709",
+        "7.83",
+        "8.77",
+        "6.89"
+      ],
+      "correct_index": 1,
+      "explanation": "mol C $=60.5/12=5.042$ และ mol H $=39.5/1=39.5$ ดังนั้น H:C $=39.5/5.042=7.83$\n\nจึงเลือกคำตอบ 7.83"
+    },
+    {
+      "id": "MOLS-013",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 6.2 g มีมวลโมลาร์ 40.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.155 mol",
+        "0.1736 mol",
+        "0.1364 mol",
+        "0.1922 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $n=m/M=6.2/40=0.155 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.155 mol"
+    },
+    {
+      "id": "MOLS-014",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.250 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:3 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.84 mol",
+        "0.66 mol",
+        "0.93 mol",
+        "0.75 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.250\\times3=0.75 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.75 mol"
+    },
+    {
+      "id": "MOLS-015",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 10.8 g และ percent yield 84% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "7.982 g",
+        "11.247 g",
+        "9.07 g",
+        "10.158 g"
+      ],
+      "correct_index": 2,
+      "explanation": "มวลจริง $=84/100\\times10.8=9.07 \\mathrm{g}$\n\nจึงเลือกคำตอบ 9.07 g"
+    },
+    {
+      "id": "MOLS-016",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 62.5% และ H 37.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 7.2,
+        "unit": "",
+        "tolerance": 0.0432
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 7.2
+      },
+      "explanation": "mol C $=62.5/12=5.208$ และ mol H $=37.5/1=37.5$ ดังนั้น H:C $=37.5/5.208=7.2$\n\nคำตอบ 7.2"
+    },
+    {
+      "id": "MOLS-017",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 6.6 g มีมวลโมลาร์ 80.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.0825,
+        "unit": "mol",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.0825
+      },
+      "explanation": "ใช้ $n=m/M=6.6/80=0.0825 \\mathrm{mol}$\n\nคำตอบ 0.0825 mol"
+    },
+    {
+      "id": "MOLS-018",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.175 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:4 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.7,
+        "unit": "mol",
+        "tolerance": 0.0042
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.7
+      },
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.175\\times4=0.7 \\mathrm{mol}$\n\nคำตอบ 0.7 mol"
+    },
+    {
+      "id": "MOLS-019",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 11.6 g และ percent yield 88% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "10.21 g",
+        "unit": ""
+      },
+      "explanation": "มวลจริง $=88/100\\times11.6=10.21 \\mathrm{g}$"
+    },
+    {
+      "id": "MOLS-020",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 64.5% และ H 35.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "6.6",
+        "unit": ""
+      },
+      "explanation": "6.6\n\nเกณฑ์ตรวจคำตอบ: mol C $=64.5/12=5.375$ และ mol H $=35.5/1=35.5$ ดังนั้น H:C $=35.5/5.375=6.6$"
+    },
+    {
+      "id": "MOLS-021",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 7.0 g มีมวลโมลาร์ 60.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.1167 mol",
+        "0.1307 mol",
+        "0.1027 mol",
+        "0.1447 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $n=m/M=7/60=0.1167 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.1167 mol"
+    },
+    {
+      "id": "MOLS-022",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.100 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:2 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.224 mol",
+        "0.176 mol",
+        "0.248 mol",
+        "0.2 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.100\\times2=0.2 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.2 mol"
+    },
+    {
+      "id": "MOLS-023",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 12.4 g และ percent yield 92% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "10.04 g",
+        "14.15 g",
+        "11.41 g",
+        "12.78 g"
+      ],
+      "correct_index": 2,
+      "explanation": "มวลจริง $=92/100\\times12.4=11.41 \\mathrm{g}$\n\nจึงเลือกคำตอบ 11.41 g"
+    },
+    {
+      "id": "MOLS-024",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 66.5% และ H 33.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "7.49",
+        "6.04",
+        "6.765",
+        "5.315"
+      ],
+      "correct_index": 1,
+      "explanation": "mol C $=66.5/12=5.542$ และ mol H $=33.5/1=33.5$ ดังนั้น H:C $=33.5/5.542=6.04$\n\nจึงเลือกคำตอบ 6.04"
+    },
+    {
+      "id": "MOLS-025",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 7.4 g มีมวลโมลาร์ 40.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.185 mol",
+        "0.2072 mol",
+        "0.1628 mol",
+        "0.2294 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $n=m/M=7.4/40=0.185 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.185 mol"
+    },
+    {
+      "id": "MOLS-026",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.200 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:3 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.6,
+        "unit": "mol",
+        "tolerance": 0.0036
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.6
+      },
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.200\\times3=0.6 \\mathrm{mol}$\n\nคำตอบ 0.6 mol"
+    },
+    {
+      "id": "MOLS-027",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 13.2 g และ percent yield 72% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 9.5,
+        "unit": "g",
+        "tolerance": 0.057
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 9.5
+      },
+      "explanation": "มวลจริง $=72/100\\times13.2=9.5 \\mathrm{g}$\n\nคำตอบ 9.5 g"
+    },
+    {
+      "id": "MOLS-028",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 68.5% และ H 31.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 5.52,
+        "unit": "",
+        "tolerance": 0.03312
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 5.52
+      },
+      "explanation": "mol C $=68.5/12=5.708$ และ mol H $=31.5/1=31.5$ ดังนั้น H:C $=31.5/5.708=5.52$\n\nคำตอบ 5.52"
+    },
+    {
+      "id": "MOLS-029",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 7.8 g มีมวลโมลาร์ 80.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "0.0975 mol",
+        "unit": ""
+      },
+      "explanation": "ใช้ $n=m/M=7.8/80=0.0975 \\mathrm{mol}$"
+    },
+    {
+      "id": "MOLS-030",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.125 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:4 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "0.5 mol",
+        "unit": ""
+      },
+      "explanation": "0.5 mol\n\nเกณฑ์ตรวจคำตอบ: คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.125\\times4=0.5 \\mathrm{mol}$"
+    },
+    {
+      "id": "MOLS-031",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 14.0 g และ percent yield 76% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "9.36 g",
+        "13.19 g",
+        "10.64 g",
+        "11.92 g"
+      ],
+      "correct_index": 2,
+      "explanation": "มวลจริง $=76/100\\times14=10.64 \\mathrm{g}$\n\nจึงเลือกคำตอบ 10.64 g"
+    },
+    {
+      "id": "MOLS-032",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 70.5% และ H 29.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "6.225",
+        "5.02",
+        "5.622",
+        "4.418"
+      ],
+      "correct_index": 1,
+      "explanation": "mol C $=70.5/12=5.875$ และ mol H $=29.5/1=29.5$ ดังนั้น H:C $=29.5/5.875=5.02$\n\nจึงเลือกคำตอบ 5.02"
+    },
+    {
+      "id": "MOLS-033",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 8.2 g มีมวลโมลาร์ 60.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.1367 mol",
+        "0.1531 mol",
+        "0.1203 mol",
+        "0.1695 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $n=m/M=8.2/60=0.1367 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.1367 mol"
+    },
+    {
+      "id": "MOLS-034",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.225 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:2 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.504 mol",
+        "0.396 mol",
+        "0.558 mol",
+        "0.45 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.225\\times2=0.45 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.45 mol"
+    },
+    {
+      "id": "MOLS-035",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 14.8 g และ percent yield 80% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "10.42 g",
+        "14.68 g",
+        "11.84 g",
+        "13.26 g"
+      ],
+      "correct_index": 2,
+      "explanation": "มวลจริง $=80/100\\times14.8=11.84 \\mathrm{g}$\n\nจึงเลือกคำตอบ 11.84 g"
+    },
+    {
+      "id": "MOLS-036",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 72.5% และ H 27.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4.55,
+        "unit": "",
+        "tolerance": 0.027299999999999998
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4.55
+      },
+      "explanation": "mol C $=72.5/12=6.042$ และ mol H $=27.5/1=27.5$ ดังนั้น H:C $=27.5/6.042=4.55$\n\nคำตอบ 4.55"
+    },
+    {
+      "id": "MOLS-037",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 8.6 g มีมวลโมลาร์ 40.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.215,
+        "unit": "mol",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.215
+      },
+      "explanation": "ใช้ $n=m/M=8.6/40=0.215 \\mathrm{mol}$\n\nคำตอบ 0.215 mol"
+    },
+    {
+      "id": "MOLS-038",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.150 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:3 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.45,
+        "unit": "mol",
+        "tolerance": 0.0027
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.45
+      },
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.150\\times3=0.45 \\mathrm{mol}$\n\nคำตอบ 0.45 mol"
+    },
+    {
+      "id": "MOLS-039",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 15.6 g และ percent yield 84% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "13.1 g",
+        "unit": ""
+      },
+      "explanation": "มวลจริง $=84/100\\times15.6=13.1 \\mathrm{g}$"
+    },
+    {
+      "id": "MOLS-040",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 74.5% และ H 25.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "4.11",
+        "unit": ""
+      },
+      "explanation": "4.11\n\nเกณฑ์ตรวจคำตอบ: mol C $=74.5/12=6.208$ และ mol H $=25.5/1=25.5$ ดังนั้น H:C $=25.5/6.208=4.11$"
+    },
+    {
+      "id": "MOLS-041",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 9.0 g มีมวลโมลาร์ 80.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.1125 mol",
+        "0.126 mol",
+        "0.099 mol",
+        "0.1395 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $n=m/M=9/80=0.1125 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.1125 mol"
+    },
+    {
+      "id": "MOLS-042",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.250 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:4 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "1.12 mol",
+        "0.88 mol",
+        "1.24 mol",
+        "1 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.250\\times4=1 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 1 mol"
+    },
+    {
+      "id": "MOLS-043",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 16.4 g และ percent yield 88% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "12.7 g",
+        "17.89 g",
+        "14.43 g",
+        "16.16 g"
+      ],
+      "correct_index": 2,
+      "explanation": "มวลจริง $=88/100\\times16.4=14.43 \\mathrm{g}$\n\nจึงเลือกคำตอบ 14.43 g"
+    },
+    {
+      "id": "MOLS-044",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 76.5% และ H 23.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "4.576",
+        "3.69",
+        "4.133",
+        "3.247"
+      ],
+      "correct_index": 1,
+      "explanation": "mol C $=76.5/12=6.375$ และ mol H $=23.5/1=23.5$ ดังนั้น H:C $=23.5/6.375=3.69$\n\nจึงเลือกคำตอบ 3.69"
+    },
+    {
+      "id": "MOLS-045",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 9.4 g มีมวลโมลาร์ 60.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.1567 mol",
+        "0.1755 mol",
+        "0.1379 mol",
+        "0.1943 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $n=m/M=9.4/60=0.1567 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.1567 mol"
+    },
+    {
+      "id": "MOLS-046",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.175 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:2 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.35,
+        "unit": "mol",
+        "tolerance": 0.0021
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.35
+      },
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.175\\times2=0.35 \\mathrm{mol}$\n\nคำตอบ 0.35 mol"
+    },
+    {
+      "id": "MOLS-047",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 17.2 g และ percent yield 92% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 15.82,
+        "unit": "g",
+        "tolerance": 0.09492
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 15.82
+      },
+      "explanation": "มวลจริง $=92/100\\times17.2=15.82 \\mathrm{g}$\n\nคำตอบ 15.82 g"
+    },
+    {
+      "id": "MOLS-048",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 78.5% และ H 21.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 3.29,
+        "unit": "",
+        "tolerance": 0.01974
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 3.29
+      },
+      "explanation": "mol C $=78.5/12=6.542$ และ mol H $=21.5/1=21.5$ ดังนั้น H:C $=21.5/6.542=3.29$\n\nคำตอบ 3.29"
+    },
+    {
+      "id": "MOLS-049",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 9.8 g มีมวลโมลาร์ 40.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "0.245 mol",
+        "unit": ""
+      },
+      "explanation": "ใช้ $n=m/M=9.8/40=0.245 \\mathrm{mol}$"
+    },
+    {
+      "id": "MOLS-050",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.100 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:3 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "0.3 mol",
+        "unit": ""
+      },
+      "explanation": "0.3 mol\n\nเกณฑ์ตรวจคำตอบ: คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.100\\times3=0.3 \\mathrm{mol}$"
+    },
+    {
+      "id": "MOLS-051",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 18.0 g และ percent yield 72% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "11.4 g",
+        "16.07 g",
+        "12.96 g",
+        "14.52 g"
+      ],
+      "correct_index": 2,
+      "explanation": "มวลจริง $=72/100\\times18=12.96 \\mathrm{g}$\n\nจึงเลือกคำตอบ 12.96 g"
+    },
+    {
+      "id": "MOLS-052",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "empirical-formula",
+      "subtopic": "empirical formula",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารประกอบมี C 80.5% และ H 19.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "3.608",
+        "2.91",
+        "3.259",
+        "2.561"
+      ],
+      "correct_index": 1,
+      "explanation": "mol C $=80.5/12=6.708$ และ mol H $=19.5/1=19.5$ ดังนั้น H:C $=19.5/6.708=2.91$\n\nจึงเลือกคำตอบ 2.91"
+    },
+    {
+      "id": "MOLS-053",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "mass-mole-conversion",
+      "subtopic": "mass mole conversion",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "สารบริสุทธิ์มวล 10.2 g มีมวลโมลาร์ 80.0 g mol−1 จงหาจำนวนโมล",
+      "misconception": "คูณมวลกับมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.1275 mol",
+        "0.1428 mol",
+        "0.1122 mol",
+        "0.1581 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $n=m/M=10.2/80=0.1275 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.1275 mol"
+    },
+    {
+      "id": "MOLS-054",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "stoichiometric-ratio",
+      "subtopic": "stoichiometric ratio",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สาร A 0.200 mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:4 เมื่อ A หมด จงหาโมล P",
+      "misconception": "ใช้อัตราส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.896 mol",
+        "0.704 mol",
+        "0.992 mol",
+        "0.8 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "คูณด้วยอัตราส่วนสัมประสิทธิ์ $0.200\\times4=0.8 \\mathrm{mol}$\n\nจึงเลือกคำตอบ 0.8 mol"
+    },
+    {
+      "id": "MOLS-055",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "blueprint_subtopic_id": "percent-yield",
+      "subtopic": "percent yield",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลได้ทฤษฎี 18.8 g และ percent yield 76% จงหามวลผลิตภัณฑ์จริง",
+      "misconception": "หารด้วย percent yield แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "12.58 g",
+        "17.72 g",
+        "14.29 g",
+        "16 g"
+      ],
+      "correct_index": 2,
+      "explanation": "มวลจริง $=76/100\\times18.8=14.29 \\mathrm{g}$\n\nจึงเลือกคำตอบ 14.29 g"
+    }
+  ]
+}

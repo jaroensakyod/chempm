@@ -1,0 +1,3306 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-nine-industrial",
+    "title": "9 วิชาสามัญ — เคมีอุตสาหกรรม",
+    "created_by": "CHEM P'M admission exam pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตามโครงสร้างข้อสอบทางการ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "ใช้เอกสารทางการเฉพาะจำนวนข้อ รูปแบบ เวลา และขอบเขตทักษะ; สถานการณ์ ตัวเลข ตัวเลือก และเฉลยเขียนใหม่ทั้งหมด"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "IND-001",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "haber-process",
+      "subtopic": "haber-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ป้อน $N_2$ 1.2 mol และ $H_2$ 3.6 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
+      "choices": [
+        "2.4 mol",
+        "1.2 mol",
+        "3.6 mol",
+        "1.2 mol",
+        "4.8 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 2.4 mol",
+      "misconception": "ใช้อัตราส่วน 1:1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-002",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "haber-process",
+      "subtopic": "haber-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ป้อน $N_2$ 1.4 mol และ $H_2$ 4.2 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
+      "choices": [
+        "1.4 mol",
+        "4.2 mol",
+        "1.4 mol",
+        "5.6 mol",
+        "2.8 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 2.8 mol",
+      "misconception": "ใช้อัตราส่วน 1:1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-003",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "haber-process",
+      "subtopic": "haber-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ป้อน $N_2$ 1.6 mol และ $H_2$ 4.8 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
+      "choices": [
+        "4.8 mol",
+        "1.6 mol",
+        "6.4 mol",
+        "3.2 mol",
+        "1.6 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 3.2 mol",
+      "misconception": "ใช้อัตราส่วน 1:1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-004",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "haber-process",
+      "subtopic": "haber-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ป้อน $N_2$ 1.8 mol และ $H_2$ 5.4 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
+      "choices": [
+        "1.8 mol",
+        "7.2 mol",
+        "3.6 mol",
+        "1.8 mol",
+        "5.4 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 3.6 mol",
+      "misconception": "ใช้อัตราส่วน 1:1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-005",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "haber-process",
+      "subtopic": "haber-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ป้อน $N_2$ 2 mol และ $H_2$ 6 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
+      "choices": [
+        "8 mol",
+        "4 mol",
+        "2 mol",
+        "6 mol",
+        "2 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 4 mol",
+      "misconception": "ใช้อัตราส่วน 1:1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-006",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "haber-process",
+      "subtopic": "haber-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ป้อน $N_2$ 2.2 mol และ $H_2$ 6.6 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
+      "choices": [
+        "4.4 mol",
+        "2.2 mol",
+        "6.6 mol",
+        "2.2 mol",
+        "8.8 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 4.4 mol",
+      "misconception": "ใช้อัตราส่วน 1:1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-007",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "haber-process",
+      "subtopic": "haber-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ป้อน $N_2$ 2.4 mol และ $H_2$ 7.2 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
+      "choices": [
+        "2.4 mol",
+        "7.2 mol",
+        "2.4 mol",
+        "9.6 mol",
+        "4.8 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 4.8 mol",
+      "misconception": "ใช้อัตราส่วน 1:1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-008",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "haber-process",
+      "subtopic": "haber-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ป้อน $N_2$ 2.6 mol และ $H_2$ 7.8 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
+      "choices": [
+        "7.8 mol",
+        "2.6 mol",
+        "10.4 mol",
+        "5.2 mol",
+        "2.6 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 5.2 mol",
+      "misconception": "ใช้อัตราส่วน 1:1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-009",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "haber-process",
+      "subtopic": "haber-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ป้อน $N_2$ 2.8 mol และ $H_2$ 8.4 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
+      "choices": [
+        "2.8 mol",
+        "11.2 mol",
+        "5.6 mol",
+        "2.8 mol",
+        "8.4 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 5.6 mol",
+      "misconception": "ใช้อัตราส่วน 1:1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-010",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "haber-process",
+      "subtopic": "haber-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ป้อน $N_2$ 3 mol และ $H_2$ 9 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
+      "choices": [
+        "12 mol",
+        "6 mol",
+        "3 mol",
+        "9 mol",
+        "3 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 6 mol",
+      "misconception": "ใช้อัตราส่วน 1:1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-011",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "contact-process",
+      "subtopic": "contact-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ในขั้น $2SO_2+O_2\\rightarrow2SO_3$ ป้อน $SO_2$ 1.1 mol และมี conversion 71% จะเกิด $SO_3$ กี่โมล",
+      "choices": [
+        "0.781 mol",
+        "1.1 mol",
+        "2.2 mol",
+        "0.391 mol",
+        "0.319 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "สัมประสิทธิ์ SO2 และ SO3 เท่ากัน จึงคูณจำนวนตั้งต้นด้วย conversion",
+      "misconception": "คูณสัมประสิทธิ์สองซ้ำอีกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-012",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "contact-process",
+      "subtopic": "contact-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ในขั้น $2SO_2+O_2\\rightarrow2SO_3$ ป้อน $SO_2$ 1.2 mol และมี conversion 72% จะเกิด $SO_3$ กี่โมล",
+      "choices": [
+        "1.2 mol",
+        "2.4 mol",
+        "0.432 mol",
+        "0.336 mol",
+        "0.864 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "สัมประสิทธิ์ SO2 และ SO3 เท่ากัน จึงคูณจำนวนตั้งต้นด้วย conversion",
+      "misconception": "คูณสัมประสิทธิ์สองซ้ำอีกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-013",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "contact-process",
+      "subtopic": "contact-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ในขั้น $2SO_2+O_2\\rightarrow2SO_3$ ป้อน $SO_2$ 1.3 mol และมี conversion 73% จะเกิด $SO_3$ กี่โมล",
+      "choices": [
+        "2.6 mol",
+        "0.475 mol",
+        "0.351 mol",
+        "0.949 mol",
+        "1.3 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "สัมประสิทธิ์ SO2 และ SO3 เท่ากัน จึงคูณจำนวนตั้งต้นด้วย conversion",
+      "misconception": "คูณสัมประสิทธิ์สองซ้ำอีกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-014",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "contact-process",
+      "subtopic": "contact-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ในขั้น $2SO_2+O_2\\rightarrow2SO_3$ ป้อน $SO_2$ 1.4 mol และมี conversion 74% จะเกิด $SO_3$ กี่โมล",
+      "choices": [
+        "0.518 mol",
+        "0.364 mol",
+        "1.04 mol",
+        "1.4 mol",
+        "2.8 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "สัมประสิทธิ์ SO2 และ SO3 เท่ากัน จึงคูณจำนวนตั้งต้นด้วย conversion",
+      "misconception": "คูณสัมประสิทธิ์สองซ้ำอีกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-015",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "contact-process",
+      "subtopic": "contact-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ในขั้น $2SO_2+O_2\\rightarrow2SO_3$ ป้อน $SO_2$ 1.5 mol และมี conversion 75% จะเกิด $SO_3$ กี่โมล",
+      "choices": [
+        "0.375 mol",
+        "1.13 mol",
+        "1.5 mol",
+        "3 mol",
+        "0.563 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "สัมประสิทธิ์ SO2 และ SO3 เท่ากัน จึงคูณจำนวนตั้งต้นด้วย conversion",
+      "misconception": "คูณสัมประสิทธิ์สองซ้ำอีกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-016",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "contact-process",
+      "subtopic": "contact-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ในขั้น $2SO_2+O_2\\rightarrow2SO_3$ ป้อน $SO_2$ 1.6 mol และมี conversion 76% จะเกิด $SO_3$ กี่โมล",
+      "choices": [
+        "1.22 mol",
+        "1.6 mol",
+        "3.2 mol",
+        "0.608 mol",
+        "0.384 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "สัมประสิทธิ์ SO2 และ SO3 เท่ากัน จึงคูณจำนวนตั้งต้นด้วย conversion",
+      "misconception": "คูณสัมประสิทธิ์สองซ้ำอีกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-017",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "contact-process",
+      "subtopic": "contact-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ในขั้น $2SO_2+O_2\\rightarrow2SO_3$ ป้อน $SO_2$ 1.7 mol และมี conversion 77% จะเกิด $SO_3$ กี่โมล",
+      "choices": [
+        "1.7 mol",
+        "3.4 mol",
+        "0.655 mol",
+        "0.391 mol",
+        "1.31 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "สัมประสิทธิ์ SO2 และ SO3 เท่ากัน จึงคูณจำนวนตั้งต้นด้วย conversion",
+      "misconception": "คูณสัมประสิทธิ์สองซ้ำอีกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-018",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "contact-process",
+      "subtopic": "contact-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ในขั้น $2SO_2+O_2\\rightarrow2SO_3$ ป้อน $SO_2$ 1.8 mol และมี conversion 78% จะเกิด $SO_3$ กี่โมล",
+      "choices": [
+        "3.6 mol",
+        "0.702 mol",
+        "0.396 mol",
+        "1.4 mol",
+        "1.8 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "สัมประสิทธิ์ SO2 และ SO3 เท่ากัน จึงคูณจำนวนตั้งต้นด้วย conversion",
+      "misconception": "คูณสัมประสิทธิ์สองซ้ำอีกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-019",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "contact-process",
+      "subtopic": "contact-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ในขั้น $2SO_2+O_2\\rightarrow2SO_3$ ป้อน $SO_2$ 1.9 mol และมี conversion 79% จะเกิด $SO_3$ กี่โมล",
+      "choices": [
+        "0.75 mol",
+        "0.399 mol",
+        "1.5 mol",
+        "1.9 mol",
+        "3.8 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "สัมประสิทธิ์ SO2 และ SO3 เท่ากัน จึงคูณจำนวนตั้งต้นด้วย conversion",
+      "misconception": "คูณสัมประสิทธิ์สองซ้ำอีกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-020",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "contact-process",
+      "subtopic": "contact-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ในขั้น $2SO_2+O_2\\rightarrow2SO_3$ ป้อน $SO_2$ 2 mol และมี conversion 80% จะเกิด $SO_3$ กี่โมล",
+      "choices": [
+        "0.4 mol",
+        "1.6 mol",
+        "2 mol",
+        "4 mol",
+        "0.8 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "สัมประสิทธิ์ SO2 และ SO3 เท่ากัน จึงคูณจำนวนตั้งต้นด้วย conversion",
+      "misconception": "คูณสัมประสิทธิ์สองซ้ำอีกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-021",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "solvay-process",
+      "subtopic": "solvay-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "เผา $NaHCO_3$ 2.2 mol ตาม $2NaHCO_3\\rightarrow Na_2CO_3+CO_2+H_2O$ จะได้ $Na_2CO_3$ กี่โมล",
+      "choices": [
+        "1.1 mol",
+        "2.2 mol",
+        "4.4 mol",
+        "0.55 mol",
+        "3.2 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้สัดส่วน 2 mol NaHCO3 ต่อ 1 mol Na2CO3",
+      "misconception": "ไม่หารด้วยสัมประสิทธิ์สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-022",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "solvay-process",
+      "subtopic": "solvay-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "เผา $NaHCO_3$ 2.4 mol ตาม $2NaHCO_3\\rightarrow Na_2CO_3+CO_2+H_2O$ จะได้ $Na_2CO_3$ กี่โมล",
+      "choices": [
+        "2.4 mol",
+        "4.8 mol",
+        "0.6 mol",
+        "3.4 mol",
+        "1.2 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "ใช้สัดส่วน 2 mol NaHCO3 ต่อ 1 mol Na2CO3",
+      "misconception": "ไม่หารด้วยสัมประสิทธิ์สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-023",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "solvay-process",
+      "subtopic": "solvay-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เผา $NaHCO_3$ 2.6 mol ตาม $2NaHCO_3\\rightarrow Na_2CO_3+CO_2+H_2O$ จะได้ $Na_2CO_3$ กี่โมล",
+      "choices": [
+        "5.2 mol",
+        "0.65 mol",
+        "3.6 mol",
+        "1.3 mol",
+        "2.6 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้สัดส่วน 2 mol NaHCO3 ต่อ 1 mol Na2CO3",
+      "misconception": "ไม่หารด้วยสัมประสิทธิ์สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-024",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "solvay-process",
+      "subtopic": "solvay-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "เผา $NaHCO_3$ 2.8 mol ตาม $2NaHCO_3\\rightarrow Na_2CO_3+CO_2+H_2O$ จะได้ $Na_2CO_3$ กี่โมล",
+      "choices": [
+        "0.7 mol",
+        "3.8 mol",
+        "1.4 mol",
+        "2.8 mol",
+        "5.6 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้สัดส่วน 2 mol NaHCO3 ต่อ 1 mol Na2CO3",
+      "misconception": "ไม่หารด้วยสัมประสิทธิ์สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-025",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "solvay-process",
+      "subtopic": "solvay-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "เผา $NaHCO_3$ 3 mol ตาม $2NaHCO_3\\rightarrow Na_2CO_3+CO_2+H_2O$ จะได้ $Na_2CO_3$ กี่โมล",
+      "choices": [
+        "4 mol",
+        "1.5 mol",
+        "3 mol",
+        "6 mol",
+        "0.75 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้สัดส่วน 2 mol NaHCO3 ต่อ 1 mol Na2CO3",
+      "misconception": "ไม่หารด้วยสัมประสิทธิ์สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-026",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "solvay-process",
+      "subtopic": "solvay-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "เผา $NaHCO_3$ 3.2 mol ตาม $2NaHCO_3\\rightarrow Na_2CO_3+CO_2+H_2O$ จะได้ $Na_2CO_3$ กี่โมล",
+      "choices": [
+        "1.6 mol",
+        "3.2 mol",
+        "6.4 mol",
+        "0.8 mol",
+        "4.2 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้สัดส่วน 2 mol NaHCO3 ต่อ 1 mol Na2CO3",
+      "misconception": "ไม่หารด้วยสัมประสิทธิ์สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-027",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "solvay-process",
+      "subtopic": "solvay-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "เผา $NaHCO_3$ 3.4 mol ตาม $2NaHCO_3\\rightarrow Na_2CO_3+CO_2+H_2O$ จะได้ $Na_2CO_3$ กี่โมล",
+      "choices": [
+        "3.4 mol",
+        "6.8 mol",
+        "0.85 mol",
+        "4.4 mol",
+        "1.7 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "ใช้สัดส่วน 2 mol NaHCO3 ต่อ 1 mol Na2CO3",
+      "misconception": "ไม่หารด้วยสัมประสิทธิ์สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-028",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "solvay-process",
+      "subtopic": "solvay-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เผา $NaHCO_3$ 3.6 mol ตาม $2NaHCO_3\\rightarrow Na_2CO_3+CO_2+H_2O$ จะได้ $Na_2CO_3$ กี่โมล",
+      "choices": [
+        "7.2 mol",
+        "0.9 mol",
+        "4.6 mol",
+        "1.8 mol",
+        "3.6 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้สัดส่วน 2 mol NaHCO3 ต่อ 1 mol Na2CO3",
+      "misconception": "ไม่หารด้วยสัมประสิทธิ์สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-029",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "solvay-process",
+      "subtopic": "solvay-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "เผา $NaHCO_3$ 3.8 mol ตาม $2NaHCO_3\\rightarrow Na_2CO_3+CO_2+H_2O$ จะได้ $Na_2CO_3$ กี่โมล",
+      "choices": [
+        "0.95 mol",
+        "4.8 mol",
+        "1.9 mol",
+        "3.8 mol",
+        "7.6 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้สัดส่วน 2 mol NaHCO3 ต่อ 1 mol Na2CO3",
+      "misconception": "ไม่หารด้วยสัมประสิทธิ์สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-030",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "solvay-process",
+      "subtopic": "solvay-process",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "เผา $NaHCO_3$ 4 mol ตาม $2NaHCO_3\\rightarrow Na_2CO_3+CO_2+H_2O$ จะได้ $Na_2CO_3$ กี่โมล",
+      "choices": [
+        "5 mol",
+        "2 mol",
+        "4 mol",
+        "8 mol",
+        "1 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้สัดส่วน 2 mol NaHCO3 ต่อ 1 mol Na2CO3",
+      "misconception": "ไม่หารด้วยสัมประสิทธิ์สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-031",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "metallurgy",
+      "subtopic": "metallurgy",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "$Fe_2O_3$ 1.15 mol ถูกรีดิวซ์สมบูรณ์ตาม $Fe_2O_3+3CO\\rightarrow2Fe+3CO_2$ จะได้ Fe กี่โมล",
+      "choices": [
+        "2.3 mol",
+        "1.15 mol",
+        "3.45 mol",
+        "0.767 mol",
+        "0.575 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "Fe2O3 หนึ่งโมลให้ Fe สองโมล",
+      "misconception": "ใช้อัตราส่วนกับ CO แทน Fe",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-032",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "metallurgy",
+      "subtopic": "metallurgy",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "$Fe_2O_3$ 1.3 mol ถูกรีดิวซ์สมบูรณ์ตาม $Fe_2O_3+3CO\\rightarrow2Fe+3CO_2$ จะได้ Fe กี่โมล",
+      "choices": [
+        "1.3 mol",
+        "3.9 mol",
+        "0.867 mol",
+        "0.65 mol",
+        "2.6 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "Fe2O3 หนึ่งโมลให้ Fe สองโมล",
+      "misconception": "ใช้อัตราส่วนกับ CO แทน Fe",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-033",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "metallurgy",
+      "subtopic": "metallurgy",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "$Fe_2O_3$ 1.45 mol ถูกรีดิวซ์สมบูรณ์ตาม $Fe_2O_3+3CO\\rightarrow2Fe+3CO_2$ จะได้ Fe กี่โมล",
+      "choices": [
+        "4.35 mol",
+        "0.967 mol",
+        "0.725 mol",
+        "2.9 mol",
+        "1.45 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "Fe2O3 หนึ่งโมลให้ Fe สองโมล",
+      "misconception": "ใช้อัตราส่วนกับ CO แทน Fe",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-034",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "metallurgy",
+      "subtopic": "metallurgy",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "$Fe_2O_3$ 1.6 mol ถูกรีดิวซ์สมบูรณ์ตาม $Fe_2O_3+3CO\\rightarrow2Fe+3CO_2$ จะได้ Fe กี่โมล",
+      "choices": [
+        "1.07 mol",
+        "0.8 mol",
+        "3.2 mol",
+        "1.6 mol",
+        "4.8 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "Fe2O3 หนึ่งโมลให้ Fe สองโมล",
+      "misconception": "ใช้อัตราส่วนกับ CO แทน Fe",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-035",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "metallurgy",
+      "subtopic": "metallurgy",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "$Fe_2O_3$ 1.75 mol ถูกรีดิวซ์สมบูรณ์ตาม $Fe_2O_3+3CO\\rightarrow2Fe+3CO_2$ จะได้ Fe กี่โมล",
+      "choices": [
+        "0.875 mol",
+        "3.5 mol",
+        "1.75 mol",
+        "5.25 mol",
+        "1.17 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "Fe2O3 หนึ่งโมลให้ Fe สองโมล",
+      "misconception": "ใช้อัตราส่วนกับ CO แทน Fe",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-036",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "metallurgy",
+      "subtopic": "metallurgy",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "$Fe_2O_3$ 1.9 mol ถูกรีดิวซ์สมบูรณ์ตาม $Fe_2O_3+3CO\\rightarrow2Fe+3CO_2$ จะได้ Fe กี่โมล",
+      "choices": [
+        "3.8 mol",
+        "1.9 mol",
+        "5.7 mol",
+        "1.27 mol",
+        "0.95 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "Fe2O3 หนึ่งโมลให้ Fe สองโมล",
+      "misconception": "ใช้อัตราส่วนกับ CO แทน Fe",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-037",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "metallurgy",
+      "subtopic": "metallurgy",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "$Fe_2O_3$ 2.05 mol ถูกรีดิวซ์สมบูรณ์ตาม $Fe_2O_3+3CO\\rightarrow2Fe+3CO_2$ จะได้ Fe กี่โมล",
+      "choices": [
+        "2.05 mol",
+        "6.15 mol",
+        "1.37 mol",
+        "1.02 mol",
+        "4.1 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "Fe2O3 หนึ่งโมลให้ Fe สองโมล",
+      "misconception": "ใช้อัตราส่วนกับ CO แทน Fe",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-038",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "metallurgy",
+      "subtopic": "metallurgy",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "$Fe_2O_3$ 2.2 mol ถูกรีดิวซ์สมบูรณ์ตาม $Fe_2O_3+3CO\\rightarrow2Fe+3CO_2$ จะได้ Fe กี่โมล",
+      "choices": [
+        "6.6 mol",
+        "1.47 mol",
+        "1.1 mol",
+        "4.4 mol",
+        "2.2 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "Fe2O3 หนึ่งโมลให้ Fe สองโมล",
+      "misconception": "ใช้อัตราส่วนกับ CO แทน Fe",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-039",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "metallurgy",
+      "subtopic": "metallurgy",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "$Fe_2O_3$ 2.35 mol ถูกรีดิวซ์สมบูรณ์ตาม $Fe_2O_3+3CO\\rightarrow2Fe+3CO_2$ จะได้ Fe กี่โมล",
+      "choices": [
+        "1.57 mol",
+        "1.17 mol",
+        "4.7 mol",
+        "2.35 mol",
+        "7.05 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "Fe2O3 หนึ่งโมลให้ Fe สองโมล",
+      "misconception": "ใช้อัตราส่วนกับ CO แทน Fe",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-040",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "metallurgy",
+      "subtopic": "metallurgy",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "$Fe_2O_3$ 2.5 mol ถูกรีดิวซ์สมบูรณ์ตาม $Fe_2O_3+3CO\\rightarrow2Fe+3CO_2$ จะได้ Fe กี่โมล",
+      "choices": [
+        "1.25 mol",
+        "5 mol",
+        "2.5 mol",
+        "7.5 mol",
+        "1.67 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "Fe2O3 หนึ่งโมลให้ Fe สองโมล",
+      "misconception": "ใช้อัตราส่วนกับ CO แทน Fe",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-041",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "fertilizer-npk",
+      "subtopic": "fertilizer-npk",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 25 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
+      "choices": [
+        "11.7 g",
+        "5.83 g",
+        "13.3 g",
+        "13.3 g",
+        "23.3 g"
+      ],
+      "correct_index": 0,
+      "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
+      "misconception": "นับไนโตรเจนเพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-042",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "fertilizer-npk",
+      "subtopic": "fertilizer-npk",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 30 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
+      "choices": [
+        "7 g",
+        "16 g",
+        "16 g",
+        "28 g",
+        "14 g"
+      ],
+      "correct_index": 4,
+      "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
+      "misconception": "นับไนโตรเจนเพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-043",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "fertilizer-npk",
+      "subtopic": "fertilizer-npk",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 35 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
+      "choices": [
+        "18.7 g",
+        "18.7 g",
+        "32.7 g",
+        "16.3 g",
+        "8.17 g"
+      ],
+      "correct_index": 3,
+      "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
+      "misconception": "นับไนโตรเจนเพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-044",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "fertilizer-npk",
+      "subtopic": "fertilizer-npk",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 40 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
+      "choices": [
+        "21.3 g",
+        "37.3 g",
+        "18.7 g",
+        "9.33 g",
+        "21.3 g"
+      ],
+      "correct_index": 2,
+      "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
+      "misconception": "นับไนโตรเจนเพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-045",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "fertilizer-npk",
+      "subtopic": "fertilizer-npk",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 45 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
+      "choices": [
+        "42 g",
+        "21 g",
+        "10.5 g",
+        "24 g",
+        "24 g"
+      ],
+      "correct_index": 1,
+      "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
+      "misconception": "นับไนโตรเจนเพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-046",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "fertilizer-npk",
+      "subtopic": "fertilizer-npk",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 50 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
+      "choices": [
+        "23.3 g",
+        "11.7 g",
+        "26.7 g",
+        "26.7 g",
+        "46.7 g"
+      ],
+      "correct_index": 0,
+      "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
+      "misconception": "นับไนโตรเจนเพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-047",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "fertilizer-npk",
+      "subtopic": "fertilizer-npk",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 55 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
+      "choices": [
+        "12.8 g",
+        "29.3 g",
+        "29.3 g",
+        "51.3 g",
+        "25.7 g"
+      ],
+      "correct_index": 4,
+      "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
+      "misconception": "นับไนโตรเจนเพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-048",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "fertilizer-npk",
+      "subtopic": "fertilizer-npk",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 60 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
+      "choices": [
+        "32 g",
+        "32 g",
+        "56 g",
+        "28 g",
+        "14 g"
+      ],
+      "correct_index": 3,
+      "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
+      "misconception": "นับไนโตรเจนเพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-049",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "fertilizer-npk",
+      "subtopic": "fertilizer-npk",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 65 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
+      "choices": [
+        "34.7 g",
+        "60.7 g",
+        "30.3 g",
+        "15.2 g",
+        "34.7 g"
+      ],
+      "correct_index": 2,
+      "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
+      "misconception": "นับไนโตรเจนเพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-050",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "fertilizer-npk",
+      "subtopic": "fertilizer-npk",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 70 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
+      "choices": [
+        "65.3 g",
+        "32.7 g",
+        "16.3 g",
+        "37.3 g",
+        "37.3 g"
+      ],
+      "correct_index": 1,
+      "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
+      "misconception": "นับไนโตรเจนเพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-051",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "industrial-materials",
+      "subtopic": "industrial-materials",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ข้อความใดสัมพันธ์กับ แก้วโซดาไลม์ มากที่สุด",
+      "choices": [
+        "SiO2, Na2O และ CaO",
+        "ผลิตจาก NaCl บริสุทธิ์เพียงชนิดเดียว",
+        "ต้องอิเล็กโทรลิซิสสารหลอมเหลวเสมอ",
+        "เป็นพอลิเมอร์อินทรีย์สายยาว",
+        "ละลายน้ำได้สมบูรณ์ที่อุณหภูมิห้อง"
+      ],
+      "correct_index": 0,
+      "explanation": "ลักษณะสำคัญของแก้วโซดาไลม์คือ SiO2, Na2O และ CaO",
+      "misconception": "จำวัสดุจากชื่อโดยไม่ดูองค์ประกอบและกระบวนการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-052",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "industrial-materials",
+      "subtopic": "industrial-materials",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ข้อความใดสัมพันธ์กับ ปูนซีเมนต์ปอร์ตแลนด์ มากที่สุด",
+      "choices": [
+        "ผลิตจาก NaCl บริสุทธิ์เพียงชนิดเดียว",
+        "ต้องอิเล็กโทรลิซิสสารหลอมเหลวเสมอ",
+        "เป็นพอลิเมอร์อินทรีย์สายยาว",
+        "ละลายน้ำได้สมบูรณ์ที่อุณหภูมิห้อง",
+        "clinker บดร่วมกับยิปซัม"
+      ],
+      "correct_index": 4,
+      "explanation": "ลักษณะสำคัญของปูนซีเมนต์ปอร์ตแลนด์คือ clinker บดร่วมกับยิปซัม",
+      "misconception": "จำวัสดุจากชื่อโดยไม่ดูองค์ประกอบและกระบวนการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-053",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "industrial-materials",
+      "subtopic": "industrial-materials",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ข้อความใดสัมพันธ์กับ เซรามิก มากที่สุด",
+      "choices": [
+        "ต้องอิเล็กโทรลิซิสสารหลอมเหลวเสมอ",
+        "เป็นพอลิเมอร์อินทรีย์สายยาว",
+        "ละลายน้ำได้สมบูรณ์ที่อุณหภูมิห้อง",
+        "ขึ้นรูปแล้วเผาให้เกิดโครงสร้างแข็ง",
+        "ผลิตจาก NaCl บริสุทธิ์เพียงชนิดเดียว"
+      ],
+      "correct_index": 3,
+      "explanation": "ลักษณะสำคัญของเซรามิกคือ ขึ้นรูปแล้วเผาให้เกิดโครงสร้างแข็ง",
+      "misconception": "จำวัสดุจากชื่อโดยไม่ดูองค์ประกอบและกระบวนการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-054",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "industrial-materials",
+      "subtopic": "industrial-materials",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ข้อความใดสัมพันธ์กับ แก้วบอโรซิลิเกต มากที่สุด",
+      "choices": [
+        "เป็นพอลิเมอร์อินทรีย์สายยาว",
+        "ละลายน้ำได้สมบูรณ์ที่อุณหภูมิห้อง",
+        "เติม B2O3 เพื่อทนการเปลี่ยนอุณหภูมิ",
+        "ผลิตจาก NaCl บริสุทธิ์เพียงชนิดเดียว",
+        "ต้องอิเล็กโทรลิซิสสารหลอมเหลวเสมอ"
+      ],
+      "correct_index": 2,
+      "explanation": "ลักษณะสำคัญของแก้วบอโรซิลิเกตคือ เติม B2O3 เพื่อทนการเปลี่ยนอุณหภูมิ",
+      "misconception": "จำวัสดุจากชื่อโดยไม่ดูองค์ประกอบและกระบวนการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-055",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "industrial-materials",
+      "subtopic": "industrial-materials",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อความใดสัมพันธ์กับ คอนกรีต มากที่สุด",
+      "choices": [
+        "ละลายน้ำได้สมบูรณ์ที่อุณหภูมิห้อง",
+        "ซีเมนต์ น้ำ ทราย และมวลรวมหยาบ",
+        "ผลิตจาก NaCl บริสุทธิ์เพียงชนิดเดียว",
+        "ต้องอิเล็กโทรลิซิสสารหลอมเหลวเสมอ",
+        "เป็นพอลิเมอร์อินทรีย์สายยาว"
+      ],
+      "correct_index": 1,
+      "explanation": "ลักษณะสำคัญของคอนกรีตคือ ซีเมนต์ น้ำ ทราย และมวลรวมหยาบ",
+      "misconception": "จำวัสดุจากชื่อโดยไม่ดูองค์ประกอบและกระบวนการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-056",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "industrial-materials",
+      "subtopic": "industrial-materials",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "วัสดุอุตสาหกรรมชนิดใดมีลักษณะสำคัญคือ “SiO2, Na2O และ CaO”",
+      "choices": [
+        "แก้วโซดาไลม์",
+        "ปูนซีเมนต์ปอร์ตแลนด์",
+        "เซรามิก",
+        "แก้วบอโรซิลิเกต",
+        "คอนกรีต"
+      ],
+      "correct_index": 0,
+      "explanation": "SiO2, Na2O และ CaO เป็นลักษณะจำแนกของแก้วโซดาไลม์",
+      "misconception": "จำองค์ประกอบและกระบวนการผลิตสลับวัสดุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-057",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "industrial-materials",
+      "subtopic": "industrial-materials",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "วัสดุอุตสาหกรรมชนิดใดมีลักษณะสำคัญคือ “clinker บดร่วมกับยิปซัม”",
+      "choices": [
+        "แก้วโซดาไลม์",
+        "เซรามิก",
+        "แก้วบอโรซิลิเกต",
+        "คอนกรีต",
+        "ปูนซีเมนต์ปอร์ตแลนด์"
+      ],
+      "correct_index": 4,
+      "explanation": "clinker บดร่วมกับยิปซัม เป็นลักษณะจำแนกของปูนซีเมนต์ปอร์ตแลนด์",
+      "misconception": "จำองค์ประกอบและกระบวนการผลิตสลับวัสดุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-058",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "industrial-materials",
+      "subtopic": "industrial-materials",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "วัสดุอุตสาหกรรมชนิดใดมีลักษณะสำคัญคือ “ขึ้นรูปแล้วเผาให้เกิดโครงสร้างแข็ง”",
+      "choices": [
+        "ปูนซีเมนต์ปอร์ตแลนด์",
+        "แก้วบอโรซิลิเกต",
+        "คอนกรีต",
+        "เซรามิก",
+        "แก้วโซดาไลม์"
+      ],
+      "correct_index": 3,
+      "explanation": "ขึ้นรูปแล้วเผาให้เกิดโครงสร้างแข็ง เป็นลักษณะจำแนกของเซรามิก",
+      "misconception": "จำองค์ประกอบและกระบวนการผลิตสลับวัสดุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-059",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "industrial-materials",
+      "subtopic": "industrial-materials",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "วัสดุอุตสาหกรรมชนิดใดมีลักษณะสำคัญคือ “เติม B2O3 เพื่อทนการเปลี่ยนอุณหภูมิ”",
+      "choices": [
+        "เซรามิก",
+        "คอนกรีต",
+        "แก้วบอโรซิลิเกต",
+        "แก้วโซดาไลม์",
+        "ปูนซีเมนต์ปอร์ตแลนด์"
+      ],
+      "correct_index": 2,
+      "explanation": "เติม B2O3 เพื่อทนการเปลี่ยนอุณหภูมิ เป็นลักษณะจำแนกของแก้วบอโรซิลิเกต",
+      "misconception": "จำองค์ประกอบและกระบวนการผลิตสลับวัสดุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-060",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "industrial-materials",
+      "subtopic": "industrial-materials",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "element-compounds",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "วัสดุอุตสาหกรรมชนิดใดมีลักษณะสำคัญคือ “ซีเมนต์ น้ำ ทราย และมวลรวมหยาบ”",
+      "choices": [
+        "แก้วบอโรซิลิเกต",
+        "คอนกรีต",
+        "แก้วโซดาไลม์",
+        "ปูนซีเมนต์ปอร์ตแลนด์",
+        "เซรามิก"
+      ],
+      "correct_index": 1,
+      "explanation": "ซีเมนต์ น้ำ ทราย และมวลรวมหยาบ เป็นลักษณะจำแนกของคอนกรีต",
+      "misconception": "จำองค์ประกอบและกระบวนการผลิตสลับวัสดุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-061",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "chlor-alkali",
+      "subtopic": "chlor-alkali",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 2.4 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
+      "choices": [
+        "1.2 mol",
+        "2.4 mol",
+        "4.8 mol",
+        "0.6 mol",
+        "1.2 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
+      "misconception": "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-062",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "chlor-alkali",
+      "subtopic": "chlor-alkali",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 2.8 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
+      "choices": [
+        "2.8 mol",
+        "5.6 mol",
+        "0.7 mol",
+        "1.4 mol",
+        "1.4 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
+      "misconception": "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-063",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "chlor-alkali",
+      "subtopic": "chlor-alkali",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 3.2 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
+      "choices": [
+        "6.4 mol",
+        "0.8 mol",
+        "1.6 mol",
+        "1.6 mol",
+        "3.2 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
+      "misconception": "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-064",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "chlor-alkali",
+      "subtopic": "chlor-alkali",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 3.6 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
+      "choices": [
+        "0.9 mol",
+        "1.8 mol",
+        "1.8 mol",
+        "3.6 mol",
+        "7.2 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
+      "misconception": "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-065",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "chlor-alkali",
+      "subtopic": "chlor-alkali",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 4 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
+      "choices": [
+        "2 mol",
+        "2 mol",
+        "4 mol",
+        "8 mol",
+        "1 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
+      "misconception": "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-066",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "chlor-alkali",
+      "subtopic": "chlor-alkali",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 4.4 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
+      "choices": [
+        "2.2 mol",
+        "4.4 mol",
+        "8.8 mol",
+        "1.1 mol",
+        "2.2 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
+      "misconception": "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-067",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "chlor-alkali",
+      "subtopic": "chlor-alkali",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 4.8 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
+      "choices": [
+        "4.8 mol",
+        "9.6 mol",
+        "1.2 mol",
+        "2.4 mol",
+        "2.4 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
+      "misconception": "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-068",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "chlor-alkali",
+      "subtopic": "chlor-alkali",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 5.2 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
+      "choices": [
+        "10.4 mol",
+        "1.3 mol",
+        "2.6 mol",
+        "2.6 mol",
+        "5.2 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
+      "misconception": "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-069",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "chlor-alkali",
+      "subtopic": "chlor-alkali",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 5.6 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
+      "choices": [
+        "1.4 mol",
+        "2.8 mol",
+        "2.8 mol",
+        "5.6 mol",
+        "11.2 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
+      "misconception": "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-070",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "chlor-alkali",
+      "subtopic": "chlor-alkali",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 6 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
+      "choices": [
+        "3 mol",
+        "3 mol",
+        "6 mol",
+        "12 mol",
+        "1.5 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
+      "misconception": "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-071",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "green-chemistry",
+      "subtopic": "green-chemistry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม 55 และผลิตภัณฑ์ทั้งหมดรวม 76 g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์",
+      "choices": [
+        "72.4%",
+        "27.6%",
+        "0.55%",
+        "138%",
+        "36.2%"
+      ],
+      "correct_index": 0,
+      "explanation": "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100",
+      "misconception": "ใช้ percent yield แทน atom economy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-072",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "green-chemistry",
+      "subtopic": "green-chemistry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม 60 และผลิตภัณฑ์ทั้งหมดรวม 82 g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์",
+      "choices": [
+        "26.8%",
+        "0.6%",
+        "137%",
+        "36.6%",
+        "73.2%"
+      ],
+      "correct_index": 4,
+      "explanation": "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100",
+      "misconception": "ใช้ percent yield แทน atom economy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-073",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "green-chemistry",
+      "subtopic": "green-chemistry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม 65 และผลิตภัณฑ์ทั้งหมดรวม 88 g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์",
+      "choices": [
+        "0.65%",
+        "135%",
+        "36.9%",
+        "73.9%",
+        "26.1%"
+      ],
+      "correct_index": 3,
+      "explanation": "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100",
+      "misconception": "ใช้ percent yield แทน atom economy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-074",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "green-chemistry",
+      "subtopic": "green-chemistry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม 70 และผลิตภัณฑ์ทั้งหมดรวม 94 g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์",
+      "choices": [
+        "134%",
+        "37.2%",
+        "74.5%",
+        "25.5%",
+        "0.7%"
+      ],
+      "correct_index": 2,
+      "explanation": "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100",
+      "misconception": "ใช้ percent yield แทน atom economy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-075",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "green-chemistry",
+      "subtopic": "green-chemistry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม 75 และผลิตภัณฑ์ทั้งหมดรวม 100 g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์",
+      "choices": [
+        "37.5%",
+        "75%",
+        "25%",
+        "0.75%",
+        "133%"
+      ],
+      "correct_index": 1,
+      "explanation": "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100",
+      "misconception": "ใช้ percent yield แทน atom economy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-076",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "green-chemistry",
+      "subtopic": "green-chemistry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม 80 และผลิตภัณฑ์ทั้งหมดรวม 106 g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์",
+      "choices": [
+        "75.5%",
+        "24.5%",
+        "0.8%",
+        "133%",
+        "37.7%"
+      ],
+      "correct_index": 0,
+      "explanation": "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100",
+      "misconception": "ใช้ percent yield แทน atom economy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-077",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "green-chemistry",
+      "subtopic": "green-chemistry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม 85 และผลิตภัณฑ์ทั้งหมดรวม 112 g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์",
+      "choices": [
+        "24.1%",
+        "0.85%",
+        "132%",
+        "37.9%",
+        "75.9%"
+      ],
+      "correct_index": 4,
+      "explanation": "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100",
+      "misconception": "ใช้ percent yield แทน atom economy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-078",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "green-chemistry",
+      "subtopic": "green-chemistry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม 90 และผลิตภัณฑ์ทั้งหมดรวม 118 g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์",
+      "choices": [
+        "0.9%",
+        "131%",
+        "38.1%",
+        "76.3%",
+        "23.7%"
+      ],
+      "correct_index": 3,
+      "explanation": "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100",
+      "misconception": "ใช้ percent yield แทน atom economy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-079",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "green-chemistry",
+      "subtopic": "green-chemistry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม 95 และผลิตภัณฑ์ทั้งหมดรวม 124 g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์",
+      "choices": [
+        "131%",
+        "38.3%",
+        "76.6%",
+        "23.4%",
+        "0.95%"
+      ],
+      "correct_index": 2,
+      "explanation": "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100",
+      "misconception": "ใช้ percent yield แทน atom economy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "IND-080",
+      "unit_id": "industrial-chemistry",
+      "topic": "เคมีอุตสาหกรรม",
+      "blueprint_subtopic_id": "green-chemistry",
+      "subtopic": "green-chemistry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "industrial",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม 100 และผลิตภัณฑ์ทั้งหมดรวม 130 g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์",
+      "choices": [
+        "38.5%",
+        "76.9%",
+        "23.1%",
+        "1%",
+        "130%"
+      ],
+      "correct_index": 1,
+      "explanation": "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100",
+      "misconception": "ใช้ percent yield แทน atom economy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    }
+  ]
+}

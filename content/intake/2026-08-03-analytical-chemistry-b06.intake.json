@@ -1,0 +1,716 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-analytical-chemistry-b06",
+    "title": "เคมีวิเคราะห์เชิงปริมาณ — Batch 06",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีวิเคราะห์ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตาราง ตัวเลือก และเฉลยเขียนใหม่ ใช้หลักเคมีวิเคราะห์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ANA-101",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "potentiometry-electroanalysis",
+      "subtopic": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "potentiometry วัดปริมาณใด",
+      "explanation": "โพเทนชิโอเมตรีวัดศักย์เซลล์ระหว่าง indicator electrode กับ reference electrode โดยดึงกระแสน้อยมาก",
+      "misconception": "สับสนกับ voltammetry ที่วัดกระแส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ความต่างศักย์ที่กระแสแทบเป็นศูนย์",
+        "กระแสสูงสุดจาก electrolysis",
+        "มวลตะกอน",
+        "ความร้อนปฏิกิริยา"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-102",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "potentiometry-electroanalysis",
+      "subtopic": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "reference electrode ที่ดีควรมีสมบัติใด",
+      "explanation": "reference ให้จุดอ้างอิงคงที่เพื่อให้การเปลี่ยนศักย์มาจาก indicator electrode เป็นหลัก",
+      "misconception": "เลือก reference ที่ไวต่อไอออนเดียวกับ indicator",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ศักย์คงที่และไม่ขึ้นกับ analyte ภายใต้การใช้งาน",
+        "ตอบสนองต่อ analyte มากที่สุด",
+        "มีความต้านทานเป็นศูนย์เสมอ",
+        "ไม่มีสารละลายภายใน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-103",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "potentiometry-electroanalysis",
+      "subtopic": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "สมการ Nernst แสดงความสัมพันธ์ระหว่างศักย์กับอะไร",
+      "explanation": "ศักย์เปลี่ยนเชิงลอการิทึมกับ activity ผ่านพจน์ $RT/nF$ จึงต้องสอบเทียบอย่างเหมาะสม",
+      "misconception": "ใช้ความเข้มข้นเชิงเส้นตรงกับ mV โดยไม่ log",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ลอการิทึมของ activity หรือ reaction quotient",
+        "มวลตัวอย่างโดยตรง",
+        "สีของสารละลาย",
+        "พื้นที่พีก chromatography"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-104",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "potentiometry-electroanalysis",
+      "subtopic": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "เหตุใด ionic strength adjuster ใช้กับ ion-selective electrode",
+      "explanation": "การตอบสนองขึ้นกับ activity จึงควบคุม ionic strength และบางครั้ง pH/interference ให้สอดคล้องระหว่างมาตรฐานกับตัวอย่าง",
+      "misconception": "เติมสารปรับ ionic strength ไม่เท่ากันในมาตรฐานและตัวอย่าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ทำให้ ionic strength และสภาวะ matrix ของมาตรฐานกับตัวอย่างใกล้กัน",
+        "เพิ่มจำนวนโมล analyte",
+        "ทำให้อิเล็กโทรดไม่ต้องสอบเทียบ",
+        "เปลี่ยนประจุไอออน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-105",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "potentiometry-electroanalysis",
+      "subtopic": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "electrode slope แย่ลงจากค่า Nernstian อาจบ่งชี้อะไร",
+      "explanation": "slope เป็น system suitability สำคัญ ความเบี่ยงเบนอาจมาจากอิเล็กโทรด มาตรฐาน อุณหภูมิ และการเตรียม",
+      "misconception": "ใช้ calibration แม้ slope ผิดเกณฑ์เพราะเส้นยังตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "membrane เสื่อม สกปรก สภาวะไม่คงที่ หรือ calibration ผิด",
+        "analyte บริสุทธิ์ขึ้นเสมอ",
+        "reference สมบูรณ์แน่นอน",
+        "ไม่มีผลต่อผลวิเคราะห์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-106",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "potentiometry-electroanalysis",
+      "subtopic": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "อิเล็กโทรดให้เส้น $E=200-59.2\\log C$ mV เมื่อ $C=1.00\\times10^{-3}$ จงหา E",
+      "explanation": "$\\log(10^{-3})=-3$\n\n$E=200-59.2(-3)=377.6\\ \\mathrm{mV}$",
+      "misconception": "แทน $10^{-3}$ แทนค่า log โดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 377.6,
+        "unit": "mV",
+        "tolerance": 0.2
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 377.6
+      }
+    },
+    {
+      "id": "ANA-107",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "potentiometry-electroanalysis",
+      "subtopic": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "เส้นสอบเทียบ $E=120+30.0\\log C$ และวัด E=60.0 mV จงหา C",
+      "explanation": "$\\log C=(60.0-120)/30.0=-2.00$\n\nดังนั้น $C=10^{-2}=0.0100$",
+      "misconception": "หยุดที่ค่า log C แล้วรายงานเป็นความเข้มข้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.01,
+        "unit": "concentration unit",
+        "tolerance": 0.0002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.01
+      }
+    },
+    {
+      "id": "ANA-108",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "potentiometry-electroanalysis",
+      "subtopic": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "แยก concentration กับ activity ใน electroanalysis",
+      "explanation": "อิเล็กโทรดตอบสนองต่อ activity การควบคุม ionic strength จึงทำให้ความสัมพันธ์กับ concentration ทำซ้ำได้ดีขึ้น",
+      "misconception": "ถือว่า activity เท่ากับ concentration ทุกความเข้มข้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "concentration คือปริมาณต่อปริมาตร ส่วน activity คือความเข้มข้นเชิงประสิทธิผลที่รวม interaction ของไอออนผ่าน activity coefficient",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-109",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "potentiometry-electroanalysis",
+      "subtopic": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วางแผนวัด fluoride ด้วย ISE",
+      "explanation": "เตรียมมาตรฐานครอบคลุมช่วง เติม TISAB เท่ากัน สอบเทียบ E กับ log concentration ตรวจ slope แล้ววัดตัวอย่างและ QC\n\nเกณฑ์ตรวจคำตอบ: condition electrode ตามคู่มือ\n\nเตรียม blank และมาตรฐานหลายระดับ\n\nเติม TISAB อัตราส่วนคงที่และรอสมดุล\n\nตรวจ slope กับ drift\n\nวัด sample duplicate spike และ standard check",
+      "misconception": "วัดตัวอย่างก่อนสอบเทียบและเติม TISAB เฉพาะตัวอย่าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เตรียมมาตรฐานครอบคลุมช่วง เติม TISAB เท่ากัน สอบเทียบ E กับ log concentration ตรวจ slope แล้ววัดตัวอย่างและ QC",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-110",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "potentiometry-electroanalysis",
+      "subtopic": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ศักย์ drift ช้าและค่าซ้ำไม่ดี จงวิเคราะห์สาเหตุ",
+      "explanation": "ตรวจเวลาเข้าสมดุล อุณหภูมิ การกวน junction อุดตัน membrane สกปรก ionic strength และ carryover\n\nเกณฑ์ตรวจคำตอบ: กำหนดเกณฑ์ stable reading\n\nล้างและ blot อย่างถูกวิธี\n\nตรวจ reference filling solution กับ junction\n\nควบคุมอุณหภูมิและการกวน\n\nสอบเทียบใหม่และวัด QC",
+      "misconception": "อ่านค่าเร็วขึ้นเพื่อให้จบก่อน drift โดยไม่แก้สาเหตุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตรวจเวลาเข้าสมดุล อุณหภูมิ การกวน junction อุดตัน membrane สกปรก ionic strength และ carryover",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-111",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "method-validation-quality-control",
+      "subtopic": "validation, blank, recovery, LOD/LOQ และ quality control",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "accuracy ของวิธีประเมินได้ด้วยอะไร",
+      "explanation": "ความใกล้ค่าจริงต้องมีค่าอ้างอิงหรือการเติมทราบค่า ส่วน precision เพียงอย่างเดียวไม่บอก bias",
+      "misconception": "ใช้ค่าซ้ำชิดกันเป็นหลักฐานความแม่น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "certified reference material หรือ spike recovery ที่เหมาะสม",
+        "ส่วนเบี่ยงเบนมาตรฐานอย่างเดียว",
+        "จำนวนเลขนัยสำคัญ",
+        "ความชัน calibration เท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-112",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "method-validation-quality-control",
+      "subtopic": "validation, blank, recovery, LOD/LOQ และ quality control",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "precision ควรประเมินอย่างไร",
+      "explanation": "repeatability และ intermediate precision ต้องนิยามเงื่อนไขการทำซ้ำ แล้ววัดการกระจายด้วยสถิติ",
+      "misconception": "รายงานเฉพาะค่าเฉลี่ยโดยไม่มีจำนวนซ้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ทำซ้ำภายใต้เงื่อนไขที่กำหนดและรายงาน SD หรือ RSD",
+        "เทียบค่ารับรองครั้งเดียว",
+        "ดูสีสารละลาย",
+        "ใช้ blank ค่าเดียว"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-113",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "method-validation-quality-control",
+      "subtopic": "validation, blank, recovery, LOD/LOQ และ quality control",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "LOD ต่างจาก LOQ อย่างไร",
+      "explanation": "ขีดจำกัดการหาปริมาณต้องมี precision และ accuracy เพียงพอ จึงมักสูงกว่าขีดจำกัดการตรวจพบ",
+      "misconception": "ใช้สูตรคูณค่า blank โดยไม่ตรวจ performance จริง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "LOD เน้นตรวจพบ ส่วน LOQ ต้องหาปริมาณได้ด้วยคุณภาพที่ยอมรับ",
+        "สองคำเหมือนกัน",
+        "LOQ ต่ำกว่า LOD เสมอ",
+        "LOD คือค่าสูงสุดของช่วง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-114",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "method-validation-quality-control",
+      "subtopic": "validation, blank, recovery, LOD/LOQ และ quality control",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "control sample หลุด control limit ควรทำอย่างไร",
+      "explanation": "QC ที่ไม่ผ่านบ่งชี้ว่ากระบวนการอาจ out of control ต้องสืบสวนและประเมินผลที่ได้รับผลกระทบ",
+      "misconception": "มอง QC เป็นข้อมูลตกแต่งที่ตัดทิ้งได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "หยุดประเมินผลตัวอย่าง ตรวจสาเหตุและแก้ก่อนปล่อยผล",
+        "ลบจุด QC แล้วทำต่อ",
+        "ปรับผลตัวอย่างให้ QC ตรง",
+        "ปล่อยผลหาก calibration R2 สูง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-115",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "method-validation-quality-control",
+      "subtopic": "validation, blank, recovery, LOD/LOQ และ quality control",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "robustness study ทดสอบอะไร",
+      "explanation": "robustness ประเมินว่าวิธียังคงผลยอมรับเมื่อ pH เวลา อัตราการไหล หรือเงื่อนไขเล็กน้อยเปลี่ยน",
+      "misconception": "เปลี่ยนหลายตัวแปรมากจนไม่รู้สาเหตุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ผลจากการเปลี่ยนพารามิเตอร์เล็กน้อยอย่างตั้งใจ",
+        "ความแตกต่างระหว่างห้องปฏิบัติการทั่วโลกเท่านั้น",
+        "ค่าจริงของตัวอย่าง",
+        "จำนวนไอออนในสมการ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-116",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "method-validation-quality-control",
+      "subtopic": "validation, blank, recovery, LOD/LOQ และ quality control",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "วัด spike เดิม 10.0 mg/L หลังเติม 5.00 mg/L ได้ 14.5 mg/L จงหา recovery ของ spike",
+      "explanation": "ปริมาณที่กู้คืนจาก spike $=14.5-10.0=4.5$ mg/L\n\nrecovery $=(4.5/5.00)(100)=90.0\\%$",
+      "misconception": "ใช้ค่าหลัง spike ทั้งหมดหารค่าที่เติม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 90,
+        "unit": "%",
+        "tolerance": 0.2
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 90
+      }
+    },
+    {
+      "id": "ANA-117",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "method-validation-quality-control",
+      "subtopic": "validation, blank, recovery, LOD/LOQ และ quality control",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ผลซ้ำมีค่าเฉลี่ย 20.0 และ SD 0.50 จงหา RSD",
+      "explanation": "$RSD=(s/\\bar{x})(100)$\n\n$=(0.50/20.0)(100)=2.50\\%$",
+      "misconception": "หารค่าเฉลี่ยด้วยส่วนเบี่ยงเบนมาตรฐาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2.5,
+        "unit": "%",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2.5
+      }
+    },
+    {
+      "id": "ANA-118",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "method-validation-quality-control",
+      "subtopic": "validation, blank, recovery, LOD/LOQ และ quality control",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "แยก validation กับ routine quality control",
+      "explanation": "วิธีที่ผ่าน validation ยังต้องมี blanks standards duplicates spikes และ control chart ตามความเสี่ยง",
+      "misconception": "คิดว่าผ่าน validation ครั้งเดียวแล้วไม่ต้องตรวจอีก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "validation พิสูจน์ว่าวิธีเหมาะกับวัตถุประสงค์ก่อนใช้งาน ส่วน routine QC เฝ้าระวังว่าวิธียังอยู่ในการควบคุมระหว่างงานประจำ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-119",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "method-validation-quality-control",
+      "subtopic": "validation, blank, recovery, LOD/LOQ และ quality control",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วาง validation plan สำหรับวิธีเชิงปริมาณใหม่",
+      "explanation": "กำหนด intended use และเกณฑ์ล่วงหน้า แล้วประเมิน selectivity linearity range accuracy precision LOD/LOQ robustness และ measurement uncertainty\n\nเกณฑ์ตรวจคำตอบ: ระบุ matrix ช่วง และ decision limit\n\nใช้มาตรฐานกับตัวอย่างจริงหลายระดับ\n\nกำหนดจำนวนซ้ำและสถิติ\n\nบันทึก deviations และ acceptance criteria\n\nอนุมัติก่อน routine use",
+      "misconception": "ทำการทดลองก่อนแล้วตั้งเกณฑ์ตามผลที่ได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "กำหนด intended use และเกณฑ์ล่วงหน้า แล้วประเมิน selectivity linearity range accuracy precision LOD/LOQ robustness และ measurement uncertainty",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-120",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "method-validation-quality-control",
+      "subtopic": "validation, blank, recovery, LOD/LOQ และ quality control",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "QC sample ให้แนวโน้มสูงขึ้นต่อเนื่องแต่ยังไม่เกิน limit จงตัดสินใจอย่างไร",
+      "explanation": "ถือเป็นสัญญาณเตือนของ drift ควรใช้กฎแนวโน้ม ตรวจ calibration reagent และเครื่องมือก่อนเกิด out-of-control\n\nเกณฑ์ตรวจคำตอบ: พล็อต control chart และใช้ trend rules\n\nตรวจอายุ stock และมาตรฐาน\n\nตรวจ drift ของเครื่องและ blank\n\nทวนผลตัวอย่างช่วงที่ได้รับผล\n\nทำ corrective action พร้อมบันทึก",
+      "misconception": "รอจนเกิน control limit แล้วค่อยตรวจ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ถือเป็นสัญญาณเตือนของ drift ควรใช้กฎแนวโน้ม ตรวจ calibration reagent และเครื่องมือก่อนเกิด out-of-control",
+        "unit": ""
+      }
+    }
+  ]
+}

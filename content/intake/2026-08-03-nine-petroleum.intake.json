@@ -1,0 +1,3306 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-nine-petroleum",
+    "title": "9 วิชาสามัญ — เชื้อเพลิงและปิโตรเคมี",
+    "created_by": "CHEM P'M admission exam pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตามโครงสร้างข้อสอบทางการ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "ใช้เอกสารทางการเฉพาะจำนวนข้อ รูปแบบ เวลา และขอบเขตทักษะ; สถานการณ์ ตัวเลข ตัวเลือก และเฉลยเขียนใหม่ทั้งหมด"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "PET-001",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fractional-distillation",
+      "subtopic": "fractional-distillation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ไฮโดรคาร์บอนโดยประมาณมี 3 อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด",
+      "choices": [
+        "แก๊สโรงกลั่น",
+        "เบนซิน",
+        "เคโรซีน",
+        "น้ำมันหนัก",
+        "น้ำมันหล่อลื่น"
+      ],
+      "correct_index": 0,
+      "explanation": "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น",
+      "misconception": "เรียงส่วนกลั่นกลับทิศกับจุดเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-002",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fractional-distillation",
+      "subtopic": "fractional-distillation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ไฮโดรคาร์บอนโดยประมาณมี 5 อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด",
+      "choices": [
+        "แก๊สโรงกลั่น",
+        "เคโรซีน",
+        "น้ำมันหนัก",
+        "น้ำมันหล่อลื่น",
+        "เบนซิน"
+      ],
+      "correct_index": 4,
+      "explanation": "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น",
+      "misconception": "เรียงส่วนกลั่นกลับทิศกับจุดเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-003",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fractional-distillation",
+      "subtopic": "fractional-distillation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ไฮโดรคาร์บอนโดยประมาณมี 7 อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด",
+      "choices": [
+        "เคโรซีน",
+        "น้ำมันหนัก",
+        "น้ำมันหล่อลื่น",
+        "เบนซิน",
+        "แก๊สโรงกลั่น"
+      ],
+      "correct_index": 3,
+      "explanation": "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น",
+      "misconception": "เรียงส่วนกลั่นกลับทิศกับจุดเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-004",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fractional-distillation",
+      "subtopic": "fractional-distillation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ไฮโดรคาร์บอนโดยประมาณมี 9 อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด",
+      "choices": [
+        "น้ำมันหนัก",
+        "น้ำมันหล่อลื่น",
+        "เบนซิน",
+        "แก๊สโรงกลั่น",
+        "เคโรซีน"
+      ],
+      "correct_index": 2,
+      "explanation": "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น",
+      "misconception": "เรียงส่วนกลั่นกลับทิศกับจุดเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-005",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fractional-distillation",
+      "subtopic": "fractional-distillation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ไฮโดรคาร์บอนโดยประมาณมี 11 อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด",
+      "choices": [
+        "น้ำมันหล่อลื่น",
+        "เคโรซีน",
+        "แก๊สโรงกลั่น",
+        "เบนซิน",
+        "น้ำมันหนัก"
+      ],
+      "correct_index": 1,
+      "explanation": "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น",
+      "misconception": "เรียงส่วนกลั่นกลับทิศกับจุดเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-006",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fractional-distillation",
+      "subtopic": "fractional-distillation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ไฮโดรคาร์บอนโดยประมาณมี 13 อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด",
+      "choices": [
+        "เคโรซีน",
+        "แก๊สโรงกลั่น",
+        "เบนซิน",
+        "น้ำมันหนัก",
+        "น้ำมันหล่อลื่น"
+      ],
+      "correct_index": 0,
+      "explanation": "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น",
+      "misconception": "เรียงส่วนกลั่นกลับทิศกับจุดเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-007",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fractional-distillation",
+      "subtopic": "fractional-distillation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ไฮโดรคาร์บอนโดยประมาณมี 15 อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด",
+      "choices": [
+        "แก๊สโรงกลั่น",
+        "เบนซิน",
+        "น้ำมันหนัก",
+        "น้ำมันหล่อลื่น",
+        "เคโรซีน"
+      ],
+      "correct_index": 4,
+      "explanation": "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น",
+      "misconception": "เรียงส่วนกลั่นกลับทิศกับจุดเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-008",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fractional-distillation",
+      "subtopic": "fractional-distillation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ไฮโดรคาร์บอนโดยประมาณมี 17 อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด",
+      "choices": [
+        "เบนซิน",
+        "เคโรซีน",
+        "น้ำมันหล่อลื่น",
+        "น้ำมันหนัก",
+        "แก๊สโรงกลั่น"
+      ],
+      "correct_index": 3,
+      "explanation": "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น",
+      "misconception": "เรียงส่วนกลั่นกลับทิศกับจุดเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-009",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fractional-distillation",
+      "subtopic": "fractional-distillation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ไฮโดรคาร์บอนโดยประมาณมี 19 อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด",
+      "choices": [
+        "เคโรซีน",
+        "น้ำมันหล่อลื่น",
+        "น้ำมันหนัก",
+        "แก๊สโรงกลั่น",
+        "เบนซิน"
+      ],
+      "correct_index": 2,
+      "explanation": "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น",
+      "misconception": "เรียงส่วนกลั่นกลับทิศกับจุดเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-010",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fractional-distillation",
+      "subtopic": "fractional-distillation",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ไฮโดรคาร์บอนโดยประมาณมี 21 อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด",
+      "choices": [
+        "น้ำมันหล่อลื่น",
+        "น้ำมันหนัก",
+        "แก๊สโรงกลั่น",
+        "เบนซิน",
+        "เคโรซีน"
+      ],
+      "correct_index": 1,
+      "explanation": "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น",
+      "misconception": "เรียงส่วนกลั่นกลับทิศกับจุดเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-011",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "cracking-balance",
+      "subtopic": "cracking-balance",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "cracking ของ $C_9H_20$ ให้ $C_3H_8$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม",
+      "choices": [
+        "6",
+        "3",
+        "9",
+        "7",
+        "5"
+      ],
+      "correct_index": 0,
+      "explanation": "คาร์บอนรวมต้องคงเดิม จึงเหลือ 9-3=6 อะตอม",
+      "misconception": "นับไฮโดรเจนก่อนตรวจคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-012",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "cracking-balance",
+      "subtopic": "cracking-balance",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "cracking ของ $C_10H_22$ ให้ $C_4H_10$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม",
+      "choices": [
+        "4",
+        "10",
+        "7",
+        "5",
+        "6"
+      ],
+      "correct_index": 4,
+      "explanation": "คาร์บอนรวมต้องคงเดิม จึงเหลือ 10-4=6 อะตอม",
+      "misconception": "นับไฮโดรเจนก่อนตรวจคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-013",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "cracking-balance",
+      "subtopic": "cracking-balance",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "cracking ของ $C_11H_24$ ให้ $C_5H_12$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม",
+      "choices": [
+        "11",
+        "7",
+        "5",
+        "6",
+        "5"
+      ],
+      "correct_index": 3,
+      "explanation": "คาร์บอนรวมต้องคงเดิม จึงเหลือ 11-5=6 อะตอม",
+      "misconception": "นับไฮโดรเจนก่อนตรวจคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-014",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "cracking-balance",
+      "subtopic": "cracking-balance",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "cracking ของ $C_12H_26$ ให้ $C_2H_6$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม",
+      "choices": [
+        "11",
+        "9",
+        "10",
+        "2",
+        "12"
+      ],
+      "correct_index": 2,
+      "explanation": "คาร์บอนรวมต้องคงเดิม จึงเหลือ 12-2=10 อะตอม",
+      "misconception": "นับไฮโดรเจนก่อนตรวจคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-015",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "cracking-balance",
+      "subtopic": "cracking-balance",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "cracking ของ $C_13H_28$ ให้ $C_3H_8$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม",
+      "choices": [
+        "9",
+        "10",
+        "3",
+        "13",
+        "11"
+      ],
+      "correct_index": 1,
+      "explanation": "คาร์บอนรวมต้องคงเดิม จึงเหลือ 13-3=10 อะตอม",
+      "misconception": "นับไฮโดรเจนก่อนตรวจคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-016",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "cracking-balance",
+      "subtopic": "cracking-balance",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "cracking ของ $C_14H_30$ ให้ $C_4H_10$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม",
+      "choices": [
+        "10",
+        "4",
+        "14",
+        "11",
+        "9"
+      ],
+      "correct_index": 0,
+      "explanation": "คาร์บอนรวมต้องคงเดิม จึงเหลือ 14-4=10 อะตอม",
+      "misconception": "นับไฮโดรเจนก่อนตรวจคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-017",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "cracking-balance",
+      "subtopic": "cracking-balance",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "cracking ของ $C_15H_32$ ให้ $C_5H_12$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม",
+      "choices": [
+        "5",
+        "15",
+        "11",
+        "9",
+        "10"
+      ],
+      "correct_index": 4,
+      "explanation": "คาร์บอนรวมต้องคงเดิม จึงเหลือ 15-5=10 อะตอม",
+      "misconception": "นับไฮโดรเจนก่อนตรวจคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-018",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "cracking-balance",
+      "subtopic": "cracking-balance",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "cracking ของ $C_16H_34$ ให้ $C_2H_6$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม",
+      "choices": [
+        "16",
+        "15",
+        "13",
+        "14",
+        "2"
+      ],
+      "correct_index": 3,
+      "explanation": "คาร์บอนรวมต้องคงเดิม จึงเหลือ 16-2=14 อะตอม",
+      "misconception": "นับไฮโดรเจนก่อนตรวจคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-019",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "cracking-balance",
+      "subtopic": "cracking-balance",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "cracking ของ $C_17H_36$ ให้ $C_3H_8$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม",
+      "choices": [
+        "15",
+        "13",
+        "14",
+        "3",
+        "17"
+      ],
+      "correct_index": 2,
+      "explanation": "คาร์บอนรวมต้องคงเดิม จึงเหลือ 17-3=14 อะตอม",
+      "misconception": "นับไฮโดรเจนก่อนตรวจคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-020",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "cracking-balance",
+      "subtopic": "cracking-balance",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "cracking ของ $C_18H_38$ ให้ $C_4H_10$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม",
+      "choices": [
+        "13",
+        "14",
+        "4",
+        "18",
+        "15"
+      ],
+      "correct_index": 1,
+      "explanation": "คาร์บอนรวมต้องคงเดิม จึงเหลือ 18-4=14 อะตอม",
+      "misconception": "นับไฮโดรเจนก่อนตรวจคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-021",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "combustion-stoichiometry",
+      "subtopic": "combustion-stoichiometry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "การเผาไหม้สมบูรณ์ของ $C_3H_8$ หนึ่งโมลต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "5 mol",
+        "3 mol",
+        "4 mol",
+        "7 mol",
+        "2.5 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ดุล C และ H ก่อน จะได้ $O_2=x+y/4=5$ mol",
+      "misconception": "ใช้ y/2 แทน y/4",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-022",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "combustion-stoichiometry",
+      "subtopic": "combustion-stoichiometry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "การเผาไหม้สมบูรณ์ของ $C_4H_10$ หนึ่งโมลต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "4 mol",
+        "5 mol",
+        "9 mol",
+        "3.25 mol",
+        "6.5 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "ดุล C และ H ก่อน จะได้ $O_2=x+y/4=6.5$ mol",
+      "misconception": "ใช้ y/2 แทน y/4",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-023",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "combustion-stoichiometry",
+      "subtopic": "combustion-stoichiometry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "การเผาไหม้สมบูรณ์ของ $C_5H_12$ หนึ่งโมลต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "6 mol",
+        "11 mol",
+        "4 mol",
+        "8 mol",
+        "5 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "ดุล C และ H ก่อน จะได้ $O_2=x+y/4=8$ mol",
+      "misconception": "ใช้ y/2 แทน y/4",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-024",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "combustion-stoichiometry",
+      "subtopic": "combustion-stoichiometry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "การเผาไหม้สมบูรณ์ของ $C_6H_14$ หนึ่งโมลต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "13 mol",
+        "4.75 mol",
+        "9.5 mol",
+        "6 mol",
+        "7 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "ดุล C และ H ก่อน จะได้ $O_2=x+y/4=9.5$ mol",
+      "misconception": "ใช้ y/2 แทน y/4",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-025",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "combustion-stoichiometry",
+      "subtopic": "combustion-stoichiometry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "การเผาไหม้สมบูรณ์ของ $C_7H_16$ หนึ่งโมลต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "5.5 mol",
+        "11 mol",
+        "7 mol",
+        "8 mol",
+        "15 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "ดุล C และ H ก่อน จะได้ $O_2=x+y/4=11$ mol",
+      "misconception": "ใช้ y/2 แทน y/4",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-026",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "combustion-stoichiometry",
+      "subtopic": "combustion-stoichiometry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "การเผาไหม้สมบูรณ์ของ $C_2H_6$ หนึ่งโมลต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "3.5 mol",
+        "2 mol",
+        "3 mol",
+        "5 mol",
+        "1.75 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ดุล C และ H ก่อน จะได้ $O_2=x+y/4=3.5$ mol",
+      "misconception": "ใช้ y/2 แทน y/4",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-027",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "combustion-stoichiometry",
+      "subtopic": "combustion-stoichiometry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "แอลเคนหนึ่งโมลใช้ $O_2$ 5 mol ในการเผาไหม้สมบูรณ์ แอลเคนนี้มีคาร์บอนกี่อะตอมต่อโมเลกุล",
+      "choices": [
+        "4",
+        "2",
+        "5",
+        "8",
+        "3"
+      ],
+      "correct_index": 4,
+      "explanation": "สำหรับแอลเคน $C_xH_{2x+2}$ ต้องใช้ $O_2=(3x+1)/2$ จึงแก้ได้ $x=3$",
+      "misconception": "ใช้จำนวนโมลออกซิเจนเป็นจำนวนคาร์บอนโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-028",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "combustion-stoichiometry",
+      "subtopic": "combustion-stoichiometry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "แอลเคนหนึ่งโมลใช้ $O_2$ 6.5 mol ในการเผาไหม้สมบูรณ์ แอลเคนนี้มีคาร์บอนกี่อะตอมต่อโมเลกุล",
+      "choices": [
+        "3",
+        "6.5",
+        "10",
+        "4",
+        "5"
+      ],
+      "correct_index": 3,
+      "explanation": "สำหรับแอลเคน $C_xH_{2x+2}$ ต้องใช้ $O_2=(3x+1)/2$ จึงแก้ได้ $x=4$",
+      "misconception": "ใช้จำนวนโมลออกซิเจนเป็นจำนวนคาร์บอนโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-029",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "combustion-stoichiometry",
+      "subtopic": "combustion-stoichiometry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "แอลเคนหนึ่งโมลใช้ $O_2$ 8 mol ในการเผาไหม้สมบูรณ์ แอลเคนนี้มีคาร์บอนกี่อะตอมต่อโมเลกุล",
+      "choices": [
+        "8",
+        "12",
+        "5",
+        "6",
+        "4"
+      ],
+      "correct_index": 2,
+      "explanation": "สำหรับแอลเคน $C_xH_{2x+2}$ ต้องใช้ $O_2=(3x+1)/2$ จึงแก้ได้ $x=5$",
+      "misconception": "ใช้จำนวนโมลออกซิเจนเป็นจำนวนคาร์บอนโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-030",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "combustion-stoichiometry",
+      "subtopic": "combustion-stoichiometry",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "แอลเคนหนึ่งโมลใช้ $O_2$ 9.5 mol ในการเผาไหม้สมบูรณ์ แอลเคนนี้มีคาร์บอนกี่อะตอมต่อโมเลกุล",
+      "choices": [
+        "14",
+        "6",
+        "7",
+        "5",
+        "9.5"
+      ],
+      "correct_index": 1,
+      "explanation": "สำหรับแอลเคน $C_xH_{2x+2}$ ต้องใช้ $O_2=(3x+1)/2$ จึงแก้ได้ $x=6$",
+      "misconception": "ใช้จำนวนโมลออกซิเจนเป็นจำนวนคาร์บอนโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-031",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "heating-value",
+      "subtopic": "heating-value",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ใช้เชื้อเพลิง 1.5 kg ค่าความร้อน 41 MJ kg$^{-1}$ ในระบบประสิทธิภาพ 62% จะได้พลังงานใช้ประโยชน์กี่ MJ",
+      "choices": [
+        "38.1 MJ",
+        "61.5 MJ",
+        "27.3 MJ",
+        "0.381 MJ",
+        "99.2 MJ"
+      ],
+      "correct_index": 0,
+      "explanation": "พลังงานใช้ประโยชน์ = มวล × ค่าความร้อน × ประสิทธิภาพ",
+      "misconception": "ลืมแปลงเปอร์เซ็นต์ประสิทธิภาพเป็นเศษส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-032",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "heating-value",
+      "subtopic": "heating-value",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ใช้เชื้อเพลิง 2 kg ค่าความร้อน 42 MJ kg$^{-1}$ ในระบบประสิทธิภาพ 64% จะได้พลังงานใช้ประโยชน์กี่ MJ",
+      "choices": [
+        "84 MJ",
+        "21 MJ",
+        "0.538 MJ",
+        "131 MJ",
+        "53.8 MJ"
+      ],
+      "correct_index": 4,
+      "explanation": "พลังงานใช้ประโยชน์ = มวล × ค่าความร้อน × ประสิทธิภาพ",
+      "misconception": "ลืมแปลงเปอร์เซ็นต์ประสิทธิภาพเป็นเศษส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-033",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "heating-value",
+      "subtopic": "heating-value",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ใช้เชื้อเพลิง 2.5 kg ค่าความร้อน 43 MJ kg$^{-1}$ ในระบบประสิทธิภาพ 66% จะได้พลังงานใช้ประโยชน์กี่ MJ",
+      "choices": [
+        "17.2 MJ",
+        "0.709 MJ",
+        "163 MJ",
+        "70.9 MJ",
+        "108 MJ"
+      ],
+      "correct_index": 3,
+      "explanation": "พลังงานใช้ประโยชน์ = มวล × ค่าความร้อน × ประสิทธิภาพ",
+      "misconception": "ลืมแปลงเปอร์เซ็นต์ประสิทธิภาพเป็นเศษส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-034",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "heating-value",
+      "subtopic": "heating-value",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ใช้เชื้อเพลิง 3 kg ค่าความร้อน 44 MJ kg$^{-1}$ ในระบบประสิทธิภาพ 68% จะได้พลังงานใช้ประโยชน์กี่ MJ",
+      "choices": [
+        "0.898 MJ",
+        "194 MJ",
+        "89.8 MJ",
+        "132 MJ",
+        "14.7 MJ"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานใช้ประโยชน์ = มวล × ค่าความร้อน × ประสิทธิภาพ",
+      "misconception": "ลืมแปลงเปอร์เซ็นต์ประสิทธิภาพเป็นเศษส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-035",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "heating-value",
+      "subtopic": "heating-value",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ใช้เชื้อเพลิง 3.5 kg ค่าความร้อน 45 MJ kg$^{-1}$ ในระบบประสิทธิภาพ 70% จะได้พลังงานใช้ประโยชน์กี่ MJ",
+      "choices": [
+        "225 MJ",
+        "110 MJ",
+        "158 MJ",
+        "12.9 MJ",
+        "1.1 MJ"
+      ],
+      "correct_index": 1,
+      "explanation": "พลังงานใช้ประโยชน์ = มวล × ค่าความร้อน × ประสิทธิภาพ",
+      "misconception": "ลืมแปลงเปอร์เซ็นต์ประสิทธิภาพเป็นเศษส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-036",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "heating-value",
+      "subtopic": "heating-value",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ใช้เชื้อเพลิง 4 kg ค่าความร้อน 46 MJ kg$^{-1}$ ในระบบประสิทธิภาพ 72% จะได้พลังงานใช้ประโยชน์กี่ MJ",
+      "choices": [
+        "132 MJ",
+        "184 MJ",
+        "11.5 MJ",
+        "1.32 MJ",
+        "256 MJ"
+      ],
+      "correct_index": 0,
+      "explanation": "พลังงานใช้ประโยชน์ = มวล × ค่าความร้อน × ประสิทธิภาพ",
+      "misconception": "ลืมแปลงเปอร์เซ็นต์ประสิทธิภาพเป็นเศษส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-037",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "heating-value",
+      "subtopic": "heating-value",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ใช้เชื้อเพลิง 4.5 kg ค่าความร้อน 47 MJ kg$^{-1}$ ในระบบประสิทธิภาพ 74% จะได้พลังงานใช้ประโยชน์กี่ MJ",
+      "choices": [
+        "212 MJ",
+        "10.4 MJ",
+        "1.57 MJ",
+        "286 MJ",
+        "157 MJ"
+      ],
+      "correct_index": 4,
+      "explanation": "พลังงานใช้ประโยชน์ = มวล × ค่าความร้อน × ประสิทธิภาพ",
+      "misconception": "ลืมแปลงเปอร์เซ็นต์ประสิทธิภาพเป็นเศษส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-038",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "heating-value",
+      "subtopic": "heating-value",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ใช้เชื้อเพลิง 5 kg ค่าความร้อน 48 MJ kg$^{-1}$ ในระบบประสิทธิภาพ 76% จะได้พลังงานใช้ประโยชน์กี่ MJ",
+      "choices": [
+        "9.6 MJ",
+        "1.82 MJ",
+        "316 MJ",
+        "182 MJ",
+        "240 MJ"
+      ],
+      "correct_index": 3,
+      "explanation": "พลังงานใช้ประโยชน์ = มวล × ค่าความร้อน × ประสิทธิภาพ",
+      "misconception": "ลืมแปลงเปอร์เซ็นต์ประสิทธิภาพเป็นเศษส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-039",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "heating-value",
+      "subtopic": "heating-value",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ใช้เชื้อเพลิง 5.5 kg ค่าความร้อน 49 MJ kg$^{-1}$ ในระบบประสิทธิภาพ 78% จะได้พลังงานใช้ประโยชน์กี่ MJ",
+      "choices": [
+        "2.1 MJ",
+        "346 MJ",
+        "210 MJ",
+        "270 MJ",
+        "8.91 MJ"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานใช้ประโยชน์ = มวล × ค่าความร้อน × ประสิทธิภาพ",
+      "misconception": "ลืมแปลงเปอร์เซ็นต์ประสิทธิภาพเป็นเศษส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-040",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "heating-value",
+      "subtopic": "heating-value",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ใช้เชื้อเพลิง 6 kg ค่าความร้อน 50 MJ kg$^{-1}$ ในระบบประสิทธิภาพ 80% จะได้พลังงานใช้ประโยชน์กี่ MJ",
+      "choices": [
+        "375 MJ",
+        "240 MJ",
+        "300 MJ",
+        "8.33 MJ",
+        "2.4 MJ"
+      ],
+      "correct_index": 1,
+      "explanation": "พลังงานใช้ประโยชน์ = มวล × ค่าความร้อน × ประสิทธิภาพ",
+      "misconception": "ลืมแปลงเปอร์เซ็นต์ประสิทธิภาพเป็นเศษส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-041",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "octane-quality",
+      "subtopic": "octane-quality",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ข้อใดอธิบายเลขออกเทนของน้ำมันเบนซินได้ถูกต้องที่สุดในชุดทดสอบที่ 1",
+      "choices": [
+        "ความสามารถต้านการน็อกของเชื้อเพลิง",
+        "พลังงานความร้อนต่อกิโลกรัม",
+        "จำนวนคาร์บอนเฉลี่ยเท่านั้น",
+        "อุณหภูมิเดือดสูงสุด",
+        "ปริมาณออกซิเจนในเชื้อเพลิง"
+      ],
+      "correct_index": 0,
+      "explanation": "เลขออกเทนเป็นดัชนีต้านการน็อก ไม่ใช่ค่าความร้อน",
+      "misconception": "ตีความเลขออกเทนเป็นพลังงานเชื้อเพลิง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-042",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "octane-quality",
+      "subtopic": "octane-quality",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ข้อใดอธิบายเลขออกเทนของน้ำมันเบนซินได้ถูกต้องที่สุดในชุดทดสอบที่ 2",
+      "choices": [
+        "พลังงานความร้อนต่อกิโลกรัม",
+        "จำนวนคาร์บอนเฉลี่ยเท่านั้น",
+        "อุณหภูมิเดือดสูงสุด",
+        "ปริมาณออกซิเจนในเชื้อเพลิง",
+        "ความสามารถต้านการน็อกของเชื้อเพลิง"
+      ],
+      "correct_index": 4,
+      "explanation": "เลขออกเทนเป็นดัชนีต้านการน็อก ไม่ใช่ค่าความร้อน",
+      "misconception": "ตีความเลขออกเทนเป็นพลังงานเชื้อเพลิง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-043",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "octane-quality",
+      "subtopic": "octane-quality",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ข้อใดอธิบายเลขออกเทนของน้ำมันเบนซินได้ถูกต้องที่สุดในชุดทดสอบที่ 3",
+      "choices": [
+        "จำนวนคาร์บอนเฉลี่ยเท่านั้น",
+        "อุณหภูมิเดือดสูงสุด",
+        "ปริมาณออกซิเจนในเชื้อเพลิง",
+        "ความสามารถต้านการน็อกของเชื้อเพลิง",
+        "พลังงานความร้อนต่อกิโลกรัม"
+      ],
+      "correct_index": 3,
+      "explanation": "เลขออกเทนเป็นดัชนีต้านการน็อก ไม่ใช่ค่าความร้อน",
+      "misconception": "ตีความเลขออกเทนเป็นพลังงานเชื้อเพลิง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-044",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "octane-quality",
+      "subtopic": "octane-quality",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ข้อใดอธิบายเลขออกเทนของน้ำมันเบนซินได้ถูกต้องที่สุดในชุดทดสอบที่ 4",
+      "choices": [
+        "อุณหภูมิเดือดสูงสุด",
+        "ปริมาณออกซิเจนในเชื้อเพลิง",
+        "ความสามารถต้านการน็อกของเชื้อเพลิง",
+        "พลังงานความร้อนต่อกิโลกรัม",
+        "จำนวนคาร์บอนเฉลี่ยเท่านั้น"
+      ],
+      "correct_index": 2,
+      "explanation": "เลขออกเทนเป็นดัชนีต้านการน็อก ไม่ใช่ค่าความร้อน",
+      "misconception": "ตีความเลขออกเทนเป็นพลังงานเชื้อเพลิง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-045",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "octane-quality",
+      "subtopic": "octane-quality",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อใดอธิบายเลขออกเทนของน้ำมันเบนซินได้ถูกต้องที่สุดในชุดทดสอบที่ 5",
+      "choices": [
+        "ปริมาณออกซิเจนในเชื้อเพลิง",
+        "ความสามารถต้านการน็อกของเชื้อเพลิง",
+        "พลังงานความร้อนต่อกิโลกรัม",
+        "จำนวนคาร์บอนเฉลี่ยเท่านั้น",
+        "อุณหภูมิเดือดสูงสุด"
+      ],
+      "correct_index": 1,
+      "explanation": "เลขออกเทนเป็นดัชนีต้านการน็อก ไม่ใช่ค่าความร้อน",
+      "misconception": "ตีความเลขออกเทนเป็นพลังงานเชื้อเพลิง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-046",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "octane-quality",
+      "subtopic": "octane-quality",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ข้อใดอธิบายเลขออกเทนของน้ำมันเบนซินได้ถูกต้องที่สุดในชุดทดสอบที่ 6",
+      "choices": [
+        "ความสามารถต้านการน็อกของเชื้อเพลิง",
+        "พลังงานความร้อนต่อกิโลกรัม",
+        "จำนวนคาร์บอนเฉลี่ยเท่านั้น",
+        "อุณหภูมิเดือดสูงสุด",
+        "ปริมาณออกซิเจนในเชื้อเพลิง"
+      ],
+      "correct_index": 0,
+      "explanation": "เลขออกเทนเป็นดัชนีต้านการน็อก ไม่ใช่ค่าความร้อน",
+      "misconception": "ตีความเลขออกเทนเป็นพลังงานเชื้อเพลิง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-047",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "octane-quality",
+      "subtopic": "octane-quality",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ข้อใดอธิบายเลขออกเทนของน้ำมันเบนซินได้ถูกต้องที่สุดในชุดทดสอบที่ 7",
+      "choices": [
+        "พลังงานความร้อนต่อกิโลกรัม",
+        "จำนวนคาร์บอนเฉลี่ยเท่านั้น",
+        "อุณหภูมิเดือดสูงสุด",
+        "ปริมาณออกซิเจนในเชื้อเพลิง",
+        "ความสามารถต้านการน็อกของเชื้อเพลิง"
+      ],
+      "correct_index": 4,
+      "explanation": "เลขออกเทนเป็นดัชนีต้านการน็อก ไม่ใช่ค่าความร้อน",
+      "misconception": "ตีความเลขออกเทนเป็นพลังงานเชื้อเพลิง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-048",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "octane-quality",
+      "subtopic": "octane-quality",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ข้อใดอธิบายเลขออกเทนของน้ำมันเบนซินได้ถูกต้องที่สุดในชุดทดสอบที่ 8",
+      "choices": [
+        "จำนวนคาร์บอนเฉลี่ยเท่านั้น",
+        "อุณหภูมิเดือดสูงสุด",
+        "ปริมาณออกซิเจนในเชื้อเพลิง",
+        "ความสามารถต้านการน็อกของเชื้อเพลิง",
+        "พลังงานความร้อนต่อกิโลกรัม"
+      ],
+      "correct_index": 3,
+      "explanation": "เลขออกเทนเป็นดัชนีต้านการน็อก ไม่ใช่ค่าความร้อน",
+      "misconception": "ตีความเลขออกเทนเป็นพลังงานเชื้อเพลิง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-049",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "octane-quality",
+      "subtopic": "octane-quality",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ข้อใดอธิบายเลขออกเทนของน้ำมันเบนซินได้ถูกต้องที่สุดในชุดทดสอบที่ 9",
+      "choices": [
+        "อุณหภูมิเดือดสูงสุด",
+        "ปริมาณออกซิเจนในเชื้อเพลิง",
+        "ความสามารถต้านการน็อกของเชื้อเพลิง",
+        "พลังงานความร้อนต่อกิโลกรัม",
+        "จำนวนคาร์บอนเฉลี่ยเท่านั้น"
+      ],
+      "correct_index": 2,
+      "explanation": "เลขออกเทนเป็นดัชนีต้านการน็อก ไม่ใช่ค่าความร้อน",
+      "misconception": "ตีความเลขออกเทนเป็นพลังงานเชื้อเพลิง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-050",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "octane-quality",
+      "subtopic": "octane-quality",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อใดอธิบายเลขออกเทนของน้ำมันเบนซินได้ถูกต้องที่สุดในชุดทดสอบที่ 10",
+      "choices": [
+        "ปริมาณออกซิเจนในเชื้อเพลิง",
+        "ความสามารถต้านการน็อกของเชื้อเพลิง",
+        "พลังงานความร้อนต่อกิโลกรัม",
+        "จำนวนคาร์บอนเฉลี่ยเท่านั้น",
+        "อุณหภูมิเดือดสูงสุด"
+      ],
+      "correct_index": 1,
+      "explanation": "เลขออกเทนเป็นดัชนีต้านการน็อก ไม่ใช่ค่าความร้อน",
+      "misconception": "ตีความเลขออกเทนเป็นพลังงานเชื้อเพลิง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-051",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "petrochemical-products",
+      "subtopic": "petrochemical-products",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ethene เป็นวัตถุดิบโดยตรงของพอลิเมอร์ใด",
+      "choices": [
+        "polyethylene",
+        "polypropylene",
+        "PVC",
+        "polystyrene",
+        "PTFE"
+      ],
+      "correct_index": 0,
+      "explanation": "ethene เกิด addition polymerization ให้ polyethylene",
+      "misconception": "จับคู่จากชื่อย่อโดยไม่ดูมอนอเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-052",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "petrochemical-products",
+      "subtopic": "petrochemical-products",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "propene เป็นวัตถุดิบโดยตรงของพอลิเมอร์ใด",
+      "choices": [
+        "polyethylene",
+        "PVC",
+        "polystyrene",
+        "PTFE",
+        "polypropylene"
+      ],
+      "correct_index": 4,
+      "explanation": "propene เกิด addition polymerization ให้ polypropylene",
+      "misconception": "จับคู่จากชื่อย่อโดยไม่ดูมอนอเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-053",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "petrochemical-products",
+      "subtopic": "petrochemical-products",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "vinyl chloride เป็นวัตถุดิบโดยตรงของพอลิเมอร์ใด",
+      "choices": [
+        "polypropylene",
+        "polystyrene",
+        "PTFE",
+        "PVC",
+        "polyethylene"
+      ],
+      "correct_index": 3,
+      "explanation": "vinyl chloride เกิด addition polymerization ให้ PVC",
+      "misconception": "จับคู่จากชื่อย่อโดยไม่ดูมอนอเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-054",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "petrochemical-products",
+      "subtopic": "petrochemical-products",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "styrene เป็นวัตถุดิบโดยตรงของพอลิเมอร์ใด",
+      "choices": [
+        "PVC",
+        "PTFE",
+        "polystyrene",
+        "polyethylene",
+        "polypropylene"
+      ],
+      "correct_index": 2,
+      "explanation": "styrene เกิด addition polymerization ให้ polystyrene",
+      "misconception": "จับคู่จากชื่อย่อโดยไม่ดูมอนอเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-055",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "petrochemical-products",
+      "subtopic": "petrochemical-products",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "tetrafluoroethene เป็นวัตถุดิบโดยตรงของพอลิเมอร์ใด",
+      "choices": [
+        "polystyrene",
+        "PTFE",
+        "polyethylene",
+        "polypropylene",
+        "PVC"
+      ],
+      "correct_index": 1,
+      "explanation": "tetrafluoroethene เกิด addition polymerization ให้ PTFE",
+      "misconception": "จับคู่จากชื่อย่อโดยไม่ดูมอนอเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-056",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "petrochemical-products",
+      "subtopic": "petrochemical-products",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "มอนอเมอร์ใดเกิด addition polymerization แล้วให้ polyethylene",
+      "choices": [
+        "ethene",
+        "propene",
+        "vinyl chloride",
+        "styrene",
+        "tetrafluoroethene"
+      ],
+      "correct_index": 0,
+      "explanation": "polyethylene เกิดจากมอนอเมอร์ ethene",
+      "misconception": "อ่านชื่อพอลิเมอร์โดยไม่ย้อนหามอนอเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-057",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "petrochemical-products",
+      "subtopic": "petrochemical-products",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "มอนอเมอร์ใดเกิด addition polymerization แล้วให้ polypropylene",
+      "choices": [
+        "ethene",
+        "vinyl chloride",
+        "styrene",
+        "tetrafluoroethene",
+        "propene"
+      ],
+      "correct_index": 4,
+      "explanation": "polypropylene เกิดจากมอนอเมอร์ propene",
+      "misconception": "อ่านชื่อพอลิเมอร์โดยไม่ย้อนหามอนอเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-058",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "petrochemical-products",
+      "subtopic": "petrochemical-products",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "มอนอเมอร์ใดเกิด addition polymerization แล้วให้ PVC",
+      "choices": [
+        "propene",
+        "styrene",
+        "tetrafluoroethene",
+        "vinyl chloride",
+        "ethene"
+      ],
+      "correct_index": 3,
+      "explanation": "PVC เกิดจากมอนอเมอร์ vinyl chloride",
+      "misconception": "อ่านชื่อพอลิเมอร์โดยไม่ย้อนหามอนอเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-059",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "petrochemical-products",
+      "subtopic": "petrochemical-products",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "มอนอเมอร์ใดเกิด addition polymerization แล้วให้ polystyrene",
+      "choices": [
+        "vinyl chloride",
+        "tetrafluoroethene",
+        "styrene",
+        "ethene",
+        "propene"
+      ],
+      "correct_index": 2,
+      "explanation": "polystyrene เกิดจากมอนอเมอร์ styrene",
+      "misconception": "อ่านชื่อพอลิเมอร์โดยไม่ย้อนหามอนอเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-060",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "petrochemical-products",
+      "subtopic": "petrochemical-products",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "มอนอเมอร์ใดเกิด addition polymerization แล้วให้ PTFE",
+      "choices": [
+        "styrene",
+        "tetrafluoroethene",
+        "ethene",
+        "propene",
+        "vinyl chloride"
+      ],
+      "correct_index": 1,
+      "explanation": "PTFE เกิดจากมอนอเมอร์ tetrafluoroethene",
+      "misconception": "อ่านชื่อพอลิเมอร์โดยไม่ย้อนหามอนอเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-061",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "alternative-fuels",
+      "subtopic": "alternative-fuels",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "เอทานอลเผาไหม้ตาม $C_2H_5OH+3O_2\\rightarrow2CO_2+3H_2O$ ถ้ามีเอทานอล 1.25 mol ต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "3.75 mol",
+        "1.25 mol",
+        "2.5 mol",
+        "1.88 mol",
+        "5 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้สัดส่วน 1:3 ระหว่างเอทานอลกับออกซิเจน",
+      "misconception": "ใช้สัมประสิทธิ์ CO2 แทน O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-062",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "alternative-fuels",
+      "subtopic": "alternative-fuels",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "เอทานอลเผาไหม้ตาม $C_2H_5OH+3O_2\\rightarrow2CO_2+3H_2O$ ถ้ามีเอทานอล 1.5 mol ต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "1.5 mol",
+        "3 mol",
+        "2.25 mol",
+        "6 mol",
+        "4.5 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "ใช้สัดส่วน 1:3 ระหว่างเอทานอลกับออกซิเจน",
+      "misconception": "ใช้สัมประสิทธิ์ CO2 แทน O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-063",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "alternative-fuels",
+      "subtopic": "alternative-fuels",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เอทานอลเผาไหม้ตาม $C_2H_5OH+3O_2\\rightarrow2CO_2+3H_2O$ ถ้ามีเอทานอล 1.75 mol ต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "3.5 mol",
+        "2.63 mol",
+        "7 mol",
+        "5.25 mol",
+        "1.75 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้สัดส่วน 1:3 ระหว่างเอทานอลกับออกซิเจน",
+      "misconception": "ใช้สัมประสิทธิ์ CO2 แทน O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-064",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "alternative-fuels",
+      "subtopic": "alternative-fuels",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "เอทานอลเผาไหม้ตาม $C_2H_5OH+3O_2\\rightarrow2CO_2+3H_2O$ ถ้ามีเอทานอล 2 mol ต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "3 mol",
+        "8 mol",
+        "6 mol",
+        "2 mol",
+        "4 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้สัดส่วน 1:3 ระหว่างเอทานอลกับออกซิเจน",
+      "misconception": "ใช้สัมประสิทธิ์ CO2 แทน O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-065",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "alternative-fuels",
+      "subtopic": "alternative-fuels",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "เอทานอลเผาไหม้ตาม $C_2H_5OH+3O_2\\rightarrow2CO_2+3H_2O$ ถ้ามีเอทานอล 2.25 mol ต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "9 mol",
+        "6.75 mol",
+        "2.25 mol",
+        "4.5 mol",
+        "3.38 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้สัดส่วน 1:3 ระหว่างเอทานอลกับออกซิเจน",
+      "misconception": "ใช้สัมประสิทธิ์ CO2 แทน O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-066",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "alternative-fuels",
+      "subtopic": "alternative-fuels",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "เอทานอลเผาไหม้ตาม $C_2H_5OH+3O_2\\rightarrow2CO_2+3H_2O$ ถ้ามีเอทานอล 2.5 mol ต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "7.5 mol",
+        "2.5 mol",
+        "5 mol",
+        "3.75 mol",
+        "10 mol"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้สัดส่วน 1:3 ระหว่างเอทานอลกับออกซิเจน",
+      "misconception": "ใช้สัมประสิทธิ์ CO2 แทน O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-067",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "alternative-fuels",
+      "subtopic": "alternative-fuels",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "เอทานอลเผาไหม้ตาม $C_2H_5OH+3O_2\\rightarrow2CO_2+3H_2O$ ถ้ามีเอทานอล 2.75 mol ต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "2.75 mol",
+        "5.5 mol",
+        "4.13 mol",
+        "11 mol",
+        "8.25 mol"
+      ],
+      "correct_index": 4,
+      "explanation": "ใช้สัดส่วน 1:3 ระหว่างเอทานอลกับออกซิเจน",
+      "misconception": "ใช้สัมประสิทธิ์ CO2 แทน O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-068",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "alternative-fuels",
+      "subtopic": "alternative-fuels",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เอทานอลเผาไหม้ตาม $C_2H_5OH+3O_2\\rightarrow2CO_2+3H_2O$ ถ้ามีเอทานอล 3 mol ต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "6 mol",
+        "4.5 mol",
+        "12 mol",
+        "9 mol",
+        "3 mol"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้สัดส่วน 1:3 ระหว่างเอทานอลกับออกซิเจน",
+      "misconception": "ใช้สัมประสิทธิ์ CO2 แทน O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-069",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "alternative-fuels",
+      "subtopic": "alternative-fuels",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "เอทานอลเผาไหม้ตาม $C_2H_5OH+3O_2\\rightarrow2CO_2+3H_2O$ ถ้ามีเอทานอล 3.25 mol ต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "4.88 mol",
+        "13 mol",
+        "9.75 mol",
+        "3.25 mol",
+        "6.5 mol"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้สัดส่วน 1:3 ระหว่างเอทานอลกับออกซิเจน",
+      "misconception": "ใช้สัมประสิทธิ์ CO2 แทน O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-070",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "alternative-fuels",
+      "subtopic": "alternative-fuels",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "เอทานอลเผาไหม้ตาม $C_2H_5OH+3O_2\\rightarrow2CO_2+3H_2O$ ถ้ามีเอทานอล 3.5 mol ต้องใช้ $O_2$ กี่โมล",
+      "choices": [
+        "14 mol",
+        "10.5 mol",
+        "3.5 mol",
+        "7 mol",
+        "5.25 mol"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้สัดส่วน 1:3 ระหว่างเอทานอลกับออกซิเจน",
+      "misconception": "ใช้สัมประสิทธิ์ CO2 แทน O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-071",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fuel-pollution",
+      "subtopic": "fuel-pollution",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "ผลกระทบใดสัมพันธ์กับ CO โดยตรงที่สุด",
+      "choices": [
+        "จับฮีโมโกลบินและลดการขนส่งออกซิเจน",
+        "เป็นสารตั้งต้นของฝนกรด",
+        "สร้างโอโซนระดับพื้นดินและฝุ่นทุติยภูมิ",
+        "เพิ่มฝุ่นละเอียดและการดูดกลืนรังสี",
+        "เพิ่ม greenhouse forcing"
+      ],
+      "correct_index": 0,
+      "explanation": "CO มีผลเด่นคือ จับฮีโมโกลบินและลดการขนส่งออกซิเจน",
+      "misconception": "รวมมลพิษทุกชนิดเป็นผลกระทบเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-072",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fuel-pollution",
+      "subtopic": "fuel-pollution",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ผลกระทบใดสัมพันธ์กับ SO2 โดยตรงที่สุด",
+      "choices": [
+        "จับฮีโมโกลบินและลดการขนส่งออกซิเจน",
+        "สร้างโอโซนระดับพื้นดินและฝุ่นทุติยภูมิ",
+        "เพิ่มฝุ่นละเอียดและการดูดกลืนรังสี",
+        "เพิ่ม greenhouse forcing",
+        "เป็นสารตั้งต้นของฝนกรด"
+      ],
+      "correct_index": 4,
+      "explanation": "SO2 มีผลเด่นคือ เป็นสารตั้งต้นของฝนกรด",
+      "misconception": "รวมมลพิษทุกชนิดเป็นผลกระทบเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-073",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fuel-pollution",
+      "subtopic": "fuel-pollution",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ผลกระทบใดสัมพันธ์กับ NOx โดยตรงที่สุด",
+      "choices": [
+        "เป็นสารตั้งต้นของฝนกรด",
+        "เพิ่มฝุ่นละเอียดและการดูดกลืนรังสี",
+        "เพิ่ม greenhouse forcing",
+        "สร้างโอโซนระดับพื้นดินและฝุ่นทุติยภูมิ",
+        "จับฮีโมโกลบินและลดการขนส่งออกซิเจน"
+      ],
+      "correct_index": 3,
+      "explanation": "NOx มีผลเด่นคือ สร้างโอโซนระดับพื้นดินและฝุ่นทุติยภูมิ",
+      "misconception": "รวมมลพิษทุกชนิดเป็นผลกระทบเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-074",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fuel-pollution",
+      "subtopic": "fuel-pollution",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "ผลกระทบใดสัมพันธ์กับ เขม่า โดยตรงที่สุด",
+      "choices": [
+        "สร้างโอโซนระดับพื้นดินและฝุ่นทุติยภูมิ",
+        "เพิ่ม greenhouse forcing",
+        "เพิ่มฝุ่นละเอียดและการดูดกลืนรังสี",
+        "จับฮีโมโกลบินและลดการขนส่งออกซิเจน",
+        "เป็นสารตั้งต้นของฝนกรด"
+      ],
+      "correct_index": 2,
+      "explanation": "เขม่า มีผลเด่นคือ เพิ่มฝุ่นละเอียดและการดูดกลืนรังสี",
+      "misconception": "รวมมลพิษทุกชนิดเป็นผลกระทบเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-075",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fuel-pollution",
+      "subtopic": "fuel-pollution",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "ผลกระทบใดสัมพันธ์กับ CO2 โดยตรงที่สุด",
+      "choices": [
+        "เพิ่มฝุ่นละเอียดและการดูดกลืนรังสี",
+        "เพิ่ม greenhouse forcing",
+        "จับฮีโมโกลบินและลดการขนส่งออกซิเจน",
+        "เป็นสารตั้งต้นของฝนกรด",
+        "สร้างโอโซนระดับพื้นดินและฝุ่นทุติยภูมิ"
+      ],
+      "correct_index": 1,
+      "explanation": "CO2 มีผลเด่นคือ เพิ่ม greenhouse forcing",
+      "misconception": "รวมมลพิษทุกชนิดเป็นผลกระทบเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-076",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fuel-pollution",
+      "subtopic": "fuel-pollution",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.05,
+      "stem": "มลพิษชนิดใดมีผลเด่นคือ “จับฮีโมโกลบินและลดการขนส่งออกซิเจน”",
+      "choices": [
+        "CO",
+        "SO2",
+        "NOx",
+        "เขม่า",
+        "CO2"
+      ],
+      "correct_index": 0,
+      "explanation": "ผลดังกล่าวสัมพันธ์โดยตรงกับ CO",
+      "misconception": "จับคู่ชนิดมลพิษกับผลกระทบสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-077",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fuel-pollution",
+      "subtopic": "fuel-pollution",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "มลพิษชนิดใดมีผลเด่นคือ “เป็นสารตั้งต้นของฝนกรด”",
+      "choices": [
+        "CO",
+        "NOx",
+        "เขม่า",
+        "CO2",
+        "SO2"
+      ],
+      "correct_index": 4,
+      "explanation": "ผลดังกล่าวสัมพันธ์โดยตรงกับ SO2",
+      "misconception": "จับคู่ชนิดมลพิษกับผลกระทบสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-078",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fuel-pollution",
+      "subtopic": "fuel-pollution",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "มลพิษชนิดใดมีผลเด่นคือ “สร้างโอโซนระดับพื้นดินและฝุ่นทุติยภูมิ”",
+      "choices": [
+        "SO2",
+        "เขม่า",
+        "CO2",
+        "NOx",
+        "CO"
+      ],
+      "correct_index": 3,
+      "explanation": "ผลดังกล่าวสัมพันธ์โดยตรงกับ NOx",
+      "misconception": "จับคู่ชนิดมลพิษกับผลกระทบสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-079",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fuel-pollution",
+      "subtopic": "fuel-pollution",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.8,
+      "stem": "มลพิษชนิดใดมีผลเด่นคือ “เพิ่มฝุ่นละเอียดและการดูดกลืนรังสี”",
+      "choices": [
+        "NOx",
+        "CO2",
+        "เขม่า",
+        "CO",
+        "SO2"
+      ],
+      "correct_index": 2,
+      "explanation": "ผลดังกล่าวสัมพันธ์โดยตรงกับ เขม่า",
+      "misconception": "จับคู่ชนิดมลพิษกับผลกระทบสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    },
+    {
+      "id": "PET-080",
+      "unit_id": "petroleum-fuels",
+      "topic": "เชื้อเพลิงและปิโตรเคมี",
+      "blueprint_subtopic_id": "fuel-pollution",
+      "subtopic": "fuel-pollution",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "exam_formats": [
+        "nine_subject_chem"
+      ],
+      "exam_section": "",
+      "exam_category": "petroleum",
+      "response_type": "multiple_choice",
+      "difficulty": 5,
+      "estimated_minutes": 3.05,
+      "stem": "มลพิษชนิดใดมีผลเด่นคือ “เพิ่ม greenhouse forcing”",
+      "choices": [
+        "เขม่า",
+        "CO2",
+        "CO",
+        "SO2",
+        "NOx"
+      ],
+      "correct_index": 1,
+      "explanation": "ผลดังกล่าวสัมพันธ์โดยตรงกับ CO2",
+      "misconception": "จับคู่ชนิดมลพิษกับผลกระทบสลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      }
+    }
+  ]
+}

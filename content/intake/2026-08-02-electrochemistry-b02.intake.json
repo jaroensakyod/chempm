@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-electrochemistry-b02",
+    "title": "เคมีไฟฟ้า — Batch 02 ข้อ 021–040",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีไฟฟ้า 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ECM-021",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "nernst-concentration",
+      "subtopic": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "ที่ 25 °C สมการเนิร์นสต์สำหรับปฏิกิริยารวมคือข้อใด",
+      "explanation": "รูปฐานสิบที่ 25 °C คือ $E=E^\\circ-(0.05916/n)\\log Q$",
+      "misconception": "สลับตำแหน่ง n หรือเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$E=E^\\circ+0.05916n\\log Q$",
+        "$E=E^\\circ-\\frac{0.05916}{n}\\log Q$",
+        "$E=E^\\circ-\\frac{n}{0.05916}\\log Q$",
+        "$E=E^\\circ/Q$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-022",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "nernst-concentration",
+      "subtopic": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "สารใดไม่ควรใส่ใน Q ของเซลล์ $\\mathrm{Zn|Zn^{2+}||Cu^{2+}|Cu}$",
+      "explanation": "กิจกรรมของของแข็งบริสุทธิ์เท่ากับ 1",
+      "misconception": "ใส่มวลโลหะลงใน Q",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\mathrm{Zn^{2+}}$",
+        "$\\mathrm{Cu^{2+}}$",
+        "$\\mathrm{Zn(s)}$ และ $\\mathrm{Cu(s)}$",
+        "ไอออนทั้งสอง"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ECM-023",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "nernst-concentration",
+      "subtopic": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "สำหรับเซลล์ Daniell ถ้า $Q$ เพิ่มขึ้นโดยอุณหภูมิคงที่ ค่า E เปลี่ยนอย่างไร",
+      "explanation": "พจน์ $-(0.05916/n)\\log Q$ ทำให้ E ลดเมื่อ Q เพิ่ม",
+      "misconception": "คิดว่า Q มากหมายถึงปฏิกิริยาไปข้างหน้าแรงขึ้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เพิ่ม",
+        "ลด",
+        "คงที่",
+        "เป็นศูนย์เสมอ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-024",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "nernst-concentration",
+      "subtopic": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "ในเซลล์ความเข้มข้นของโลหะชนิดเดียวกัน ด้านใดเป็นแคโทด",
+      "explanation": "ด้านเข้มข้นกว่ามีแนวโน้มรีดิวซ์เพื่อลดความเข้มข้น",
+      "misconception": "คิดว่าไอออนต้องไหลจากเข้มไปเจือจางผ่านโลหะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ด้านไอออนเจือจางกว่า",
+        "ด้านไอออนเข้มข้นกว่า",
+        "ด้านที่มีขั้วมวลน้อยกว่า",
+        "กำหนดไม่ได้"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-025",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "nernst-concentration",
+      "subtopic": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "เมื่อเซลล์เข้าสู่สมดุล ค่าใดถูกต้อง",
+      "explanation": "ที่สมดุลไม่มีแรงขับสุทธิ จึง E=0 และ Q=K",
+      "misconception": "คิดว่า E° ต้องเป็นศูนย์ด้วย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$E=E^\\circ$",
+        "$E=0$ และ $Q=K$",
+        "$Q=0$",
+        "$K=0$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-026",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "thermodynamics-equilibrium",
+      "subtopic": "E, ΔG และ K",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "ความสัมพันธ์ใดถูกต้อง",
+      "explanation": "งานไฟฟ้าสูงสุดให้ $\\Delta G^\\circ=-nFE^\\circ$",
+      "misconception": "ลืมเครื่องหมายลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\Delta G^\\circ=nFE^\\circ$",
+        "$\\Delta G^\\circ=-nFE^\\circ$",
+        "$\\Delta G^\\circ=-FE^\\circ/n$",
+        "$\\Delta G^\\circ=RT/E^\\circ$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-027",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "thermodynamics-equilibrium",
+      "subtopic": "E, ΔG และ K",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ถ้า $E^\\circ_{cell}>0$ ข้อใดสอดคล้องกัน",
+      "explanation": "E° บวกให้ ΔG° ลบและสมดุลเอียงไปผลิตภัณฑ์",
+      "misconception": "แยกเครื่องหมายทั้งสามความสัมพันธ์ไม่ออก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\Delta G^\\circ>0$ และ $K<1$",
+        "$\\Delta G^\\circ<0$ และ $K>1$",
+        "$\\Delta G^\\circ=0$",
+        "$K=1$ เสมอ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-028",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "thermodynamics-equilibrium",
+      "subtopic": "E, ΔG และ K",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "เมื่อกลับทิศสมการรีดอกซ์ ค่า K เปลี่ยนอย่างไร",
+      "explanation": "การกลับสมการทำให้ค่าคงที่สมดุลเป็นส่วนกลับ",
+      "misconception": "คิดว่า K มีเครื่องหมายบวกหรือลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "คงเดิม",
+        "เป็น $1/K$",
+        "เป็น $K^2$",
+        "เปลี่ยนเครื่องหมาย"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-029",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "thermodynamics-equilibrium",
+      "subtopic": "E, ΔG และ K",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "ถ้าคูณสมการรวมด้วย 2 ค่าใดถูกต้อง",
+      "explanation": "E° เป็นสมบัติเข้ม แต่ ΔG° คูณ 2 จึง K ถูกยกกำลัง 2",
+      "misconception": "คูณ E° ตามสมการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "E° คูณ 2 และ K คงเดิม",
+        "E° คงเดิมและ K เป็น $K^2$",
+        "ทั้ง E° และ K คงเดิม",
+        "E° หาร 2 และ K เป็น $2K$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-030",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "thermodynamics-equilibrium",
+      "subtopic": "E, ΔG และ K",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ที่สมดุลภายใต้สภาวะจริง ค่า ΔG และ E เป็นอย่างไร",
+      "explanation": "$\\Delta G=-nFE$ ดังนั้นทั้งคู่เป็นศูนย์ที่สมดุล",
+      "misconception": "สับสนค่ามาตรฐานกับค่าจริง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ทั้งคู่เป็นศูนย์",
+        "ทั้งคู่เป็นบวก",
+        "ΔG เป็นศูนย์แต่ E เป็น E°",
+        "E เป็นศูนย์แต่ ΔG เป็นลบ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ECM-031",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "faraday-stoichiometry",
+      "subtopic": "กฎของฟาราเดย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "สมการใดใช้หาประจุไฟฟ้าที่ผ่านเซลล์",
+      "explanation": "ประจุเท่ากับกระแสคูณเวลา โดยเวลาเป็นวินาที",
+      "misconception": "ใช้เวลานาทีโดยไม่แปลง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$Q=It$",
+        "$Q=I/t$",
+        "$Q=t/I$",
+        "$Q=nRT$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ECM-032",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "faraday-stoichiometry",
+      "subtopic": "กฎของฟาราเดย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "1 mol e− มีประจุประมาณเท่าใด",
+      "explanation": "ค่าคงที่ฟาราเดย์ประมาณ 96500 C ต่อ mol e−",
+      "misconception": "สับสนจำนวนอนุภาคกับประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "96.5 C",
+        "965 C",
+        "96500 C",
+        "$6.02\\times10^{23}$ C"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ECM-033",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "faraday-stoichiometry",
+      "subtopic": "กฎของฟาราเดย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "การสะสม Cu จาก $\\mathrm{Cu^{2+}}$ 1 mol ต้องใช้อิเล็กตรอนกี่ mol",
+      "explanation": "$\\mathrm{Cu^{2+}+2e^-\\rightarrow Cu}$",
+      "misconception": "ใช้ค่าสัมประสิทธิ์ Cu แทนประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.5",
+        "1",
+        "2",
+        "4"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ECM-034",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "faraday-stoichiometry",
+      "subtopic": "กฎของฟาราเดย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ถ้ากระแสเพิ่มเป็น 2 เท่าและเวลาเท่าเดิม มวลโลหะที่ชุบภายใต้ประสิทธิภาพเท่าเดิมเปลี่ยนอย่างไร",
+      "explanation": "$m\\propto It$ เมื่อชนิดไอออนคงเดิม",
+      "misconception": "คิดว่ามวลแปรตามกำลังสองของกระแส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ครึ่งหนึ่ง",
+        "เท่าเดิม",
+        "สองเท่า",
+        "สี่เท่า"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ECM-035",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "faraday-stoichiometry",
+      "subtopic": "กฎของฟาราเดย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุใด Al³⁺ 1 mol ต้องใช้ประจุมากกว่า Ag⁺ 1 mol",
+      "explanation": "จำนวนอิเล็กตรอนต่อไอออนกำหนดประจุที่ต้องใช้",
+      "misconception": "เปรียบเทียบจากมวลอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "Al หนักกว่า",
+        "Al³⁺ ต้องรับ 3e− แต่ Ag⁺ รับ 1e−",
+        "Ag นำไฟฟ้าดีกว่า",
+        "Al มี E° ต่ำกว่า"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-036",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "aqueous-electrolysis",
+      "subtopic": "อิเล็กโทรลิซิสในสารละลายน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "อิเล็กโทรลิซิสสารละลาย CuSO₄ ด้วยขั้วเฉื่อย ผลิตภัณฑ์ที่แคโทดคืออะไร",
+      "explanation": "Cu²⁺ ถูกรีดิวซ์เป็น Cu ได้ง่ายกว่าน้ำภายใต้เงื่อนไขทั่วไป",
+      "misconception": "คิดว่าในน้ำต้องได้ H₂ เสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "Cu",
+        "H₂",
+        "O₂",
+        "SO₂"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ECM-037",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "aqueous-electrolysis",
+      "subtopic": "อิเล็กโทรลิซิสในสารละลายน้ำ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "สารละลาย NaCl เข้มข้นด้วยขั้วเฉื่อย มักได้แก๊สใดที่แอโนด",
+      "explanation": "Cl− ถูกออกซิไดส์เป็น Cl₂ ในสารละลายคลอไรด์เข้มข้น",
+      "misconception": "เลือก O₂ โดยไม่พิจารณาความเข้มข้นและ overpotential",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "H₂",
+        "O₂ เท่านั้น",
+        "Cl₂",
+        "N₂"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ECM-038",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "aqueous-electrolysis",
+      "subtopic": "อิเล็กโทรลิซิสในสารละลายน้ำ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ในเซลล์อิเล็กโทรลิติก ขั้วแอโนดต่อกับขั้วใดของแหล่งจ่าย",
+      "explanation": "แหล่งจ่ายดึงอิเล็กตรอนออกจากแอโนด จึงต่อขั้วบวก",
+      "misconception": "ใช้เครื่องหมายของเซลล์กัลวานิก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ลบ",
+        "บวก",
+        "เป็นกลาง",
+        "สลับได้"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-039",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "aqueous-electrolysis",
+      "subtopic": "อิเล็กโทรลิซิสในสารละลายน้ำ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "อิเล็กโทรลิซิส CuSO₄ ด้วยขั้ว Cu ทั้งสอง ความเข้มข้น Cu²⁺ โดยอุดมคติเปลี่ยนอย่างไร",
+      "explanation": "Cu ละลายที่แอโนดชดเชย Cu²⁺ ที่ถูกชุบที่แคโทด",
+      "misconception": "ลืมว่าขั้ว Cu มีส่วนในปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เพิ่มต่อเนื่อง",
+        "ลดต่อเนื่อง",
+        "ใกล้คงที่",
+        "เป็นศูนย์ทันที"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ECM-040",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "aqueous-electrolysis",
+      "subtopic": "อิเล็กโทรลิซิสในสารละลายน้ำ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "การอิเล็กโทรลิซิสน้ำให้ H₂ และ O₂ มีอัตราส่วนโมลเท่าใด",
+      "explanation": "สมการรวม $\\mathrm{2H_2O\\rightarrow2H_2+O_2}$",
+      "misconception": "เทียบจากจำนวนอิเล็กตรอนโดยไม่ดุลสมการรวม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "1:1",
+        "2:1",
+        "1:2",
+        "4:1"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

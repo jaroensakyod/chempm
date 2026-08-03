@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "unit_id": "organic-chemistry",
+  "title": "Blueprint คลังโจทย์เคมีอินทรีย์",
+  "target_questions": 120,
+  "copyright_policy": "ใช้หลักสูตรและแนวทักษะเป็นแผนที่ เขียนโครงสร้าง สถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+  "subtopic_quotas": [
+    { "id": "bonding-functional-groups", "label": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน", "target": 10 },
+    { "id": "nomenclature", "label": "การเรียกชื่อสารอินทรีย์", "target": 10 },
+    { "id": "isomerism", "label": "ไอโซเมอร์และสเตอริโอเคมี", "target": 10 },
+    { "id": "alkanes-cycloalkanes", "label": "แอลเคนและไซโคลแอลเคน", "target": 10 },
+    { "id": "alkenes-alkynes", "label": "แอลคีนและแอลไคน์", "target": 10 },
+    { "id": "aromatic", "label": "สารอะโรมาติก", "target": 10 },
+    { "id": "haloalkanes", "label": "แฮโลแอลเคนและการแข่งขันแทนที่–กำจัด", "target": 10 },
+    { "id": "alcohols-ethers", "label": "แอลกอฮอล์และอีเทอร์", "target": 10 },
+    { "id": "aldehydes-ketones", "label": "แอลดีไฮด์และคีโตน", "target": 10 },
+    { "id": "carboxylic-derivatives", "label": "กรดคาร์บอกซิลิกและอนุพันธ์", "target": 10 },
+    { "id": "amines", "label": "เอมีนและสมบัติกรด–เบส", "target": 10 },
+    { "id": "analysis-synthesis", "label": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์", "target": 10 }
+  ],
+  "difficulty_quotas": [
+    { "difficulty": 1, "target": 12 },
+    { "difficulty": 2, "target": 24 },
+    { "difficulty": 3, "target": 36 },
+    { "difficulty": 4, "target": 30 },
+    { "difficulty": 5, "target": 18 }
+  ],
+  "response_type_quotas": [
+    { "response_type": "multiple_choice", "target": 60 },
+    { "response_type": "numeric", "target": 30 },
+    { "response_type": "short_answer", "target": 15 },
+    { "response_type": "written_solution", "target": 15 }
+  ],
+  "batch_plan": [
+    { "batch": 1, "range": "001-020", "purpose": "โครงสร้าง หมู่ฟังก์ชัน และการเรียกชื่อ", "status": "created" },
+    { "batch": 2, "range": "021-040", "purpose": "ไอโซเมอร์ แอลเคน และไซโคลแอลเคน", "status": "created" },
+    { "batch": 3, "range": "041-060", "purpose": "แอลคีน แอลไคน์ และอะโรมาติก", "status": "created" },
+    { "batch": 4, "range": "061-080", "purpose": "แฮโลแอลเคน แอลกอฮอล์ และอีเทอร์", "status": "created" },
+    { "batch": 5, "range": "081-100", "purpose": "คาร์บอนิล กรดคาร์บอกซิลิก และอนุพันธ์", "status": "created" },
+    { "batch": 6, "range": "101-120", "purpose": "เอมีน การพิสูจน์เอกลักษณ์ และการสังเคราะห์", "status": "created" }
+  ]
+}

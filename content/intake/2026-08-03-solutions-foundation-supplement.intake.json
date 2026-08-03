@@ -1,0 +1,2139 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-solutions-foundation-supplement",
+    "title": "สารละลายเสริมเป้าหมาย",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์เสริมแต่งใหม่เพื่อปิด target รายบท",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่จากหลักวิชามาตรฐาน ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "SOLS-001",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 10.0 mL เจือจางเป็น 100.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.05 mol L^-1",
+        "0.056 mol L^-1",
+        "0.044 mol L^-1",
+        "0.062 mol L^-1"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(10)/100=0.05 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.05 mol L^-1"
+    },
+    {
+      "id": "SOLS-002",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.20 M 100 mL กับ 0.30 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.2912 mol L^-1",
+        "0.2288 mol L^-1",
+        "0.3224 mol L^-1",
+        "0.26 mol L^-1"
+      ],
+      "correct_index": 3,
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.20)(0.100)+(0.30)(0.150)]/0.250=0.26 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.26 mol L^-1"
+    },
+    {
+      "id": "SOLS-003",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.22 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.3608 °C",
+        "0.5084 °C",
+        "0.41 °C",
+        "0.4592 °C"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.22)=0.41 °C\n\nจึงเลือกคำตอบ 0.41 °C"
+    },
+    {
+      "id": "SOLS-004",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.056 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "1.699 atm",
+        "1.37 atm",
+        "1.534 atm",
+        "1.206 atm"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้ π=iMRT=(1)(0.056)(0.082057)(298)=1.37 atm\n\nจึงเลือกคำตอบ 1.37 atm"
+    },
+    {
+      "id": "SOLS-005",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00128 mol L−1 atm−1 ที่ 1.08 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.00138 mol L^-1",
+        "0.001546 mol L^-1",
+        "0.001214 mol L^-1",
+        "0.001711 mol L^-1"
+      ],
+      "correct_index": 0,
+      "explanation": "แทนค่า C=(0.00128)(1.08)=0.00138 mol L−1\n\nจึงเลือกคำตอบ 0.00138 mol L^-1"
+    },
+    {
+      "id": "SOLS-006",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 15.0 mL เจือจางเป็น 200.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.037,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.037
+      },
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(15)/200=0.037 \\mathrm{M}$\n\nคำตอบ 0.037 mol L^-1"
+    },
+    {
+      "id": "SOLS-007",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.30 M 100 mL กับ 0.20 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.24,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.24
+      },
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.30)(0.100)+(0.20)(0.150)]/0.250=0.24 \\mathrm{M}$\n\nคำตอบ 0.24 mol L^-1"
+    },
+    {
+      "id": "SOLS-008",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.27 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.5,
+        "unit": "°C",
+        "tolerance": 0.003
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.5
+      },
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.27)=0.5 °C\n\nคำตอบ 0.5 °C"
+    },
+    {
+      "id": "SOLS-009",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.066 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "1.61 atm",
+        "unit": ""
+      },
+      "explanation": "ใช้ π=iMRT=(1)(0.066)(0.082057)(298)=1.61 atm"
+    },
+    {
+      "id": "SOLS-010",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00138 mol L−1 atm−1 ที่ 1.18 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "0.00163 mol L^-1",
+        "unit": ""
+      },
+      "explanation": "0.00163 mol L^-1\n\nเกณฑ์ตรวจคำตอบ: แทนค่า C=(0.00138)(1.18)=0.00163 mol L−1"
+    },
+    {
+      "id": "SOLS-011",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 20.0 mL เจือจางเป็น 150.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.059 mol L^-1",
+        "0.0831 mol L^-1",
+        "0.067 mol L^-1",
+        "0.075 mol L^-1"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(20)/150=0.067 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.067 mol L^-1"
+    },
+    {
+      "id": "SOLS-012",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.40 M 100 mL กับ 0.40 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.496 mol L^-1",
+        "0.4 mol L^-1",
+        "0.448 mol L^-1",
+        "0.352 mol L^-1"
+      ],
+      "correct_index": 1,
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.40)(0.100)+(0.40)(0.150)]/0.250=0.4 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.4 mol L^-1"
+    },
+    {
+      "id": "SOLS-013",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.32 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.6 °C",
+        "0.672 °C",
+        "0.528 °C",
+        "0.744 °C"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.32)=0.6 °C\n\nจึงเลือกคำตอบ 0.6 °C"
+    },
+    {
+      "id": "SOLS-014",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.076 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "2.083 atm",
+        "1.637 atm",
+        "2.306 atm",
+        "1.86 atm"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ π=iMRT=(1)(0.076)(0.082057)(298)=1.86 atm\n\nจึงเลือกคำตอบ 1.86 atm"
+    },
+    {
+      "id": "SOLS-015",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00148 mol L−1 atm−1 ที่ 1.28 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.001663 mol L^-1",
+        "0.002344 mol L^-1",
+        "0.00189 mol L^-1",
+        "0.002117 mol L^-1"
+      ],
+      "correct_index": 2,
+      "explanation": "แทนค่า C=(0.00148)(1.28)=0.00189 mol L−1\n\nจึงเลือกคำตอบ 0.00189 mol L^-1"
+    },
+    {
+      "id": "SOLS-016",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 25.0 mL เจือจางเป็น 100.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.125,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.125
+      },
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(25)/100=0.125 \\mathrm{M}$\n\nคำตอบ 0.125 mol L^-1"
+    },
+    {
+      "id": "SOLS-017",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.10 M 100 mL กับ 0.30 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.22,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.22
+      },
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.10)(0.100)+(0.30)(0.150)]/0.250=0.22 \\mathrm{M}$\n\nคำตอบ 0.22 mol L^-1"
+    },
+    {
+      "id": "SOLS-018",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.37 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.69,
+        "unit": "°C",
+        "tolerance": 0.00414
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.69
+      },
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.37)=0.69 °C\n\nคำตอบ 0.69 °C"
+    },
+    {
+      "id": "SOLS-019",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.086 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "2.1 atm",
+        "unit": ""
+      },
+      "explanation": "ใช้ π=iMRT=(1)(0.086)(0.082057)(298)=2.1 atm"
+    },
+    {
+      "id": "SOLS-020",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00158 mol L−1 atm−1 ที่ 1.38 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "0.00218 mol L^-1",
+        "unit": ""
+      },
+      "explanation": "0.00218 mol L^-1\n\nเกณฑ์ตรวจคำตอบ: แทนค่า C=(0.00158)(1.38)=0.00218 mol L−1"
+    },
+    {
+      "id": "SOLS-021",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 10.0 mL เจือจางเป็น 200.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.025 mol L^-1",
+        "0.028 mol L^-1",
+        "0.022 mol L^-1",
+        "0.031 mol L^-1"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(10)/200=0.025 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.025 mol L^-1"
+    },
+    {
+      "id": "SOLS-022",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.20 M 100 mL กับ 0.20 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.224 mol L^-1",
+        "0.176 mol L^-1",
+        "0.248 mol L^-1",
+        "0.2 mol L^-1"
+      ],
+      "correct_index": 3,
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.20)(0.100)+(0.20)(0.150)]/0.250=0.2 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.2 mol L^-1"
+    },
+    {
+      "id": "SOLS-023",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.42 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.6864 °C",
+        "0.9672 °C",
+        "0.78 °C",
+        "0.8736 °C"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.42)=0.78 °C\n\nจึงเลือกคำตอบ 0.78 °C"
+    },
+    {
+      "id": "SOLS-024",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.096 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "2.914 atm",
+        "2.35 atm",
+        "2.632 atm",
+        "2.068 atm"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้ π=iMRT=(1)(0.096)(0.082057)(298)=2.35 atm\n\nจึงเลือกคำตอบ 2.35 atm"
+    },
+    {
+      "id": "SOLS-025",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00168 mol L−1 atm−1 ที่ 1.48 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.00249 mol L^-1",
+        "0.002789 mol L^-1",
+        "0.002191 mol L^-1",
+        "0.003088 mol L^-1"
+      ],
+      "correct_index": 0,
+      "explanation": "แทนค่า C=(0.00168)(1.48)=0.00249 mol L−1\n\nจึงเลือกคำตอบ 0.00249 mol L^-1"
+    },
+    {
+      "id": "SOLS-026",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 15.0 mL เจือจางเป็น 150.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.05,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.05
+      },
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(15)/150=0.05 \\mathrm{M}$\n\nคำตอบ 0.05 mol L^-1"
+    },
+    {
+      "id": "SOLS-027",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.30 M 100 mL กับ 0.40 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.36,
+        "unit": "mol L^-1",
+        "tolerance": 0.00216
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.36
+      },
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.30)(0.100)+(0.40)(0.150)]/0.250=0.36 \\mathrm{M}$\n\nคำตอบ 0.36 mol L^-1"
+    },
+    {
+      "id": "SOLS-028",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.47 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.87,
+        "unit": "°C",
+        "tolerance": 0.00522
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.87
+      },
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.47)=0.87 °C\n\nคำตอบ 0.87 °C"
+    },
+    {
+      "id": "SOLS-029",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.106 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "2.59 atm",
+        "unit": ""
+      },
+      "explanation": "ใช้ π=iMRT=(1)(0.106)(0.082057)(298)=2.59 atm"
+    },
+    {
+      "id": "SOLS-030",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00178 mol L−1 atm−1 ที่ 1.58 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "0.00281 mol L^-1",
+        "unit": ""
+      },
+      "explanation": "0.00281 mol L^-1\n\nเกณฑ์ตรวจคำตอบ: แทนค่า C=(0.00178)(1.58)=0.00281 mol L−1"
+    },
+    {
+      "id": "SOLS-031",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 20.0 mL เจือจางเป็น 100.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.088 mol L^-1",
+        "0.124 mol L^-1",
+        "0.1 mol L^-1",
+        "0.112 mol L^-1"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(20)/100=0.1 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.1 mol L^-1"
+    },
+    {
+      "id": "SOLS-032",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.40 M 100 mL กับ 0.30 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.4216 mol L^-1",
+        "0.34 mol L^-1",
+        "0.3808 mol L^-1",
+        "0.2992 mol L^-1"
+      ],
+      "correct_index": 1,
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.40)(0.100)+(0.30)(0.150)]/0.250=0.34 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.34 mol L^-1"
+    },
+    {
+      "id": "SOLS-033",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.52 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.97 °C",
+        "1.0864 °C",
+        "0.8536 °C",
+        "1.2028 °C"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.52)=0.97 °C\n\nจึงเลือกคำตอบ 0.97 °C"
+    },
+    {
+      "id": "SOLS-034",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.116 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "3.181 atm",
+        "2.499 atm",
+        "3.522 atm",
+        "2.84 atm"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ π=iMRT=(1)(0.116)(0.082057)(298)=2.84 atm\n\nจึงเลือกคำตอบ 2.84 atm"
+    },
+    {
+      "id": "SOLS-035",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00188 mol L−1 atm−1 ที่ 1.68 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.002781 mol L^-1",
+        "0.003918 mol L^-1",
+        "0.00316 mol L^-1",
+        "0.003539 mol L^-1"
+      ],
+      "correct_index": 2,
+      "explanation": "แทนค่า C=(0.00188)(1.68)=0.00316 mol L−1\n\nจึงเลือกคำตอบ 0.00316 mol L^-1"
+    },
+    {
+      "id": "SOLS-036",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 25.0 mL เจือจางเป็น 200.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.063,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.063
+      },
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(25)/200=0.063 \\mathrm{M}$\n\nคำตอบ 0.063 mol L^-1"
+    },
+    {
+      "id": "SOLS-037",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.10 M 100 mL กับ 0.20 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.16,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.16
+      },
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.10)(0.100)+(0.20)(0.150)]/0.250=0.16 \\mathrm{M}$\n\nคำตอบ 0.16 mol L^-1"
+    },
+    {
+      "id": "SOLS-038",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.57 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1.06,
+        "unit": "°C",
+        "tolerance": 0.00636
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 1.06
+      },
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.57)=1.06 °C\n\nคำตอบ 1.06 °C"
+    },
+    {
+      "id": "SOLS-039",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.126 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "3.08 atm",
+        "unit": ""
+      },
+      "explanation": "ใช้ π=iMRT=(1)(0.126)(0.082057)(298)=3.08 atm"
+    },
+    {
+      "id": "SOLS-040",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00198 mol L−1 atm−1 ที่ 1.78 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "0.00352 mol L^-1",
+        "unit": ""
+      },
+      "explanation": "0.00352 mol L^-1\n\nเกณฑ์ตรวจคำตอบ: แทนค่า C=(0.00198)(1.78)=0.00352 mol L−1"
+    },
+    {
+      "id": "SOLS-041",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 10.0 mL เจือจางเป็น 150.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.033 mol L^-1",
+        "0.037 mol L^-1",
+        "0.029 mol L^-1",
+        "0.0409 mol L^-1"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(10)/150=0.033 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.033 mol L^-1"
+    },
+    {
+      "id": "SOLS-042",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.20 M 100 mL กับ 0.40 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.3584 mol L^-1",
+        "0.2816 mol L^-1",
+        "0.3968 mol L^-1",
+        "0.32 mol L^-1"
+      ],
+      "correct_index": 3,
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.20)(0.100)+(0.40)(0.150)]/0.250=0.32 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.32 mol L^-1"
+    },
+    {
+      "id": "SOLS-043",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.62 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "1.012 °C",
+        "1.426 °C",
+        "1.15 °C",
+        "1.288 °C"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.62)=1.15 °C\n\nจึงเลือกคำตอบ 1.15 °C"
+    },
+    {
+      "id": "SOLS-044",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.136 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "4.129 atm",
+        "3.33 atm",
+        "3.73 atm",
+        "2.93 atm"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้ π=iMRT=(1)(0.136)(0.082057)(298)=3.33 atm\n\nจึงเลือกคำตอบ 3.33 atm"
+    },
+    {
+      "id": "SOLS-045",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00208 mol L−1 atm−1 ที่ 1.88 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.00391 mol L^-1",
+        "0.004379 mol L^-1",
+        "0.003441 mol L^-1",
+        "0.004848 mol L^-1"
+      ],
+      "correct_index": 0,
+      "explanation": "แทนค่า C=(0.00208)(1.88)=0.00391 mol L−1\n\nจึงเลือกคำตอบ 0.00391 mol L^-1"
+    },
+    {
+      "id": "SOLS-046",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 15.0 mL เจือจางเป็น 100.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.075,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.075
+      },
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(15)/100=0.075 \\mathrm{M}$\n\nคำตอบ 0.075 mol L^-1"
+    },
+    {
+      "id": "SOLS-047",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.30 M 100 mL กับ 0.30 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.3,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.3
+      },
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.30)(0.100)+(0.30)(0.150)]/0.250=0.3 \\mathrm{M}$\n\nคำตอบ 0.3 mol L^-1"
+    },
+    {
+      "id": "SOLS-048",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.67 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1.25,
+        "unit": "°C",
+        "tolerance": 0.0075
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 1.25
+      },
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.67)=1.25 °C\n\nคำตอบ 1.25 °C"
+    },
+    {
+      "id": "SOLS-049",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.146 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "3.57 atm",
+        "unit": ""
+      },
+      "explanation": "ใช้ π=iMRT=(1)(0.146)(0.082057)(298)=3.57 atm"
+    },
+    {
+      "id": "SOLS-050",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00218 mol L−1 atm−1 ที่ 1.98 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "0.00432 mol L^-1",
+        "unit": ""
+      },
+      "explanation": "0.00432 mol L^-1\n\nเกณฑ์ตรวจคำตอบ: แทนค่า C=(0.00218)(1.98)=0.00432 mol L−1"
+    },
+    {
+      "id": "SOLS-051",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 20.0 mL เจือจางเป็น 200.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.044 mol L^-1",
+        "0.062 mol L^-1",
+        "0.05 mol L^-1",
+        "0.056 mol L^-1"
+      ],
+      "correct_index": 2,
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(20)/200=0.05 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.05 mol L^-1"
+    },
+    {
+      "id": "SOLS-052",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.40 M 100 mL กับ 0.20 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.3472 mol L^-1",
+        "0.28 mol L^-1",
+        "0.3136 mol L^-1",
+        "0.2464 mol L^-1"
+      ],
+      "correct_index": 1,
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.40)(0.100)+(0.20)(0.150)]/0.250=0.28 \\mathrm{M}$\n\nจึงเลือกคำตอบ 0.28 mol L^-1"
+    },
+    {
+      "id": "SOLS-053",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "freezing-point-depression",
+      "subtopic": "freezing point depression",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารไม่แตกตัวมี molality 0.72 m ในน้ำ จงหาขนาด ΔTf เมื่อ Kf=1.86 °C m−1",
+      "misconception": "ลืมแยกขนาดการลดจุดเยือกแข็งจากอุณหภูมิสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "1.34 °C",
+        "1.501 °C",
+        "1.179 °C",
+        "1.662 °C"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ ΔTf=iKfm=(1)(1.86)(0.72)=1.34 °C\n\nจึงเลือกคำตอบ 1.34 °C"
+    },
+    {
+      "id": "SOLS-054",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "osmotic-pressure",
+      "subtopic": "osmotic pressure",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สารไม่แตกตัว 0.156 M ที่ 298 K มี osmotic pressure เท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้ molality แทน molarity โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "4.267 atm",
+        "3.353 atm",
+        "4.724 atm",
+        "3.81 atm"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ π=iMRT=(1)(0.156)(0.082057)(298)=3.81 atm\n\nจึงเลือกคำตอบ 3.81 atm"
+    },
+    {
+      "id": "SOLS-055",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "henry-law",
+      "subtopic": "henry law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎ Henry ให้ C=kHP โดย kH=0.00228 mol L−1 atm−1 ที่ 2.08 atm จงหา C",
+      "misconception": "หารด้วยความดันทั้งที่นิยามให้ C=kHP",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.004171 mol L^-1",
+        "0.005878 mol L^-1",
+        "0.00474 mol L^-1",
+        "0.005309 mol L^-1"
+      ],
+      "correct_index": 2,
+      "explanation": "แทนค่า C=(0.00228)(2.08)=0.00474 mol L−1\n\nจึงเลือกคำตอบ 0.00474 mol L^-1"
+    },
+    {
+      "id": "SOLS-056",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "dilution",
+      "subtopic": "dilution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "นำสารละลาย 0.50 M ปริมาตร 25.0 mL เจือจางเป็น 150.0 mL จงหาความเข้มข้นใหม่",
+      "misconception": "ใช้ปริมาตรตัวทำละลายแทนปริมาตรสุดท้าย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.083,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.083
+      },
+      "explanation": "ใช้ $C_1V_1=C_2V_2$ ได้ $C_2=0.50(25)/150=0.083 \\mathrm{M}$\n\nคำตอบ 0.083 mol L^-1"
+    },
+    {
+      "id": "SOLS-057",
+      "unit_id": "solutions",
+      "topic": "สารละลาย",
+      "blueprint_subtopic_id": "mixing-solutions",
+      "subtopic": "mixing solutions",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผสมสารชนิดเดียว 0.10 M 100 mL กับ 0.40 M 150 mL โดยปริมาตรรวมได้ จงหา M สุดท้าย",
+      "misconception": "เฉลี่ยความเข้มข้นโดยไม่ถ่วงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.28,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.28
+      },
+      "explanation": "รวมโมลแล้วหารปริมาตรรวม: $[(0.10)(0.100)+(0.40)(0.150)]/0.250=0.28 \\mathrm{M}$\n\nคำตอบ 0.28 mol L^-1"
+    }
+  ]
+}

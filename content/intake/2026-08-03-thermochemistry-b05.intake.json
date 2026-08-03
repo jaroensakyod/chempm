@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-thermochemistry-b05",
+    "title": "เทอร์โมเคมี — Batch 05",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เทอร์โมเคมี 100 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเทอร์โมเคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "THM-081",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "fuel-energy-sustainability",
+      "subtopic": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "เปรียบเทียบเชื้อเพลิงด้านพลังงานอย่างยุติธรรมควรใช้ค่าใด",
+      "explanation": "ต้องใช้ฐานเท่ากัน เช่น MJ/kg ตามบริบทการใช้งาน",
+      "misconception": "เปรียบเทียบค่าต่อโมลกับค่าต่อกรัม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "พลังงานต่อมวลหรือปริมาตรบนฐานเดียวกัน",
+        "พลังงานรวมของตัวอย่างใดก็ได้",
+        "สีเปลวไฟ",
+        "จำนวนอะตอม"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-082",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "fuel-energy-sustainability",
+      "subtopic": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ค่าความร้อนการเผาไหม้เพียงพอตัดสินความยั่งยืนหรือไม่",
+      "explanation": "การตัดสินเชิงระบบต้องรวมการผลิต การปล่อย การขนส่ง และประสิทธิภาพ",
+      "misconception": "ใช้ตัวชี้วัดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ไม่พอ ต้องดูวงจรชีวิต การปล่อย และประสิทธิภาพ",
+        "พอเสมอ",
+        "พอเมื่อเป็นแก๊ส",
+        "ไม่เกี่ยวกับพลังงาน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-083",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "fuel-energy-sustainability",
+      "subtopic": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เชื้อเพลิงให้พลังงานต่อกรัมสูงมีข้อดีตรงใด",
+      "explanation": "ความหนาแน่นพลังงานสูงช่วยลดมวลที่ต้องบรรทุก แต่ไม่ตอบมิติอื่น",
+      "misconception": "สรุปทุกคุณสมบัติจากตัวเลขเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ลดมวลเชื้อเพลิงสำหรับพลังงานเท่ากัน",
+        "ไม่มีคาร์บอนแน่นอน",
+        "ปลอดภัยเสมอ",
+        "ถูกกว่าเสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-084",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "fuel-energy-sustainability",
+      "subtopic": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ประสิทธิภาพ 40% หมายถึงอะไร",
+      "explanation": "$\\eta=E_{useful}/E_{input}$ จึงใช้ได้ 40% และสูญเสีย 60%",
+      "misconception": "สลับส่วนมีประโยชน์กับส่วนสูญเสีย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "พลังงานมีประโยชน์เป็น 40% ของพลังงานป้อน",
+        "สูญเสีย 40% เท่านั้น",
+        "ผลิตเพิ่ม 40%",
+        "เอนทัลปีลด 40 kJ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-085",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "fuel-energy-sustainability",
+      "subtopic": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ทำไมควรระบุ HHV หรือ LHV เมื่อรายงานค่าความร้อนเชื้อเพลิง",
+      "explanation": "ฐานสถานะของน้ำในผลิตภัณฑ์ทำให้พลังงานที่กู้คืนต่างกัน",
+      "misconception": "คิดว่าค่าความร้อนมีนิยามเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ต่างกันที่การนับความร้อนควบแน่นของน้ำ",
+        "เปลี่ยนสูตรเคมี",
+        "ไม่มีหน่วย",
+        "กำหนดอัตราปฏิกิริยา"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-086",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "fuel-energy-sustainability",
+      "subtopic": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "เชื้อเพลิงให้ $45.0\\ \\mathrm{MJ\\,kg^{-1}}$ เครื่องมีประสิทธิภาพ 30.0% จงหาพลังงานมีประโยชน์จาก 2.00 kg",
+      "explanation": "พลังงานป้อน $=(45.0)(2.00)=90.0\\ \\mathrm{MJ}$\n\nพลังงานมีประโยชน์ $=(0.300)(90.0)=27.0\\ \\mathrm{MJ}$",
+      "misconception": "ใช้ 30 แทน 0.30",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 27,
+        "unit": "MJ",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 27
+      }
+    },
+    {
+      "id": "THM-087",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "fuel-energy-sustainability",
+      "subtopic": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "ต้องการพลังงานมีประโยชน์ 18.0 MJ จากระบบประสิทธิภาพ 45.0% เชื้อเพลิงให้ 40.0 MJ/kg ต้องใช้กี่ kg",
+      "explanation": "พลังงานป้อน $=18.0/0.450=40.0\\ \\mathrm{MJ}$\n\nมวล $=40.0/40.0=1.00\\ \\mathrm{kg}$",
+      "misconception": "คูณประสิทธิภาพเมื่อต้องย้อนหาอินพุต",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 1,
+        "unit": "kg",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 1
+      }
+    },
+    {
+      "id": "THM-088",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "fuel-energy-sustainability",
+      "subtopic": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "ระบุตัวชี้วัดสามด้านสำหรับเปรียบเทียบเชื้อเพลิง",
+      "explanation": "ควรมีทั้งสมรรถนะพลังงาน ผลกระทบตลอดวงจรชีวิต และข้อจำกัดจริง",
+      "misconception": "ตัดสินจากเอนทัลปีการเผาไหม้เท่านั้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "พลังงานต่อมวลหรือปริมาตร ประสิทธิภาพ การปล่อยตลอดวงจรชีวิต รวมถึงความปลอดภัยหรือต้นทุน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-089",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "fuel-energy-sustainability",
+      "subtopic": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "A ให้ 50 MJ/kg ที่ประสิทธิภาพ 30% ส่วน B ให้ 35 MJ/kg ที่ 50% จงเปรียบเทียบพลังงานมีประโยชน์ต่อ kg",
+      "explanation": "A ให้ 15.0 MJ/kg ส่วน B ให้ 17.5 MJ/kg ดังนั้น B สูงกว่าในเกณฑ์นี้\n\nเกณฑ์ตรวจคำตอบ: A: $(50)(0.30)=15.0$\n\nB: $(35)(0.50)=17.5$\n\nสรุปเฉพาะเกณฑ์พลังงานมีประโยชน์ ยังไม่ตัดสินมิติอื่น",
+      "misconception": "ไม่รวมประสิทธิภาพ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "A ให้ 15.0 MJ/kg ส่วน B ให้ 17.5 MJ/kg ดังนั้น B สูงกว่าในเกณฑ์นี้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-090",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "fuel-energy-sustainability",
+      "subtopic": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ออกแบบกรอบเลือกเชื้อเพลิงสำหรับโรงเรียน",
+      "explanation": "คำนวณความต้องการ พลังงานมีประโยชน์ ต้นทุน การปล่อย ความปลอดภัย การจัดเก็บ และความพร้อมของระบบ\n\nเกณฑ์ตรวจคำตอบ: กำหนดภาระพลังงานกับประสิทธิภาพ\n\nแปลงเป็นปริมาณและต้นทุน\n\nให้คะแนนการปล่อยและความปลอดภัย\n\nวิเคราะห์ความไวเมื่อเงื่อนไขเปลี่ยน",
+      "misconception": "เลือกค่าพลังงานสูงสุดอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "คำนวณความต้องการ พลังงานมีประโยชน์ ต้นทุน การปล่อย ความปลอดภัย การจัดเก็บ และความพร้อมของระบบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-091",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemistry-synthesis-lab",
+      "subtopic": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ถ้าความร้อนรั่วก่อนอ่านอุณหภูมิสูงสุด ค่า $|\\Delta H_{rxn}|$ มักเป็นอย่างไร",
+      "explanation": "$\\Delta T$ ต่ำลงทำให้ความร้อนที่คำนวณและขนาดเอนทัลปีต่ำเกินจริง",
+      "misconception": "คิดว่าความร้อนรั่วเพิ่มอุณหภูมิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ต่ำเกินจริง",
+        "สูงเกินจริง",
+        "ไม่เปลี่ยน",
+        "กลับเครื่องหมาย"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-092",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemistry-synthesis-lab",
+      "subtopic": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ทำไมต้องหาสารกำหนดปริมาณก่อนรายงาน $\\Delta H$ ต่อโมล",
+      "explanation": "ความร้อนรวมต้องหารด้วยขอบเขตปฏิกิริยาที่เกิดจริง",
+      "misconception": "หารด้วยโมลรวมทุกสาร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เพื่อหาโมลที่เกิดปฏิกิริยาจริง",
+        "เพื่อเลือกเทอร์โมมิเตอร์",
+        "เพื่อหาค่าคงที่แก๊ส",
+        "เพื่อเปลี่ยนสถานะ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-093",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemistry-synthesis-lab",
+      "subtopic": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "การคนสารไม่ทั่วถึงส่งผลหลักอย่างไร",
+      "explanation": "เกิดความชันอุณหภูมิและหัววัดอ่านเพียงบริเวณเดียว",
+      "misconception": "ถืออุณหภูมิหนึ่งจุดเป็นค่าเฉลี่ย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "อุณหภูมิที่วัดอาจไม่แทนทั้งระบบ",
+        "เพิ่มโมล",
+        "เปลี่ยนกฎของเฮสส์",
+        "ทำให้ $c=0$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-094",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemistry-synthesis-lab",
+      "subtopic": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "วิธีลดผลความร้อนรั่วในการประมาณอุณหภูมิสูงสุดคืออะไร",
+      "explanation": "แนวโน้มหลังปฏิกิริยาช่วยประมาณค่าก่อนเกิดการรั่วมาก",
+      "misconception": "ใช้ค่าสูงสุดที่อ่านช้า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "บันทึกตามเวลาแล้ว extrapolate กลับเวลาผสม",
+        "อ่านครั้งเดียวช้า ๆ",
+        "เปิดฝา",
+        "ลดความละเอียดเวลา"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-095",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemistry-synthesis-lab",
+      "subtopic": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ผลทดลองแม่นแต่ไม่เที่ยงหมายถึงอะไร",
+      "explanation": "ความแม่นคือใกล้ค่าจริง ส่วนความเที่ยงคือการกระจายของการทำซ้ำ",
+      "misconception": "สลับ accuracy กับ precision",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ค่าเฉลี่ยใกล้ค่าจริงแต่แต่ละครั้งกระจาย",
+        "ทุกค่าชิดแต่ห่างจริง",
+        "ทุกค่าถูกต้อง",
+        "ไม่มีความไม่แน่นอน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-096",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemistry-synthesis-lab",
+      "subtopic": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ปฏิกิริยาคาย $4.80\\ \\mathrm{kJ}$ เมื่อสารจำกัดทำปฏิกิริยา 0.0600 mol จงหา $\\Delta H$ ต่อโมล",
+      "explanation": "ความร้อนของระบบเป็น $-4.80\\ \\mathrm{kJ}$\n\n$\\Delta H=-4.80/0.0600=-80.0\\ \\mathrm{kJ\\,mol^{-1}}$",
+      "misconception": "หารความร้อนด้วยโมลรวมแทนโมลที่ทำปฏิกิริยาจริง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -80,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -80
+      }
+    },
+    {
+      "id": "THM-097",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemistry-synthesis-lab",
+      "subtopic": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "ค่าทดลอง $-72.0$ เทียบค่ารับรอง $-75.0\\ \\mathrm{kJ\\,mol^{-1}}$ จงหาร้อยละความคลาดเคลื่อนจากขนาด",
+      "explanation": "ขนาดความต่างคือ $3.0$\n\nร้อยละความคลาดเคลื่อน $=(3.0/75.0)(100)=4.00\\%$",
+      "misconception": "ใช้ค่าทดลองเป็นตัวหาร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "%",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4
+      }
+    },
+    {
+      "id": "THM-098",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemistry-synthesis-lab",
+      "subtopic": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "แยก systematic error กับ random error ในการวัดอุณหภูมิ",
+      "explanation": "เชิงระบบกระทบความแม่นและแก้ด้วยสอบเทียบ ส่วนสุ่มกระทบความเที่ยงและประเมินด้วยการทำซ้ำ",
+      "misconception": "เรียกความคลาดเคลื่อนทุกชนิดว่าประมาท",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "systematic error ทำให้คลาดไปทิศเดียว เช่น หัววัด offset ส่วน random error ทำให้ค่ากระจาย เช่น การอ่านแกว่ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-099",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemistry-synthesis-lab",
+      "subtopic": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "วางแผนตรวจโจทย์แคลอริเมตรีหลายขั้นตั้งแต่มวลถึงเอนทัลปีต่อโมล",
+      "explanation": "ตรวจมวลรวมและ $\\Delta T$ หา $q$ ทุกส่วน กลับเครื่องหมายไปปฏิกิริยา แล้วหารด้วยโมลสารจำกัด\n\nเกณฑ์ตรวจคำตอบ: วาดขอบเขตพลังงาน\n\nคำนวณ $q_{solution}$ และ $q_{cal}$ ด้วยหน่วยเดียวกัน\n\nใช้ $q_{rxn}=-(q_{solution}+q_{cal})$\n\nหารด้วยโมลปฏิกิริยา",
+      "misconception": "รวมตัวเลขโดยไม่แยกส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตรวจมวลรวมและ $\\Delta T$ หา $q$ ทุกส่วน กลับเครื่องหมายไปปฏิกิริยา แล้วหารด้วยโมลสารจำกัด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-100",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermochemistry-synthesis-lab",
+      "subtopic": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ออกแบบการทดลองเปรียบเทียบเอนทัลปีการละลายเกลือสองชนิดอย่างยุติธรรม",
+      "explanation": "ใช้แคลอริมิเตอร์เดียวกัน มวลน้ำและโมลเกลือเท่ากัน อุณหภูมิเริ่มต้น วิธีคน และเวลาบันทึกเหมือนกัน แล้วทำซ้ำ\n\nเกณฑ์ตรวจคำตอบ: ควบคุมมวลน้ำ โมล และสภาพเริ่มต้น\n\nสุ่มลำดับหรือทำ blank\n\nบันทึกอุณหภูมิกับเวลาและทำซ้ำ\n\nรายงานต่อโมลพร้อมความไม่แน่นอน",
+      "misconception": "เปรียบเทียบ $\\Delta T$ จากปริมาณต่างกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ใช้แคลอริมิเตอร์เดียวกัน มวลน้ำและโมลเกลือเท่ากัน อุณหภูมิเริ่มต้น วิธีคน และเวลาบันทึกเหมือนกัน แล้วทำซ้ำ",
+        "unit": ""
+      }
+    }
+  ]
+}

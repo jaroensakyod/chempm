@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-08-02",
+  "policy": "ห้ามเผยแพร่หรือขายจนกว่า source family ที่เกี่ยวข้องจะมี rights_status เป็น cleared_for_commercial_use",
+  "sources": [
+    {
+      "id": "question-bank",
+      "label": "คลังโจทย์ใน content/questions",
+      "paths": ["content/questions/*.json"],
+      "content_kind": "questions",
+      "provenance": "owner_claimed_original",
+      "rights_status": "pending_owner_confirmation",
+      "commercial_use": false,
+      "note": "ระบบเดิมระบุว่าเป็นโจทย์แต่งใหม่ แต่ต้องให้เจ้าของยืนยันและเก็บหลักฐานกระบวนการสร้างก่อนขาย"
+    },
+    {
+      "id": "lesson-bank",
+      "label": "บทเรียนใน content/lessons",
+      "paths": ["content/lessons/*.md"],
+      "content_kind": "lessons",
+      "provenance": "rewritten_with_references",
+      "rights_status": "pending_source_audit",
+      "commercial_use": false,
+      "note": "ต้องตรวจแต่ละบทว่าเขียนใหม่จริง ไม่มีข้อความ ภาพ หรือตารางที่ติดข้อจำกัด ND/NC หลุดมา"
+    },
+    {
+      "id": "freebie-quality-check",
+      "label": "ของแจกตรวจคุณภาพ 5 ข้อ",
+      "paths": ["content/freebies/quality-check-01.json"],
+      "content_kind": "product",
+      "provenance": "original_for_distribution",
+      "rights_status": "cleared_for_distribution",
+      "commercial_use": true,
+      "note": "แฟ้มต้นทางระบุ original_for_distribution; ยังต้องผ่าน chemistry review และ render QA ก่อนเผยแพร่"
+    },
+    {
+      "id": "external-archetypes",
+      "label": "การวิเคราะห์แนวข้อสอบภายนอก",
+      "paths": ["content/archetypes-external/*"],
+      "content_kind": "reference_analysis",
+      "provenance": "third_party_reference",
+      "rights_status": "internal_reference_only",
+      "commercial_use": false,
+      "note": "ใช้เรียนรู้รูปแบบและทักษะเท่านั้น ห้ามคัดลอกถ้อยคำ โครงเรื่องเฉพาะ หรือข้อสอบจริงไปขาย"
+    },
+    {
+      "id": "historical-blueprint",
+      "label": "สถิติโครงข้อสอบย้อนหลัง",
+      "paths": ["content/unified/past-exam-blueprint.json"],
+      "content_kind": "analysis",
+      "provenance": "derived_statistics",
+      "rights_status": "internal_analysis_only",
+      "commercial_use": false,
+      "note": "ใช้เพื่อวางสัดส่วนผลิตภัณฑ์ ไม่ใช่คลังข้อความข้อสอบสำหรับนำไปพิมพ์ซ้ำ"
+    }
+  ]
+}

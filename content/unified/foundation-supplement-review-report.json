@@ -1,0 +1,180 @@
+{
+  "created_at": "2026-08-03",
+  "supplement_questions": 372,
+  "units": {
+    "lab-basics": {
+      "supplement": 10,
+      "main": 69,
+      "all_intake": 25,
+      "pipeline": 94,
+      "target": 80,
+      "response_types": {
+        "multiple_choice": 7,
+        "numeric": 3
+      },
+      "difficulty": {
+        "1": 4,
+        "2": 5,
+        "3": 1
+      },
+      "subtopics": 10,
+      "exact_main_overlaps": 0
+    },
+    "atomic-structure": {
+      "supplement": 21,
+      "main": 98,
+      "all_intake": 36,
+      "pipeline": 134,
+      "target": 120,
+      "response_types": {
+        "multiple_choice": 11,
+        "numeric": 6,
+        "short_answer": 2,
+        "written_solution": 2
+      },
+      "difficulty": {
+        "1": 4,
+        "2": 9,
+        "3": 4,
+        "4": 4
+      },
+      "subtopics": 5,
+      "exact_main_overlaps": 0
+    },
+    "periodic-table": {
+      "supplement": 60,
+      "main": 60,
+      "all_intake": 74,
+      "pipeline": 134,
+      "target": 120,
+      "response_types": {
+        "multiple_choice": 60
+      },
+      "difficulty": {
+        "1": 15,
+        "2": 30,
+        "3": 15
+      },
+      "subtopics": 4,
+      "exact_main_overlaps": 0
+    },
+    "chemical-bonding": {
+      "supplement": 60,
+      "main": 60,
+      "all_intake": 74,
+      "pipeline": 134,
+      "target": 120,
+      "response_types": {
+        "multiple_choice": 54,
+        "numeric": 6
+      },
+      "difficulty": {
+        "2": 36,
+        "3": 24
+      },
+      "subtopics": 5,
+      "exact_main_overlaps": 0
+    },
+    "mole-stoichiometry": {
+      "supplement": 55,
+      "main": 64,
+      "all_intake": 70,
+      "pipeline": 134,
+      "target": 120,
+      "response_types": {
+        "multiple_choice": 30,
+        "numeric": 15,
+        "short_answer": 5,
+        "written_solution": 5
+      },
+      "difficulty": {
+        "1": 14,
+        "2": 28,
+        "3": 13
+      },
+      "subtopics": 4,
+      "exact_main_overlaps": 0
+    },
+    "gases": {
+      "supplement": 39,
+      "main": 60,
+      "all_intake": 54,
+      "pipeline": 114,
+      "target": 100,
+      "response_types": {
+        "multiple_choice": 20,
+        "numeric": 12,
+        "short_answer": 4,
+        "written_solution": 3
+      },
+      "difficulty": {
+        "1": 10,
+        "2": 20,
+        "3": 9
+      },
+      "subtopics": 4,
+      "exact_main_overlaps": 0
+    },
+    "solutions": {
+      "supplement": 57,
+      "main": 62,
+      "all_intake": 72,
+      "pipeline": 134,
+      "target": 120,
+      "response_types": {
+        "multiple_choice": 30,
+        "numeric": 17,
+        "short_answer": 5,
+        "written_solution": 5
+      },
+      "difficulty": {
+        "1": 12,
+        "2": 34,
+        "3": 11
+      },
+      "subtopics": 5,
+      "exact_main_overlaps": 0
+    },
+    "solids-liquids": {
+      "supplement": 40,
+      "main": 60,
+      "all_intake": 40,
+      "pipeline": 100,
+      "target": 100,
+      "response_types": {
+        "multiple_choice": 26,
+        "numeric": 8,
+        "short_answer": 4,
+        "written_solution": 2
+      },
+      "difficulty": {
+        "1": 1,
+        "2": 18,
+        "3": 1,
+        "4": 20
+      },
+      "subtopics": 11,
+      "exact_main_overlaps": 0
+    },
+    "organic-chemistry": {
+      "supplement": 30,
+      "main": 0,
+      "all_intake": 164,
+      "pipeline": 164,
+      "target": 150,
+      "response_types": {
+        "multiple_choice": 28,
+        "written_solution": 2
+      },
+      "difficulty": {
+        "2": 11,
+        "3": 10,
+        "4": 9
+      },
+      "subtopics": 22,
+      "exact_main_overlaps": 0
+    }
+  },
+  "warnings": [],
+  "errors": []
+}

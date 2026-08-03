@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "policy": "การผ่านตัวตรวจอัตโนมัติไม่เท่ากับผ่านการตรวจเคมี",
+  "reviewers": [],
+  "approved_question_fingerprints": [],
+  "question_reviews": {},
+  "approved_lesson_ids": [],
+  "render_qa_products": [],
+  "history": []
+}

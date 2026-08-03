@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-kinetics-b04",
+    "title": "อัตราการเกิดปฏิกิริยาเคมี — Batch 04",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint อัตราการเกิดปฏิกิริยาเคมี 100 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักจลน์เคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "KIN-061",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "mechanism-elementary-step",
+      "subtopic": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ข้อใดคือตัวกลางปฏิกิริยา",
+      "explanation": "ตัวกลางถูกสร้างแล้วถูกใช้ จึงตัดหายจากสมการรวม",
+      "misconception": "เรียกชนิดที่ไม่อยู่สมการรวมทั้งหมดว่าตัวเร่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เกิดในขั้นหนึ่งและถูกใช้ในขั้นถัดไป",
+        "มีอยู่ก่อนและเหลือหลัง",
+        "ผลิตภัณฑ์สุดท้าย",
+        "ตัวทำละลายทุกชนิด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-062",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "mechanism-elementary-step",
+      "subtopic": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "สำหรับขั้นมูลฐาน $A+2B\\rightarrow P$ กฎอัตราคือข้อใด",
+      "explanation": "เฉพาะขั้นมูลฐานที่เลขชี้กำลังเท่ากับจำนวนอนุภาคในขั้น",
+      "misconception": "ใช้กฎนี้กับสมการรวมหลายขั้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$r=k[A][B]^2$",
+        "$r=k[A]^2[B]$",
+        "$r=k[A+B]$",
+        "$r=k[P]$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-063",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "mechanism-elementary-step",
+      "subtopic": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ขั้นกำหนดอัตราหมายถึงอะไร",
+      "explanation": "ขั้นช้าหรือคอขวดจำกัดอัตรารวมของกลไก",
+      "misconception": "เลือกขั้นจากตำแหน่งแทนความเร็ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ขั้นที่จำกัดความเร็วรวม",
+        "ขั้นสัมประสิทธิ์มากสุด",
+        "ขั้นสุดท้าย",
+        "ขั้นคายความร้อนสุด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-064",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "mechanism-elementary-step",
+      "subtopic": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ตัวเร่งในกลไกมีลักษณะใด",
+      "explanation": "ตัวเร่งเข้าร่วมแต่ถูกสร้างคืน ต่างจากตัวกลางที่เกิดก่อนใช้",
+      "misconception": "สลับนิยามตัวเร่งกับตัวกลาง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ถูกใช้ก่อนและสร้างคืน",
+        "เกิดแล้วใช้หมด",
+        "อยู่เฉพาะผลิตภัณฑ์",
+        "ทำให้สมการไม่ดุล"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-065",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "mechanism-elementary-step",
+      "subtopic": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "กลไกที่เสนออย่างน้อยต้องผ่านเงื่อนไขใด",
+      "explanation": "กลไกต้องสอดคล้องทั้งปริมาณสัมพันธ์สุทธิและหลักฐานเชิงจลน์",
+      "misconception": "ยอมรับกลไกเพราะรวมสมการได้อย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "รวมได้สมการรวมและกฎอัตราตรงข้อมูล",
+        "มีขั้นน้อยสุด",
+        "ทุกขั้นเร็วเท่ากัน",
+        "ไม่มีตัวกลาง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-066",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "mechanism-elementary-step",
+      "subtopic": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ขั้นช้า $2A+B\\rightarrow I$ เป็นมูลฐาน ถ้า [A] เพิ่ม 2 เท่า [B] เพิ่ม 3 เท่า อัตราเพิ่มกี่เท่า",
+      "explanation": "กฎคือ $r=k[A]^2[B]$\n\n$$r_2/r_1=2^2(3)=12$$",
+      "misconception": "บวกตัวคูณแทนการคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 12,
+        "unit": "times",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 12
+      }
+    },
+    {
+      "id": "KIN-067",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "mechanism-elementary-step",
+      "subtopic": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "สมดุลเร็ว $A+B\\rightleftharpoons I$ มี K=4.0 M$^{-1}$ ขั้นช้า $I\\rightarrow P$ มี $k_2=0.50$ s$^{-1}$ เมื่อ [A]=0.20 [B]=0.10 M จงหาอัตรา",
+      "explanation": "$[I]=K[A][B]=0.080$ M\n\n$$r=k_2[I]=(0.50)(0.080)=0.040\\ \\mathrm{M\\,s^{-1}}$$",
+      "misconception": "ไม่แทนตัวกลางด้วยสารที่วัดได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.04,
+        "unit": "mol L^-1 s^-1",
+        "tolerance": 0.0001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.04
+      }
+    },
+    {
+      "id": "KIN-068",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "mechanism-elementary-step",
+      "subtopic": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "แยกตัวกลางกับตัวเร่งจากกลไกอย่างไร",
+      "explanation": "ตรวจลำดับเกิด–ใช้ในแต่ละขั้น ไม่ดูเพียงว่าตัดหาย",
+      "misconception": "ถือว่าชนิดที่ตัดหายเป็นตัวกลางเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตัวกลางเกิดก่อนแล้วถูกใช้ ส่วนตัวเร่งถูกใช้ก่อนแล้วสร้างคืน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-069",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "mechanism-elementary-step",
+      "subtopic": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "กลไก: $2NO_2\\rightarrow NO_3+NO$ ช้า; $NO_3+CO\\rightarrow NO_2+CO_2$ เร็ว จงหาสมการรวม กฎอัตรา และตัวกลาง",
+      "explanation": "รวมได้ $NO_2+CO\\rightarrow NO+CO_2$ กฎขั้นช้า $r=k[NO_2]^2$ และ $NO_3$ เป็นตัวกลาง\n\nเกณฑ์ตรวจคำตอบ: รวมสมการและแยกชนิดที่ตัดหายออกจากกฎขั้นช้า",
+      "misconception": "ใส่ CO ในกฎเพราะอยู่สมการรวม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "รวมได้ $NO_2+CO\\rightarrow NO+CO_2$ กฎขั้นช้า $r=k[NO_2]^2$ และ $NO_3$ เป็นตัวกลาง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-070",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "mechanism-elementary-step",
+      "subtopic": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เหตุใดกฎ $r=k[A][B]$ ไม่พิสูจน์ว่าชน A กับ B เพียงขั้นเดียว",
+      "explanation": "หลายกลไกให้กฎเดียวกันได้ จึงต้องใช้หลักฐานเสริม เช่น ตัวกลาง ผลไอโซโทป และการตอบสนองต่อสภาวะ\n\nเกณฑ์ตรวจคำตอบ: ชี้ว่ากฎจำกัดกลไกแต่ไม่ระบุเอกลักษณ์กลไก",
+      "misconception": "สรุปกลไกจากเลขชี้กำลังเพียงข้อมูลเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "หลายกลไกให้กฎเดียวกันได้ จึงต้องใช้หลักฐานเสริม เช่น ตัวกลาง ผลไอโซโทป และการตอบสนองต่อสภาวะ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-071",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "energy-profile-catalyst",
+      "subtopic": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "พลังงานก่อกัมมันต์ไปข้างหน้าวัดจากจุดใด",
+      "explanation": "$E_{a,f}$ คือผลต่างระหว่างสารตั้งต้นกับสถานะผ่าน",
+      "misconception": "วัดจากผลิตภัณฑ์แม้ถามทิศไป",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สารตั้งต้นถึงยอดสถานะผ่าน",
+        "ผลิตภัณฑ์ถึงสารตั้งต้น",
+        "ยอดถึงศูนย์",
+        "พื้นที่ใต้กราฟ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-072",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "energy-profile-catalyst",
+      "subtopic": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ปฏิกิริยาคายความร้อนมีความสัมพันธ์ใด",
+      "explanation": "$\\Delta H=H_P-H_R$ จึงติดลบเมื่อผลิตภัณฑ์ต่ำกว่า",
+      "misconception": "ตัดสินจากความสูงยอดอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ผลิตภัณฑ์ต่ำกว่าและ $\\Delta H<0$",
+        "ผลิตภัณฑ์สูงกว่าและ $\\Delta H<0$",
+        "$E_a=0$",
+        "ไม่มีสถานะผ่าน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-073",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "energy-profile-catalyst",
+      "subtopic": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ตัวเร่งเปลี่ยนแผนภาพอย่างไร",
+      "explanation": "ตัวเร่งให้กลไกใหม่แต่พลังงานต้นและปลายเดิม",
+      "misconception": "วาดให้ระดับผลิตภัณฑ์เปลี่ยน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ให้เส้นทางยอดต่ำลงโดยต้นปลายเดิม",
+        "ลดพลังงานผลิตภัณฑ์",
+        "เพิ่ม $\\Delta H$",
+        "ลบปฏิกิริยาย้อน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-074",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "energy-profile-catalyst",
+      "subtopic": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "แผนภาพหลายยอดสื่ออะไร",
+      "explanation": "แต่ละยอดแทนสถานะผ่าน ส่วนหลุมเฉพาะที่แทนตัวกลาง",
+      "misconception": "นับยอดเป็นจำนวนผลิตภัณฑ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "หลายขั้นและหลุมระหว่างยอดคือตัวกลาง",
+        "ผลิตภัณฑ์หลายสี",
+        "ไม่มีขั้นมูลฐาน",
+        "ทุกยอดคือสารตั้งต้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-075",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "energy-profile-catalyst",
+      "subtopic": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "สำหรับเส้นทางเดียวกัน ความสัมพันธ์ใดถูกต้อง",
+      "explanation": "ผลต่างอุปสรรคสองทิศเท่ากับพลังงานผลิตภัณฑ์ลบสารตั้งต้น",
+      "misconception": "บวกพลังงานก่อกัมมันต์สองทิศ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$\\Delta H=E_{a,f}-E_{a,r}$",
+        "$\\Delta H=E_{a,f}+E_{a,r}$",
+        "$E_{a,f}=E_{a,r}$ เสมอ",
+        "$\\Delta H=0$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-076",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "energy-profile-catalyst",
+      "subtopic": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "สารตั้งต้น 20 ยอด 85 ผลิตภัณฑ์ 5 kJ mol$^{-1}$ จงหา $E_{a,f}$",
+      "explanation": "วัดจากสารตั้งต้นถึงยอด\n\n$$E_{a,f}=85-20=65\\ \\mathrm{kJ\\,mol^{-1}}$$",
+      "misconception": "ใช้พลังงานยอดโดยไม่ลบสารตั้งต้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 65,
+        "unit": "kJ/mol",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 65
+      }
+    },
+    {
+      "id": "KIN-077",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "energy-profile-catalyst",
+      "subtopic": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "ให้ $E_{a,f}=90$ และ $\\Delta H=-25$ kJ mol$^{-1}$ จงหา $E_{a,r}$",
+      "explanation": "ใช้ $\\Delta H=E_{a,f}-E_{a,r}$\n\n$$E_{a,r}=90-(-25)=115\\ \\mathrm{kJ\\,mol^{-1}}$$",
+      "misconception": "ใส่เครื่องหมายเอนทัลปีผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 115,
+        "unit": "kJ/mol",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 115
+      }
+    },
+    {
+      "id": "KIN-078",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "energy-profile-catalyst",
+      "subtopic": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "หลุมพลังงานระหว่างสองยอดแทนชนิดใด",
+      "explanation": "หลุมเฉพาะที่เสถียรกว่าสถานะผ่านแต่ไม่ใช่ผลิตภัณฑ์สุดท้าย",
+      "misconception": "เรียกหลุมว่าสถานะผ่าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตัวกลางปฏิกิริยาที่เกิดจากขั้นก่อนและถูกใช้ในขั้นถัดไป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-079",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "energy-profile-catalyst",
+      "subtopic": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เส้นทางเร่งมีหลายยอด จะระบุขั้นกำหนดอัตราอย่างไร",
+      "explanation": "วัดอุปสรรคของแต่ละขั้นจากหลุมก่อนหน้าถึงยอดถัดไป แล้วเลือกขั้นที่มีอุปสรรคเฉพาะขั้นสูงสุด\n\nเกณฑ์ตรวจคำตอบ: เตือนว่าความสูงยอดสัมบูรณ์ไม่เท่ากับอุปสรรคของขั้นเสมอ",
+      "misconception": "เลือกยอดสูงสุดโดยไม่ลบพลังงานตัวกลาง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "วัดอุปสรรคของแต่ละขั้นจากหลุมก่อนหน้าถึงยอดถัดไป แล้วเลือกขั้นที่มีอุปสรรคเฉพาะขั้นสูงสุด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-080",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "energy-profile-catalyst",
+      "subtopic": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เมื่อเพิ่มตัวเร่งในปฏิกิริยาไป–กลับ สิ่งใดต้องคงเดิม",
+      "explanation": "คงระดับสารตั้งต้น ผลิตภัณฑ์ และ $\\Delta H$ วาดเส้นทางยอดต่ำลงทั้งสองทิศ จึงไม่เปลี่ยนสมดุล\n\nเกณฑ์ตรวจคำตอบ: กล่าวถึงจุดต้น ปลาย อุปสรรค และสมดุล",
+      "misconception": "ลดเฉพาะอุปสรรคไปข้างหน้าจนสมดุลเลื่อน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "คงระดับสารตั้งต้น ผลิตภัณฑ์ และ $\\Delta H$ วาดเส้นทางยอดต่ำลงทั้งสองทิศ จึงไม่เปลี่ยนสมดุล",
+        "unit": ""
+      }
+    }
+  ]
+}

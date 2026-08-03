@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "brand": "CHEM P'M",
+  "source_of_truth": {
+    "lessons": "content/lessons",
+    "original_questions": "content/questions",
+    "historical_blueprint": "content/unified/past-exam-blueprint.json",
+    "print_design": "assets/chem-pm-print.css"
+  },
+  "counts": {
+    "lessons": 8,
+    "original_questions": 533,
+    "question_files": 43,
+    "historical_years": 8,
+    "historical_objective_questions_analyzed": 480,
+    "historical_subjective_rows_analyzed": 156
+  },
+  "topics": {
+    "โครงสร้างอะตอม": 98,
+    "ทักษะพื้นฐานปฏิบัติการเคมี": 69,
+    "โมลและปริมาณสารสัมพันธ์": 64,
+    "สารละลาย": 62,
+    "ตารางธาตุและสมบัติของธาตุ": 60,
+    "พันธะเคมี": 60,
+    "แก๊สและสมบัติของแก๊ส": 60,
+    "ของแข็งและของเหลว": 60
+  },
+  "publication_gate": [
+    "rights_cleared",
+    "chemistry_reviewed",
+    "render_qa_passed"
+  ]
+}

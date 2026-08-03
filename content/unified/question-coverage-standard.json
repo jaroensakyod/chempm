@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "principle": "จำนวนโจทย์อย่างเดียวไม่ถือว่าครบ ต้องกระจายหัวข้อย่อย ระดับความยาก รูปแบบคำตอบ และ misconception",
+  "milestones": [
+    { "id": "starter", "minimum_questions": 20, "label": "เริ่มต้น", "meaning": "พอทดสอบแนวและคุณภาพ ยังไม่ใช่สินค้าหลัก" },
+    { "id": "foundation", "minimum_questions": 50, "label": "มีฐาน", "meaning": "ทำชุดเริ่มต้นหรือคอร์สราคาถูกได้" },
+    { "id": "product_ready", "minimum_questions": 80, "label": "พร้อมทำสินค้ารายบท", "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์" },
+    { "id": "comprehensive", "minimum_questions": 120, "label": "ครอบคลุม", "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ" }
+  ],
+  "minimum_quality_dimensions": {
+    "difficulty_levels": [1, 2, 3, 4, 5],
+    "response_types": ["multiple_choice", "numeric", "short_answer", "written_solution"],
+    "minimum_questions_per_subtopic": 8,
+    "minimum_misconception_questions": 10,
+    "minimum_mixed_questions": 10
+  },
+  "unit_targets": {
+    "lab-basics": 80,
+    "atomic-structure": 120,
+    "periodic-table": 120,
+    "chemical-bonding": 120,
+    "mole-stoichiometry": 120,
+    "gases": 100,
+    "solutions": 120,
+    "solids-liquids": 100,
+    "thermochemistry": 100,
+    "kinetics": 100,
+    "equilibrium": 120,
+    "acid-base": 120,
+    "electrochemistry": 100,
+    "organic-chemistry": 150,
+    "polymers": 80,
+    "inorganic-advanced": 150,
+    "analytical-chemistry": 120,
+    "industrial-chemistry": 80,
+    "petroleum-fuels": 80,
+    "biomolecules": 80
+  }
+}

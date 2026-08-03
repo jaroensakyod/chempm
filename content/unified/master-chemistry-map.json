@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "brand": "CHEM P'M",
+  "purpose": "แผนที่กลางสำหรับวัดความครอบคลุมของเนื้อหา โจทย์ และผลิตภัณฑ์เคมี",
+  "official_bases": [
+    {
+      "track": "alevel",
+      "label": "A-Level 65 Chem Exam Blueprint",
+      "url": "https://www.mytcas.com/blueprint/a-level-65-chem/"
+    },
+    {
+      "track": "nine_subject_chem",
+      "label": "ผังการสร้างข้อสอบวิชาสามัญ 9 วิชา เคมี ปีการศึกษา 2562",
+      "url": "https://www.niets.or.th/th/content/view/9745"
+    },
+    {
+      "track": "posn",
+      "label": "หลักสูตรการอบรมวิชาเคมี สอวน. ฉบับปรับปรุง พ.ศ. 2567",
+      "url": "https://www.posn.or.th/wp-content/uploads/2026/01/syllabus-new-tcho67.pdf"
+    }
+  ],
+  "tracks": [
+    { "id": "core", "label": "เคมีพื้นฐาน ม.ปลาย" },
+    { "id": "alevel", "label": "A-Level เคมี" },
+    { "id": "nine_subject_chem", "label": "เคมี 9 วิชาสามัญ" },
+    { "id": "posn_selection", "label": "สอบคัดเลือก สอวน." },
+    { "id": "posn_camp", "label": "สอวน. ค่ายและโอลิมปิก" }
+  ],
+  "units": [
+    {
+      "id": "lab-basics",
+      "title": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "group": "พื้นฐานและการวัด",
+      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "lesson_ids": ["01-lab-basics"],
+      "question_topics": ["ทักษะพื้นฐานปฏิบัติการเคมี"],
+      "priority": 1
+    },
+    {
+      "id": "atomic-structure",
+      "title": "โครงสร้างอะตอมและนิวเคลียร์",
+      "group": "อะตอมและธาตุ",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["02-atomic-structure"],
+      "question_topics": ["โครงสร้างอะตอม"],
+      "priority": 1
+    },
+    {
+      "id": "periodic-table",
+      "title": "ตารางธาตุและสมบัติของธาตุ",
+      "group": "อะตอมและธาตุ",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["03-periodic-table"],
+      "question_topics": ["ตารางธาตุและสมบัติของธาตุ"],
+      "priority": 1
+    },
+    {
+      "id": "chemical-bonding",
+      "title": "พันธะเคมีและแรงยึดเหนี่ยว",
+      "group": "โครงสร้างและสมบัติสาร",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["04-chemical-bonding"],
+      "question_topics": ["พันธะเคมี"],
+      "priority": 1
+    },
+    {
+      "id": "mole-stoichiometry",
+      "title": "โมลและปริมาณสารสัมพันธ์",
+      "group": "การคำนวณเคมี",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["05-mole-stoichiometry"],
+      "question_topics": ["โมลและปริมาณสารสัมพันธ์"],
+      "priority": 1
+    },
+    {
+      "id": "gases",
+      "title": "แก๊สและสมบัติของแก๊ส",
+      "group": "สถานะและพลังงาน",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["06-gases"],
+      "question_topics": ["แก๊สและสมบัติของแก๊ส"],
+      "priority": 1
+    },
+    {
+      "id": "solutions",
+      "title": "สารละลายและสมบัติคอลลิเกทีฟ",
+      "group": "สถานะและพลังงาน",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["07-solutions"],
+      "question_topics": ["สารละลาย"],
+      "priority": 1
+    },
+    {
+      "id": "solids-liquids",
+      "title": "ของแข็ง ของเหลว และแผนภาพวัฏภาค",
+      "group": "สถานะและพลังงาน",
+      "tracks": ["core", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["08-solids-liquids"],
+      "question_topics": ["ของแข็งและของเหลว"],
+      "priority": 2
+    },
+    {
+      "id": "thermochemistry",
+      "title": "เทอร์โมเคมีและอุณหพลศาสตร์",
+      "group": "สถานะและพลังงาน",
+      "tracks": ["core", "alevel", "posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["เทอร์โมเคมี"],
+      "priority": 2
+    },
+    {
+      "id": "kinetics",
+      "title": "อัตราการเกิดปฏิกิริยาเคมี",
+      "group": "ปฏิกิริยาเคมี",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["อัตราการเกิดปฏิกิริยาเคมี"],
+      "priority": 1
+    },
+    {
+      "id": "equilibrium",
+      "title": "สมดุลเคมีและสมดุลการละลาย",
+      "group": "ปฏิกิริยาเคมี",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["สมดุลเคมี"],
+      "priority": 1
+    },
+    {
+      "id": "acid-base",
+      "title": "กรด–เบส บัฟเฟอร์ และไทเทรต",
+      "group": "ปฏิกิริยาเคมี",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["กรด–เบส"],
+      "priority": 1
+    },
+    {
+      "id": "electrochemistry",
+      "title": "เคมีไฟฟ้า",
+      "group": "ปฏิกิริยาเคมี",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["เคมีไฟฟ้า"],
+      "priority": 1
+    },
+    {
+      "id": "organic-chemistry",
+      "title": "เคมีอินทรีย์",
+      "group": "เคมีอินทรีย์และชีวโมเลกุล",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["เคมีอินทรีย์"],
+      "priority": 1
+    },
+    {
+      "id": "polymers",
+      "title": "พอลิเมอร์",
+      "group": "เคมีอินทรีย์และชีวโมเลกุล",
+      "tracks": ["core", "alevel", "nine_subject_chem"],
+      "lesson_ids": [],
+      "question_topics": ["พอลิเมอร์"],
+      "priority": 1
+    },
+    {
+      "id": "inorganic-advanced",
+      "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน",
+      "group": "โอลิมปิกขั้นสูง",
+      "tracks": ["posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["เคมีอนินทรีย์", "สารประกอบเชิงซ้อน"],
+      "priority": 3
+    },
+    {
+      "id": "analytical-chemistry",
+      "title": "เคมีวิเคราะห์เชิงปริมาณ",
+      "group": "โอลิมปิกขั้นสูง",
+      "tracks": ["posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["เคมีวิเคราะห์"],
+      "priority": 3
+    },
+    {
+      "id": "industrial-chemistry",
+      "title": "ธาตุ สารประกอบ และเคมีอุตสาหกรรม",
+      "group": "เคมี 9 วิชาสามัญ",
+      "tracks": ["nine_subject_chem"],
+      "lesson_ids": [],
+      "question_topics": ["เคมีอุตสาหกรรม"],
+      "priority": 2
+    },
+    {
+      "id": "petroleum-fuels",
+      "title": "เชื้อเพลิงซากดึกดำบรรพ์และผลิตภัณฑ์",
+      "group": "เคมี 9 วิชาสามัญ",
+      "tracks": ["nine_subject_chem"],
+      "lesson_ids": [],
+      "question_topics": ["เชื้อเพลิงและปิโตรเคมี"],
+      "priority": 2
+    },
+    {
+      "id": "biomolecules",
+      "title": "สารชีวโมเลกุล",
+      "group": "เคมี 9 วิชาสามัญ",
+      "tracks": ["nine_subject_chem"],
+      "lesson_ids": [],
+      "question_topics": ["สารชีวโมเลกุล"],
+      "priority": 2
+    }
+  ]
+}

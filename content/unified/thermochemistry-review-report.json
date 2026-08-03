@@ -1,0 +1,37 @@
+{
+  "unit_id": "thermochemistry",
+  "files": [
+    "2026-08-03-thermochemistry-b01.intake.json",
+    "2026-08-03-thermochemistry-b02.intake.json",
+    "2026-08-03-thermochemistry-b03.intake.json",
+    "2026-08-03-thermochemistry-b04.intake.json",
+    "2026-08-03-thermochemistry-b05.intake.json"
+  ],
+  "total": 100,
+  "response_types": {
+    "multiple_choice": 50,
+    "numeric": 20,
+    "short_answer": 10,
+    "written_solution": 20
+  },
+  "difficulty": {
+    "1": 10,
+    "2": 20,
+    "3": 30,
+    "4": 20,
+    "5": 20
+  },
+  "subtopics": {
+    "system-surroundings-sign": 10,
+    "solution-calorimetry": 10,
+    "calorimeter-constant": 10,
+    "thermochemical-equations": 10,
+    "hess-law": 10,
+    "standard-formation-enthalpy": 10,
+    "bond-enthalpy": 10,
+    "phase-change-heating-curve": 10,
+    "fuel-energy-sustainability": 10,
+    "thermochemistry-synthesis-lab": 10
+  },
+  "errors": []
+}

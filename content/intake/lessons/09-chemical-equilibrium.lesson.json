@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "lesson_id": "09-chemical-equilibrium",
+  "unit_id": "equilibrium",
+  "title": "สมดุลเคมีและสมดุลการละลาย",
+  "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+  "status": "ready_for_review",
+  "markdown_file": "09-chemical-equilibrium.lesson.intake.md",
+  "created_at": "2026-08-02",
+  "created_by": "CHEM P'M content pipeline",
+  "visual_policy": "required",
+  "source": {
+    "kind": "original",
+    "label": "เรียบเรียงใหม่จากหลักเคมีมาตรฐานและหัวข้อใน blueprint",
+    "license": "owner_copyright_pending_confirmation",
+    "commercial_use_confirmed": false,
+    "evidence_note": "โครงบท ตัวอย่าง ตัวเลข คำอธิบาย และภาพ SVG เขียนหรือวาดใหม่ ใช้หัวข้อ สสวท. ตรวจขอบเขตทักษะเท่านั้น ไม่คัดลอกข้อความ โจทย์ หรือภาพจากภายนอก"
+  },
+  "review": {
+    "chemistry_status": "pending",
+    "reviewer": "",
+    "reviewed_at": "",
+    "notes": ""
+  }
+}

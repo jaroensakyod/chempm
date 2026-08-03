@@ -1,0 +1,1162 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T11:15:02.007Z",
+  "scope": "equilibrium intake EQ 001-120",
+  "policy": "Codex first-pass review checks structure, calculations, internal consistency, originality markers, and duplication. It does not confirm commercial rights or replace final owner approval.",
+  "summary": {
+    "questions": 120,
+    "files": 6,
+    "passed_first_review": 120,
+    "needs_fix": 0,
+    "numeric_checks_passed": 30,
+    "numeric_checks_total": 30,
+    "exact_duplicate_groups": 0,
+    "near_duplicate_candidates": 0,
+    "distribution_pass": true,
+    "sequence_complete": true,
+    "blocking_count": 0,
+    "first_pass_complete": true,
+    "owner_approval_required": true
+  },
+  "expected_distribution": {
+    "response_type": {
+      "multiple_choice": 60,
+      "numeric": 30,
+      "short_answer": 15,
+      "written_solution": 15
+    },
+    "difficulty": {
+      "1": 12,
+      "2": 24,
+      "3": 36,
+      "4": 30,
+      "5": 18
+    }
+  },
+  "actual_distribution": {
+    "response_type": {
+      "multiple_choice": 60,
+      "numeric": 30,
+      "short_answer": 15,
+      "written_solution": 15
+    },
+    "difficulty": {
+      "1": 12,
+      "2": 24,
+      "3": 36,
+      "4": 30,
+      "5": 18
+    }
+  },
+  "sequence": {
+    "missing_numbers": [],
+    "out_of_range_numbers": []
+  },
+  "structural_issues": [],
+  "numeric_checks": [
+    {
+      "id": "EQN-073",
+      "status": "pass",
+      "actual": 0.04875,
+      "expected": 0.04874482086278334,
+      "allowed_difference": 0.0005
+    },
+    {
+      "id": "EQN-074",
+      "status": "pass",
+      "actual": 0.00001049,
+      "expected": 0.000010488088481701516,
+      "allowed_difference": 1.5e-7
+    },
+    {
+      "id": "EQN-075",
+      "status": "pass",
+      "actual": 0.3915,
+      "expected": 0.3914474594665619,
+      "allowed_difference": 0.002
+    },
+    {
+      "id": "EQN-093",
+      "status": "pass",
+      "actual": 1.237,
+      "expected": 1.2373498768982114,
+      "allowed_difference": 0.02
+    },
+    {
+      "id": "EQN-094",
+      "status": "pass",
+      "actual": 1.392,
+      "expected": 1.3922212271161156,
+      "allowed_difference": 0.02
+    },
+    {
+      "id": "EQN-095",
+      "status": "pass",
+      "actual": 0.0001,
+      "expected": 0.00009999999999999995,
+      "allowed_difference": 0.000002
+    },
+    {
+      "id": "EQN-026",
+      "status": "pass",
+      "actual": 4,
+      "expected": 4,
+      "allowed_difference": 0.02
+    },
+    {
+      "id": "EQN-027",
+      "status": "pass",
+      "actual": 10,
+      "expected": 10,
+      "allowed_difference": 0.05
+    },
+    {
+      "id": "EQN-028",
+      "status": "pass",
+      "actual": 0.5,
+      "expected": 0.4999999999999999,
+      "allowed_difference": 0.003
+    },
+    {
+      "id": "EQN-029",
+      "status": "pass",
+      "actual": 1.5,
+      "expected": 1.5,
+      "allowed_difference": 0.01
+    },
+    {
+      "id": "EQN-030",
+      "status": "pass",
+      "actual": 4.89,
+      "expected": 4.890776,
+      "allowed_difference": 0.03
+    },
+    {
+      "id": "EQN-031",
+      "status": "pass",
+      "actual": 0.6,
+      "expected": 0.6000000000000001,
+      "allowed_difference": 0.0030000000000000005
+    },
+    {
+      "id": "EQN-032",
+      "status": "pass",
+      "actual": 0.000065,
+      "expected": 0.00006502957234256938,
+      "allowed_difference": 0.000001
+    },
+    {
+      "id": "EQN-033",
+      "status": "pass",
+      "actual": 9e-9,
+      "expected": 9e-9,
+      "allowed_difference": 2e-10
+    },
+    {
+      "id": "EQN-034",
+      "status": "pass",
+      "actual": 0.2557,
+      "expected": 0.2556999531835309,
+      "allowed_difference": 0.0012784997659176544
+    },
+    {
+      "id": "EQN-035",
+      "status": "pass",
+      "actual": 40,
+      "expected": 40,
+      "allowed_difference": 0.2
+    },
+    {
+      "id": "EQN-011",
+      "status": "pass",
+      "actual": 9,
+      "expected": 8.999999999999998,
+      "allowed_difference": 0.04499999999999999
+    },
+    {
+      "id": "EQN-012",
+      "status": "pass",
+      "actual": 0.533,
+      "expected": 0.5333333333333334,
+      "allowed_difference": 0.003
+    },
+    {
+      "id": "EQN-013",
+      "status": "pass",
+      "actual": 0.8,
+      "expected": 0.8,
+      "allowed_difference": 0.004
+    },
+    {
+      "id": "EQN-014",
+      "status": "pass",
+      "actual": 0.0002,
+      "expected": 0.0002000000000000001,
+      "allowed_difference": 0.000003
+    },
+    {
+      "id": "EQN-015",
+      "status": "pass",
+      "actual": 1.8e-8,
+      "expected": 1.8e-8,
+      "allowed_difference": 1e-9
+    },
+    {
+      "id": "EQN-046",
+      "status": "pass",
+      "actual": 0.8,
+      "expected": 0.8,
+      "allowed_difference": 0.005
+    },
+    {
+      "id": "EQN-047",
+      "status": "pass",
+      "actual": 0.6096,
+      "expected": 0.6096117967977924,
+      "allowed_difference": 0.003048058983988962
+    },
+    {
+      "id": "EQN-048",
+      "status": "pass",
+      "actual": 0.5,
+      "expected": 0.5,
+      "allowed_difference": 0.005
+    },
+    {
+      "id": "EQN-049",
+      "status": "pass",
+      "actual": 0.8,
+      "expected": 0.8,
+      "allowed_difference": 0.005
+    },
+    {
+      "id": "EQN-050",
+      "status": "pass",
+      "actual": 0.1333,
+      "expected": 0.13333333333333336,
+      "allowed_difference": 0.002
+    },
+    {
+      "id": "EQN-051",
+      "status": "pass",
+      "actual": 0.25,
+      "expected": 0.25,
+      "allowed_difference": 0.005
+    },
+    {
+      "id": "EQN-052",
+      "status": "pass",
+      "actual": 0.00003162,
+      "expected": 0.000031622776601683795,
+      "allowed_difference": 3e-7
+    },
+    {
+      "id": "EQN-112",
+      "status": "pass",
+      "actual": 4,
+      "expected": 4,
+      "allowed_difference": 0.02
+    },
+    {
+      "id": "EQN-113",
+      "status": "pass",
+      "actual": 1.011,
+      "expected": 1.011622642983396,
+      "allowed_difference": 0.03
+    }
+  ],
+  "high_risk_calculation_checks": [
+    {
+      "id": "EQS-058",
+      "check": "selective_precipitation",
+      "expected": {
+        "silver_for_AgCl": 1.8e-8,
+        "silver_for_Ag2CrO4": 0.00003464101615137755,
+        "chloride_percent_remaining": 0.051961524227066326
+      }
+    },
+    {
+      "id": "EQS-059",
+      "check": "compressed_ICE",
+      "expected": {
+        "x": 0.125,
+        "A": 1.125,
+        "B": 0.75,
+        "K_recheck": 0.5
+      }
+    },
+    {
+      "id": "EQS-060",
+      "check": "precipitate_after_mixing",
+      "expected": {
+        "residual": 0.000013416407864998738,
+        "precipitated_moles": 0.000008658359213500127
+      }
+    },
+    {
+      "id": "EQS-080",
+      "check": "PbI2_solubility",
+      "expected": {
+        "solubility": 0.0012107824550019106
+      }
+    },
+    {
+      "id": "EQS-118",
+      "check": "reverse_direction_ICE",
+      "expected": {
+        "x": 0.15138781886599728
+      }
+    },
+    {
+      "id": "EQS-120",
+      "check": "AgCl_precipitated_moles",
+      "expected": {
+        "precipitated_moles": 0.0009865835921350013
+      }
+    }
+  ],
+  "exact_duplicates": [],
+  "near_duplicate_candidates": [],
+  "question_reviews": [
+    {
+      "id": "EQM-061",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-062",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-063",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-064",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-065",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-066",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-067",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-068",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-069",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-070",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-071",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-072",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-073",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-074",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-075",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-076",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-077",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-078",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-079",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-080",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-081",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-082",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-083",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-084",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-085",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-086",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-087",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-088",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-089",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-090",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-091",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-092",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-093",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-094",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-095",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-096",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-097",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-098",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-099",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-100",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-016",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-017",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-018",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-019",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-020",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-021",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-022",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-023",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-024",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-025",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-026",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-027",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-028",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-029",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-030",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-031",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-032",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-033",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-034",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-035",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-036",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-037",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-038",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-039",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-040",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-001",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-002",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-003",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-004",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-005",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-006",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-007",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-008",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-009",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-010",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-011",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-012",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-013",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-014",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-015",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-041",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-042",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-043",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-044",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-045",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-046",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-047",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-048",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-049",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-050",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-051",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-052",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-053",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-054",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-055",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-056",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-057",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-058",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-059",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-060",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-101",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-102",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-103",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-104",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-105",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-106",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-107",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-108",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-109",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-110",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQM-111",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-112",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQN-113",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-114",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-115",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-116",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-117",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-118",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-119",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    {
+      "id": "EQS-120",
+      "status": "passed_first_review",
+      "reviewer": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  ]
+}

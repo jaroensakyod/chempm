@@ -1,0 +1,117 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import katex from "katex";
+import puppeteer from "puppeteer";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const SOURCE = path.join(ROOT, "content", "freebies", "quality-check-01.json");
+const TMP = path.join(ROOT, "tmp", "pdfs", "free-quality-check-v2");
+const OUT = path.join(ROOT, "output", "pdf");
+const data = JSON.parse(fs.readFileSync(SOURCE, "utf8"));
+const labels = ["ก", "ข", "ค", "ง"];
+
+fs.mkdirSync(TMP, { recursive: true });
+fs.mkdirSync(OUT, { recursive: true });
+
+function esc(value) {
+  return String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+}
+
+function rich(value) {
+  const source = String(value);
+  let result = "";
+  let cursor = 0;
+  const pattern = /\$([^$]+)\$/g;
+  for (const match of source.matchAll(pattern)) {
+    result += esc(source.slice(cursor, match.index));
+    result += katex.renderToString(match[1], { throwOnError: false, strict: "ignore" });
+    cursor = match.index + match[0].length;
+  }
+  return result + esc(source.slice(cursor));
+}
+
+function shell(pageNo, edition, section, body, cls = "") {
+  return `<section class="sheet ${cls}">
+    <aside class="rail"><div class="rail-brand">CHEM<br><strong>P'M</strong></div><span>${section}</span><em>TRACE / 01</em></aside>
+    <main>${body}</main>
+    <footer><span>${edition}</span><span>${String(pageNo).padStart(2, "0")} / 04</span></footer>
+  </section>`;
+}
+
+function cover(edition) {
+  const formulas = ["ΔV", "ΣfᵢMᵢ", "e⁻", "n/ν", "PV=nRT"];
+  return `<div class="cover-wordmark"><span>CHEM</span><strong>P'M</strong></div>
+    <div class="cover-meta">FREE TRACE · 01<br>${edition}</div>
+    <div class="cover-copy"><p>แกนการคิดสำหรับเคมีแข่งขัน</p><h1>คิดเป็น<br><span>เส้นทาง</span></h1><h2>5 โจทย์ที่ไม่ได้วัดแค่จำสูตร</h2></div>
+    <div class="trace-hero"><svg viewBox="0 0 760 400" aria-hidden="true"><path d="M20 315 C150 315 130 80 285 80 S420 330 565 245 S645 65 745 65" fill="none" stroke="#c86543" stroke-width="7"/><path d="M20 335 C160 335 150 110 300 110 S430 360 580 275 S660 95 745 95" fill="none" stroke="#ddb75f" stroke-width="2" opacity=".75"/></svg>${formulas.map((f, i) => `<span class="hero-node n${i + 1}"><b>0${i + 1}</b>${f}</span>`).join("")}</div>
+    <div class="cover-promise"><strong>สังเกต</strong><span>→</span><strong>แปลง</strong><span>→</span><strong>เชื่อม</strong><span>→</span><strong>ตรวจ</strong><span>→</span><strong>อธิบาย</strong></div>`;
+}
+
+const stations = [
+  { code: "T01", title: "อ่านค่าที่เกิดจากการวัด", note: "ค่ากลางกับขอบเขตความคลาดเคลื่อนต้องคำนวณแยกกัน", math: "$\\Delta V=V_f-V_i$" },
+  { code: "T02", title: "ถ่วงน้ำหนัก ไม่ใช่เฉลี่ยตรง ๆ", note: "สัดส่วนรวมต้องเท่ากับหนึ่ง และคำตอบต้องอยู่ระหว่างค่าปลาย", math: "$\\bar M=\\sum f_iM_i$" },
+  { code: "T03", title: "เทียบแรงดึงเมื่ออิเล็กตรอนเท่ากัน", note: "จำนวนโปรตอนมากกว่า ดึงชุดอิเล็กตรอนเดิมแน่นกว่า", math: "$r\\downarrow\\;\\text{เมื่อ}\\;Z\\uparrow$" },
+  { code: "T04", title: "หาเจ้าของเส้นทางปฏิกิริยา", note: "หารจำนวนโมลด้วยสัมประสิทธิ์ก่อนตัดสินสารกำหนดปริมาณ", math: "$\\min(n/\\nu)$" },
+  { code: "T05", title: "ข้ามสะพานโดยไม่ทำหน่วยหล่น", note: "สารละลายไป mol ไปแก๊ส แล้วตรวจขนาดคำตอบ", math: "$MV\\rightarrow n\\rightarrow PV=nRT$" }
+];
+
+function routeMap() {
+  return `<header class="editorial-head"><div><p>THE CHEM P'M METHOD</p><h1>เส้นทางเดียว<br>ใช้แก้ได้หลายบท</h1></div><span>อย่าจำสูตรเป็นเกาะ<br>ให้เชื่อมเป็นเส้น</span></header>
+  <div class="route-map"><div class="route-line"></div>${stations.map((s, i) => `<article class="station s${i + 1}"><div class="node"></div><p>${s.code}</p><h2>${s.title}</h2><div class="station-math">${rich(s.math)}</div><span>${s.note}</span></article>`).join("")}</div>
+  <div class="route-note"><strong>P'M CHECK</strong><span>ก่อนเลือกคำตอบ ให้ตรวจ “หน่วย / ขนาด / ความสัมพันธ์” ตามลำดับนี้ทุกครั้ง</span></div>`;
+}
+
+function questionPage(tutor) {
+  const qs = data.questions.map((q, i) => {
+    const choices = q.choices.map((choice, ci) => `<li><b>${labels[ci]}</b>${rich(choice)}</li>`).join("");
+    return `<article class="q q${i + 1}"><header><strong>Q${String(i + 1).padStart(2, "0")}</strong><span>${stations[i].code} · LEVEL ${q.difficulty}</span>${tutor ? `<em>KEY ${labels[q.correct_index]}</em>` : ""}</header><p>${rich(q.stem)}</p><ol>${choices}</ol></article>`;
+  }).join("");
+  const deepValues = tutor
+    ? ["0.250 × 0.02000", "0.00500 mol", "1 : 1", "300 K", "0.123 L"]
+    : ["____________", "____________", "____________", "____________", "____________"];
+  const deepLabels = ["MV", "mol สารตั้งต้น", "อัตราส่วน", "T/K", "PV=nRT"];
+  return `<header class="practice-head"><div><p>TRACE TEST</p><h1>ลงมือโดยไม่กระโดดขั้น</h1></div><div><strong>12</strong><span>นาที</span></div></header><div class="practice-grid">${qs}</div>
+  <section class="deep-trace"><header><strong>DEEP TRACE / Q05</strong><span>${tutor ? "ค่าตรวจตามเส้นทาง" : "ใช้พื้นที่นี้แทนการทดเลขกระจัดกระจาย"}</span></header><div class="deep-line">${deepLabels.map((label, i) => `<div><i></i><b>${label}</b><span>${deepValues[i]}</span></div>`).join("")}</div></section>
+  <div class="answer-line"><strong>MY TRACE</strong>${data.questions.map((_, i) => `<span>Q0${i + 1} ____</span>`).join("")}</div>`;
+}
+
+function solutionPage(tutor) {
+  const qs = data.questions.map((q, i) => {
+    if (!tutor) {
+      return `<article class="trace-answer a${i + 1}"><header><strong>Q0${i + 1}</strong><span>${stations[i].code}</span></header><div class="blank-path"><i>ให้มา</i><i>แปลง</i><i>เชื่อม</i><i>ตรวจ</i><i>ตอบ</i></div><p>เขียนหนึ่งบรรทัดต่อหนึ่งการตัดสินใจ แล้วค่อยเปิดฉบับเฉลย</p></article>`;
+    }
+    const verbs = ["ให้มา", "แปลง", "เชื่อม"];
+    return `<article class="trace-answer solved a${i + 1}"><header><strong>Q0${i + 1}</strong><span>${stations[i].code}</span><em>ตอบ ${labels[q.correct_index]}</em></header><ol>${q.solution.map((step, si) => `<li><b>${verbs[si] ?? "ตรวจ"}</b><span>${rich(step)}</span></li>`).join("")}</ol><p><strong>รอยพลาด</strong> ${rich(q.misconception)}<br><strong>แก้ครั้งหน้า</strong> ${rich(q.repair)}</p></article>`;
+  }).join("");
+  return `<header class="solution-head"><p>${tutor ? "P'M DIAGNOSIS" : "MY WORKING TRACE"}</p><h1>${tutor ? "เฉลยที่เห็นการตัดสินใจ" : "วางรอยคิดของตัวเอง"}</h1><span>${tutor ? "คำตอบไม่พอ ต้องรู้ว่าพลาดตรงไหน" : "พื้นที่นี้ไม่ใช่กระดาษทด แต่เป็นหลักฐานการคิด"}</span></header><div class="solution-grid">${qs}</div><div class="repair-bar"><strong>${tutor ? "NEXT REPAIR" : "AFTER CHECK"}</strong><span>ข้อที่พลาด ______</span><span>สาเหตุ __________________</span><span>ครั้งหน้าจะ __________________</span></div>`;
+}
+
+const css = `
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;background:#bbb;color:#202b33;font-family:"Leelawadee UI",Tahoma,sans-serif}.sheet{position:relative;width:210mm;height:297mm;margin:0 auto;background:#fffefa;overflow:hidden;page-break-after:always}.sheet:last-child{page-break-after:auto}.sheet main{position:absolute;left:25mm;right:14mm;top:13mm;bottom:15mm}.rail{position:absolute;left:0;top:0;bottom:0;width:18mm;padding:12mm 0 10mm;display:flex;flex-direction:column;align-items:center;background:#203b4d;color:#fff}.rail-brand{font:700 11px/1.05 "Segoe UI",sans-serif;letter-spacing:.06em}.rail-brand strong{color:#ddb75f;font-size:15px}.rail>span{margin:auto;writing-mode:vertical-rl;transform:rotate(180deg);font:600 8px/1 "Segoe UI",sans-serif;letter-spacing:.18em}.rail>em{font:600 7px/1 "Segoe UI",sans-serif;letter-spacing:.1em;writing-mode:vertical-rl;transform:rotate(180deg);font-style:normal;color:#ddb75f}footer{position:absolute;left:25mm;right:14mm;bottom:6mm;display:flex;justify-content:space-between;color:#6d7478;font:500 8px/1 "Segoe UI",sans-serif;letter-spacing:.08em}.cover-v2{background:#203b4d;color:#fffefa}.cover-v2 .rail,.cover-v2 footer{display:none}.cover-v2 main{inset:0}.cover-wordmark{position:absolute;left:16mm;top:14mm;display:flex;flex-direction:column;font:800 18px/.82 "Segoe UI",sans-serif;letter-spacing:.13em}.cover-wordmark strong{color:#ddb75f;font-size:30px;letter-spacing:.03em}.cover-meta{position:absolute;right:16mm;top:14mm;text-align:right;font:600 8px/1.7 "Segoe UI",sans-serif;letter-spacing:.18em;color:#f3e5bd}.cover-copy{position:absolute;left:17mm;top:62mm;z-index:2}.cover-copy p{margin:0 0 4mm;color:#ddb75f;font-size:12px}.cover-copy h1{margin:0;font-size:54px;line-height:.95;letter-spacing:-.04em}.cover-copy h1 span{color:#c86543}.cover-copy h2{margin:7mm 0 0;font-size:16px;font-weight:400}.trace-hero{position:absolute;left:16mm;right:16mm;top:135mm;height:95mm}.trace-hero svg{position:absolute;inset:0;width:100%;height:100%}.hero-node{position:absolute;display:flex;flex-direction:column;gap:1mm;font:600 14px/1 "Cambria Math","Times New Roman",serif}.hero-node b{font:700 7px/1 "Segoe UI",sans-serif;color:#ddb75f;letter-spacing:.1em}.hero-node:before{content:"";position:absolute;left:-4mm;top:-3mm;width:2.5mm;height:2.5mm;border:2px solid #fffefa;border-radius:50%;background:#c86543}.n1{left:3%;top:70%}.n2{left:24%;top:12%}.n3{left:45%;top:68%}.n4{left:68%;top:52%}.n5{right:0;top:8%}.cover-promise{position:absolute;left:17mm;right:17mm;bottom:17mm;display:flex;justify-content:space-between;align-items:center;font-size:10px;color:#f3e5bd}.cover-promise span{color:#c86543}.editorial-head{display:grid;grid-template-columns:1fr auto;position:relative}.editorial-head p,.practice-head p,.solution-head p{margin:0 0 2mm;font:700 8px/1 "Segoe UI",sans-serif;letter-spacing:.18em;color:#c86543}.editorial-head h1,.practice-head h1,.solution-head h1{margin:0;color:#203b4d;font-size:26px;line-height:1.12}.editorial-head>span{align-self:end;text-align:right;color:#6d7478;font-size:10px}.route-map{position:relative;height:205mm;margin-top:7mm}.route-line{position:absolute;left:50%;top:3mm;bottom:3mm;width:2px;background:#203b4d}.route-line:after{content:"";position:absolute;left:-2px;bottom:0;border-left:3px solid transparent;border-right:3px solid transparent;border-top:6px solid #203b4d}.station{position:absolute;width:74mm}.station:nth-child(odd){left:0;text-align:right;padding-right:8mm}.station:nth-child(even){right:0;padding-left:8mm}.station .node{position:absolute;top:2mm;width:5mm;height:5mm;border-radius:50%;background:#fffefa;border:2px solid #c86543}.station:nth-child(odd) .node{right:-2.5mm}.station:nth-child(even) .node{left:-2.5mm}.station p{margin:0;color:#c86543;font:700 8px/1 "Segoe UI",sans-serif;letter-spacing:.15em}.station h2{font-size:15px;line-height:1.25;color:#203b4d;margin:1.5mm 0}.station-math{font-family:"Cambria Math",serif;font-size:14px;margin-top:1mm}.station>span{display:block;margin-top:1.5mm;color:#6d7478;font-size:9px;line-height:1.35}.s1{top:0}.s2{top:40mm}.s3{top:80mm}.s4{top:120mm}.s5{top:160mm}.route-note{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:auto 1fr;gap:5mm;padding:3mm 0;border-top:2px solid #ddb75f;font-size:9px}.route-note strong{color:#c86543;font:700 8px/1 "Segoe UI",sans-serif;letter-spacing:.12em}.practice-head{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:4mm;border-bottom:2px solid #203b4d}.practice-head>div:last-child{display:flex;align-items:flex-end;color:#c86543}.practice-head>div:last-child strong{font:800 34px/.8 "Segoe UI",sans-serif}.practice-head>div:last-child span{font-size:9px}.practice-grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm 8mm;margin-top:5mm}.q{position:relative}.q5{grid-column:1/-1;padding-top:3mm;border-top:1px solid #ddb75f}.q header{display:flex;align-items:baseline;gap:2mm;margin-bottom:1.5mm}.q header strong{font:800 15px/1 "Segoe UI",sans-serif;color:#c86543}.q header span{font:600 7px/1 "Segoe UI",sans-serif;letter-spacing:.1em;color:#6d7478}.q header em{margin-left:auto;font-style:normal;color:#c86543;font:700 8px/1 "Segoe UI",sans-serif}.q>p{margin:0;font-size:10.3px;line-height:1.42}.q ol{display:grid;grid-template-columns:1fr 1fr;list-style:none;padding:0;margin:2mm 0 0;gap:1mm 3mm}.q li{display:flex;gap:1.5mm;font-size:9.5px}.q li b{color:#203b4d}.deep-trace{position:absolute;left:0;right:0;bottom:23mm;height:54mm;border-top:2px solid #203b4d;padding-top:4mm}.deep-trace header{display:flex;justify-content:space-between;align-items:baseline}.deep-trace header strong{color:#c86543;font:700 8px/1 "Segoe UI",sans-serif;letter-spacing:.12em}.deep-trace header span{font-size:8px;color:#6d7478}.deep-line{position:relative;display:grid;grid-template-columns:repeat(5,1fr);margin-top:11mm}.deep-line:before{content:"";position:absolute;left:6%;right:6%;top:2mm;height:2px;background:#203b4d}.deep-line>div{position:relative;text-align:center}.deep-line i{display:block;position:relative;z-index:1;width:5mm;height:5mm;margin:0 auto 4mm;border:2px solid #c86543;border-radius:50%;background:#fffefa}.deep-line b{display:block;color:#203b4d;font-size:8px}.deep-line span{display:block;margin-top:3mm;font-family:"Cambria Math","Times New Roman",serif;font-size:9px;color:#6d7478}.answer-line{position:absolute;left:0;right:0;bottom:1mm;display:flex;gap:7mm;padding-top:3mm;border-top:2px solid #203b4d;font:600 9px/1 "Segoe UI",sans-serif}.answer-line strong{color:#c86543;letter-spacing:.1em}.solution-head{position:relative;padding-bottom:4mm;border-bottom:2px solid #203b4d}.solution-head>span{position:absolute;right:0;bottom:5mm;color:#6d7478;font-size:9px}.solution-grid{display:grid;grid-template-columns:1fr 1fr;gap:4mm 8mm;margin-top:4mm}.trace-answer{min-height:51mm;border-bottom:1px solid #d8d1c5}.trace-answer.a5{grid-column:1/-1;min-height:40mm}.trace-answer header{display:flex;gap:2mm;align-items:baseline}.trace-answer header strong{font:800 14px/1 "Segoe UI",sans-serif;color:#c86543}.trace-answer header span{font:600 7px/1 "Segoe UI",sans-serif;color:#6d7478;letter-spacing:.1em}.trace-answer header em{margin-left:auto;color:#c86543;font-style:normal;font-weight:700}.blank-path{position:relative;display:flex;justify-content:space-between;margin:8mm 0 5mm;color:#6d7478;font-size:8px}.blank-path:before{content:"";position:absolute;left:2mm;right:2mm;top:3mm;height:1px;background:#203b4d}.blank-path i{position:relative;padding-top:7mm;font-style:normal}.blank-path i:before{content:"";position:absolute;left:50%;top:1mm;width:3mm;height:3mm;border:1px solid #c86543;border-radius:50%;background:#fffefa;transform:translateX(-50%)}.trace-answer>p{font-size:8.5px;color:#6d7478;margin:0}.solved ol{list-style:none;padding:0;margin:2mm 0}.solved li{display:grid;grid-template-columns:11mm 1fr;gap:2mm;font-size:8.3px;line-height:1.32;margin-bottom:1mm}.solved li b{font:700 7px/1.3 "Segoe UI",sans-serif;letter-spacing:.05em;color:#c86543}.solved>p{padding-top:1.5mm;border-top:1px solid #ddb75f;font-size:7.7px;line-height:1.34;color:#202b33}.solved>p strong{color:#c86543}.repair-bar{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:auto auto 1fr 1fr;gap:4mm;padding:3mm 0;border-top:2px solid #203b4d;font-size:8px}.repair-bar strong{color:#c86543;letter-spacing:.08em}.katex{font-size:1em}
+.solution-grid{gap:5mm 10mm}.trace-answer{min-height:60mm}.trace-answer.a5{min-height:48mm}.solved li{font-size:10.2px;line-height:1.35}.solved>p{font-size:9px;line-height:1.38}
+`;
+
+function html(edition, tutor) {
+  const katexCss = pathToFileURL(path.join(ROOT, "node_modules", "katex", "dist", "katex.min.css")).href;
+  return `<!doctype html><html lang="th"><head><meta charset="utf-8"><link rel="stylesheet" href="${katexCss}"><style>${css}</style></head><body>${shell(1, edition, "COVER", cover(edition), "cover-v2")}${shell(2, edition, "METHOD", routeMap())}${shell(3, edition, "PRACTICE", questionPage(tutor))}${shell(4, edition, "DIAGNOSIS", solutionPage(tutor))}</body></html>`;
+}
+
+const editions = [
+  { key: "Student", label: "ฉบับทำโจทย์", tutor: false },
+  { key: "Tutor", label: "ฉบับเฉลยสำหรับผู้สอน", tutor: true }
+];
+
+const browser = await puppeteer.launch({ headless: true });
+for (const edition of editions) {
+  const htmlPath = path.join(TMP, `CHEM-PM-Free-Quality-Check-01-V2-${edition.key}.html`);
+  const pdfPath = path.join(OUT, `CHEM-PM-Free-Quality-Check-01-V2-${edition.key}.pdf`);
+  fs.writeFileSync(htmlPath, html(edition.label, edition.tutor), "utf8");
+  const page = await browser.newPage();
+  await page.goto(pathToFileURL(htmlPath).href, { waitUntil: "networkidle0" });
+  await page.evaluate(() => document.fonts.ready);
+  await page.pdf({ path: pdfPath, printBackground: true, preferCSSPageSize: true, displayHeaderFooter: false });
+  await page.close();
+  console.log(`created ${path.relative(ROOT, pdfPath)}`);
+}
+await browser.close();

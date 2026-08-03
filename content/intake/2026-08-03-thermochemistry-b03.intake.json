@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-thermochemistry-b03",
+    "title": "เทอร์โมเคมี — Batch 03",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เทอร์โมเคมี 100 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเทอร์โมเคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "THM-041",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "hess-law",
+      "subtopic": "กฎของเฮสส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "กฎของเฮสส์อาศัยข้อใด",
+      "explanation": "เอนทัลปีขึ้นกับสภาวะต้นและปลาย ไม่ขึ้นกับเส้นทาง",
+      "misconception": "คิดว่ากฎของเฮสส์เกี่ยวกับความเร็ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เอนทัลปีเป็นฟังก์ชันสภาวะ",
+        "อัตราคงที่",
+        "ตัวเร่งเปลี่ยนสมดุล",
+        "แก๊สเป็นอุดมคติ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-042",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "hess-law",
+      "subtopic": "กฎของเฮสส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ถ้ากลับทิศสมการย่อย ต้องทำอะไร",
+      "explanation": "สมการย้อนกลับมีการเปลี่ยนเอนทัลปีตรงข้าม",
+      "misconception": "กลับสมการแต่ไม่กลับเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "กลับเครื่องหมาย $\\Delta H$",
+        "คง $\\Delta H$",
+        "เปลี่ยนเป็นจูล",
+        "ตัดตัวเร่ง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-043",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "hess-law",
+      "subtopic": "กฎของเฮสส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "สารใดควรถูกตัดเมื่อบวกสมการย่อย",
+      "explanation": "สารกลางที่เกิดแล้วถูกใช้หมดตัดกันได้",
+      "misconception": "ตัดสารโดยไม่ตรวจสถานะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สารที่อยู่สองข้างปริมาณและสถานะเท่ากัน",
+        "สารตั้งต้นเป้าหมาย",
+        "ผลิตภัณฑ์เป้าหมาย",
+        "สารแก๊สทั้งหมด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-044",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "hess-law",
+      "subtopic": "กฎของเฮสส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ถ้าคูณสมการย่อยด้วย $\\tfrac12$ ค่า $\\Delta H$ เป็นอย่างไร",
+      "explanation": "พลังงานของปฏิกิริยาแปรตามขอบเขตและจำนวนโมล จึงต้องคูณด้วยปัจจัยเดียวกับสมการ",
+      "misconception": "ปรับสัมประสิทธิ์ของสมการแต่ไม่ปรับค่าพลังงาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "คูณ $\\tfrac12$",
+        "คูณ 2",
+        "กลับเครื่องหมาย",
+        "ไม่เปลี่ยน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-045",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "hess-law",
+      "subtopic": "กฎของเฮสส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "วิธีตรวจคำตอบกฎของเฮสส์ที่สำคัญคืออะไร",
+      "explanation": "ต้องได้สมการเป้าหมายพอดีและรวมพลังงานด้วยปัจจัยเดียวกัน",
+      "misconception": "ตรวจเพียงเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สมการรวมตรงเป้าหมายทั้งสูตร สถานะ และสัมประสิทธิ์",
+        "คำตอบต้องลบ",
+        "ต้องใช้ทุกสมการ",
+        "ห้ามมีเศษส่วน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-046",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "hess-law",
+      "subtopic": "กฎของเฮสส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "A→B มี $\\Delta H=+35\\ \\mathrm{kJ}$ และ B→C มี $-62\\ \\mathrm{kJ}$ จงหา A→C",
+      "explanation": "บวกสมการแล้ว B ตัดกัน\n\n$\\Delta H=35-62=-27\\ \\mathrm{kJ}$",
+      "misconception": "นำเฉพาะขนาดของเอนทัลปีมาบวกโดยไม่รักษาเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -27,
+        "unit": "kJ",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -27
+      }
+    },
+    {
+      "id": "THM-047",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "hess-law",
+      "subtopic": "กฎของเฮสส์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "X→Y มี $-80\\ \\mathrm{kJ}$ และ Z→Y มี $-25\\ \\mathrm{kJ}$ จงหา X→Z",
+      "explanation": "กลับ Z→Y เป็น Y→Z จึงได้ $+25\\ \\mathrm{kJ}$\n\nรวมแล้ว $\\Delta H=-80+25=-55\\ \\mathrm{kJ}$",
+      "misconception": "ไม่กลับเครื่องหมายของสมการย้อนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -55,
+        "unit": "kJ",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -55
+      }
+    },
+    {
+      "id": "THM-048",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "hess-law",
+      "subtopic": "กฎของเฮสส์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "ทำไมตัวกลางที่ไม่อยู่ในสมการเป้าหมายต้องตัดกัน",
+      "explanation": "กฎของเฮสส์รวมการเปลี่ยนสุทธิเท่านั้น สารที่เกิดและหายไปเท่ากันจึงไม่อยู่ในสมการรวม",
+      "misconception": "ตัดสารที่ยังเหลือสุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตัวกลางถูกสร้างและใช้หมด จึงไม่มีการเปลี่ยนสุทธิจากสภาวะต้นไปสภาวะปลาย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-049",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "hess-law",
+      "subtopic": "กฎของเฮสส์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ให้ $A\\to2B,\\ \\Delta H=+40$ และ $B\\to C,\\ \\Delta H=-15\\ \\mathrm{kJ}$ จงหา $A\\to2C$",
+      "explanation": "คูณสมการที่สองด้วย 2 แล้วรวม ได้ $\\Delta H=+10\\ \\mathrm{kJ}$\n\nเกณฑ์ตรวจคำตอบ: คูณ $B\\to C$ ด้วย 2 ได้ $\\Delta H=-30$\n\nตัด $2B$ หลังบวกสมการ\n\n$\\Delta H=40-30=+10\\ \\mathrm{kJ}$",
+      "misconception": "ตัด 2B ด้วยสมการเพียงหนึ่งเท่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "คูณสมการที่สองด้วย 2 แล้วรวม ได้ $\\Delta H=+10\\ \\mathrm{kJ}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-050",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "hess-law",
+      "subtopic": "กฎของเฮสส์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เสนอขั้นตอนตรวจงานกฎของเฮสส์หลายสมการ",
+      "explanation": "เขียนเป้าหมาย เลือกทิศและตัวคูณ ตัดสารกลาง ตรวจสถานะ แล้วรวมเอนทัลปี\n\nเกณฑ์ตรวจคำตอบ: เขียนเวกเตอร์สมการเป้าหมาย\n\nปรับสมการย่อยพร้อม $\\Delta H$\n\nรวมและตรวจสารนอกเป้าหมาย\n\nประเมินเครื่องหมายและขนาด",
+      "misconception": "บวกตัวเลขก่อนจัดสมการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เขียนเป้าหมาย เลือกทิศและตัวคูณ ตัดสารกลาง ตรวจสถานะ แล้วรวมเอนทัลปี",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-051",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "standard-formation-enthalpy",
+      "subtopic": "เอนทัลปีมาตรฐานของการเกิด",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ค่า $\\Delta H_f^\\circ$ ของธาตุในสถานะมาตรฐานที่เสถียรที่สุดเป็นเท่าใด",
+      "explanation": "นิยามกำหนดสถานะอ้างอิงของธาตุที่เสถียรที่สุดให้มีค่าเป็นศูนย์",
+      "misconception": "คิดว่าทุกอัญรูปมีค่าเป็นศูนย์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ศูนย์",
+        "หนึ่ง",
+        "ขึ้นกับมวล",
+        "เท่ากับพลังงานพันธะ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-052",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "standard-formation-enthalpy",
+      "subtopic": "เอนทัลปีมาตรฐานของการเกิด",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "สมการใดใช้หา $\\Delta H_{rxn}^\\circ$ จากค่าเอนทัลปีการเกิด",
+      "explanation": "ใช้ $\\sum\\nu\\Delta H_f^\\circ(products)-\\sum\\nu\\Delta H_f^\\circ(reactants)$",
+      "misconception": "จำลำดับผลิตภัณฑ์และสารตั้งต้นกลับกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ผลรวมผลิตภัณฑ์ลบผลรวมสารตั้งต้น",
+        "สารตั้งต้นลบผลิตภัณฑ์",
+        "ผลรวมทุกสาร",
+        "ผลคูณทุกค่า"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-053",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "standard-formation-enthalpy",
+      "subtopic": "เอนทัลปีมาตรฐานของการเกิด",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ทำไมต้องตรวจสถานะเมื่อเลือกค่า $\\Delta H_f^\\circ$",
+      "explanation": "สถานะเป็นส่วนหนึ่งของชนิดสารและมีผลต่อค่าพลังงาน",
+      "misconception": "เลือกค่าจากสูตรโดยไม่ดูสถานะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สูตรเดียวกันต่างสถานะมีเอนทัลปีต่างกัน",
+        "ทำให้ทุกค่าศูนย์",
+        "บอกอัตราปฏิกิริยา",
+        "ใช้แทนสัมประสิทธิ์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-054",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "standard-formation-enthalpy",
+      "subtopic": "เอนทัลปีมาตรฐานของการเกิด",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เมื่อใช้ค่า $\\Delta H_f^\\circ$ ต้องคูณด้วยอะไร",
+      "explanation": "เอนทัลปีรวมของแต่ละชนิดแปรตามจำนวนโมลในสมการ",
+      "misconception": "รวมค่าตารางโดยไม่คูณสัมประสิทธิ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สัมประสิทธิ์ในสมการดุล",
+        "เลขอะตอม",
+        "มวลโมเลกุลเสมอ",
+        "อุณหภูมิ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-055",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "standard-formation-enthalpy",
+      "subtopic": "เอนทัลปีมาตรฐานของการเกิด",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ทำไม $\\Delta H_f^\\circ(\\mathrm{O_2(g)})=0$ แต่ของ $\\mathrm{O_3(g)}$ ไม่จำเป็นต้องศูนย์",
+      "explanation": "ค่าศูนย์ใช้กับอัญรูปมาตรฐานที่เสถียรที่สุด ไม่ใช่ทุกอัญรูป",
+      "misconception": "คิดว่าสารธาตุเดียวทุกชนิดมีค่าเป็นศูนย์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "O2 เป็นสถานะอ้างอิงที่เสถียรกว่า",
+        "O3 ไม่ใช่ธาตุ",
+        "O3 ไม่มีพันธะ",
+        "O2 เป็นของแข็ง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-056",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "standard-formation-enthalpy",
+      "subtopic": "เอนทัลปีมาตรฐานของการเกิด",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "A→B มี $\\Delta H_f^\\circ(A)=-120$ และ $\\Delta H_f^\\circ(B)=-205\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $\\Delta H_{rxn}^\\circ$",
+      "explanation": "ใช้ผลิตภัณฑ์ลบสารตั้งต้น\n\n$-205-(-120)=-85\\ \\mathrm{kJ}$",
+      "misconception": "ลบจำนวนลบผิดและทำให้เครื่องหมายกลับทิศ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -85,
+        "unit": "kJ mol^-1 reaction",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -85
+      }
+    },
+    {
+      "id": "THM-057",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "standard-formation-enthalpy",
+      "subtopic": "เอนทัลปีมาตรฐานของการเกิด",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "สำหรับ $2A\\to C$ ให้ $\\Delta H_f^\\circ(A)=-50$ และของ C เท่ากับ $-180\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $\\Delta H_{rxn}^\\circ$",
+      "explanation": "ผลิตภัณฑ์รวม $=-180$ สารตั้งต้นรวม $=2(-50)=-100$\n\n$\\Delta H=-180-(-100)=-80\\ \\mathrm{kJ}$",
+      "misconception": "ลืมคูณค่าเอนทัลปีของ A ด้วยสัมประสิทธิ์ 2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -80,
+        "unit": "kJ mol^-1 reaction",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -80
+      }
+    },
+    {
+      "id": "THM-058",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "standard-formation-enthalpy",
+      "subtopic": "เอนทัลปีมาตรฐานของการเกิด",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "นิยาม $\\Delta H_f^\\circ$ หนึ่งโมลให้ครบเงื่อนไข",
+      "explanation": "เงื่อนไขหนึ่งโมล ธาตุอ้างอิง และสถานะมาตรฐานเป็นส่วนสำคัญของนิยาม",
+      "misconception": "นิยามเป็นความร้อนการเผาไหม้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "การเปลี่ยนเอนทัลปีเมื่อเกิดสาร 1 mol จากธาตุองค์ประกอบในสถานะมาตรฐานที่เสถียร ภายใต้สภาวะมาตรฐาน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-059",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "standard-formation-enthalpy",
+      "subtopic": "เอนทัลปีมาตรฐานของการเกิด",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เขียนสูตรเชิงสัญลักษณ์สำหรับ $aA+bB\\to cC$ จากค่า $\\Delta H_f^\\circ$",
+      "explanation": "$\\Delta H_{rxn}^\\circ=c\\Delta H_f^\\circ(C)-[a\\Delta H_f^\\circ(A)+b\\Delta H_f^\\circ(B)]$\n\nเกณฑ์ตรวจคำตอบ: ดุลสมการและแยกสองฝั่ง\n\nคูณค่าด้วยสัมประสิทธิ์\n\nนำผลรวมผลิตภัณฑ์ลบสารตั้งต้น",
+      "misconception": "ไม่ใส่วงเล็บฝั่งสารตั้งต้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "$\\Delta H_{rxn}^\\circ=c\\Delta H_f^\\circ(C)-[a\\Delta H_f^\\circ(A)+b\\Delta H_f^\\circ(B)]$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-060",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "standard-formation-enthalpy",
+      "subtopic": "เอนทัลปีมาตรฐานของการเกิด",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เมื่อคำนวณจากตารางแล้วได้เครื่องหมายผิด ควรตรวจอะไรตามลำดับ",
+      "explanation": "ตรวจผลิตภัณฑ์ลบสารตั้งต้น สัมประสิทธิ์ สถานะ และการลบค่าที่เป็นลบ\n\nเกณฑ์ตรวจคำตอบ: ทำตารางแยกฝั่ง\n\nใส่ $\\nu\\Delta H_f^\\circ$ ทีละสาร\n\nรวมแต่ละฝั่งก่อนลบ\n\nเทียบกับลักษณะคายหรือดูดที่คาด",
+      "misconception": "แก้เครื่องหมายตามความรู้สึก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตรวจผลิตภัณฑ์ลบสารตั้งต้น สัมประสิทธิ์ สถานะ และการลบค่าที่เป็นลบ",
+        "unit": ""
+      }
+    }
+  ]
+}

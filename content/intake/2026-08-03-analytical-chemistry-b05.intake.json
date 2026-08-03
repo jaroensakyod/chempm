@@ -1,0 +1,716 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-analytical-chemistry-b05",
+    "title": "เคมีวิเคราะห์เชิงปริมาณ — Batch 05",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีวิเคราะห์ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตาราง ตัวเลือก และเฉลยเขียนใหม่ ใช้หลักเคมีวิเคราะห์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ANA-081",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "spectrophotometry-beer-lambert",
+      "subtopic": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "กฎ Beer–Lambert เขียนอย่างไร",
+      "explanation": "absorbance แปรตาม molar absorptivity ระยะทางแสง และความเข้มข้นภายใต้เงื่อนไขที่เหมาะสม",
+      "misconception": "สลับ absorbance กับ transmittance โดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$A=\\varepsilon bc$",
+        "$A=mc\\Delta T$",
+        "$A=nRT/P$",
+        "$A=K_{sp}$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-082",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "spectrophotometry-beer-lambert",
+      "subtopic": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "absorbance สัมพันธ์กับ transmittance อย่างไร",
+      "explanation": "transmittance เป็นสัดส่วนแสงผ่านและ absorbance เป็นลอการิทึมฐานสิบเชิงลบของสัดส่วนนั้น",
+      "misconception": "ใช้เปอร์เซ็นต์ transmittance ใน log โดยไม่หาร 100",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$A=-\\log T$",
+        "$A=T$",
+        "$A=1/T$ เสมอ",
+        "$A=T^2$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-083",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "spectrophotometry-beer-lambert",
+      "subtopic": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "เหตุใดมักวัดที่ $\\lambda_{max}$",
+      "explanation": "ที่ยอดการดูดกลืนค่า $\\varepsilon$ สูงและความชันสเปกตรัมใกล้ศูนย์ จึงให้สัญญาณดีและทนต่อ wavelength error บางส่วน",
+      "misconception": "คิดว่า lambda max รับประกัน selectivity สมบูรณ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "sensitivity สูงและผลจากการคลาดความยาวคลื่นมักลดลงใกล้ยอด",
+        "ไม่มีสารอื่นดูดกลืนแน่นอน",
+        "ทำให้ blank เป็นศูนย์เสมอ",
+        "ทำให้ cuvette ไม่สำคัญ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-084",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "spectrophotometry-beer-lambert",
+      "subtopic": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "cuvette มีรอยนิ้วมือส่งผลอย่างไร",
+      "explanation": "คราบบนผิวทางแสงลดแสงผ่านและเครื่องตีความเป็น absorbance เพิ่ม จึงควรจับด้านฝ้าและเช็ดด้านใส",
+      "misconception": "จับทุกด้านแล้วใช้ blank แก้ได้เสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เพิ่มการกระเจิงหรือดูดกลืน ทำให้ absorbance สูงผิดปกติ",
+        "ลด path length เป็นศูนย์",
+        "เพิ่มโมล analyte",
+        "ไม่มีผล"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-085",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "spectrophotometry-beer-lambert",
+      "subtopic": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "ถ้า absorbance สูงเกินช่วงเชิงเส้นควรทำอย่างไร",
+      "explanation": "การเจือจางนำสัญญาณกลับสู่ช่วงที่พิสูจน์แล้ว และต้องคูณปัจจัยเจือจางกลับในการรายงาน",
+      "misconception": "ใช้ extrapolation ทั้งที่ detector หรือเคมีอาจไม่เชิงเส้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เจือจางตัวอย่างอย่างทราบปัจจัยแล้ววัดใหม่",
+        "ต่อเส้น calibration ออกไป",
+        "ลดค่าคำตอบตามเดา",
+        "เพิ่ม path length"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-086",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "spectrophotometry-beer-lambert",
+      "subtopic": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "สารมี $\\varepsilon=5000\\ \\mathrm{L\\,mol^{-1}\\,cm^{-1}}$, $b=1.00$ cm และ $c=2.00\\times10^{-5}$ M จงหา A",
+      "explanation": "ใช้ $A=\\varepsilon bc$\n\n$A=(5000)(1.00)(2.00\\times10^{-5})=0.100$",
+      "misconception": "ลืมว่าความยาวทางแสงต้องเป็นเซนติเมตรตามหน่วย epsilon",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.1,
+        "unit": "",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.1
+      }
+    },
+    {
+      "id": "ANA-087",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "spectrophotometry-beer-lambert",
+      "subtopic": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ตัวอย่างมี A=0.600 เมื่อ blank-corrected และเส้นสอบเทียบ $A=0.150c$ จงหา c",
+      "explanation": "จัดรูปจาก $A=mc$\n\n$c=0.600/0.150=4.00$",
+      "misconception": "คูณ absorbance กับ slope แทนการหาร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "concentration unit",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4
+      }
+    },
+    {
+      "id": "ANA-088",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "spectrophotometry-beer-lambert",
+      "subtopic": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "ทำไมต้องใช้ blank ใน spectrophotometry",
+      "explanation": "blank ต้องมีองค์ประกอบเหมือนตัวอย่างทุกอย่างยกเว้น analyte และผ่านขั้นเตรียมเดียวกันเมื่อเป็น reagent blank",
+      "misconception": "ใช้ cuvette เปล่าโดยไม่มีตัวทำละลายเป็น blank ทุกกรณี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เพื่อหักการดูดกลืนจากตัวทำละลาย รีเอเจนต์ cuvette และ background ที่ไม่ใช่ analyte",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-089",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "spectrophotometry-beer-lambert",
+      "subtopic": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วางขั้นตอนหาความเข้มข้นจากกราฟมาตรฐาน UV–Vis",
+      "explanation": "เตรียม blank และมาตรฐาน วัดที่ความยาวคลื่นกำหนด fit เส้นหลังตรวจ residual วัดตัวอย่างในช่วง แล้วแก้ dilution factor\n\nเกณฑ์ตรวจคำตอบ: warm up และตรวจ wavelength\n\nวัด blank แล้วมาตรฐานจากต่ำไปสูงหรือสุ่มอย่างควบคุม\n\nตรวจ absorbance อยู่ในช่วง\n\nคำนวณ $c=(A-b)/m$\n\nคูณปัจจัยเจือจางและรายงานความไม่แน่นอน",
+      "misconception": "แทนค่า absorbance ลงเส้นโดยไม่ตรวจ blank และช่วงเชิงเส้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เตรียม blank และมาตรฐาน วัดที่ความยาวคลื่นกำหนด fit เส้นหลังตรวจ residual วัดตัวอย่างในช่วง แล้วแก้ dilution factor",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-090",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "spectrophotometry-beer-lambert",
+      "subtopic": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "สเปกตรัมตัวอย่างมีสารรบกวนซ้อนกับ analyte จงเสนอทางแก้",
+      "explanation": "เลือกความยาวคลื่นหรือวิธีหลายความยาวคลื่น แยกสาร ปรับเคมี ใช้ blank/matrix matching หรือเปลี่ยนเทคนิคที่ selectivity สูงขึ้น\n\nเกณฑ์ตรวจคำตอบ: เปรียบเทียบสเปกตรัมมาตรฐานกับตัวอย่าง\n\nทดสอบสารรบกวนและ spike recovery\n\nใช้ derivative หรือ multivariate model เมื่อผ่าน validation\n\nอาจใช้ separation ก่อนวัด\n\nยืนยันด้วยวิธีอ้างอิง",
+      "misconception": "เลือก lambda max ของ analyte แล้วถือว่า interference หาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เลือกความยาวคลื่นหรือวิธีหลายความยาวคลื่น แยกสาร ปรับเคมี ใช้ blank/matrix matching หรือเปลี่ยนเทคนิคที่ selectivity สูงขึ้น",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-091",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "chromatography-separation",
+      "subtopic": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "retention time ใช้บอกอะไรเป็นหลัก",
+      "explanation": "retention time ช่วยระบุสารเมื่อเทียบมาตรฐานในสภาวะเดียวกัน แต่ไม่ใช่หลักฐานเอกลักษณ์เพียงอย่างเดียว",
+      "misconception": "ใช้ retention time เดียวเป็นการยืนยันสารแน่นอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เวลาที่องค์ประกอบเดินทางถึง detector ภายใต้เงื่อนไขกำหนด",
+        "พื้นที่พีกโดยตรง",
+        "มวลโมลาร์แน่นอน",
+        "ความบริสุทธิ์ร้อยเปอร์เซ็นต์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-092",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "chromatography-separation",
+      "subtopic": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "พื้นที่พีกมักใช้เพื่ออะไร",
+      "explanation": "สัญญาณรวมใต้พีกสัมพันธ์กับปริมาณสารเมื่อ detector อยู่ในช่วงเชิงเส้นและมีการสอบเทียบ",
+      "misconception": "เทียบพื้นที่พีกต่างสารโดยไม่คิด response factor",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "หาปริมาณเมื่อมี calibration และ response factor",
+        "คำนวณ pH",
+        "หาค่า Ksp",
+        "บอกสีของสาร"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-093",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "chromatography-separation",
+      "subtopic": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "resolution สูงขึ้นหมายความว่าอย่างไร",
+      "explanation": "resolution รวมระยะห่างของตำแหน่งพีกกับความกว้างพีก ค่าสูงขึ้นจึงแยกฐานได้ดีขึ้น",
+      "misconception": "ดูเฉพาะระยะ retention time โดยไม่ดูความกว้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "พีกสองพีกแยกจากกันดีขึ้น",
+        "พีกสูงขึ้นเสมอ",
+        "เวลาวิเคราะห์สั้นลงเสมอ",
+        "sample เข้มข้นขึ้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-094",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "chromatography-separation",
+      "subtopic": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "internal standard ช่วยแก้อะไร",
+      "explanation": "ใช้อัตราส่วนสัญญาณ analyte ต่อ internal standard เพื่อลดผลจากปริมาตรฉีดหรือการสูญเสียที่กระทบทั้งคู่คล้ายกัน",
+      "misconception": "เลือก internal standard ที่มีพีกซ้อนกับ analyte",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ความแปรปรวนการฉีดและการเตรียมบางส่วนเมื่อเติมปริมาณคงที่",
+        "การระบุสารทุกชนิด",
+        "การแยกพีกที่ซ้อนสมบูรณ์",
+        "การปนเปื้อนคอลัมน์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-095",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "chromatography-separation",
+      "subtopic": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "พีก tailing อาจเกิดจากอะไร",
+      "explanation": "การดูดซับต่างพลังงาน overload และปัญหาคอลัมน์หรือ fitting ทำให้ด้านท้ายพีกยืดและลดความแม่นของ integration",
+      "misconception": "แก้ tailing ด้วยการเพิ่ม sample จนพีกสูงขึ้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "interaction กับ active sites, overload หรือสภาพคอลัมน์",
+        "ความเข้มข้นเป็นศูนย์",
+        "ไม่มี mobile phase",
+        "ค่า absorbance ติดลบเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ANA-096",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "chromatography-separation",
+      "subtopic": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "พีกสองพีกมี $t_{R1}=5.0$, $t_{R2}=6.0$ min และความกว้างฐาน 0.40 กับ 0.60 min จงหา $R_s=2(t_2-t_1)/(w_1+w_2)$",
+      "explanation": "แทนค่าในสูตร resolution\n\n$R_s=2(6.0-5.0)/(0.40+0.60)=2.00$",
+      "misconception": "ใช้ผลต่างเวลาอย่างเดียวโดยไม่หารความกว้างพีก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "ANA-097",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "chromatography-separation",
+      "subtopic": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "calibration ให้พื้นที่พีก $Area=250c$ ตัวอย่างมีพื้นที่ 1250 จงหา c",
+      "explanation": "ใช้ความสัมพันธ์เชิงเส้นที่ intercept เป็นศูนย์\n\n$c=1250/250=5.00$",
+      "misconception": "คูณพื้นที่กับ response factor แทนการหาร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "concentration unit",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 5
+      }
+    },
+    {
+      "id": "ANA-098",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "chromatography-separation",
+      "subtopic": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบาย stationary phase กับ mobile phase",
+      "explanation": "การเลือกสองเฟสควบคุม selectivity retention และประสิทธิภาพ จึงต้องระบุชนิด chromatography ก่อนอธิบาย",
+      "misconception": "คิดว่าสารที่ละลายใน mobile phase มากต้องออกช้าที่สุดเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "stationary phase อยู่กับที่และสร้าง interaction ที่ต่างกัน ส่วน mobile phase พาสารผ่านระบบ ทำให้เกิดการแยกตามการกระจายและจลนพลศาสตร์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-099",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "chromatography-separation",
+      "subtopic": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วางแผน quantitative chromatography ด้วย internal standard",
+      "explanation": "เติม internal standard ปริมาณคงที่ในมาตรฐานและตัวอย่าง สร้างกราฟอัตราส่วนพื้นที่ต่อความเข้มข้น แล้วใช้ทำนายตัวอย่าง\n\nเกณฑ์ตรวจคำตอบ: เลือกสารที่ไม่มีในตัวอย่าง พฤติกรรมคล้าย analyte และพีกแยกดี\n\nเติมก่อนขั้นที่ต้องการชดเชย\n\nสร้าง calibration ของ area ratio\n\nตรวจ system suitability และ QC\n\nคำนวณ dilution และ recovery",
+      "misconception": "เติม internal standard หลังการเตรียมทั้งที่ต้องการชดเชยการสูญเสียก่อนหน้า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เติม internal standard ปริมาณคงที่ในมาตรฐานและตัวอย่าง สร้างกราฟอัตราส่วนพื้นที่ต่อความเข้มข้น แล้วใช้ทำนายตัวอย่าง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ANA-100",
+      "unit_id": "analytical-chemistry",
+      "topic": "เคมีวิเคราะห์",
+      "blueprint_subtopic_id": "chromatography-separation",
+      "subtopic": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "chromatogram มีพีกซ้อนกันและพื้นที่แปรปรวน จงเสนอขั้นแก้",
+      "explanation": "ยืนยัน integration ปรับ selectivity และ efficiency ลด overload ตรวจคอลัมน์และ mobile phase แล้ว revalidate วิธี\n\nเกณฑ์ตรวจคำตอบ: ตรวจ blank และมาตรฐานเดี่ยวเพื่อระบุพีก\n\nปรับองค์ประกอบ mobile phase pH gradient หรืออุณหภูมิ\n\nลดปริมาณฉีด\n\nตรวจ dead volume และสภาพคอลัมน์\n\nประเมิน resolution กับ precision ใหม่",
+      "misconception": "ใช้ software แยกพีกอัตโนมัติโดยไม่ตรวจรูปพีก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ยืนยัน integration ปรับ selectivity และ efficiency ลด overload ตรวจคอลัมน์และ mobile phase แล้ว revalidate วิธี",
+        "unit": ""
+      }
+    }
+  ]
+}

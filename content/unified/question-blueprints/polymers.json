@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "unit_id": "polymers",
+  "title": "Blueprint คลังโจทย์พอลิเมอร์",
+  "target_questions": 80,
+  "copyright_policy": "ใช้หลักสูตรและแนวทักษะเป็นแผนที่ เขียนโครงสร้าง สถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+  "subtopic_quotas": [
+    { "id": "fundamentals-repeat-unit", "label": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์", "target": 8 },
+    { "id": "addition-polymerization", "label": "พอลิเมอไรเซชันแบบเติม", "target": 8 },
+    { "id": "condensation-polymerization", "label": "พอลิเมอไรเซชันแบบควบแน่น", "target": 8 },
+    { "id": "chain-architecture", "label": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห", "target": 8 },
+    { "id": "molar-mass-distribution", "label": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย", "target": 8 },
+    { "id": "thermal-properties", "label": "Tg Tm และพฤติกรรมเชิงกล", "target": 8 },
+    { "id": "copolymer-architecture", "label": "โคพอลิเมอร์และลำดับหน่วย", "target": 8 },
+    { "id": "natural-biopolymers", "label": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์", "target": 8 },
+    { "id": "materials-circularity", "label": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้", "target": 8 },
+    { "id": "data-material-design", "label": "วิเคราะห์ข้อมูลและออกแบบวัสดุ", "target": 8 }
+  ],
+  "difficulty_quotas": [
+    { "difficulty": 1, "target": 10 },
+    { "difficulty": 2, "target": 20 },
+    { "difficulty": 3, "target": 20 },
+    { "difficulty": 4, "target": 20 },
+    { "difficulty": 5, "target": 10 }
+  ],
+  "response_type_quotas": [
+    { "response_type": "multiple_choice", "target": 40 },
+    { "response_type": "numeric", "target": 20 },
+    { "response_type": "short_answer", "target": 10 },
+    { "response_type": "written_solution", "target": 10 }
+  ],
+  "batch_plan": [
+    { "batch": 1, "range": "001-020", "purpose": "ภาษา หน่วยซ้ำ แบบเติม และแบบควบแน่น", "status": "created" },
+    { "batch": 2, "range": "021-040", "purpose": "สถาปัตยกรรมสายและมวลโมเลกุลเฉลี่ย", "status": "created" },
+    { "batch": 3, "range": "041-060", "purpose": "สมบัติเชิงความร้อน โคพอลิเมอร์ และชีวพอลิเมอร์", "status": "created" },
+    { "batch": 4, "range": "061-080", "purpose": "การเลือกใช้ วงจรวัสดุ และโจทย์ออกแบบจากข้อมูล", "status": "created" }
+  ]
+}

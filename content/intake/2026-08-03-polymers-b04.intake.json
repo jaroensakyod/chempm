@@ -1,0 +1,731 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-polymers-b04",
+    "title": "พอลิเมอร์ — Batch 04 ข้อ 061–080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint พอลิเมอร์ 80 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีพอลิเมอร์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "POL-061",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "natural-biopolymers",
+      "subtopic": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "เซลลูโลสมีมวลหน่วยซ้ำประมาณ $162\\ \\mathrm{g\\,mol^{-1}}$ ถ้ามี $X_n=1{,}000$ จงประมาณ $M_n$",
+      "explanation": "ใช้มวลหน่วยซ้ำคูณระดับการเกิดพอลิเมอร์\n\n$$\nM_n=(162)(1{,}000)=162{,}000\\ \\mathrm{g\\,mol^{-1}}\n$$",
+      "misconception": "ใช้มวลกลูโคส 180 โดยไม่หักน้ำที่สูญเสียในการสร้างพันธะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 162000,
+        "unit": "g/mol",
+        "tolerance": 1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 162000
+      }
+    },
+    {
+      "id": "POL-062",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "natural-biopolymers",
+      "subtopic": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "สายพอลิแซ็กคาไรด์เส้นตรงหนึ่งสายมีพันธะไกลโคซิดิก 99 พันธะ การไฮโดรไลซ์สมบูรณ์ใช้ water 1 โมเลกุลต่อพันธะ ต้องใช้น้ำกี่โมเลกุลต่อสาย",
+      "explanation": "การตัดพันธะไกลโคซิดิกแต่ละตำแหน่งด้วย hydrolysis ใช้น้ำหนึ่งโมเลกุล\n\nดังนั้น 99 พันธะใช้น้ำ 99 โมเลกุล",
+      "misconception": "นับจำนวนหน่วยมอนอเมอร์เป็นจำนวนโมเลกุลน้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 99,
+        "unit": "molecules H2O",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 99
+      }
+    },
+    {
+      "id": "POL-063",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "natural-biopolymers",
+      "subtopic": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "เหตุใดมนุษย์ย่อยแป้งได้แต่ย่อยเซลลูโลสไม่ได้ดี แม้ทั้งคู่สร้างจากกลูโคส",
+      "explanation": "ชี้ชนิดพันธะและความจำเพาะของเอนไซม์",
+      "misconception": "ตอบว่าเซลลูโลสแข็งกว่าอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เอนไซม์ของมนุษย์ไฮโดรไลซ์พันธะไกลโคซิดิกแบบ alpha ในแป้งได้ แต่ไม่มี cellulase สำหรับพันธะแบบ beta ในเซลลูโลส โครงสร้างสายจึงมีผลต่อการรู้จำของเอนไซม์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-064",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "natural-biopolymers",
+      "subtopic": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "วัสดุ PLA ถูกโฆษณาว่าเป็น bio-based และ compostable จงอธิบายว่าข้อมูลใดต้องตรวจเพิ่มก่อนสรุปว่าดีกว่าพลาสติกเดิม",
+      "explanation": "ตรวจสัดส่วนวัตถุดิบชีวฐาน เงื่อนไขและมาตรฐานการทำปุ๋ยหมัก เวลาสลาย ระบบเก็บแยกในพื้นที่ การปนเปื้อนสายรีไซเคิล พลังงานผลิต และอายุใช้งาน\n\nการย่อยได้ในโรงงานอุตสาหกรรมไม่เท่ากับสลายในทะเลหรือกองดินทั่วไป\n\nเกณฑ์ตรวจคำตอบ: ประเมินวงจรชีวิตและปลายทางจริง ไม่ใช้คำโฆษณาคำเดียว",
+      "misconception": "สรุปว่าชีวฐานเท่ากับย่อยสลายได้ทุกที่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตรวจสัดส่วนวัตถุดิบชีวฐาน เงื่อนไขและมาตรฐานการทำปุ๋ยหมัก เวลาสลาย ระบบเก็บแยกในพื้นที่ การปนเปื้อนสายรีไซเคิล พลังงานผลิต และอายุใช้งาน\n\nการย่อยได้ในโรงงานอุตสาหกรรมไม่เท่ากับสลายในทะเลหรือกองดินทั่วไป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-065",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "materials-circularity",
+      "subtopic": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "รหัสชนิดเรซินบนบรรจุภัณฑ์รับประกันสิ่งใด",
+      "explanation": "รหัสช่วยจำแนกชนิดเรซิน แต่ความรีไซเคิลได้จริงขึ้นกับโครงสร้างชิ้นงาน การปนเปื้อน ระบบเก็บ เทคโนโลยี และตลาด",
+      "misconception": "เห็นสัญลักษณ์แล้วสรุปว่าถูกรีไซเคิลแน่นอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ระบุชนิดวัสดุหลักเพื่อช่วยคัดแยก แต่ไม่รับประกันว่าจะรีไซเคิลได้จริงทุกพื้นที่",
+        "รับประกันการเก็บคืนทั้งหมด",
+        "รับประกันว่าย่อยสลายในทะเล",
+        "บอกจำนวนครั้งที่ใช้ซ้ำได้แน่นอน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-066",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "materials-circularity",
+      "subtopic": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "plasticizer มักปรับสมบัติพอลิเมอร์อย่างไร",
+      "explanation": "plasticizer แทรกระหว่างสาย ลดแรงยึดเหนี่ยวหรือเพิ่ม free volume ทำให้วัสดุอ่อนและยืดหยุ่นขึ้น",
+      "misconception": "คิดว่าสารเติมทุกชนิดทำหน้าที่เป็น filler เพิ่มความแข็ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เพิ่มการเคลื่อนไหวของสายและลด $T_g$",
+        "สร้างร่างแหถาวรทุกกรณี",
+        "เพิ่มมวลอะตอมของคาร์บอน",
+        "เปลี่ยนพอลิเมอร์เป็นโลหะ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-067",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "materials-circularity",
+      "subtopic": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "การเติมเส้นใยแข็งลงในพอลิเมอร์มักมีเป้าหมายใด",
+      "explanation": "เส้นใยรับแรงและถ่ายแรงผ่านผิวต่อกับเมทริกซ์ จึงเพิ่มความแข็งและความคงรูปเมื่อยึดเกาะเหมาะสม",
+      "misconception": "คิดว่าปริมาณ filler มากขึ้นดีเสมอโดยไม่ดูการยึดเกาะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เพิ่มมอดูลัสและรับแรง",
+        "ลดจำนวนอะตอม",
+        "ทำให้ละลายน้ำเสมอ",
+        "กำจัด $T_g$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-068",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "materials-circularity",
+      "subtopic": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ปัญหาหลักของการรีไซเคิลเชิงกลเมื่อวัสดุต่างชนิดปนกันคืออะไร",
+      "explanation": "พอลิเมอร์ต่างชนิดอาจแยกเฟส มีอุณหภูมิแปรรูปต่างกัน และปนเปื้อนกัน ทำให้สมบัติผลิตภัณฑ์ลดหรือไม่สม่ำเสมอ",
+      "misconception": "มองว่าพลาสติกทุกชนิดหลอมผสมกันได้เหมือนโลหะผสม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ความไม่เข้ากันและสมบัติแปรปรวน",
+        "อะตอมทั้งหมดหายไป",
+        "ไม่มีผลต่อผลิตภัณฑ์",
+        "เกิดพอลิเมอไรเซชันสมบูรณ์เอง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-069",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "materials-circularity",
+      "subtopic": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "โรงงานรับขวด PET 1,200 kg มีสิ่งปนเปื้อน 8.0% และกระบวนการให้ผลได้วัสดุรีไซเคิล 75.0% ของ PET สะอาด จงหามวลผลิตภัณฑ์",
+      "explanation": "หามวล PET สะอาดก่อน แล้วคิดผลได้\n\n$$\nm_{clean}=1{,}200(0.920)=1{,}104\\ \\mathrm{kg}\n$$\n\n$$\nm_{product}=1{,}104(0.750)=828\\ \\mathrm{kg}\n$$",
+      "misconception": "คิดผลได้จากมวลรวมโดยไม่หักสิ่งปนเปื้อน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 828,
+        "unit": "kg",
+        "tolerance": 0.5
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 828
+      }
+    },
+    {
+      "id": "POL-070",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "materials-circularity",
+      "subtopic": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "ขวดใช้ซ้ำมวล 80 g ใช้ได้ 100 ครั้ง เปรียบเทียบกับขวดใช้ครั้งเดียวมวล 20 g ต่อครั้ง โดยไม่คิดการล้าง จะลดการใช้วัสดุใหม่กี่กรัม",
+      "explanation": "ขวดใช้ครั้งเดียวต้องใช้วัสดุ\n\n$$\n100(20)=2{,}000\\ \\mathrm{g}\n$$\n\nขวดใช้ซ้ำใช้ 80 g จึงลดได้ $2{,}000-80=1{,}920\\ \\mathrm{g}$",
+      "misconception": "เปรียบเทียบมวลต่อชิ้นโดยไม่คูณจำนวนรอบใช้งาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 1920,
+        "unit": "g",
+        "tolerance": 1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 1920
+      }
+    },
+    {
+      "id": "POL-071",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "materials-circularity",
+      "subtopic": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "แยกความหมายของการรีไซเคิลเชิงกลกับเชิงเคมี",
+      "explanation": "คำตอบต้องแยกระดับการเปลี่ยนโครงสร้างโมเลกุล",
+      "misconception": "เรียกการเผาเพื่อพลังงานว่ารีไซเคิลเชิงเคมีทุกกรณี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เชิงกลคัดแยก ล้าง บด และหลอมขึ้นรูปโดยยังคงสายพอลิเมอร์เป็นหลัก ส่วนเชิงเคมีเปลี่ยนสายเป็นมอนอเมอร์หรือวัตถุดิบเคมีผ่านปฏิกิริยา ทั้งสองแบบต้องประเมินพลังงาน ผลได้ และความบริสุทธิ์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-072",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "materials-circularity",
+      "subtopic": "การเลือกใช้ การปรับสมบัติ และการจัดการหลังใช้",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "บรรจุภัณฑ์เครื่องดื่มมีตัวเลือก ลดวัสดุลง 20%, ออกแบบใช้ซ้ำ 30 รอบ หรือเปลี่ยนเป็นวัสดุรีไซเคิลได้แต่ระบบเก็บคืนต่ำ จงจัดลำดับข้อมูลที่ต้องใช้ตัดสินใจ",
+      "explanation": "เริ่มจากความปลอดภัยและหน้าที่บรรจุภัณฑ์ จากนั้นคำนวณวัสดุต่อหนึ่งรอบใช้งานของทางลดและใช้ซ้ำ รวมพลังงานล้างและอัตราสูญหาย\n\nสุดท้ายใช้ข้อมูลอัตราเก็บคืนและผลได้จริงประเมินทางรีไซเคิล แล้วสรุป trade-off\n\nเกณฑ์ตรวจคำตอบ: ใช้จำนวนรอบจริง ระบบเก็บ และผลกระทบตลอดวงจร",
+      "misconception": "เลือกวัสดุที่มีสัญลักษณ์รีไซเคิลโดยไม่ดูระบบปลายทาง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เริ่มจากความปลอดภัยและหน้าที่บรรจุภัณฑ์ จากนั้นคำนวณวัสดุต่อหนึ่งรอบใช้งานของทางลดและใช้ซ้ำ รวมพลังงานล้างและอัตราสูญหาย\n\nสุดท้ายใช้ข้อมูลอัตราเก็บคืนและผลได้จริงประเมินทางรีไซเคิล แล้วสรุป trade-off",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-073",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "data-material-design",
+      "subtopic": "วิเคราะห์ข้อมูลและออกแบบวัสดุ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ต้องการภาชนะเทอร์มอพลาสติกแข็งที่ $100^\\circ\\mathrm{C}$ วัสดุใดเหมาะสุด: A อสัณฐาน $T_g=110^\\circ\\mathrm{C}$, B อสัณฐาน $T_g=60^\\circ\\mathrm{C}$, C อีลาสโตเมอร์ $T_g=-20^\\circ\\mathrm{C}$, D ร่างแหแข็งแต่หลอมซ้ำไม่ได้",
+      "explanation": "A ยังใช้งานต่ำกว่า $T_g$ จึงคงสภาพแข็งคล้ายแก้วและยังเป็นเทอร์มอพลาสติกตามข้อกำหนด ส่วน D ขัดเงื่อนไขหลอมซ้ำ",
+      "misconception": "เลือกวัสดุที่ $T_g$ ต่ำเพราะคิดว่ายิ่งต่ำยิ่งทนร้อน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-074",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "data-material-design",
+      "subtopic": "วิเคราะห์ข้อมูลและออกแบบวัสดุ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เมื่อต้องการวัสดุดูดซับแรงกระแทก ข้อมูลใดควรให้น้ำหนักมากกว่าค่ามอดูลัสสูงสุดเพียงอย่างเดียว",
+      "explanation": "วัสดุทนกระแทกต้องดูดซับพลังงานผ่านการเสียรูปก่อนแตก จึงต้องดูพื้นที่ใต้กราฟ stress–strain และความเหนียว",
+      "misconception": "ใช้ความแข็งสูงแทนความเหนียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "พลังงานก่อนแตกและการยืดตัว",
+        "สีของเม็ดพลาสติก",
+        "รหัสตัวอย่าง",
+        "มวลอะตอมเฉลี่ยของอากาศ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-075",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "data-material-design",
+      "subtopic": "วิเคราะห์ข้อมูลและออกแบบวัสดุ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "การเพิ่มความเป็นผลึกมักช่วยสมบัติใดของฟิล์มพอลิเมอร์",
+      "explanation": "บริเวณผลึกแพ็กตัวแน่นและลดเส้นทางแพร่ของโมเลกุลเล็ก แต่ผลต่อความใสและความเหนียวอาจเป็นข้อแลกเปลี่ยน",
+      "misconception": "สรุปว่าความเป็นผลึกเพิ่มทุกสมบัติพร้อมกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ลดช่องว่างการแพร่และเพิ่ม barrier บางชนิด",
+        "ทำให้โปร่งใสขึ้นทุกกรณี",
+        "กำจัดแรงยึดเหนี่ยว",
+        "ทำให้ย่อยสลายทันที"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-076",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "data-material-design",
+      "subtopic": "วิเคราะห์ข้อมูลและออกแบบวัสดุ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "คำตอบเลือกวัสดุแบบใดมีคุณภาพที่สุด",
+      "explanation": "คำตอบเชิงออกแบบต้องอ้างข้อจำกัด หลักฐานข้อมูล และ trade-off พร้อมแนวทางจัดการ",
+      "misconception": "เลือกจากความคุ้นเคยโดยไม่อ้างข้อมูล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เลือก X เพราะดีที่สุด",
+        "เลือก X เพราะผ่านอุณหภูมิและสารเคมีจากตาราง แต่ต้องยอมลดความใสและแก้ด้วยการลดความหนา",
+        "เลือก X เพราะนิยม",
+        "เลือก X เพราะชื่อจำง่าย"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "POL-077",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "data-material-design",
+      "subtopic": "วิเคราะห์ข้อมูลและออกแบบวัสดุ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "คอมโพสิตมีเส้นใย 30.0% โดยปริมาตร $E_f=70.0\\ \\mathrm{GPa}$ และเมทริกซ์ 70.0% $E_m=2.00\\ \\mathrm{GPa}$ ใช้ $E_c=V_fE_f+V_mE_m$ จงหา $E_c$",
+      "explanation": "แทนเศษส่วนปริมาตร\n\n$$\nE_c=(0.300)(70.0)+(0.700)(2.00)=22.4\\ \\mathrm{GPa}\n$$",
+      "misconception": "ใช้ร้อยละ 30 และ 70 เป็นตัวคูณโดยไม่หาร 100",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 22.4,
+        "unit": "GPa",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 22.4
+      }
+    },
+    {
+      "id": "POL-078",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "data-material-design",
+      "subtopic": "วิเคราะห์ข้อมูลและออกแบบวัสดุ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "คะแนนเลือกวัสดุใช้ความทนร้อน 50%, ความเหนียว 30%, การรีไซเคิล 20% วัสดุ X ได้คะแนน 8, 6, 9 ตามลำดับ จงหาคะแนนถ่วงน้ำหนักเต็ม 10",
+      "explanation": "คูณแต่ละคะแนนด้วยน้ำหนัก\n\n$$\nS=0.50(8)+0.30(6)+0.20(9)=7.60\n$$",
+      "misconception": "บวกคะแนนดิบแล้วหารสามโดยละเลยน้ำหนัก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 7.6,
+        "unit": "score",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 7.6
+      }
+    },
+    {
+      "id": "POL-079",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "data-material-design",
+      "subtopic": "วิเคราะห์ข้อมูลและออกแบบวัสดุ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "วัสดุ A และ B มีความต้านแรงดึงสูงสุดเท่ากัน แต่ A ยืดก่อนขาดได้มากกว่า ข้อมูลนี้บอกความต่างสำคัญใด",
+      "explanation": "แยก strength ออกจาก toughness และ ductility",
+      "misconception": "สรุปว่าสมบัติทั้งหมดเท่ากันเพราะ tensile strength เท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "A มีแนวโน้มเหนียวและดูดซับพลังงานก่อนแตกได้มากกว่า ส่วน B อาจเปราะกว่า แม้ค่าความแข็งแรงสูงสุดเท่ากัน ต้องดูพื้นที่ใต้กราฟและรูปการแตกเพิ่ม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-080",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "data-material-design",
+      "subtopic": "วิเคราะห์ข้อมูลและออกแบบวัสดุ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "มีวัสดุ P: $T_g=105^\\circ\\mathrm{C}$ โปร่งใส ทนแรงกระแทกปานกลาง; Q: $T_g=-15^\\circ\\mathrm{C}$, $T_m=135^\\circ\\mathrm{C}$ เหนียวและขุ่น; R: ร่างแห ทนร้อนสูงแต่หลอมซ้ำไม่ได้ จงเลือกสำหรับ (ก) หน้าต่างใสใช้ 60°C และ (ข) บานพับยืดหยุ่นใช้ 25°C พร้อม trade-off",
+      "explanation": "(ก) เลือก P เพราะ 60°C ต่ำกว่า $T_g$ จึงยังแข็งและโปร่งใส แต่ต้องยอมรับความทนกระแทกเพียงปานกลาง\n\n(ข) เลือก Q เพราะ 25°C สูงกว่า $T_g$ ทำให้ส่วนอสัณฐานยืดหยุ่น ขณะที่ผลึกช่วยยึดรูปร่างและยังต่ำกว่า $T_m$ ข้อแลกเปลี่ยนคือความขุ่น\n\nเกณฑ์ตรวจคำตอบ: แยกข้อจำกัดของแต่ละงานแล้วอ้างค่าอุณหภูมิและสถาปัตยกรรม",
+      "misconception": "เลือกวัสดุเดียวสำหรับทุกงานจากคำว่า “ทนร้อนสูง”",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "(ก) เลือก P เพราะ 60°C ต่ำกว่า $T_g$ จึงยังแข็งและโปร่งใส แต่ต้องยอมรับความทนกระแทกเพียงปานกลาง\n\n(ข) เลือก Q เพราะ 25°C สูงกว่า $T_g$ ทำให้ส่วนอสัณฐานยืดหยุ่น ขณะที่ผลึกช่วยยึดรูปร่างและยังต่ำกว่า $T_m$ ข้อแลกเปลี่ยนคือความขุ่น",
+        "unit": ""
+      }
+    }
+  ]
+}

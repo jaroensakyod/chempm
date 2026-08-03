@@ -1,0 +1,834 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-organic-chemistry-b04",
+    "title": "เคมีอินทรีย์ — Batch 04 ข้อ 061–080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอินทรีย์ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "โครงสร้าง สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ORN-061",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "bonding-functional-groups",
+      "subtopic": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "ใน ethane $\\mathrm{C_2H_6}$ มีพันธะ $\\sigma$ รวมกี่พันธะ",
+      "explanation": "มี C–C หนึ่งพันธะและ C–H หกพันธะ รวมเป็น $7\\sigma$",
+      "misconception": "นับเฉพาะพันธะระหว่างคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 7,
+        "unit": "พันธะ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 7
+      }
+    },
+    {
+      "id": "ORN-062",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "bonding-functional-groups",
+      "subtopic": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "ใน acetonitrile $\\mathrm{CH_3C\\equiv N}$ มีพันธะ $\\pi$ กี่พันธะ",
+      "explanation": "พันธะสามหนึ่งตำแหน่งประกอบด้วย $1\\sigma+2\\pi$",
+      "misconception": "ตอบสามจากจำนวนเส้นพันธะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2,
+        "unit": "พันธะ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "ORN-063",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "bonding-functional-groups",
+      "subtopic": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "จงหามวลโมลาร์ของ ethanol $\\mathrm{C_2H_6O}$ กำหนด C=12, H=1, O=16",
+      "explanation": "$M=2(12)+6(1)+16=46$ g/mol",
+      "misconception": "ลืมนับ H ในหมู่ OH",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 46,
+        "unit": "g/mol",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "molar_mass",
+        "atoms": {
+          "C": 2,
+          "H": 6,
+          "O": 1
+        },
+        "masses": {
+          "C": 12,
+          "H": 1,
+          "O": 16
+        }
+      }
+    },
+    {
+      "id": "ORN-064",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "nomenclature",
+      "subtopic": "การเรียกชื่อสารอินทรีย์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "โซ่หลักในชื่อ 3-ethyl-2-methylhexane มีคาร์บอนกี่อะตอม",
+      "explanation": "คำว่า hexane ระบุสายโซ่หลัก 6 คาร์บอน",
+      "misconception": "รวมคาร์บอนของหมู่แทนที่เข้ากับความยาวโซ่หลัก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 6,
+        "unit": "อะตอม C",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 6
+      }
+    },
+    {
+      "id": "ORN-065",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "nomenclature",
+      "subtopic": "การเรียกชื่อสารอินทรีย์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "สาร 3,3-dimethylpentane มีคาร์บอนทั้งหมดกี่อะตอม",
+      "explanation": "โซ่ pentane มี 5 C และ methyl สองหมู่เพิ่มอีก 2 C",
+      "misconception": "อ่าน di- เป็นจำนวนตำแหน่งแต่ไม่เพิ่มจำนวนคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 7,
+        "unit": "อะตอม C",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 7
+      }
+    },
+    {
+      "id": "ORN-066",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "nomenclature",
+      "subtopic": "การเรียกชื่อสารอินทรีย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "จงหามวลโมลาร์ของ propanoic acid $\\mathrm{C_3H_6O_2}$",
+      "explanation": "$M=3(12)+6+2(16)=74$ g/mol",
+      "misconception": "เขียนสูตรกรดอิ่มตัวผิดเป็น C3H8O2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 74,
+        "unit": "g/mol",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "molar_mass",
+        "atoms": {
+          "C": 3,
+          "H": 6,
+          "O": 2
+        },
+        "masses": {
+          "C": 12,
+          "H": 1,
+          "O": 16
+        }
+      }
+    },
+    {
+      "id": "ORN-067",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "isomerism",
+      "subtopic": "ไอโซเมอร์และสเตอริโอเคมี",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "จงหา DBE ของ $\\mathrm{C_6H_{10}}$",
+      "explanation": "$\\mathrm{DBE}=[2(6)+2-10]/2=2$",
+      "misconception": "ลืมหารด้วยสอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "dbe",
+        "c": 6,
+        "h": 10,
+        "n": 0,
+        "x": 0
+      }
+    },
+    {
+      "id": "ORN-068",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "isomerism",
+      "subtopic": "ไอโซเมอร์และสเตอริโอเคมี",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "โมเลกุลที่มีศูนย์ไครัลอิสระ 2 ตำแหน่งและไม่มีสมมาตรภายใน มีสเตอริโอไอโซเมอร์ได้มากที่สุดกี่แบบ",
+      "explanation": "จำนวนมากที่สุดคือ $2^n=2^2=4$",
+      "misconception": "ตอบสองเพราะนับเฉพาะคู่ enantiomer เดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4,
+        "unit": "แบบ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4
+      }
+    },
+    {
+      "id": "ORN-069",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "isomerism",
+      "subtopic": "ไอโซเมอร์และสเตอริโอเคมี",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "แอลเคนสูตร $\\mathrm{C_5H_{12}}$ มีไอโซเมอร์โครงสร้างกี่แบบ",
+      "explanation": "มี pentane, 2-methylbutane และ 2,2-dimethylpropane",
+      "misconception": "นับโครงสร้างที่กลับด้านเป็นสารใหม่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 3,
+        "unit": "แบบ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 3
+      }
+    },
+    {
+      "id": "ORN-070",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkanes-cycloalkanes",
+      "subtopic": "แอลเคนและไซโคลแอลเคน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "เผาไหม้ propane 0.250 mol สมบูรณ์ จะได้ $\\mathrm{CO_2}$ กี่ mol",
+      "explanation": "สมการให้ propane 1 mol ต่อ CO2 3 mol จึงได้ $0.250(3)=0.750$ mol",
+      "misconception": "ใช้สัมประสิทธิ์น้ำแทน CO2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.75,
+        "unit": "mol",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.75
+      }
+    },
+    {
+      "id": "ORN-071",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkanes-cycloalkanes",
+      "subtopic": "แอลเคนและไซโคลแอลเคน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "ในสมการเผาไหม้ $\\mathrm{C_4H_{10}}$ ที่ใช้สัมประสิทธิ์จำนวนเต็มต่ำสุด สัมประสิทธิ์ของ $\\mathrm{O_2}$ เท่ากับเท่าใด",
+      "explanation": "$\\mathrm{2C_4H_{10}+13O_2\\rightarrow8CO_2+10H_2O}$",
+      "misconception": "ตอบ 6.5 ทั้งที่โจทย์ขอจำนวนเต็มต่ำสุด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 13,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 13
+      }
+    },
+    {
+      "id": "ORN-072",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkanes-cycloalkanes",
+      "subtopic": "แอลเคนและไซโคลแอลเคน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "จงหาร้อยละโดยมวลของ C ใน hexane $\\mathrm{C_6H_{14}}$",
+      "explanation": "มวล C เท่ากับ 72 จากมวลโมลาร์ 86 จึงได้ประมาณ 83.72%",
+      "misconception": "หารด้วยจำนวนอะตอมแทนมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 83.72093,
+        "unit": "%",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "mass_percent",
+        "part": 72,
+        "total": 86
+      }
+    },
+    {
+      "id": "ORN-073",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkenes-alkynes",
+      "subtopic": "แอลคีนและแอลไคน์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "alkene ที่มีพันธะคู่หนึ่งตำแหน่งจำนวน 0.400 mol ใช้ $\\mathrm{H_2}$ กี่ mol เมื่อ hydrogenation สมบูรณ์",
+      "explanation": "หนึ่ง C=C ใช้ H2 หนึ่งโมลต่อ alkene หนึ่งโมล จึงใช้ 0.400 mol",
+      "misconception": "คูณสองเพราะเห็นคาร์บอนสองอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.4,
+        "unit": "mol",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "hydrogenation_moles",
+        "substrate_moles": 0.4,
+        "equivalents": 1
+      }
+    },
+    {
+      "id": "ORN-074",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkenes-alkynes",
+      "subtopic": "แอลคีนและแอลไคน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "ethyne 0.100 mol เติม $\\mathrm{Br_2}$ จนเป็นผลิตภัณฑ์อิ่มตัว ต้องใช้ Br2 กี่กรัม กำหนด $M(Br_2)=159.8$",
+      "explanation": "พันธะสามใช้ Br2 สองโมลต่อ ethyne หนึ่งโมล จึงใช้ 0.200 mol หรือ 31.96 g",
+      "misconception": "ใช้ Br2 เพียงหนึ่งสมมูล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 31.96,
+        "unit": "g",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "reagent_mass",
+        "substrate_moles": 0.1,
+        "equivalents": 2,
+        "molar_mass": 159.8
+      }
+    },
+    {
+      "id": "ORN-075",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkenes-alkynes",
+      "subtopic": "แอลคีนและแอลไคน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "ethene 0.500 mol เปลี่ยนเป็น ethanol โดยผลได้ 80% จะได้ ethanol กี่กรัม กำหนด $M=46$",
+      "explanation": "ผลได้ทฤษฎี 0.500 mol แล้วคูณ 0.80 ได้ 0.400 mol หรือ 18.4 g",
+      "misconception": "นำ 80 ไปคูณโดยไม่หาร 100",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 18.4,
+        "unit": "g",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "product_mass",
+        "substrate_moles": 0.5,
+        "stoich": 1,
+        "molar_mass": 46,
+        "yield_fraction": 0.8
+      }
+    },
+    {
+      "id": "ORN-076",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aromatic",
+      "subtopic": "สารอะโรมาติก",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "benzene มีอิเล็กตรอน $\\pi$ ในวงรวมกี่อิเล็กตรอน",
+      "explanation": "พันธะคู่สามตำแหน่งให้อิเล็กตรอน pi รวม 6 ซึ่งสอดคล้องกับกฎ $4n+2$ เมื่อ n=1",
+      "misconception": "นับพันธะ pi เป็นจำนวนอิเล็กตรอนหนึ่งต่อพันธะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 6,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 6
+      }
+    },
+    {
+      "id": "ORN-077",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aromatic",
+      "subtopic": "สารอะโรมาติก",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "benzene 0.200 mol ทำ nitration ให้ nitrobenzene แบบ 1:1 ที่ผลได้ 75% จะได้ nitrobenzene กี่กรัม กำหนด $M=123$",
+      "explanation": "ได้จริง $0.200(0.75)=0.150$ mol หรือ 18.45 g",
+      "misconception": "คูณมวล benzene ด้วยร้อยละผลได้โดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 18.45,
+        "unit": "g",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "product_mass",
+        "substrate_moles": 0.2,
+        "stoich": 1,
+        "molar_mass": 123,
+        "yield_fraction": 0.75
+      }
+    },
+    {
+      "id": "ORN-078",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aromatic",
+      "subtopic": "สารอะโรมาติก",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "benzene 0.100 mol ต้องใช้ $\\mathrm{H_2}$ กี่ mol เพื่อ hydrogenation เป็น cyclohexane สมบูรณ์",
+      "explanation": "$\\mathrm{C_6H_6+3H_2\\rightarrow C_6H_{12}}$ จึงใช้ 0.300 mol",
+      "misconception": "ใช้หนึ่งโมลเพราะนับวงเป็นหนึ่ง DBE",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.3,
+        "unit": "mol",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "hydrogenation_moles",
+        "substrate_moles": 0.1,
+        "equivalents": 3
+      }
+    },
+    {
+      "id": "ORN-079",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "haloalkanes",
+      "subtopic": "แฮโลแอลเคนและการแข่งขันแทนที่–กำจัด",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "1-bromopropane 0.250 mol ทำปฏิกิริยากับ OH− แบบแทนที่ ผลได้ propan-1-ol 70% จะได้แอลกอฮอล์กี่กรัม กำหนด $M=60$",
+      "explanation": "ได้ alcohol จริง 0.175 mol หรือ 10.5 g",
+      "misconception": "ใช้มวลโมลาร์ของ haloalkane แทนผลิตภัณฑ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 10.5,
+        "unit": "g",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "product_mass",
+        "substrate_moles": 0.25,
+        "stoich": 1,
+        "molar_mass": 60,
+        "yield_fraction": 0.7
+      }
+    },
+    {
+      "id": "ORN-080",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "haloalkanes",
+      "subtopic": "แฮโลแอลเคนและการแข่งขันแทนที่–กำจัด",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "การกำจัด HBr จาก dibromoalkane ที่มี Br สองตำแหน่งจนเกิด alkyne ต้องใช้เบสอย่างน้อยกี่สมมูลต่อสาร 1 mol",
+      "explanation": "ต้องกำจัด HBr สองครั้งเพื่อสร้างพันธะ pi สองพันธะของ alkyne",
+      "misconception": "คิดว่าพันธะสามเกิดจาก elimination ครั้งเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2,
+        "unit": "mol เบส/mol สาร",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    }
+  ]
+}

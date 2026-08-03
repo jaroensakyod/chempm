@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Tahoma, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFEFA"/>
+  
+      <text x="42" y="38" font-size="17" font-weight="700" fill="#202B33">ความเข้มข้นกับเวลา</text>
+      <line x1="92" y1="350" x2="850" y2="350" stroke="#202B33" stroke-width="3"/>
+      <line x1="92" y1="350" x2="92" y2="70" stroke="#202B33" stroke-width="3"/>
+      <text x="810" y="386" font-size="14" fill="#747B7F">เวลา</text>
+      <text x="30" y="88" font-size="14" fill="#747B7F">ความเข้มข้น</text>
+      <path d="M92 92 C220 128 330 188 455 248 C580 307 700 330 850 338" fill="none" stroke="#C86543" stroke-width="7"/>
+      <path d="M92 334 C240 319 350 285 455 228 C570 166 690 123 850 103" fill="none" stroke="#202B33" stroke-width="7"/>
+      <line x1="390" y1="282" x2="558" y2="196" stroke="#DDB75F" stroke-width="5"/>
+      <circle cx="474" cy="239" r="8" fill="#DDB75F"/>
+      <text x="582" y="196" font-size="14" font-weight="700" fill="#DDB75F">เส้นสัมผัส ณ ขณะหนึ่ง</text>
+      <text x="718" y="321" font-size="14" font-weight="700" fill="#C86543">สารตั้งต้น</text>
+      <text x="726" y="91" font-size="14" font-weight="700" fill="#202B33">ผลิตภัณฑ์</text>
+    
+</svg>

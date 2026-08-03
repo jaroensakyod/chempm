@@ -1,0 +1,51 @@
+:root {
+  --chem-ink: #202b33;
+  --chem-navy: #203b4d;
+  --chem-orange: #c86543;
+  --chem-ochre: #ddb75f;
+  --chem-page: #fffefa;
+  --chem-paper: #f5efe3;
+  --chem-wash: #f8f5ee;
+  --chem-note: #f3e5bd;
+  --chem-muted: #6d7478;
+}
+
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--chem-ink);
+  background: #d9d9d9;
+  font-family: "Leelawadee UI", Tahoma, sans-serif;
+}
+.page {
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  margin: 0 auto;
+  padding: 13mm 15mm 16mm;
+  overflow: hidden;
+  page-break-after: always;
+  background: var(--chem-page);
+}
+.chapter-number { color: var(--chem-orange); font-weight: 700; }
+.section-number {
+  display: inline-flex;
+  width: 7mm;
+  height: 7mm;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--chem-navy);
+}
+.worked-example { padding: 3.5mm 4mm; background: var(--chem-wash); }
+.teacher-note { padding: 2.5mm 3mm; background: var(--chem-note); }
+.final-answer { color: var(--chem-orange); font-weight: 700; }
+.equation {
+  padding: 2.5mm 0;
+  text-align: center;
+  background: #efe7d9;
+  font-family: "Cambria Math", "Times New Roman", serif;
+}
+.error-log { padding: 3mm 3.5mm; background: var(--chem-wash); }

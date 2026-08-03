@@ -1,0 +1,786 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-acid-base-b02",
+    "title": "กรด–เบส — Batch 02 ข้อ 021–040",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint กรด–เบส 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ABM-021",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "buffers",
+      "subtopic": "องค์ประกอบบัฟเฟอร์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.85,
+      "stem": "คู่ใดสร้างบัฟเฟอร์กรดได้",
+      "explanation": "กรดอ่อนกับเกลือที่ให้คู่เบสสัมพันธุ์เป็นบัฟเฟอร์",
+      "misconception": "ใช้กรดแก่กับเกลือกลาง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "HCl/NaCl",
+        "CH3COOH/CH3COONa",
+        "NaOH/NaCl",
+        "HNO3/KNO3"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-022",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "buffers",
+      "subtopic": "สมการบัฟเฟอร์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "เมื่อ $[A^-]=[HA]$ ในบัฟเฟอร์ HA/A− ข้อใดถูกต้อง",
+      "explanation": "พจน์ log(@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@/@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@) เป็นศูนย์ จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_3@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_2@@",
+      "misconception": "คิดว่าอัตราส่วนหนึ่งต่อหนึ่งต้องเป็นกลาง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "pH=7 เสมอ",
+        "pH=pKa",
+        "pOH=pKa",
+        "pH=Ka"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-023",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "buffers",
+      "subtopic": "บัฟเฟอร์รับกรด",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "เมื่อเติม HCl เล็กน้อยลงในบัฟเฟอร์ HA/A− สารใดทำปฏิกิริยาหลักกับ H+",
+      "explanation": "คู่เบส $\\mathrm{A^{-}}$ รับ $\\mathrm{H^{+}}$ กลายเป็น $\\mathrm{HA}$ จึงต้านการลด @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@",
+      "misconception": "ให้กรดอ่อนรับโปรตอนเพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "HA",
+        "A−",
+        "น้ำเท่านั้น",
+        "Na+"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-024",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "buffers",
+      "subtopic": "การเจือจางบัฟเฟอร์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เจือจางบัฟเฟอร์อุดมคติโดยรักษาอัตราส่วน A−/HA คงเดิม ผลใดถูกต้องที่สุด",
+      "explanation": "อัตราส่วนคงเดิมทำให้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ ใกล้เดิม แต่จำนวนโมลต่อปริมาตรลดจึงรับกรด–เบสได้น้อยลง",
+      "misconception": "สับสน pH กับความจุบัฟเฟอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "pH ใกล้คงเดิมแต่ความจุบัฟเฟอร์ลด",
+        "pH เพิ่ม 7 หน่วย",
+        "pH ลด 7 หน่วย",
+        "ความจุเพิ่ม"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-025",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "buffers",
+      "subtopic": "ความจุบัฟเฟอร์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "บัฟเฟอร์ทำงานมีประสิทธิภาพสูงใกล้เงื่อนไขใด",
+      "explanation": "อัตราส่วนใกล้หนึ่งรองรับทั้งกรดและเบส ส่วนความเข้มข้นรวมกำหนดความจุ",
+      "misconception": "ดูอัตราส่วนแต่ไม่ดูปริมาณรวม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "[A−]/[HA] ใกล้ 1 และความเข้มข้นรวมมากพอ",
+        "มี HA อย่างเดียว",
+        "มี A− อย่างเดียว",
+        "pH ห่าง pKa มากกว่า 5"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-026",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "titration",
+      "subtopic": "จุดสมมูลกรดแก่–เบสแก่",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.85,
+      "stem": "ที่จุดสมมูลของ HCl กับ NaOH ที่ 25 °C ในแบบจำลองอุดมคติ pH ใกล้เท่าใด",
+      "explanation": "เหลือเกลือจากกรดแก่–เบสแก่และน้ำ จึงใกล้เป็นกลางที่ 25 °C",
+      "misconception": "คิดว่าจุดสมมูลต้องเป็นกรดเพราะเริ่มด้วยกรด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "1",
+        "5",
+        "7",
+        "9"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ABM-027",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "titration",
+      "subtopic": "ครึ่งจุดสมมูล",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "ไทเทรตกรดอ่อน HA ด้วยเบสแก่ ที่ครึ่งจุดสมมูลข้อใดถูกต้อง",
+      "explanation": "กรดถูกเปลี่ยนเป็นคู่เบสครึ่งหนึ่งจึงมี nHA=nA− และ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@",
+      "misconception": "สับสนครึ่งจุดกับจุดสมมูล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "pH=pKa",
+        "pH=7 เสมอ",
+        "[HA]=0",
+        "[A−]=0"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-028",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "titration",
+      "subtopic": "จุดสมมูลกรดอ่อน–เบสแก่",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "จุดสมมูลของกรดอ่อนกับเบสแก่ที่ 25 °C มักมี pH อย่างไร",
+      "explanation": "คู่เบสของกรดอ่อนเกิดไฮโดรลิซิสสร้าง $\\mathrm{OH^{-}}$ จึงเป็นเบส",
+      "misconception": "ละเลยไฮโดรลิซิสของเกลือ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ต่ำกว่า 7",
+        "เท่ากับ 7 เสมอ",
+        "สูงกว่า 7",
+        "เท่ากับ pKa เสมอ"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ABM-029",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "titration",
+      "subtopic": "หลังจุดสมมูล",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "หลังจุดสมมูลของการไทเทรตกรดด้วย NaOH มากพอ pH ถูกควบคุมหลักโดยอะไร",
+      "explanation": "เบสแก่ส่วนเกินกำหนด @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ หลังทำปริมาณสัมพันธ์",
+      "misconception": "ยังใช้สมการบัฟเฟอร์หลังกรดหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "กรดเริ่มต้น",
+        "NaOH ส่วนเกิน",
+        "อินดิเคเตอร์",
+        "เกลือเท่านั้น"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-030",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "titration",
+      "subtopic": "ปริมาณสัมพันธ์ไทเทรต",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.9,
+      "stem": "การหาปริมาตรที่จุดสมมูลควรเริ่มจากอะไร",
+      "explanation": "จุดสมมูลเป็นเงื่อนไขปริมาณสัมพันธ์ ต้องให้โมลกรดและเบสตามสมการพอดี",
+      "misconception": "ใช้ค่า pH หาโมลโดยไม่ทำสโตอิชิโอเมทรี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เทียบ pH เริ่มต้น",
+        "เทียบโมลตามสัมประสิทธิ์สมการสะเทิน",
+        "เลือกอินดิเคเตอร์ก่อน",
+        "ตั้ง Ka เท่ากับ Kb"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-031",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "indicators",
+      "subtopic": "ช่วงเปลี่ยนสี",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "อินดิเคเตอร์ HIn มี pKa=5.0 ช่วงเปลี่ยนสีโดยประมาณคือข้อใด",
+      "explanation": "ช่วงที่อัตราส่วนสองสีเปลี่ยนชัดอยู่ประมาณ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@±1",
+      "misconception": "คิดว่าเปลี่ยนสีเฉพาะ pH=pKa จุดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "pH 0–1",
+        "pH 4–6",
+        "pH 7 เท่านั้น",
+        "pH 10–12"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-032",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "indicators",
+      "subtopic": "การเลือกอินดิเคเตอร์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "หลักสำคัญที่สุดในการเลือกอินดิเคเตอร์สำหรับไทเทรตคืออะไร",
+      "explanation": "ช่วงเปลี่ยนสีต้องซ้อนกับบริเวณกระโดดของกราฟเพื่อลดความคลาดเคลื่อนจุดยุติ",
+      "misconception": "เลือกจากสีที่ชอบโดยไม่ดูกราฟ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "สีเข้มที่สุด",
+        "ช่วงเปลี่ยนสีอยู่ในช่วงกราฟที่ pH เปลี่ยนชันใกล้จุดสมมูล",
+        "ราคาถูกที่สุด",
+        "pKa เท่ากับ 7 เสมอ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-033",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "indicators",
+      "subtopic": "อินดิเคเตอร์กรดอ่อน–เบสแก่",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ไทเทรตกรดอ่อนด้วยเบสแก่ ควรเลือกอินดิเคเตอร์ที่เปลี่ยนสีในช่วงใด",
+      "explanation": "จุดสมมูลเป็นเบส จึงเลือกช่วงเปลี่ยนสีในบริเวณชันด้าน @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ สูงกว่า 7",
+      "misconception": "ใช้หลักจุดสมมูลทุกชนิดเท่ากับ 7",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ช่วงกรดจัดมาก",
+        "ช่วงใกล้และสูงกว่า 7 ตามบริเวณชันของกราฟ",
+        "ช่วง pH 7 เท่านั้น",
+        "ช่วงใดก็ได้"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-034",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "indicators",
+      "subtopic": "อินดิเคเตอร์กรดแก่–เบสอ่อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ไทเทรตเบสอ่อนด้วยกรดแก่ จุดสมมูลมีแนวโน้มอย่างไร",
+      "explanation": "คู่กรดของเบสอ่อนไฮโดรลิซิสให้ $\\mathrm{H_3O^{+}}$ จึงมีจุดสมมูลเป็นกรด",
+      "misconception": "เลือกอินดิเคเตอร์ช่วงเบสเพราะเริ่มจากเบส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เป็นกรดและควรใช้อินดิเคเตอร์ช่วงกรด",
+        "เป็นเบสจัด",
+        "เป็นกลางเสมอ",
+        "ไม่มีจุดสมมูล"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-035",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "indicators",
+      "subtopic": "จุดยุติและจุดสมมูล",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.9,
+      "stem": "ข้อความใดแยกจุดยุติกับจุดสมมูลได้ถูกต้อง",
+      "explanation": "จุดสมมูลเป็นแนวคิดสโตอิชิโอเมทรี ส่วนจุดยุติเป็นผลสังเกตจากอินดิเคเตอร์หรือเครื่องมือ",
+      "misconception": "สลับความหมายสองคำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "จุดสมมูลเป็นสัญญาณสี ส่วนจุดยุติเป็นโมลพอดี",
+        "จุดสมมูลเป็นเงื่อนไขโมลพอดี ส่วนจุดยุติเป็นสัญญาณที่สังเกต",
+        "ทั้งสองเหมือนกันโดยนิยาม",
+        "จุดยุติเกิดก่อนเริ่มไทเทรต"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-036",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "salts-hydrolysis",
+      "subtopic": "เกลือเป็นกลาง",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "สารละลาย NaCl ที่ 25 °C ในแบบจำลองพื้นฐานมีสมบัติใด",
+      "explanation": "$\\mathrm{Na^{+}}$ และ $\\mathrm{Cl^{-}}$ มาจากเบสแก่และกรดแก่ จึงไม่ไฮโดรลิซิสอย่างมีนัยสำคัญ",
+      "misconception": "คิดว่าเกลือทุกชนิดเป็นกลางโดยไม่ดูที่มา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เป็นกรด",
+        "เป็นเบส",
+        "ใกล้เป็นกลาง",
+        "เป็นบัฟเฟอร์"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ABM-037",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "salts-hydrolysis",
+      "subtopic": "เกลือแอมโมเนียม",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "สารละลาย NH4Cl มีแนวโน้มใด",
+      "explanation": "$\\mathrm{NH_4^{+}}$ เป็นคู่กรดของเบสอ่อน $\\mathrm{NH_3}$ จึงเกิดไฮโดรลิซิสให้ $\\mathrm{H_3O^{+}}$",
+      "misconception": "มองเฉพาะ Cl− แล้วสรุปเป็นกลาง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เป็นกรดเพราะ NH4+ ให้โปรตอนแก่น้ำ",
+        "เป็นเบสเพราะ Cl− รับโปรตอน",
+        "เป็นกลาง",
+        "เป็นเบสแก่"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-038",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "salts-hydrolysis",
+      "subtopic": "เกลือของกรดอ่อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "สารละลาย NaF มีแนวโน้มใด",
+      "explanation": "$\\mathrm{F^{-}}$ เป็นคู่เบสของกรดอ่อน $\\mathrm{HF}$ และสร้าง $\\mathrm{OH^{-}}$ จากน้ำ",
+      "misconception": "คิดว่าไอออนลบทุกชนิดเป็นผู้ชม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เป็นกรด",
+        "เป็นเบสเพราะ F− รับโปรตอนจากน้ำ",
+        "เป็นกลาง",
+        "เป็นกรดแก่"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-039",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "salts-hydrolysis",
+      "subtopic": "เกลือกรดอ่อน–เบสอ่อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เกลือที่ประกอบด้วยคู่กรดของเบสอ่อนและคู่เบสของกรดอ่อน ต้องใช้อะไรตัดสิน pH",
+      "explanation": "ทั้งสองไอออนอาจไฮโดรลิซิส จึงต้องเปรียบเทียบแนวโน้มกรดและเบส",
+      "misconception": "ถือว่าเกลือกรดอ่อน–เบสอ่อนเป็นกลางเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มวลโมเลกุล",
+        "เปรียบเทียบ Ka ของแคตไอออนกับ Kb ของแอนไอออน",
+        "จำนวนอะตอม",
+        "สีของเกลือ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-040",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "salts-hydrolysis",
+      "subtopic": "แคตไอออนโลหะและไฮโดรลิซิส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 2.9,
+      "stem": "เหตุใดสารละลาย $\\mathrm{Al^{3+}}$ จึงอาจเป็นกรด",
+      "explanation": "ประจุหนาแน่นสูงของ $\\mathrm{Al^{3+}}$ ทำให้พันธะ O−H ในน้ำที่ประสานมีขั้วมากและให้โปรตอนได้",
+      "misconception": "อธิบายว่าไอออนโลหะมี H+ อยู่ภายใน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "Al3+ ปล่อยอิเล็กตรอนเป็น H+",
+        "น้ำที่ประสานกับ Al3+ ถูกเหนี่ยวนำให้เสียโปรตอนง่ายขึ้น",
+        "Al3+ เปลี่ยนเป็น OH−",
+        "เพราะ Al เป็นโลหะจึงเป็นเบส"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

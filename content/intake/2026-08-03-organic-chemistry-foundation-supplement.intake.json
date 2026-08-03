@@ -1,0 +1,1130 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-organic-chemistry-foundation-supplement",
+    "title": "เคมีอินทรีย์เสริมเป้าหมาย",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์เสริมแต่งใหม่เพื่อปิด target รายบท",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่จากหลักวิชามาตรฐาน ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ORGS-001",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkene-addition",
+      "subtopic": "alkene addition",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "การเติม HBr กับ propene โดยไม่มี peroxide ให้ผลิตภัณฑ์หลักใด",
+      "misconception": "ใช้ anti-Markovnikov โดยไม่เห็นเงื่อนไข radical",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "2-bromopropane",
+        "1-bromopropane",
+        "propanol",
+        "propane"
+      ],
+      "correct_index": 0,
+      "explanation": "การเติมแบบ electrophilic ตาม Markovnikov ผ่านคาร์โบแคตไอออนที่เสถียรกว่า จึงให้ 2-bromopropane"
+    },
+    {
+      "id": "ORGS-002",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alcohol-oxidation",
+      "subtopic": "alcohol oxidation",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "oxidation ของ primary alcohol แบบควบคุมอาจให้สารใดก่อน",
+      "misconception": "คิดว่า alcohol ทุกชนิดให้ ketone",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ketone เท่านั้น",
+        "alkane",
+        "amide",
+        "aldehyde"
+      ],
+      "correct_index": 3,
+      "explanation": "primary alcohol สูญเสียไฮโดรเจนให้ aldehyde และอาจถูกออกซิไดซ์ต่อเป็น carboxylic acid"
+    },
+    {
+      "id": "ORGS-003",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carbonyl-tests",
+      "subtopic": "carbonyl tests",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "สารใดให้ผลบวกกับ Tollens reagent โดยทั่วไป",
+      "misconception": "ใช้สีของสารแทนหมู่ฟังก์ชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ether",
+        "tertiary alcohol",
+        "aldehyde",
+        "alkane"
+      ],
+      "correct_index": 2,
+      "explanation": "aldehyde ถูกออกซิไดซ์ได้ง่ายและรีดิวซ์ silver complex เป็นโลหะเงินภายใต้สภาวะทดสอบ"
+    },
+    {
+      "id": "ORGS-004",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "esterification",
+      "subtopic": "esterification",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ปฏิกิริยาระหว่าง carboxylic acid กับ alcohol ภายใต้กรดให้ผลิตภัณฑ์หลักใด",
+      "misconception": "ลืมว่าปฏิกิริยาเป็นสมดุลและต้องกำจัดน้ำเพื่อดันผลได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "alkane และ CO2",
+        "ester และน้ำ",
+        "amide และ H2",
+        "alkene เท่านั้น"
+      ],
+      "correct_index": 1,
+      "explanation": "Fischer esterification เป็นสมดุล nucleophilic acyl substitution ให้ ester กับน้ำ"
+    },
+    {
+      "id": "ORGS-005",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aromatic-substitution",
+      "subtopic": "aromatic substitution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "benzene ทำปฏิกิริยา electrophilic substitution มากกว่าการเติมเพราะเหตุใด",
+      "misconception": "คิดว่า benzene เฉื่อยเพราะไม่มี electron density",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "รักษา aromatic stabilization",
+        "ไม่มีอิเล็กตรอน π",
+        "คาร์บอนเป็น sp3 ทั้งหมด",
+        "benzene ไม่มีพันธะ"
+      ],
+      "correct_index": 0,
+      "explanation": "การแทนที่คืน aromaticity หลังเสียชั่วคราว ส่วนการเติมทำลายระบบ π aromatic ที่มีเสถียรภาพ"
+    },
+    {
+      "id": "ORGS-006",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "substitution-mechanism",
+      "subtopic": "substitution mechanism",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "SN2 reaction เร็วขึ้นโดยทั่วไปเมื่อใช้ substrate แบบใด",
+      "misconception": "เลือก tertiary เพราะ carbocation เสถียรซึ่งเป็นเหตุผลของ SN1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "tertiary ที่กีดขวางสูง",
+        "aryl carbon ทุกชนิด",
+        "quaternary carbon",
+        "methyl หรือ primary ที่กีดขวางต่ำ"
+      ],
+      "correct_index": 3,
+      "explanation": "SN2 เป็น backside attack ขั้นเดียว จึงไวต่อ steric hindrance และเหมาะกับศูนย์ปฏิกิริยาที่เข้าถึงง่าย"
+    },
+    {
+      "id": "ORGS-007",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "elimination-mechanism",
+      "subtopic": "elimination mechanism",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "E2 elimination ต้องการลักษณะสำคัญใด",
+      "misconception": "สับสนลำดับขั้นกับ E1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่ต้องมี β-H",
+        "ต้องใช้น้ำเป็นผลิตภัณฑ์",
+        "เบสดึง β-H พร้อม leaving group หลุดในขั้นเดียว",
+        "เกิด carbocation ก่อนเสมอ"
+      ],
+      "correct_index": 2,
+      "explanation": "E2 เป็น concerted process และต้องมี geometry ของ β-H กับ leaving group ที่เหมาะสม"
+    },
+    {
+      "id": "ORGS-008",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "acid-derivatives",
+      "subtopic": "acid derivatives",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "amide มีความไวต่อ nucleophilic acyl substitution ต่ำกว่า acid chloride เพราะเหตุใด",
+      "misconception": "เรียงอนุพันธ์กรดจากมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "amide เป็นไฮโดรคาร์บอน",
+        "resonance donation ของ N และ leaving group แย่กว่า",
+        "amide ไม่มี carbonyl",
+        "acid chloride ไม่มี Cl"
+      ],
+      "correct_index": 1,
+      "explanation": "lone pair บน N เพิ่ม resonance stabilization และ amide anion เป็น leaving group ที่ไม่ดี จึงลด reactivity"
+    },
+    {
+      "id": "ORGS-009",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "organic-spectroscopy",
+      "subtopic": "organic spectroscopy",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "สัญญาณ IR แรงบริเวณประมาณ 1700 cm−1 มักชี้หมู่ใด",
+      "misconception": "ใช้ peak เดียวสรุปสูตรทั้งหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "carbonyl C=O",
+        "alkane C–C",
+        "O–H stretch เท่านั้น",
+        "C–H bend เท่านั้น"
+      ],
+      "correct_index": 0,
+      "explanation": "พันธะ C=O มีการเปลี่ยน dipole เด่นและมักดูดกลืนแรงแถว 1650–1750 cm−1 ตามชนิดสาร"
+    },
+    {
+      "id": "ORGS-010",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "degree-of-unsaturation",
+      "subtopic": "degree of unsaturation",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารสูตร C4H8 มี degree of unsaturation เท่าใด",
+      "misconception": "นับอะตอมออกซิเจนในสูตร DBE ทั้งที่ไม่มีผล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "1",
+        "unit": ""
+      },
+      "explanation": "1\n\nเกณฑ์ตรวจคำตอบ: DBE=(2C+2−H)/2=(8+2−8)/2=1 จึงมีวงหรือพันธะคู่รวมหนึ่งหน่วย"
+    },
+    {
+      "id": "ORGS-011",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkene-stereochemistry",
+      "subtopic": "alkene stereochemistry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "2-butene มี geometric isomerism แบบใด",
+      "misconception": "คิดว่าการหมุนพันธะคู่ได้อิสระ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "linkage",
+        "ไม่มีไอโซเมอร์",
+        "cis/trans",
+        "fac/mer"
+      ],
+      "correct_index": 2,
+      "explanation": "คาร์บอนแต่ละตัวของพันธะคู่มีหมู่แทนที่ต่างกัน จึงจัดกลุ่มเหมือนด้านเดียวกันหรือคนละด้านได้"
+    },
+    {
+      "id": "ORGS-012",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkene-hydration",
+      "subtopic": "alkene hydration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "hydration ของ ethene ภายใต้กรดให้ผลิตภัณฑ์หลักใด",
+      "misconception": "เพิ่มออกซิเจนแล้วสรุปเป็น oxidation เสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ethyne",
+        "ethanol",
+        "ethanal",
+        "ethanoic acid"
+      ],
+      "correct_index": 1,
+      "explanation": "น้ำเติมข้ามพันธะคู่ของ ethene ภายใต้กรด ให้แอลกอฮอล์ที่มีคาร์บอนสองอะตอมคือ ethanol"
+    },
+    {
+      "id": "ORGS-013",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkene-reduction",
+      "subtopic": "alkene reduction",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "hydrogenation ของ cyclohexene ด้วย H2/Ni ให้สารใด",
+      "misconception": "คิดว่าตัวเร่งเปิดวงคาร์บอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "cyclohexane",
+        "benzene",
+        "cyclohexanol",
+        "hexane"
+      ],
+      "correct_index": 0,
+      "explanation": "ไฮโดรเจนเติมข้ามพันธะคู่ C=C โดยโครงวงยังคงอยู่ จึงได้ cyclohexane"
+    },
+    {
+      "id": "ORGS-014",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alcohol-oxidation",
+      "subtopic": "alcohol oxidation",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "secondary alcohol เมื่อ oxidation ตามปกติให้หมู่ฟังก์ชันใด",
+      "misconception": "ใช้กฎของ primary alcohol กับทุกชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "aldehyde",
+        "carboxylic acid โดยตรงทุกกรณี",
+        "amine",
+        "ketone"
+      ],
+      "correct_index": 3,
+      "explanation": "คาร์บอนที่จับ OH ใน secondary alcohol สูญเสีย H และสร้าง C=O โดยยังจับคาร์บอนสองด้าน จึงเป็น ketone"
+    },
+    {
+      "id": "ORGS-015",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alcohol-oxidation",
+      "subtopic": "alcohol oxidation",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "tertiary alcohol ต้าน oxidation อ่อนเพราะเหตุใด",
+      "misconception": "คิดว่าจำนวนหมู่ alkyl มากทำให้ไม่มี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่มีพันธะ C–C",
+        "เป็นกรดแก่",
+        "ไม่มี H บนคาร์บอนที่จับ OH",
+        "ไม่มีออกซิเจน"
+      ],
+      "correct_index": 2,
+      "explanation": "การสร้าง carbonyl แบบปกติต้องดึง H จาก carbinol carbon แต่ tertiary alcohol ไม่มี H ตำแหน่งนั้น"
+    },
+    {
+      "id": "ORGS-016",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "functional-group-tests",
+      "subtopic": "functional group tests",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารใดทำปฏิกิริยากับ NaHCO3 แล้วให้ CO2 ชัดเจน",
+      "misconception": "ใช้การเกิดฟองระบุสารโดยไม่ทำ blank",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ether",
+        "carboxylic acid",
+        "alcohol ทั่วไป",
+        "ketone"
+      ],
+      "correct_index": 1,
+      "explanation": "carboxylic acid เป็นกรดพอถ่ายโปรตอนให้ bicarbonate เกิด carbonic acid ซึ่งสลายเป็น CO2 และน้ำ"
+    },
+    {
+      "id": "ORGS-017",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carbonyl-tests",
+      "subtopic": "carbonyl tests",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "iodoform test ให้ผลบวกเด่นกับโครงสร้างใด",
+      "misconception": "คิดว่าสารที่มี iodine อยู่เดิมเท่านั้นให้ผลบวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "methyl ketone",
+        "ether",
+        "alkane",
+        "carboxylate ทุกชนิด"
+      ],
+      "correct_index": 0,
+      "explanation": "หมู่ CH3CO− หรือ alcohol ที่ออกซิไดซ์เป็น methyl ketone ให้ตะกอน CHI3 ภายใต้ I2/OH−"
+    },
+    {
+      "id": "ORGS-018",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amine-basicity",
+      "subtopic": "amine basicity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "aniline เป็นเบสน้อยกว่า alkylamine โดยทั่วไปเพราะเหตุใด",
+      "misconception": "ตัดสิน basicity จากมวลโมลาร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "aniline ไม่มี lone pair",
+        "benzene เป็นกรดแก่",
+        "N มีประจุบวกถาวร",
+        "lone pair บน N กระจายเข้าสู่วง benzene"
+      ],
+      "correct_index": 3,
+      "explanation": "resonance delocalization ทำให้ lone pair พร้อมรับโปรตอนน้อยลงเมื่อเทียบกับ alkylamine ที่ไม่มีการกระจายแบบเดียวกัน"
+    },
+    {
+      "id": "ORGS-019",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "organic-acidity",
+      "subtopic": "organic acidity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "phenol เป็นกรดกว่า cyclohexanol เพราะเหตุใด",
+      "misconception": "อธิบาย acidity จากจำนวนคาร์บอนอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "cyclohexanol เป็นกรดแก่กว่า",
+        "วง benzene ให้โปรตอนเพิ่ม",
+        "phenoxide conjugate base เสถียรด้วย resonance",
+        "phenol ไม่มี O–H"
+      ],
+      "correct_index": 2,
+      "explanation": "ประจุลบบน phenoxide กระจายร่วมกับวง aromatic ทำให้ conjugate base เสถียรกว่า alkoxide ทั่วไป"
+    },
+    {
+      "id": "ORGS-020",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "acid-base-extraction",
+      "subtopic": "acid base extraction",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ในการสกัด acid–base จะย้าย carboxylic acid ไปชั้นน้ำได้อย่างไร",
+      "misconception": "คิดว่าสารมีขั้วทุกชนิดอยู่ชั้นน้ำเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ทำให้เกิด ester ก่อน",
+        "เติมเบสให้เกิด carboxylate salt",
+        "เติมกรดแก่ให้เป็นกลาง",
+        "เติม alkane"
+      ],
+      "correct_index": 1,
+      "explanation": "carboxylate มีประจุและละลายในน้ำมากกว่ารูปกรดเป็นกลาง จึงใช้สลับชั้นแล้วทำกรดคืนได้"
+    },
+    {
+      "id": "ORGS-021",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "ester-hydrolysis",
+      "subtopic": "ester hydrolysis",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "hydrolysis ของ ester ภายใต้เบสเรียกว่าอะไรและให้ผลิตภัณฑ์ใด",
+      "misconception": "เขียน carboxylic acid เป็นผลิตภัณฑ์สุดท้ายในเบสแรงโดยไม่ใส่สมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "saponification ให้ carboxylate กับ alcohol",
+        "hydration ให้ alkene",
+        "nitration ให้ nitro ester",
+        "reduction ให้ amide"
+      ],
+      "correct_index": 0,
+      "explanation": "OH− โจมตี acyl carbon และผลิตภัณฑ์กรดถูกเปลี่ยนเป็น carboxylate ทำให้ปฏิกิริยาเดินหน้า"
+    },
+    {
+      "id": "ORGS-022",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "acid-derivatives",
+      "subtopic": "acid derivatives",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "acid chloride มี reactivity สูงใน nucleophilic acyl substitution เพราะเหตุใด",
+      "misconception": "เรียงจากจำนวนอะตอม halogen เท่านั้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่มี carbonyl",
+        "ไม่มีขั้ว",
+        "Cl บริจาค resonance แรงกว่า N",
+        "Cl− เป็น leaving group ดีกว่า alkoxide และ amide"
+      ],
+      "correct_index": 3,
+      "explanation": "carbonyl มี electrophilicity สูงและ chloride หลุดได้ดีกว่า leaving groups ของอนุพันธ์กรดที่เสถียรกว่า"
+    },
+    {
+      "id": "ORGS-023",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aromatic-substitution",
+      "subtopic": "aromatic substitution",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "การ nitration ของ benzene ใช้ electrophile สำคัญชนิดใด",
+      "misconception": "ใช้ nitrate ion เป็น electrophile โดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "NH2−",
+        "N2",
+        "NO2+",
+        "NO3−"
+      ],
+      "correct_index": 2,
+      "explanation": "กรดผสมสร้าง nitronium ion NO2+ ซึ่งโจมตีวงและหลังเสียโปรตอนได้ aromaticity คืน"
+    },
+    {
+      "id": "ORGS-024",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "directing-effects",
+      "subtopic": "directing effects",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "หมู่ −OH บน benzene ชี้นำ electrophilic substitution ไปตำแหน่งใดโดยทั่วไป",
+      "misconception": "ใช้ electronegativity อย่างเดียวแล้วทำนาย meta",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่ชี้นำ",
+        "ortho และ para",
+        "meta เท่านั้น",
+        "ตำแหน่ง benzylic เท่านั้น"
+      ],
+      "correct_index": 1,
+      "explanation": "lone pair ของ O บริจาคด้วย resonance ทำให้ sigma complex ที่ ortho/para เสถียรกว่า แม้ O มีผลดึงแบบเหนี่ยวนำ"
+    },
+    {
+      "id": "ORGS-025",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "directing-effects",
+      "subtopic": "directing effects",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "หมู่ −NO2 บน benzene มีผลชี้นำแบบใด",
+      "misconception": "จำหมู่มี N ว่าเป็น electron donor ทุกชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "meta-directing และ deactivating",
+        "ortho/para activating",
+        "ไม่ส่งผลต่อวง",
+        "ทำให้เกิด addition เท่านั้น"
+      ],
+      "correct_index": 0,
+      "explanation": "NO2 ดึง electron density ด้วย resonance และ inductive effect ทำให้วงไวลดลงและ meta intermediate เสียเปรียบน้อยกว่า"
+    },
+    {
+      "id": "ORGS-026",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "substitution-mechanism",
+      "subtopic": "substitution mechanism",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "SN1 reaction มีขั้นกำหนดอัตราที่เกี่ยวข้องกับอะไร",
+      "misconception": "ใช้ความแรง nucleophile เป็นตัวกำหนดอัตราเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "การชนพร้อม nucleophile เสมอ",
+        "การดึง β-H ขั้นเดียว",
+        "การเกิด radical chain",
+        "การแตกพันธะให้ carbocation"
+      ],
+      "correct_index": 3,
+      "explanation": "rate law ของ SN1 มักขึ้นกับ substrate เพราะ ionization สร้าง carbocation เป็นขั้นช้า"
+    },
+    {
+      "id": "ORGS-027",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "solvent-effects",
+      "subtopic": "solvent effects",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "polar protic solvent มักช่วย SN1 อย่างไร",
+      "misconception": "คิดว่าตัวทำละลายไม่มีผลต่อกลไก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "บังคับ backside attack",
+        "ทำให้ leaving group เป็นเบสแรง",
+        "solvate ions และช่วยเสถียร transition state ของ ionization",
+        "ทำลาย carbocation ทันทีทุกกรณี"
+      ],
+      "correct_index": 2,
+      "explanation": "การล้อมประจุช่วยลดพลังงานของ carbocation และ leaving group ที่แยกออก จึงเอื้อต่อ ionization"
+    },
+    {
+      "id": "ORGS-028",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "elimination-selectivity",
+      "subtopic": "elimination selectivity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "strong bulky base มักเพิ่มผลิตภัณฑ์ใดในการ elimination",
+      "misconception": "ใช้ Zaitsev rule โดยไม่ดู steric effect",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "aldehyde",
+        "Hofmann product ที่แทนที่น้อยกว่า",
+        "Markovnikov alcohol",
+        "amide"
+      ],
+      "correct_index": 1,
+      "explanation": "เบสกีดขวางเข้าถึง β-H ที่โล่งกว่า จึงอาจให้ alkene แทนที่น้อยกว่าเมื่อเทียบกับเบสเล็ก"
+    },
+    {
+      "id": "ORGS-029",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkene-cleavage",
+      "subtopic": "alkene cleavage",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ozonolysis ของ alkene ใช้ประโยชน์หลักเพื่ออะไร",
+      "misconception": "รวมคาร์บอนผลิตภัณฑ์ผิดหลังตัดพันธะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ตัด C=C เป็น carbonyl fragments เพื่ออนุมานตำแหน่งพันธะคู่",
+        "เติม halogen โดยไม่ตัด",
+        "สร้าง amide",
+        "ลด carbonyl เป็น alcohol"
+      ],
+      "correct_index": 0,
+      "explanation": "ชนิดของ aldehyde/ketone fragments บอกหมู่ที่เคยอยู่บนคาร์บอนของพันธะคู่ จึงใช้วิเคราะห์โครงสร้างได้"
+    },
+    {
+      "id": "ORGS-030",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "degree-of-unsaturation",
+      "subtopic": "degree of unsaturation",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารสูตร C6H6 มี degree of unsaturation เท่าใด",
+      "misconception": "นับพันธะเดี่ยวในวงเป็น DBE",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "4",
+        "unit": ""
+      },
+      "explanation": "4\n\nเกณฑ์ตรวจคำตอบ: DBE=(2×6+2−6)/2=4 สอดคล้องกับวงหนึ่งและพันธะคู่สามหน่วยของ benzene"
+    }
+  ]
+}

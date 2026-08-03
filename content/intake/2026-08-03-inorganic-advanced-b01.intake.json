@@ -1,0 +1,716 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-inorganic-advanced-b01",
+    "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน — Batch 01",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอนินทรีย์ขั้นสูง 150 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ สูตรสาร ตัวเลข ตัวเลือก และเฉลยเขียนใหม่ ใช้หลักเคมีอนินทรีย์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "INO-001",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "periodic-inorganic-trends",
+      "subtopic": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "เมื่อเคลื่อนจากซ้ายไปขวาในคาบเดียวกัน ออกไซด์โดยทั่วไปเปลี่ยนแนวโน้มอย่างไร",
+      "explanation": "ความเป็นโลหะลดลงและพันธะกับออกซิเจนมีลักษณะโคเวเลนต์มากขึ้น ออกไซด์จึงเปลี่ยนจากเบสผ่าน amphoteric ไปเป็นกรด",
+      "misconception": "ใช้ชนิดธาตุเพียงตัวเดียวสรุปทุกคาบโดยไม่ดูข้อยกเว้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เบส → amphoteric → กรด",
+        "กรด → เบส",
+        "เป็นกลางทั้งหมด",
+        "เบสแรงขึ้นตลอด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-002",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "periodic-inorganic-trends",
+      "subtopic": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "สารใดเรียกว่า amphoteric oxide",
+      "explanation": "amphoteric oxide แสดงพฤติกรรมกรดเมื่อพบเบสและพฤติกรรมเบสเมื่อพบกรดภายใต้สภาวะเหมาะสม",
+      "misconception": "คิดว่า amphoteric หมายถึงเป็นกลางและไม่ทำปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ออกไซด์ที่ทำปฏิกิริยาได้ทั้งกรดและเบส",
+        "ออกไซด์ที่ไม่ทำปฏิกิริยาใด",
+        "ออกไซด์ที่มีออกซิเจนหนึ่งอะตอม",
+        "ออกไซด์ของอโลหะทุกชนิด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-003",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "periodic-inorganic-trends",
+      "subtopic": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "เหตุใดไอออนบวกขนาดเล็กประจุสูงจึง polarize แอนไอออนได้มาก",
+      "explanation": "ประจุสูงบนรัศมีเล็กสร้างสนามไฟฟ้าแรง บิดเบือนเมฆอิเล็กตรอนของแอนไอออนและเพิ่มลักษณะโคเวเลนต์",
+      "misconception": "ดูเฉพาะมวลอะตอมแทน charge density",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "มี charge density สูง",
+        "มีอิเล็กตรอนมากกว่าเสมอ",
+        "มีมวลอะตอมต่ำเท่านั้น",
+        "ไม่มีแรงไฟฟ้าสถิต"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-004",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "periodic-inorganic-trends",
+      "subtopic": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "ตามกฎของ Fajans คู่ใดมีแนวโน้มโคเวเลนต์มากขึ้น",
+      "explanation": "polarizing power สูงและ polarizability สูงทำให้เมฆอิเล็กตรอนบิดเบือนมาก จึงเพิ่มการใช้คู่อิเล็กตรอนร่วมกัน",
+      "misconception": "สรุปว่าไอออนิกมากขึ้นเมื่อ polarization สูง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "แคตไอออนเล็กประจุสูงกับแอนไอออนใหญ่",
+        "แคตไอออนใหญ่ประจุต่ำกับแอนไอออนเล็ก",
+        "ไอออนประจุศูนย์",
+        "อะตอมชนิดเดียวเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-005",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "periodic-inorganic-trends",
+      "subtopic": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "hydride ของธาตุหมู่เดียวกันมักเป็นกรดมากขึ้นเมื่อใด",
+      "explanation": "เมื่อพันธะ E–H แตกง่ายและ conjugate base กระจายประจุได้ดี การให้โปรตอนจึงง่ายขึ้น",
+      "misconception": "ดู electronegativity อย่างเดียวโดยไม่พิจารณาความแข็งแรงพันธะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "พันธะ E–H อ่อนลงและแอนไอออนคงตัวขึ้น",
+        "พันธะแข็งแรงขึ้นเสมอ",
+        "อะตอมกลางเล็กลงทุกกรณี",
+        "ไม่มี lone pair"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-006",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "periodic-inorganic-trends",
+      "subtopic": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ออกไซด์หนึ่งทำปฏิกิริยากับ H+ อัตราส่วน 1:2 หากมีออกไซด์ 0.0250 mol ต้องใช้ H+ กี่ mol",
+      "explanation": "ใช้อัตราส่วนปริมาณสัมพันธ์ $1:2$\n\n$n(H^+)=2(0.0250)=0.0500\\ \\mathrm{mol}$",
+      "misconception": "ใช้อัตราส่วนกลับเพราะอ่านสมการไม่ครบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.05,
+        "unit": "mol",
+        "tolerance": 0.0002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.05
+      }
+    },
+    {
+      "id": "INO-007",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "periodic-inorganic-trends",
+      "subtopic": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "แคตไอออนมีประจุ +3 และรัศมีสัมพัทธ์ 0.60 จงหาค่า proxy ของ charge density แบบ $z/r^2$",
+      "explanation": "แทนค่า $z/r^2=3/(0.60)^2$\n\nได้ $3/0.36=8.33$ ใช้เพื่อเปรียบเทียบเชิงแนวโน้มเท่านั้น",
+      "misconception": "หารประจุด้วยรัศมีครั้งเดียวแทนกำลังสอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 8.33,
+        "unit": "relative unit",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 8.33
+      }
+    },
+    {
+      "id": "INO-008",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "periodic-inorganic-trends",
+      "subtopic": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายความต่างของ ionic potential กับ electronegativity ในการทำนายเคมีอนินทรีย์",
+      "explanation": "สองแนวคิดเชื่อมกันบางบริบทแต่ใช้แทนกันไม่ได้ ต้องดูชนิดอนุภาคและคำถามที่ต้องทำนาย",
+      "misconception": "ใช้ electronegativity เป็นคำตอบของทุกแนวโน้มโดยไม่ระบุแบบจำลอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ionic potential เน้นประจุต่อขนาดของไอออนและพลัง polarize/hydrolysis ส่วน electronegativity เน้นแนวโน้มดึงอิเล็กตรอนในพันธะ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-009",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "periodic-inorganic-trends",
+      "subtopic": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์ว่าทำไม Al2O3 ทำปฏิกิริยาได้ทั้งกรดและเบส",
+      "explanation": "Al2O3 เป็น amphoteric: รับโปรตอนหรือเกิด Al3+ ในกรด และทำปฏิกิริยากับเบสเกิด aluminate ในสภาวะเหมาะสม\n\nเกณฑ์ตรวจคำตอบ: กับกรด ออกไซด์รับ H+ และให้น้ำกับชนิด Al(III)\n\nกับเบส Al(III) รับลิแกนด์ OH− เกิด aluminate\n\nพฤติกรรมทั้งสองสะท้อนตำแหน่งกึ่งกลางระหว่างออกไซด์โลหะเบสกับออกไซด์โคเวเลนต์กรด",
+      "misconception": "เรียก amphoteric แต่ยกสมการเพียงด้านเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "Al2O3 เป็น amphoteric: รับโปรตอนหรือเกิด Al3+ ในกรด และทำปฏิกิริยากับเบสเกิด aluminate ในสภาวะเหมาะสม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-010",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "periodic-inorganic-trends",
+      "subtopic": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "เสนอวิธีใช้ข้อมูล pH และการละลายจำแนก oxide เป็น acidic, basic หรือ amphoteric",
+      "explanation": "ทดสอบกับกรดและเบสเข้มข้นเท่ากันภายใต้เงื่อนไขควบคุม พร้อม blank และตรวจผลิตภัณฑ์ ไม่ใช้การละลายอย่างเดียว\n\nเกณฑ์ตรวจคำตอบ: แบ่งตัวอย่างเท่ากัน\n\nทดสอบกับกรดและเบสโดยควบคุมเวลาอุณหภูมิ\n\nติดตาม pH และชนิดที่ละลาย\n\nbasic oxide เด่นกับกรด, acidic oxide เด่นกับเบส, amphoteric ตอบสนองทั้งสอง\n\nตรวจว่าการละลายไม่ใช่เพียงกายภาพ",
+      "misconception": "สรุปจาก pH เริ่มต้นโดยไม่ตรวจปฏิกิริยาและผลิตภัณฑ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ทดสอบกับกรดและเบสเข้มข้นเท่ากันภายใต้เงื่อนไขควบคุม พร้อม blank และตรวจผลิตภัณฑ์ ไม่ใช้การละลายอย่างเดียว",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-011",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "lattice-born-haber",
+      "subtopic": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "lattice enthalpy มีแนวโน้มมีขนาดสูงเมื่อใด",
+      "explanation": "แรงดึงดูดคูลอมบ์แปรตามผลคูณประจุและผกผันระยะห่าง ประจุสูงกับไอออนเล็กจึงให้โครงผลึกแข็งแรง",
+      "misconception": "ดูเฉพาะมวลโมลาร์แทนประจุและรัศมี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ประจุไอออนสูงและระยะห่างเล็ก",
+        "ประจุต่ำและไอออนใหญ่",
+        "สารไม่มีไอออน",
+        "อุณหภูมิห้องสูงขึ้นเล็กน้อย"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-012",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "lattice-born-haber",
+      "subtopic": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "Born–Haber cycle อาศัยหลักใด",
+      "explanation": "วงจรแยกการเกิดผลึกจากธาตุเป็นขั้นพลังงานหลายขั้น แล้วรวมเพราะเอนทัลปีเป็นฟังก์ชันสภาวะ",
+      "misconception": "คิดว่าวงจรอธิบายกลไกจริงทีละขั้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "กฎของเฮสส์",
+        "กฎอัตรา",
+        "หลักเลอชาเตอลิเยร์",
+        "Beer–Lambert"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-013",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "lattice-born-haber",
+      "subtopic": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "ขั้นใดโดยทั่วไปดูดพลังงาน",
+      "explanation": "การดึงอิเล็กตรอนออกจากอะตอมแก๊สต้องใช้พลังงาน จึงเป็นพจน์ดูดพลังงานในวงจร",
+      "misconception": "ใส่เครื่องหมายลบให้ ionization เพราะเกิดแคตไอออน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ionization ของอะตอมแก๊ส",
+        "electron affinity แรกของ halogen ทุกกรณีเป็นบวก",
+        "การเกิดผลึกจากไอออนแก๊สเสมอ",
+        "การควบแน่นแก๊ส"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-014",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "lattice-born-haber",
+      "subtopic": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "เหตุใด electron affinity ขั้นที่สองของ O− มักดูดพลังงาน",
+      "explanation": "แรงผลักระหว่างอิเล็กตรอนใหม่กับแอนไอออนทำให้ต้องใส่พลังงาน แม้ O2− จะเสถียรในผลึกเพราะ lattice stabilization",
+      "misconception": "คิดว่า electron affinity ทุกขั้นต้องคายพลังงาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ต้องเติมอิเล็กตรอนเข้าอนุภาคที่มีประจุลบอยู่แล้ว",
+        "ออกซิเจนไม่มีออร์บิทัล",
+        "อิเล็กตรอนไม่มีประจุ",
+        "เพราะเกิดพันธะโลหะ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-015",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "lattice-born-haber",
+      "subtopic": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "ถ้าค่า lattice stabilization ไม่พอชดเชย ionization สูง สารไอออนิกจะมีแนวโน้มอย่างไร",
+      "explanation": "ผลรวมพลังงานทั้งวงจรต้องเอื้อต่อการเกิด หากต้นทุนสร้างไอออนสูงเกินการชดเชย ผลึกอาจไม่เสถียรเมื่อเทียบเส้นทางอื่น",
+      "misconception": "พิจารณา lattice enthalpy เพียงพจน์เดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เกิดได้ยากขึ้นจากธาตุในสภาวะอ้างอิง",
+        "หลอมเหลวต่ำลงเสมอ",
+        "เป็นแม่เหล็กเสมอ",
+        "ไม่มีผลต่อเสถียรภาพ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-016",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "lattice-born-haber",
+      "subtopic": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "วงจรมีพจน์ดูดรวม +650 kJ/mol พจน์คายอื่น −120 kJ/mol และ $\\Delta H_f=-410$ kJ/mol จงหา lattice step",
+      "explanation": "ใช้ $\\Delta H_f=650-120+U_{latt}$\n\n$U_{latt}=-410-530=-940\\ \\mathrm{kJ\\,mol^{-1}}$",
+      "misconception": "ย้ายพจน์ผิดเครื่องหมายเมื่อแก้วงจร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": -940,
+        "unit": "kJ mol^-1",
+        "tolerance": 1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -940
+      }
+    },
+    {
+      "id": "INO-017",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "lattice-born-haber",
+      "subtopic": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "เปรียบเทียบ proxy $|z_+z_-|/r$ ของ MX: ประจุ 1,1 และ r=2.0 ได้ค่าเท่าใด",
+      "explanation": "แทนค่า $|1\\times1|/2.0$\n\nได้ 0.500 เป็นเพียงตัวชี้แนวโน้ม ไม่ใช่ lattice enthalpy จริง",
+      "misconception": "ลืมค่าสัมบูรณ์ของผลคูณประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.5,
+        "unit": "relative unit",
+        "tolerance": 0.005
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.5
+      }
+    },
+    {
+      "id": "INO-018",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "lattice-born-haber",
+      "subtopic": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "ทำไมวงจร Born–Haber ไม่ใช่กลไกการเกิดผลึก",
+      "explanation": "กฎของเฮสส์อนุญาตให้เลือกเส้นทางใดก็ได้ระหว่างสภาวะต้นและปลายเพื่อคำนวณพจน์ที่วัดตรงยาก",
+      "misconception": "ตีความลูกศรในวงจรเป็นลำดับเวลาของปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ขั้นในวงจรเป็นเส้นทางสมมติสำหรับบัญชีเอนทัลปี ไม่จำเป็นต้องเกิดจริงตามลำดับนั้น",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-019",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "lattice-born-haber",
+      "subtopic": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วาง Born–Haber cycle สำหรับ MX จาก M(s) และ X2(g)",
+      "explanation": "รวม sublimation, ครึ่ง bond dissociation, ionization, electron affinity และ lattice formation ให้เท่ากับ standard formation enthalpy\n\nเกณฑ์ตรวจคำตอบ: M(s)→M(g): sublimation\n\n½X2(g)→X(g): ครึ่ง bond dissociation\n\nM(g)→M+(g)+e−: ionization\n\nX(g)+e−→X−(g): electron affinity\n\nM+(g)+X−(g)→MX(s): lattice formation\n\nรวมเครื่องหมายให้ได้ $\\Delta H_f^\\circ$",
+      "misconception": "ใช้ bond dissociation เต็มหนึ่งโมล X2 ทั้งที่สร้าง X เพียงหนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "รวม sublimation, ครึ่ง bond dissociation, ionization, electron affinity และ lattice formation ให้เท่ากับ standard formation enthalpy",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-020",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "lattice-born-haber",
+      "subtopic": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายเหตุใด MgO มี lattice interaction แข็งแรงกว่า NaCl เชิงแนวโน้ม",
+      "explanation": "Mg2+ และ O2− มีผลคูณประจุสูงกว่า และรัศมีมีขนาดเหมาะให้แรงคูลอมบ์มาก จึงมี lattice enthalpy ขนาดสูงกว่า\n\nเกณฑ์ตรวจคำตอบ: เปรียบเทียบ $|z_+z_-|$: MgO ได้ 4 ส่วน NaCl ได้ 1\n\nพิจารณาระยะระหว่างศูนย์กลางไอออนร่วมด้วย\n\nสรุปเชิงแนวโน้ม ไม่อ้างตัวเลขจริงโดยไม่ใช้โครงสร้างและ Born–Landé",
+      "misconception": "บอกว่า MgO แข็งแรงกว่าเพราะมวลโมลาร์ต่ำกว่าเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "Mg2+ และ O2− มีผลคูณประจุสูงกว่า และรัศมีมีขนาดเหมาะให้แรงคูลอมบ์มาก จึงมี lattice enthalpy ขนาดสูงกว่า",
+        "unit": ""
+      }
+    }
+  ]
+}

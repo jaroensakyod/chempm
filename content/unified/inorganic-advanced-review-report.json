@@ -1,0 +1,45 @@
+{
+  "unit_id": "inorganic-advanced",
+  "files": [
+    "2026-08-03-inorganic-advanced-b01.intake.json",
+    "2026-08-03-inorganic-advanced-b02.intake.json",
+    "2026-08-03-inorganic-advanced-b03.intake.json",
+    "2026-08-03-inorganic-advanced-b04.intake.json",
+    "2026-08-03-inorganic-advanced-b05.intake.json",
+    "2026-08-03-inorganic-advanced-b06.intake.json",
+    "2026-08-03-inorganic-advanced-b07.intake.json",
+    "2026-08-03-inorganic-advanced-b08.intake.json"
+  ],
+  "total": 150,
+  "response_types": {
+    "multiple_choice": 75,
+    "numeric": 30,
+    "short_answer": 15,
+    "written_solution": 30
+  },
+  "difficulty": {
+    "1": 15,
+    "2": 30,
+    "3": 45,
+    "4": 30,
+    "5": 30
+  },
+  "subtopics": {
+    "periodic-inorganic-trends": 10,
+    "lattice-born-haber": 10,
+    "transition-oxidation-states": 10,
+    "coordination-formula-naming": 10,
+    "coordination-number-geometry": 10,
+    "coordination-isomerism": 10,
+    "crystal-field-splitting": 10,
+    "high-low-spin-cfse": 10,
+    "magnetism-unpaired-electrons": 10,
+    "color-spectrochemical-series": 10,
+    "formation-stability-chelate": 10,
+    "ligand-substitution-kinetics": 10,
+    "organometallic-electron-counting": 10,
+    "qualitative-inorganic-reactions": 10,
+    "inorganic-synthesis-data": 10
+  },
+  "errors": []
+}

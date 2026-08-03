@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" font-family="Sarabun, Leelawadee UI, sans-serif">
+  <rect width="1000" height="430" fill="#fffefa"/>
+  <style>.h{font-size:27px;font-weight:700;fill:#203b4d}.k{font-size:15px;font-weight:700;fill:#c86543}.t{font-size:19px;fill:#203b4d}.s{font-size:15px;fill:#687077}.num{font-size:18px;font-weight:700;fill:#fff}.bond{stroke:#203b4d;stroke-width:4;stroke-linecap:round}.accent{stroke:#c86543;stroke-width:5}.dash{stroke:#d6d0c5;stroke-width:2;stroke-dasharray:5 6}</style>
+  <text x="52" y="48" class="k">IUPAC NAMING</text><text x="52" y="82" class="h">เลือกโซ่หลักก่อน แล้วค่อยประกอบชื่อ</text>
+  <g transform="translate(95 155)"><path d="M0 80 L120 20 L240 80 L360 20 L480 80" fill="none" class="bond"/><line x1="120" y1="20" x2="120" y2="-45" class="accent"/><text x="98" y="-58" class="t">OH</text><line x1="360" y1="20" x2="420" y2="-32" class="bond"/><text x="415" y="-44" class="s">CH₃</text></g>
+  <g><circle cx="95" cy="270" r="16" fill="#c86543"/><text x="95" y="277" class="num" text-anchor="middle">1</text><circle cx="215" cy="270" r="16" fill="#c86543"/><text x="215" y="277" class="num" text-anchor="middle">2</text><circle cx="335" cy="270" r="16" fill="#c86543"/><text x="335" y="277" class="num" text-anchor="middle">3</text><circle cx="455" cy="270" r="16" fill="#c86543"/><text x="455" y="277" class="num" text-anchor="middle">4</text><circle cx="575" cy="270" r="16" fill="#c86543"/><text x="575" y="277" class="num" text-anchor="middle">5</text></g>
+  <line x1="650" y1="115" x2="650" y2="350" class="dash"/>
+  <text x="700" y="145" class="k">ORDER</text><text x="700" y="184" class="t">① วงหมู่หลัก –OH</text><text x="700" y="224" class="t">② เลือกโซ่ 5 C</text><text x="700" y="264" class="t">③ นับให้ –OH ต่ำสุด</text><text x="700" y="304" class="t">④ ระบุกิ่ง methyl ที่ C4</text>
+  <text x="95" y="350" class="s">เลขตำแหน่งหมู่หลัก = 2 ไม่ใช่เลือกทิศที่ทำให้กิ่งต่ำก่อน</text>
+  <text x="700" y="365" class="h">4-methylpentan-2-ol</text>
+</svg>

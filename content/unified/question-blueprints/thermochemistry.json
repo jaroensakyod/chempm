@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "unit_id": "thermochemistry",
+  "title": "Blueprint คลังโจทย์เทอร์โมเคมี",
+  "target_questions": 100,
+  "copyright_policy": "ใช้ขอบเขตทักษะตามหลักสูตรเป็นแผนที่ และเขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+  "subtopic_quotas": [
+    { "id": "system-surroundings-sign", "label": "ระบบ สิ่งแวดล้อม ความร้อน และเครื่องหมาย", "target": 10 },
+    { "id": "solution-calorimetry", "label": "แคลอริเมตรีของสารละลาย", "target": 10 },
+    { "id": "calorimeter-constant", "label": "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ", "target": 10 },
+    { "id": "thermochemical-equations", "label": "สมการเทอร์โมเคมีและปริมาณสัมพันธ์", "target": 10 },
+    { "id": "hess-law", "label": "กฎของเฮสส์", "target": 10 },
+    { "id": "standard-formation-enthalpy", "label": "เอนทัลปีมาตรฐานของการเกิด", "target": 10 },
+    { "id": "bond-enthalpy", "label": "พลังงานพันธะและการประมาณเอนทัลปี", "target": 10 },
+    { "id": "phase-change-heating-curve", "label": "การเปลี่ยนสถานะและกราฟการให้ความร้อน", "target": 10 },
+    { "id": "fuel-energy-sustainability", "label": "เชื้อเพลิง พลังงาน และการประเมินเชิงระบบ", "target": 10 },
+    { "id": "thermochemistry-synthesis-lab", "label": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน", "target": 10 }
+  ],
+  "difficulty_quotas": [
+    { "difficulty": 1, "target": 10 }, { "difficulty": 2, "target": 20 },
+    { "difficulty": 3, "target": 30 }, { "difficulty": 4, "target": 20 },
+    { "difficulty": 5, "target": 20 }
+  ],
+  "response_type_quotas": [
+    { "response_type": "multiple_choice", "target": 50 },
+    { "response_type": "numeric", "target": 20 },
+    { "response_type": "short_answer", "target": 10 },
+    { "response_type": "written_solution", "target": 20 }
+  ],
+  "batch_plan": [
+    { "batch": 1, "range": "001-020", "purpose": "ระบบ เครื่องหมาย และแคลอริเมตรีสารละลาย", "status": "created" },
+    { "batch": 2, "range": "021-040", "purpose": "แคลอริมิเตอร์และสมการเทอร์โมเคมี", "status": "created" },
+    { "batch": 3, "range": "041-060", "purpose": "กฎของเฮสส์และเอนทัลปีการเกิด", "status": "created" },
+    { "batch": 4, "range": "061-080", "purpose": "พลังงานพันธะและการเปลี่ยนสถานะ", "status": "created" },
+    { "batch": 5, "range": "081-100", "purpose": "เชื้อเพลิง การทดลอง และโจทย์สังเคราะห์", "status": "created" }
+  ]
+}

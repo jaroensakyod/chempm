@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430">
+<rect width="960" height="430" rx="28" fill="#F8F6F0"/>
+<rect x="365" y="70" width="230" height="90" rx="20" fill="#FFF" stroke="#123C46" stroke-width="4"/><text x="480" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#123C46">high-Z voltmeter</text>
+<path d="M420 160V225M540 160V225" stroke="#123C46" stroke-width="5"/>
+<rect x="135" y="215" width="690" height="145" rx="26" fill="#DDF1EC" stroke="#176B5B" stroke-width="4"/>
+<path d="M420 185V320" stroke="#D96848" stroke-width="18"/><path d="M540 185V320" stroke="#176B5B" stroke-width="18"/>
+<g font-family="Arial,sans-serif" text-anchor="middle"><text x="300" y="260" font-size="23" fill="#D96848">indicator electrode</text><text x="660" y="260" font-size="23" fill="#176B5B">reference electrode</text><text x="480" y="397" font-size="23" fill="#62717A">วัด ΔE โดยให้กระแสไหลน้อยมาก · ISE ตอบสนองต่อ activity</text></g>
+</svg>

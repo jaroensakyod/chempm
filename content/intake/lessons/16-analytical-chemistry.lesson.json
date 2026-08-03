@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "lesson_id": "16-analytical-chemistry",
+  "unit_id": "analytical-chemistry",
+  "title": "เคมีวิเคราะห์เชิงปริมาณ",
+  "tracks": ["posn_camp"],
+  "status": "ai_reviewed_pending_owner",
+  "markdown_file": "16-analytical-chemistry.lesson.intake.md",
+  "created_at": "2026-08-03",
+  "created_by": "CHEM P'M content pipeline",
+  "visual_policy": "required",
+  "source": {
+    "kind": "original",
+    "label": "เรียบเรียงใหม่จากหลักเคมีวิเคราะห์มาตรฐานและ Blueprint CHEM P'M",
+    "license": "owner_copyright_pending_confirmation",
+    "commercial_use_confirmed": false,
+    "evidence_note": "เนื้อหา ตาราง ตัวอย่าง สมการ Error log และภาพ SVG เขียนหรือวาดใหม่ทั้งหมด ใช้หลักวิชาเป็นขอบเขตทักษะ ไม่คัดลอกข้อความ โจทย์ หรือภาพจากภายนอก"
+  },
+  "ai_review": {
+    "status": "passed_first_review",
+    "reviewed_by": "Codex chemistry QA",
+    "reviewed_at": "2026-08-03",
+    "final_owner_approval_required": true
+  },
+  "review": {
+    "chemistry_status": "pending",
+    "reviewer": "",
+    "reviewed_at": "",
+    "notes": "Codex ตรวจ sampling, titration, gravimetry, calibration, spectroscopy, chromatography, potentiometry และ validation รอบแรกแล้ว; รอเจ้าของอนุมัติ"
+  }
+}

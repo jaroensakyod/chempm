@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" font-family="Sarabun, Leelawadee UI, sans-serif">
+  <rect width="1000" height="460" fill="#fffefa"/>
+  <style>.h{font-size:27px;font-weight:700;fill:#203b4d}.k{font-size:15px;font-weight:700;fill:#c86543}.t{font-size:19px;fill:#203b4d}.s{font-size:15px;fill:#687077}.bond{stroke:#203b4d;stroke-width:4;stroke-linecap:round}.double{stroke:#203b4d;stroke-width:3}.sep{stroke:#d6d0c5;stroke-width:2}</style>
+  <text x="52" y="48" class="k">ISOMERISM</text><text x="52" y="82" class="h">สูตรเหมือนกัน แต่ “การเชื่อม” หรือ “การวางตัว” ต่างกัน</text>
+  <line x1="500" y1="115" x2="500" y2="415" class="sep"/>
+  <text x="72" y="140" class="k">CONSTITUTIONAL ISOMERS · C₄H₁₀</text>
+  <path d="M92 230 L182 180 L272 230 L362 180" fill="none" class="bond"/><text x="220" y="270" class="t" text-anchor="middle">butane</text>
+  <path d="M90 350 L190 300 L290 350" fill="none" class="bond"/><line x1="190" y1="300" x2="190" y2="240" class="bond"/><text x="220" y="395" class="t" text-anchor="middle">2-methylpropane</text>
+  <text x="535" y="140" class="k">GEOMETRIC ISOMERS · BUT-2-ENE</text>
+  <g transform="translate(610 215)"><line x1="0" y1="0" x2="120" y2="0" class="double"/><line x1="0" y1="10" x2="120" y2="10" class="double"/><line x1="0" y1="0" x2="-65" y2="-60" class="bond"/><line x1="120" y1="0" x2="185" y2="-60" class="bond"/><line x1="0" y1="10" x2="-65" y2="70" class="bond"/><line x1="120" y1="10" x2="185" y2="70" class="bond"/><text x="-88" y="-68" class="t">CH₃</text><text x="174" y="-68" class="t">CH₃</text><text x="-82" y="92" class="t">H</text><text x="180" y="92" class="t">H</text><text x="60" y="135" class="t" text-anchor="middle">cis / Z</text></g>
+  <g transform="translate(610 365)"><line x1="0" y1="0" x2="120" y2="0" class="double"/><line x1="0" y1="10" x2="120" y2="10" class="double"/><line x1="0" y1="0" x2="-65" y2="-55" class="bond"/><line x1="120" y1="0" x2="185" y2="65" class="bond"/><text x="-88" y="-62" class="t">CH₃</text><text x="175" y="87" class="t">CH₃</text><text x="60" y="55" class="t" text-anchor="middle">trans / E</text></g>
+</svg>

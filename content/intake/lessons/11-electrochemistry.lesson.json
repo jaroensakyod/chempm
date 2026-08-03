@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "lesson_id": "11-electrochemistry",
+  "unit_id": "electrochemistry",
+  "title": "เคมีไฟฟ้า เซลล์ไฟฟ้า และอิเล็กโทรลิซิส",
+  "tracks": ["core", "alevel", "posn_camp"],
+  "status": "ai_reviewed_pending_owner",
+  "markdown_file": "11-electrochemistry.lesson.intake.md",
+  "created_at": "2026-08-02",
+  "created_by": "CHEM P'M content pipeline",
+  "visual_policy": "required",
+  "source": {
+    "kind": "original",
+    "label": "เรียบเรียงใหม่จากหลักเคมีมาตรฐานและ Blueprint เคมีไฟฟ้า",
+    "license": "owner_copyright_pending_confirmation",
+    "commercial_use_confirmed": false,
+    "evidence_note": "โครงบท ตัวอย่าง ตัวเลข คำอธิบาย Error log และภาพ SVG เขียนหรือวาดใหม่ ใช้หัวข้อ สสวท. ตรวจขอบเขตทักษะเท่านั้น ไม่คัดลอกข้อความ โจทย์ หรือภาพจากภายนอก"
+  },
+  "ai_review": {
+    "status": "passed_first_review",
+    "reviewed_by": "Codex chemistry QA",
+    "reviewed_at": "2026-08-02",
+    "final_owner_approval_required": true
+  },
+  "review": {
+    "chemistry_status": "pending",
+    "reviewer": "",
+    "reviewed_at": "",
+    "notes": "Codex ตรวจสมการ เครื่องหมายขั้ว และการคำนวณรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+  }
+}

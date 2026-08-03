@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "unit_id": "analytical-chemistry",
+  "title": "Blueprint คลังโจทย์เคมีวิเคราะห์เชิงปริมาณ",
+  "target_questions": 120,
+  "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตารางข้อมูล ตัวเลือก และเฉลยใหม่ทั้งหมด โดยใช้ขอบเขตทักษะมาตรฐานเป็นแผนที่เท่านั้น",
+  "subtopic_quotas": [
+    { "id": "measurement-uncertainty-statistics", "label": "การวัด เลขนัยสำคัญ ความไม่แน่นอน และสถิติ", "target": 10 },
+    { "id": "sampling-preparation-dilution", "label": "การสุ่มตัวอย่าง เตรียมตัวอย่าง และการเจือจาง", "target": 10 },
+    { "id": "gravimetric-analysis", "label": "การวิเคราะห์โดยน้ำหนักและ gravimetric factor", "target": 10 },
+    { "id": "acid-base-titration", "label": "ไทเทรตกรด–เบสและกราฟไทเทรต", "target": 10 },
+    { "id": "redox-titration", "label": "ไทเทรตรีดอกซ์และปริมาณสัมพันธ์อิเล็กตรอน", "target": 10 },
+    { "id": "complexometric-edta", "label": "ไทเทรตเชิงซ้อนด้วย EDTA และการเลือกสภาวะ", "target": 10 },
+    { "id": "precipitation-titration", "label": "ไทเทรตแบบตกตะกอนและจุดยุติ", "target": 10 },
+    { "id": "calibration-standard-addition", "label": "กราฟมาตรฐาน external calibration และ standard addition", "target": 10 },
+    { "id": "spectrophotometry-beer-lambert", "label": "สเปกโตรโฟโตเมตรีและกฎ Beer–Lambert", "target": 10 },
+    { "id": "chromatography-separation", "label": "โครมาโทกราฟี การแยก resolution และการหาปริมาณ", "target": 10 },
+    { "id": "potentiometry-electroanalysis", "label": "โพเทนชิโอเมตรี อิเล็กโทรดเลือกจำเพาะ และการสอบเทียบ", "target": 10 },
+    { "id": "method-validation-quality-control", "label": "validation, blank, recovery, LOD/LOQ และ quality control", "target": 10 }
+  ],
+  "difficulty_quotas": [
+    { "difficulty": 1, "target": 12 }, { "difficulty": 2, "target": 24 },
+    { "difficulty": 3, "target": 36 }, { "difficulty": 4, "target": 24 },
+    { "difficulty": 5, "target": 24 }
+  ],
+  "response_type_quotas": [
+    { "response_type": "multiple_choice", "target": 60 },
+    { "response_type": "numeric", "target": 24 },
+    { "response_type": "short_answer", "target": 12 },
+    { "response_type": "written_solution", "target": 24 }
+  ],
+  "batch_plan": [
+    { "batch": 1, "range": "001-020", "purpose": "คุณภาพการวัด การสุ่ม และการเตรียมตัวอย่าง", "status": "planned" },
+    { "batch": 2, "range": "021-040", "purpose": "การวิเคราะห์โดยน้ำหนักและไทเทรตกรด–เบส", "status": "planned" },
+    { "batch": 3, "range": "041-060", "purpose": "ไทเทรตรีดอกซ์และเชิงซ้อน", "status": "planned" },
+    { "batch": 4, "range": "061-080", "purpose": "การตกตะกอนและกราฟมาตรฐาน", "status": "planned" },
+    { "batch": 5, "range": "081-100", "purpose": "สเปกโทรโฟโตเมตรีและโครมาโทกราฟี", "status": "planned" },
+    { "batch": 6, "range": "101-120", "purpose": "โพเทนชิโอเมตรี validation และ quality control", "status": "planned" }
+  ]
+}

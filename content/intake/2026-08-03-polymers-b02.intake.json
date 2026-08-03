@@ -1,0 +1,731 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-polymers-b02",
+    "title": "พอลิเมอร์ — Batch 02 ข้อ 021–040",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint พอลิเมอร์ 80 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีพอลิเมอร์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "POL-021",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "condensation-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบควบแน่น",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "มอนอเมอร์สองฟังก์ชัน 101 โมเลกุลต่อกันเป็นสายเส้นตรงหนึ่งสาย โดยแต่ละการเชื่อมต่อปล่อยน้ำ 1 โมเลกุล จะเกิดน้ำกี่โมเลกุล",
+      "explanation": "การต่อวัตถุ $N$ ชิ้นเป็นสายเดียวต้องสร้างพันธะ $N-1$ จุด ดังนั้น\n\n$$\nN_{H_2O}=101-1=100\n$$",
+      "misconception": "ตอบ 101 เพราะนับมอนอเมอร์แทนจำนวนจุดเชื่อม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 100,
+        "unit": "molecules H2O",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 100
+      }
+    },
+    {
+      "id": "POL-022",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "condensation-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบควบแน่น",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "หน่วยซ้ำ PET เกิดจาก ethylene glycol มวลโมลาร์ 62 และ terephthalic acid มวลโมลาร์ 166 โดยสูญเสียน้ำ 2 โมเลกุลต่อหน่วยซ้ำ จงหามวลโมลาร์หน่วยซ้ำ",
+      "explanation": "รวมมวลมอนอเมอร์แล้วหักน้ำสองโมเลกุล\n\n$$\nM_0=62+166-2(18)=192\\ \\mathrm{g\\,mol^{-1}}\n$$",
+      "misconception": "ลบน้ำเพียงหนึ่งโมเลกุลหรือไม่ลบน้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 192,
+        "unit": "g/mol",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 192
+      }
+    },
+    {
+      "id": "POL-023",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "condensation-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบควบแน่น",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "เหตุใดจำนวนโมเลกุลน้ำจากพอลิเมอไรเซชันแบบควบแน่นจึงไม่ควรตอบเป็น $n$ แบบท่องจำเสมอ",
+      "explanation": "ใช้โครงสร้างและจำนวนพันธะใหม่เป็นหลักฐาน",
+      "misconception": "สมมติว่าวงเล็บหน่วยซ้ำหนึ่งวงให้น้ำหนึ่งโมเลกุลทุกกรณี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "จำนวนจริงขึ้นกับจำนวนพันธะที่เกิด หมู่ปลายสาย จำนวนโมเลกุลตั้งต้น และนิยามว่า $n$ แทนอะไร จึงต้องนับจุดเชื่อมและสมดุลหมู่ฟังก์ชัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-024",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "condensation-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบควบแน่น",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "จงหามวลโมลาร์หน่วยซ้ำโดยประมาณของไนลอน-6,6 จาก hexamethylenediamine $116\\ \\mathrm{g\\,mol^{-1}}$ และ adipic acid $146\\ \\mathrm{g\\,mol^{-1}}$ พร้อมอธิบายพันธะที่เกิด",
+      "explanation": "หนึ่งหน่วยซ้ำรวมมอนอเมอร์อย่างละหนึ่งและเกิดพันธะเอไมด์สองตำแหน่ง\n\n$$\nM_0=116+146-2(18)=226\\ \\mathrm{g\\,mol^{-1}}\n$$\n\nโครงสร้างมีช่วง $\\mathrm{-NH-(CH_2)_6-NH-CO-(CH_2)_4-CO-}$ ต่อซ้ำ\n\nเกณฑ์ตรวจคำตอบ: แสดงทั้งสมดุลมวลและหมู่เอไมด์ในโครงสร้าง",
+      "misconception": "ใช้มวลรวม 262 โดยไม่หักน้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "หนึ่งหน่วยซ้ำรวมมอนอเมอร์อย่างละหนึ่งและเกิดพันธะเอไมด์สองตำแหน่ง\n\n$$\nM_0=116+146-2(18)=226\\ \\mathrm{g\\,mol^{-1}}\n$$\n\nโครงสร้างมีช่วง $\\mathrm{-NH-(CH_2)_6-NH-CO-(CH_2)_4-CO-}$ ต่อซ้ำ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-025",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "chain-architecture",
+      "subtopic": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "เหตุใด HDPE มักมีความหนาแน่นสูงกว่า LDPE",
+      "explanation": "สายที่ค่อนข้างเป็นเส้นตรงแพ็กตัวได้มีประสิทธิภาพกว่า จึงมีสัดส่วนบริเวณผลึกและความหนาแน่นสูงขึ้น",
+      "misconception": "อธิบายจากมวลหน่วยซ้ำทั้งที่ PE สองชนิดมีองค์ประกอบเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "HDPE มีการแตกกิ่งน้อยจึงเรียงชิดและเกิดผลึกได้มากกว่า",
+        "HDPE มีออกซิเจนมากกว่า",
+        "LDPE เป็นร่างแหเสมอ",
+        "HDPE มีพันธะไอออนิก"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-026",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "chain-architecture",
+      "subtopic": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "การแตกกิ่งจำนวนมากในพอลิเอทิลีนมักทำให้สมบัติใดลดลง",
+      "explanation": "กิ่งกีดขวางการจัดเรียงสายอย่างเป็นระเบียบ จึงลดการแพ็กตัวและสัดส่วนผลึก",
+      "misconception": "คิดว่ากิ่งทำให้ทุกสมบัติเพิ่มเพราะมีโซ่มากขึ้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ความสามารถเรียงชิดและความเป็นผลึก",
+        "จำนวนคาร์บอนทั้งหมด",
+        "ความเป็นโคเวเลนต์ของโซ่",
+        "มวลอะตอมของคาร์บอน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-027",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "chain-architecture",
+      "subtopic": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุใดเทอร์มอเซตที่เป็นร่างแหจึงไม่หลอมไหลเหมือนเทอร์มอพลาสติก",
+      "explanation": "โครงข่ายโคเวเลนต์เชื่อมสายจำนวนมากเป็นโมเลกุลขนาดใหญ่เดียว การให้ความร้อนจึงนำไปสู่การเสื่อมมากกว่าการไหลแยกสาย",
+      "misconception": "สรุปว่าเทอร์มอเซตมีแรงลอนดอนอ่อนกว่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "พันธะเชื่อมขวางจำกัดการเลื่อนผ่านกันของสาย",
+        "ไม่มีพันธะโคเวเลนต์",
+        "มวลโมเลกุลต่ำมาก",
+        "มีแต่มอนอเมอร์อิสระ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-028",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "chain-architecture",
+      "subtopic": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "การวัลคาไนซ์ยางในระดับพอเหมาะให้ผลสำคัญใด",
+      "explanation": "สะพานเชื่อมระหว่างสายช่วยป้องกันการเลื่อนถาวร แต่ยังเหลือช่วงสายยืดหยุ่นให้ยืดและคืนรูปได้",
+      "misconception": "คิดว่าการเชื่อมขวางทุกระดับทำให้แข็งเปราะเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สร้างจุดเชื่อมขวางช่วยคืนรูป",
+        "ตัดสายทั้งหมดเป็นมอนอเมอร์",
+        "กำจัดพันธะคู่ทุกตำแหน่งและทำให้เป็นโลหะ",
+        "ทำให้ละลายได้ทุกตัวทำละลาย"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-029",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "chain-architecture",
+      "subtopic": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ใช้แบบจำลองเชิงเส้นอย่างง่าย $X_c=(\\rho-\\rho_a)/(\\rho_c-\\rho_a)$ เมื่อพอลิเมอร์มี $\\rho=0.940$, $\\rho_a=0.855$ และ $\\rho_c=1.000\\ \\mathrm{g\\,cm^{-3}}$ จงหาร้อยละความเป็นผลึก",
+      "explanation": "แทนค่าในแบบจำลอง\n\n$$\nX_c=\\frac{0.940-0.855}{1.000-0.855}=0.5862\n$$\n\nดังนั้นความเป็นผลึกประมาณ $58.6\\%$",
+      "misconception": "หารด้วยความหนาแน่นตัวอย่างแทนช่วงระหว่างสถานะผลึกกับอสัณฐาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 58.62,
+        "unit": "%",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 58.62
+      }
+    },
+    {
+      "id": "POL-030",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "chain-architecture",
+      "subtopic": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "โครงข่ายตัวอย่างหนึ่งมีสะพานเชื่อมขวาง 18 สะพาน แต่ละสะพานใช้ตำแหน่งทำปฏิกิริยาบนสาย 2 ตำแหน่ง มีตำแหน่งบนสายถูกใช้รวมกี่ตำแหน่ง",
+      "explanation": "หนึ่งสะพานเชื่อมสายสองด้าน จึงใช้ตำแหน่งรวม\n\n$$\nN_{site}=18(2)=36\n$$",
+      "misconception": "นับหนึ่งสะพานเป็นหนึ่งตำแหน่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 36,
+        "unit": "sites",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 36
+      }
+    },
+    {
+      "id": "POL-031",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "chain-architecture",
+      "subtopic": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "เหตุใดยางที่เชื่อมขวางเล็กน้อยจึงคืนรูปได้ดีกว่ายางที่ไม่มีจุดเชื่อมขวาง",
+      "explanation": "เชื่อมระดับโครงข่ายกับการเลื่อนสายและการคืนรูป",
+      "misconception": "ตอบเพียงว่าจุดเชื่อมทำให้แข็งขึ้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "จุดเชื่อมขวางยึดสายไว้ไม่ให้เลื่อนผ่านกันอย่างถาวร เมื่อปล่อยแรง ช่วงสายที่ยืดออกจึงถูกแรงเอนโทรปีดึงกลับสู่โครงข่ายเดิม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-032",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "chain-architecture",
+      "subtopic": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เปรียบเทียบพอลิเมอร์สายเส้นตรง แตกกิ่งมาก และร่างแห เมื่อให้ความร้อนและแช่ตัวทำละลายที่เข้ากันได้",
+      "explanation": "สายเส้นตรงอาจหลอมและละลายได้เมื่อแรงยึดเหนี่ยวถูกเอาชนะ; สายแตกกิ่งมักแพ็กตัวน้อยและหลอมง่ายกว่าแต่ยังละลายได้\n\nร่างแหไม่หลอมและไม่ละลายเป็นโมเลกุลเดี่ยว แต่อาจบวมเพราะตัวทำละลายแทรกในโครงข่าย\n\nเกณฑ์ตรวจคำตอบ: ต้องแยกคำว่า “ละลาย” จาก “บวม” และอธิบายด้วยการเลื่อนหรือแยกสาย",
+      "misconception": "สรุปว่าพอลิเมอร์ทุกชนิดไม่ละลายเพราะโมเลกุลใหญ่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "สายเส้นตรงอาจหลอมและละลายได้เมื่อแรงยึดเหนี่ยวถูกเอาชนะ; สายแตกกิ่งมักแพ็กตัวน้อยและหลอมง่ายกว่าแต่ยังละลายได้\n\nร่างแหไม่หลอมและไม่ละลายเป็นโมเลกุลเดี่ยว แต่อาจบวมเพราะตัวทำละลายแทรกในโครงข่าย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-033",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "molar-mass-distribution",
+      "subtopic": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ค่าใดไวต่อจำนวนสายสั้นในตัวอย่างมากกว่า",
+      "explanation": "$M_n$ นับน้ำหนักแต่ละโมเลกุลเท่ากันในเชิงจำนวน สายสั้นจำนวนมากจึงดึงค่าเฉลี่ยลงได้ชัด",
+      "misconception": "คิดว่า $M_w$ ไวต่อสายสั้นเพราะมีคำว่า weight",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$M_n$",
+        "$M_w$",
+        "$T_m$",
+        "ความหนาแน่นผลึกเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-034",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "molar-mass-distribution",
+      "subtopic": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ความสัมพันธ์ใดถูกต้องสำหรับการกระจายมวลโมเลกุลทั่วไป",
+      "explanation": "การถ่วงน้ำหนักด้วยมวลยกกำลังสองทำให้สายยาวมีอิทธิพลต่อ $M_w$ มาก จึงได้ $M_w\\ge M_n$",
+      "misconception": "สลับทิศอสมการ โดยไม่ตรวจความหมายทางกายภาพ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$M_w<M_n$",
+        "$M_w\\ge M_n$",
+        "$M_w=0$",
+        "$M_n$ ไม่มีหน่วย"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "POL-035",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "molar-mass-distribution",
+      "subtopic": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "พอลิเมอร์ที่มีการกระจายแคบมากและทุกสายยาวเท่ากันในอุดมคติมี $\\mathrm{Đ}$ เท่าใด",
+      "explanation": "เมื่อทุกสายมีมวลเท่ากัน $M_w=M_n$ ดังนั้น $\\mathrm{Đ}=M_w/M_n=1$",
+      "misconception": "คิดว่าการกระจายแคบหมายถึงดัชนีใกล้ศูนย์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "ขึ้นกับอุณหภูมิเท่านั้น"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "POL-036",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "molar-mass-distribution",
+      "subtopic": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ตัวอย่าง A และ B มี $M_n$ เท่ากัน แต่ B มี $\\mathrm{Đ}$ สูงกว่า ข้อใดสรุปได้สมเหตุผลที่สุด",
+      "explanation": "เมื่อค่าเฉลี่ยโดยจำนวนเท่ากัน ดัชนีที่สูงกว่าชี้ว่าความกว้างหรือหางสายยาวของการกระจายมากกว่า",
+      "misconception": "ใช้ $M_n$ ค่าเดียวสรุปว่าการกระจายเหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "B มีการกระจายขนาดสายกว้างกว่า",
+        "B ทุกสายยาวเท่ากันกว่า",
+        "B ไม่มีสายยาว",
+        "A ต้องเป็นเทอร์มอเซต"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-037",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "molar-mass-distribution",
+      "subtopic": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ตัวอย่างมีสาย 100 โมเลกุลที่ $10{,}000\\ \\mathrm{g\\,mol^{-1}}$ และ 100 โมเลกุลที่ $30{,}000\\ \\mathrm{g\\,mol^{-1}}$ จงหา $M_n$",
+      "explanation": "คำนวณเฉลี่ยตามจำนวนโมเลกุล\n\n$$\nM_n=\\frac{100(10{,}000)+100(30{,}000)}{200}=20{,}000\\ \\mathrm{g\\,mol^{-1}}\n$$",
+      "misconception": "เฉลี่ยโดยใช้สัดส่วนมวลแทนจำนวน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 20000,
+        "unit": "g/mol",
+        "tolerance": 1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 20000
+      }
+    },
+    {
+      "id": "POL-038",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "molar-mass-distribution",
+      "subtopic": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "จากข้อมูลเดียวกันกับข้อก่อน จงหา $M_w$",
+      "explanation": "ใช้สูตรถ่วงน้ำหนักด้วยมวล\n\n$$\nM_w=\\frac{100(10{,}000)^2+100(30{,}000)^2}{100(10{,}000)+100(30{,}000)}=25{,}000\\ \\mathrm{g\\,mol^{-1}}\n$$",
+      "misconception": "ใช้ค่าเฉลี่ยเลขคณิตแล้วตอบเท่ากับ $M_n$",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 25000,
+        "unit": "g/mol",
+        "tolerance": 1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 25000
+      }
+    },
+    {
+      "id": "POL-039",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "molar-mass-distribution",
+      "subtopic": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "อธิบายความต่างของ $M_n$ กับ $M_w$ โดยไม่ใช้เพียงคำว่า “ค่าเฉลี่ยคนละแบบ”",
+      "explanation": "คำตอบต้องระบุว่าใครให้น้ำหนักกับสิ่งใดและผลต่อสายสั้นหรือสายยาว",
+      "misconception": "บอกเพียงว่า $M_w$ มากกว่าโดยไม่อธิบายเหตุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "$M_n$ ให้น้ำหนักแต่ละโมเลกุลตามจำนวนเท่ากัน จึงไวต่อสายสั้น ส่วน $M_w$ ให้น้ำหนักตามมวล ทำให้สายยาวมีอิทธิพลมากกว่า",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-040",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "molar-mass-distribution",
+      "subtopic": "มวลโมเลกุลเฉลี่ย ระดับการเกิดพอลิเมอร์ และการกระจาย",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ตัวอย่างมี 2 โมเลกุลที่ $10{,}000$ และ 1 โมเลกุลที่ $40{,}000\\ \\mathrm{g\\,mol^{-1}}$ จงหา $M_n$, $M_w$ และ $\\mathrm{Đ}$",
+      "explanation": "คำนวณทีละค่า\n\n$$\nM_n=\\frac{2(10{,}000)+1(40{,}000)}{3}=20{,}000\n$$\n\n$$\nM_w=\\frac{2(10{,}000)^2+1(40{,}000)^2}{2(10{,}000)+1(40{,}000)}=30{,}000\n$$\n\n$$\n\\mathrm{Đ}=\\frac{30{,}000}{20{,}000}=1.50\n$$\n\nเกณฑ์ตรวจคำตอบ: ตรวจท้ายว่า $M_w\\ge M_n$ และ $\\mathrm{Đ}\\ge1$",
+      "misconception": "ลืมยกกำลังสองในตัวเศษของ $M_w$",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "คำนวณทีละค่า\n\n$$\nM_n=\\frac{2(10{,}000)+1(40{,}000)}{3}=20{,}000\n$$\n\n$$\nM_w=\\frac{2(10{,}000)^2+1(40{,}000)^2}{2(10{,}000)+1(40{,}000)}=30{,}000\n$$\n\n$$\n\\mathrm{Đ}=\\frac{30{,}000}{20{,}000}=1.50\n$$",
+        "unit": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,1586 @@
+{
+  "generated_at": "2026-08-03T11:14:56.917Z",
+  "policy": {
+    "purpose": "บังคับตัดสินใจเรื่องภาพก่อนบทเรียนผ่านด่านคุณภาพ โดยใช้ภาพต้นฉบับที่วาดใหม่และไม่คัดลอกจากแหล่งอ้างอิง",
+    "levels": {
+      "required": "ถ้าไม่มีภาพ ผู้เรียนต้องจินตนาการโครงสร้าง ตำแหน่ง ทิศทาง หรือเส้นทางหลายขั้นเองจนเสี่ยงเข้าใจผิด",
+      "recommended": "ข้อความอธิบายได้ครบ แต่ภาพช่วยลดภาระความจำหรือช่วยเปรียบเทียบ",
+      "not_needed": "ข้อความ ตาราง หรือสมการสื่อสารได้ตรงกว่า และภาพจะเพิ่มความรกโดยไม่เพิ่มความเข้าใจ"
+    },
+    "required_triggers": [
+      "สูตรโครงสร้างและการแปลงรูปแทนโมเลกุล",
+      "เรขาคณิตหรือสเตอริโอเคมี",
+      "กลไกและทิศทางการเคลื่อนที่ของอิเล็กตรอน",
+      "แผนที่ปฏิกิริยาหรือเส้นทางสังเคราะห์หลายขั้น",
+      "กราฟ สเปกตรัม อุปกรณ์ทดลอง หรือข้อมูลเชิงพื้นที่",
+      "โจทย์ที่คำตอบขึ้นกับภาพ ตำแหน่ง หรือการจัดวาง"
+    ],
+    "copyright_rule": "แหล่งภายนอกใช้เพื่อเทียบขอบเขตทักษะและชนิดภาพเท่านั้น ภาพส่งออกต้องวาดใหม่หรือมีหลักฐานสิทธิ์เชิงพาณิชย์"
+  },
+  "summary": {
+    "lessons": 12,
+    "errors": 0,
+    "warnings": 0
+  },
+  "lessons": [
+    {
+      "lesson_id": "09-chemical-equilibrium",
+      "title": "สมดุลเคมีและสมดุลการละลาย",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. สมดุลไดนามิก: คงที่ไม่ได้แปลว่าหยุด",
+          "need": "required",
+          "reason": "ต้องเห็นอัตราสองทิศเข้าสู่ค่าเท่ากันโดยปฏิกิริยาไม่หยุด",
+          "image_count": 1,
+          "assets": [
+            "/images/ch09/dynamic-equilibrium-graph.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. ค่าคงที่สมดุล $K_c$: เขียนให้ถูกก่อนคำนวณ",
+          "need": "not_needed",
+          "reason": "สมการและตัวอย่างการตัดสถานะสารสื่อได้ตรงกว่า",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. ขนาดของ $K$ บอกอะไร และไม่บอกอะไร",
+          "need": "not_needed",
+          "reason": "การแปลขนาด K เป็นข้อความสั้นชัดเจนและไม่ใช่ข้อมูลเชิงพื้นที่",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. $Q$ คือภาพถ่ายของระบบ ณ ตอนนั้น",
+          "need": "required",
+          "reason": "การเทียบ Q กับ K เป็นเส้นตัดสินใจที่ผู้เรียนมักกลับทิศ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch09/q-k-decision.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. ตาราง ICE: เปลี่ยนโจทย์คำพูดเป็นสมการ",
+          "need": "recommended",
+          "reason": "ตาราง ICE ในเนื้อหาเป็นภาพแทนความสัมพันธ์อยู่แล้ว",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. หลักเลอชาเตอลีเย: แยกการเลื่อนสมดุลออกจากการเปลี่ยน $K$",
+          "need": "required",
+          "reason": "ต้องแยกผลทันที การเลื่อนสมดุล และการเปลี่ยน K",
+          "image_count": 1,
+          "assets": [
+            "/images/ch09/le-chatelier-response.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. อุณหภูมิเป็นตัวแปรเดียวในบทนี้ที่เปลี่ยน $K$",
+          "need": "recommended",
+          "reason": "ข้อความมองความร้อนเป็นสารและตัวอย่างคายหรือดูดความร้อนเพียงพอในฉบับแรก",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. ความสัมพันธ์ระหว่าง $K_p$ และ $K_c$",
+          "need": "not_needed",
+          "reason": "สูตร Kp-Kc และการนับ delta n ต้องการพื้นที่คำนวณมากกว่าภาพ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. สมดุลการละลายและ $K_{sp}$",
+          "need": "required",
+          "reason": "อัตราส่วนไอออนกำหนดเลขชี้กำลังของความสามารถละลาย",
+          "image_count": 1,
+          "assets": [
+            "/images/ch09/ksp-particle-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. ไอออนร่วมและการทำนายตะกอน",
+          "need": "required",
+          "reason": "ต้องคำนวณหลังผสมและเทียบ Qsp-Ksp เป็นลำดับ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch09/precipitation-decision.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 11,
+          "title": "11. แผนตัดสินใจทำโจทย์",
+          "need": "not_needed",
+          "reason": "รายการตรวจ 8 ขั้นในข้อความใช้เป็น checklist ได้โดยตรง",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 12,
+          "title": "12. การอ่านกราฟ ตาราง และโจทย์สมดุลแบบผสม",
+          "need": "required",
+          "reason": "โจทย์ต้องแยกการกระโดดทันทีออกจากการปรับเข้าสมดุลใหม่",
+          "image_count": 1,
+          "assets": [
+            "/images/ch09/equilibrium-data-graph.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 13,
+          "title": "ภาคตรวจงาน: Error log สำหรับบทสมดุล",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียน",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "10-acid-base",
+      "title": "กรด–เบส บัฟเฟอร์ และการไทเทรต",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. สามมุมมองของกรด–เบส",
+          "need": "recommended",
+          "reason": "สามนิยามเปรียบเทียบด้วยข้อความและสมการสั้นได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. คู่กรด–เบสและสารแอมฟิโพรติก",
+          "need": "required",
+          "reason": "ต้องติดตามการเพิ่มหรือลดหนึ่งโปรตอนและการเปลี่ยนประจุ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch10/conjugate-pair-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. น้ำ ค่า pH และสเกลลอการิทึม",
+          "need": "required",
+          "reason": "สเกลลอการิทึมเข้าใจผิดได้ง่ายหากไม่มีแกนภาพ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch10/ph-scale.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. กรด–เบสแก่: ทำปริมาณสัมพันธ์ก่อนลอการิทึม",
+          "need": "not_needed",
+          "reason": "เส้นทางโมลส่วนเกินไปความเข้มข้นและ pH เขียนเป็นสมการได้ตรง",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. กรด–เบสอ่อนและตาราง ICE",
+          "need": "not_needed",
+          "reason": "ตาราง ICE และสมการกำลังสองในเนื้อหาต้องการพื้นที่คำนวณ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. ความแรง $K_a$, $K_b$, $pK_a$ และคู่สัมพันธุ์",
+          "need": "not_needed",
+          "reason": "ความสัมพันธ์ Ka Kb pKa เป็นสมการและลำดับเชิงตัวเลข",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. กรดหลายโปรตอนและไอออนกึ่งกลาง",
+          "need": "recommended",
+          "reason": "ลำดับการแตกตัวเป็นขั้นอธิบายด้วยสมการได้ในฉบับแรก",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. บัฟเฟอร์: สัดส่วนสำคัญกว่าปริมาณเพียงอย่างเดียว",
+          "need": "required",
+          "reason": "ต้องเห็นการใช้ HA หรือ A- รับกรดและเบสก่อนคำนวณ pH",
+          "image_count": 1,
+          "assets": [
+            "/images/ch10/buffer-action.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. การไทเทรต: แบ่งช่วงก่อนเลือกสมการ",
+          "need": "required",
+          "reason": "ชนิดอนุภาคและสูตรเปลี่ยนตามตำแหน่งบนเส้นโค้ง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch10/titration-curve.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. อินดิเคเตอร์และจุดยุติ",
+          "need": "required",
+          "reason": "ช่วงเปลี่ยนสีต้องทับช่วงชันใกล้จุดสมมูล",
+          "image_count": 1,
+          "assets": [
+            "/images/ch10/titration-curve.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 11,
+          "title": "11. เกลือและไฮโดรลิซิส",
+          "need": "required",
+          "reason": "ต้องจำแนกที่มาของไอออนและชนิดไฮโดรลิซิส",
+          "image_count": 1,
+          "assets": [
+            "/images/ch10/salt-hydrolysis.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 12,
+          "title": "12. การอ่านข้อมูลทดลองและแผนตัดสินใจ",
+          "need": "recommended",
+          "reason": "ใช้กราฟไทเทรตจากหัวข้อ 9 ร่วมกับรายการตรวจในข้อความได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 13,
+          "title": "ภาคตรวจงาน: Error log ที่พบบ่อย",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียน",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "11-electrochemistry",
+      "title": "เคมีไฟฟ้า เซลล์ไฟฟ้า และอิเล็กโทรลิซิส",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. เลขออกซิเดชันและปฏิกิริยารีดอกซ์",
+          "need": "recommended",
+          "reason": "ครึ่งปฏิกิริยาแสดงการรับเสียอิเล็กตรอนได้ตรง",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. การดุลสมการรีดอกซ์ด้วยครึ่งปฏิกิริยา",
+          "need": "not_needed",
+          "reason": "ขั้นดุลอะตอม ประจุ และอิเล็กตรอนต้องการบรรทัดทำงาน",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. เซลล์กัลวานิก",
+          "need": "required",
+          "reason": "ต้องเห็นขั้ว ทิศอิเล็กตรอน และการเคลื่อนที่ในสะพานเกลือ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch11/galvanic-cell.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. ศักย์ไฟฟ้ามาตรฐาน",
+          "need": "required",
+          "reason": "การเลือกแคโทดขึ้นกับตำแหน่งค่า E reduction",
+          "image_count": 1,
+          "assets": [
+            "/images/ch11/potential-ladder.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. สมการเนิร์นสต์",
+          "need": "recommended",
+          "reason": "สมการเนิร์นสต์และ Q ในเนื้อหาเพียงพอสำหรับการคำนวณ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. ความสัมพันธ์กับอุณหพลศาสตร์และสมดุล",
+          "need": "not_needed",
+          "reason": "ความสัมพันธ์ delta G E และ K เป็นลำดับสมการ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. อิเล็กโทรลิซิสและกฎของฟาราเดย์",
+          "need": "required",
+          "reason": "ต้องแปลงหน่วยผ่านประจุและโมลอิเล็กตรอนตามลำดับ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch11/faraday-flow.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. ผลิตภัณฑ์อิเล็กโทรลิซิสในน้ำ",
+          "need": "required",
+          "reason": "ไอออนต้องแข่งขันกับน้ำที่ขั้วทั้งสอง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch11/aqueous-electrolysis-decision.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. การชุบและการทำโลหะให้บริสุทธิ์",
+          "need": "required",
+          "reason": "ตำแหน่งแอโนดแคโทดและวัตถุแตกต่างตามวัตถุประสงค์",
+          "image_count": 1,
+          "assets": [
+            "/images/ch11/electroplating-refining.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. แบตเตอรี่และเซลล์เชื้อเพลิง",
+          "need": "recommended",
+          "reason": "ปฏิกิริยารวมและข้อแตกต่างปฐมภูมิทุติยภูมิอธิบายด้วยข้อความได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 11,
+          "title": "11. การกัดกร่อนและการป้องกัน",
+          "need": "required",
+          "reason": "ต้องเห็นบริเวณแอโนดแคโทดบนผิวโลหะเดียวกัน",
+          "image_count": 1,
+          "assets": [
+            "/images/ch11/corrosion-cell.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 12,
+          "title": "12. การอ่านข้อมูลและแผนแก้โจทย์",
+          "need": "not_needed",
+          "reason": "รายการขั้นแก้โจทย์ใช้เป็น checklist และพื้นที่ทำงาน",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 13,
+          "title": "ภาคตรวจงาน: Error log ที่พบบ่อย",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียน",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "12-organic-chemistry",
+      "title": "เคมีอินทรีย์ โครงสร้าง สมบัติ และปฏิกิริยา",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. พันธะของคาร์บอน สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+          "need": "required",
+          "reason": "ต้องแปลระหว่างสูตรโมเลกุล สูตรย่อ สูตรแบบเส้น และหมู่ฟังก์ชัน",
+          "image_count": 1,
+          "assets": [
+            "/images/ch12/structure-language.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. การเรียกชื่อสารอินทรีย์อย่างเป็นขั้นตอน",
+          "need": "required",
+          "reason": "การเลือกโซ่หลักและทิศนับตำแหน่งเป็นงานเชิงพื้นที่",
+          "image_count": 1,
+          "assets": [
+            "/images/ch12/naming-workflow.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. ไอโซเมอร์และสเตอริโอเคมี",
+          "need": "required",
+          "reason": "ความต่างของไอโซเมอร์เกิดจากการจัดวาง ไม่ควรอธิบายด้วยข้อความล้วน",
+          "image_count": 1,
+          "assets": [
+            "/images/ch12/isomerism-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. แอลเคนและไซโคลแอลเคน",
+          "need": "recommended",
+          "reason": "สูตรโครงสร้างในตัวอย่างเพียงพอสำหรับแกนบท และภาพรูปร่างซ้ำกับบทพันธะเคมี",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. แอลคีนและแอลไคน์: ปฏิกิริยาเติม",
+          "need": "required",
+          "reason": "ต้องเห็นตำแหน่งเติมและผลิตภัณฑ์หลักจากสารตั้งต้นเดียวกัน",
+          "image_count": 1,
+          "assets": [
+            "/images/ch12/alkene-reaction-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. สารอะโรมาติกและปฏิกิริยาแทนที่บนวงเบนซีน",
+          "need": "required",
+          "reason": "ตำแหน่ง ortho/meta/para และผลชี้นำขึ้นกับตำแหน่งบนวง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch12/benzene-substitution-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. แฮโลแอลเคนและการแข่งขันแทนที่–กำจัด",
+          "need": "required",
+          "reason": "การเลือกระหว่าง SN1 SN2 E1 E2 มีหลายตัวแปรและหลายทางแยก",
+          "image_count": 1,
+          "assets": [
+            "/images/ch12/substitution-elimination-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. แอลกอฮอล์และอีเทอร์",
+          "need": "required",
+          "reason": "ต้องติดตามระดับออกซิเดชันและชนิดผลิตภัณฑ์ตามชนิดแอลกอฮอล์",
+          "image_count": 1,
+          "assets": [
+            "/images/ch12/alcohol-oxidation-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. แอลดีไฮด์และคีโตน",
+          "need": "required",
+          "reason": "ต้องเชื่อมโครงสร้างคาร์บอนิลกับผลทดสอบและผลิตภัณฑ์",
+          "image_count": 1,
+          "assets": [
+            "/images/ch12/carbonyl-test-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. กรดคาร์บอกซิลิก เอสเทอร์ และอนุพันธ์",
+          "need": "required",
+          "reason": "อนุพันธ์กรดหลายชนิดเชื่อมกันด้วย nucleophilic acyl substitution",
+          "image_count": 1,
+          "assets": [
+            "/images/ch12/acid-derivative-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 11,
+          "title": "11. เอมีนและสมบัติกรด–เบส",
+          "need": "recommended",
+          "reason": "สมดุลกรด–เบสและการสกัดอธิบายด้วยสมการกับขั้นตอนข้อความได้ตรงในฉบับแรก",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 12,
+          "title": "12. การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+          "need": "required",
+          "reason": "การพิสูจน์เอกลักษณ์และสังเคราะห์ต้องรวมหลักฐานหลายชนิดเป็นลำดับ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch12/organic-analysis-roadmap.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 13,
+          "title": "ภาคตรวจงาน: Error log ที่พบบ่อย",
+          "need": "not_needed",
+          "reason": "Error log เป็นตารางบันทึกข้อผิดพลาดและพื้นที่เขียน ไม่ต้องมีภาพ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "13-polymers",
+      "title": "พอลิเมอร์ โครงสร้าง สมบัติ และการเลือกใช้",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. ภาษาของพอลิเมอร์: มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+          "need": "required",
+          "reason": "ต้องเห็นขอบเขตวงเล็บและพันธะที่เชื่อมหน่วยซ้ำ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch13/repeat-unit-language.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. การจำแนกพอลิเมอร์: แหล่งกำเนิด องค์ประกอบ และรูปแบบสายโซ่",
+          "need": "recommended",
+          "reason": "ตารางจำแนกหลายเกณฑ์สื่อความหมายได้ตรงกว่า",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. พอลิเมอไรเซชันแบบเติม: เปิดพันธะคู่แล้วต่อสาย",
+          "need": "required",
+          "reason": "ต้องติดตามการเปิดพันธะคู่และตำแหน่งหมู่แทนที่",
+          "image_count": 1,
+          "assets": [
+            "/images/ch13/addition-polymerization.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. พอลิเมอไรเซชันแบบควบแน่น: ฟังก์ชันสองด้านและโมเลกุลเล็กที่หลุดออก",
+          "need": "required",
+          "reason": "ต้องเห็นหมู่ฟังก์ชันสองปลายและโมเลกุลเล็กที่หลุดออก",
+          "image_count": 1,
+          "assets": [
+            "/images/ch13/condensation-polymerization.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. สถาปัตยกรรมสายโซ่: เส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแห",
+          "need": "required",
+          "reason": "สายเส้นตรง แตกกิ่ง เชื่อมขวาง และร่างแหต่างกันเชิงพื้นที่",
+          "image_count": 1,
+          "assets": [
+            "/images/ch13/chain-architecture.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. มวลโมเลกุลเฉลี่ย การกระจายขนาด และดัชนีการกระจาย",
+          "need": "required",
+          "reason": "ตำแหน่ง Mn และ Mw ต้องอ่านบนการกระจายมวลโมเลกุล",
+          "image_count": 1,
+          "assets": [
+            "/images/ch13/molar-mass-distribution.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. การเปลี่ยนสถานะเชิงความร้อน: Tg, Tm และการใช้งานจริง",
+          "need": "required",
+          "reason": "ต้องเทียบอุณหภูมิใช้งานกับ Tg และ Tm บนกราฟ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch13/thermal-transitions.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. จากโครงสร้างสู่สมบัติ: แรงยึดเหนี่ยว ผลึก หมู่ข้าง และสารเติมแต่ง",
+          "need": "required",
+          "reason": "ป้องกันการข้ามเหตุจากโครงสร้างไปสู่สมบัติโดยไม่มีขั้นกลาง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch13/structure-property-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. โคพอลิเมอร์: random, alternating, block และ graft",
+          "need": "required",
+          "reason": "random alternating block และ graft ต่างกันที่การจัดวางหน่วย",
+          "image_count": 1,
+          "assets": [
+            "/images/ch13/copolymer-architecture.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+          "need": "recommended",
+          "reason": "สูตรพันธะของชีวพอลิเมอร์และข้อความเปรียบเทียบเพียงพอในฉบับแรก",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 11,
+          "title": "11. การเลือกใช้ การปรับปรุงสมบัติ และการจัดการหลังใช้งาน",
+          "need": "required",
+          "reason": "การออกแบบ ผลิต ใช้ และปลายทางเป็นวงจรหลายขั้น",
+          "image_count": 1,
+          "assets": [
+            "/images/ch13/circular-design.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 12,
+          "title": "12. โจทย์ข้อมูลและการออกแบบวัสดุ",
+          "need": "required",
+          "reason": "โจทย์เลือกวัสดุต้องตัดข้อห้ามก่อนเปรียบเทียบ trade-off",
+          "image_count": 1,
+          "assets": [
+            "/images/ch13/material-selection.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 13,
+          "title": "13. ภาคตรวจงาน: Error log ที่ใช้ซ่อมความเข้าใจ",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียนและการซ่อมความเข้าใจ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "14-kinetics",
+      "title": "อัตราการเกิดปฏิกิริยาเคมี",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. นิยามอัตราและการอ่านกราฟความเข้มข้น–เวลา",
+          "need": "required",
+          "reason": "ต้องแยกความชันเส้นเชื่อมออกจากเส้นสัมผัสและติดตามเครื่องหมายของสารตั้งต้น",
+          "image_count": 1,
+          "assets": [
+            "/images/ch14/rate-concentration-graph.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา",
+          "need": "required",
+          "reason": "ต้องเห็นสัดส่วนอนุภาคเหนือพลังงานก่อกัมมันต์เมื่ออุณหภูมิเปลี่ยน",
+          "image_count": 1,
+          "assets": [
+            "/images/ch14/collision-energy-distribution.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k",
+          "need": "not_needed",
+          "reason": "กฎอัตราและหน่วยของ k ใช้สมการกับตารางได้ตรงกว่า",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. วิธีอัตราเริ่มต้น",
+          "need": "required",
+          "reason": "การเลือกคู่ทดลองที่ตรึงตัวแปรต่างกันเป็นลำดับตัดสินใจ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch14/initial-rate-workflow.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. กฎอัตราอินทิเกรต",
+          "need": "required",
+          "reason": "ต้องเปรียบเทียบแกนที่ให้เส้นตรงของสามอันดับพร้อมกัน",
+          "image_count": 1,
+          "assets": [
+            "/images/ch14/integrated-rate-linear-plots.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. ครึ่งชีวิต",
+          "need": "not_needed",
+          "reason": "สูตรครึ่งชีวิตสามอันดับและการนับจำนวนรอบสื่อด้วยสมการได้ชัด",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. สมการอาร์เรเนียส",
+          "need": "required",
+          "reason": "ความชันลบและแกน 1/T มักถูกอ่านกลับทิศ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch14/arrhenius-plot.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. แผนภาพพลังงานและตัวเร่ง",
+          "need": "required",
+          "reason": "ต้องเห็นจุดต้นปลายเดิมและเส้นทางตัวเร่งที่มีอุปสรรคต่ำลง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch14/catalyzed-energy-profile.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. กลไก ขั้นมูลฐาน ตัวกลาง และตัวเร่ง",
+          "need": "recommended",
+          "reason": "สมการขั้นมูลฐานและลำดับเกิดใช้ของตัวกลางสื่อด้วยข้อความได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. วิธีติดตามอัตราและการควบคุมการทดลอง",
+          "need": "not_needed",
+          "reason": "รายการวิธีวัดและตัวแปรควบคุมเหมาะกับ checklist",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 11,
+          "title": "11. การเลือกแบบจำลองและตรวจคุณภาพข้อมูล",
+          "need": "not_needed",
+          "reason": "เกณฑ์ residual และ validation ต้องใช้ข้อความสั้นเป็นลำดับ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 12,
+          "title": "12. โจทย์สังเคราะห์และการออกแบบกระบวนการ",
+          "need": "recommended",
+          "reason": "ขั้นตัดสินใจเชิงกระบวนการใช้รายการและโจทย์ข้อมูลประกอบ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 13,
+          "title": "13. ภาคตรวจงาน: Error log ที่ใช้ซ่อมความเข้าใจ",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียนและแผนซ่อม",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "15-thermochemistry",
+      "title": "เทอร์โมเคมีและการถ่ายเทพลังงาน",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. ระบบ สิ่งแวดล้อม และเครื่องหมาย",
+          "need": "required",
+          "reason": "ต้องเห็นขอบเขตและทิศพลังงานเพื่อรักษาเครื่องหมายของระบบ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch15/system-boundary-energy.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. แคลอริเมตรีของสารละลาย",
+          "need": "required",
+          "reason": "ต้องแยกปฏิกิริยา สารละลาย และภาชนะในสมดุลพลังงาน",
+          "image_count": 1,
+          "assets": [
+            "/images/ch15/coffee-cup-calorimetry.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. ค่าคงที่และการสอบเทียบแคลอริมิเตอร์",
+          "need": "recommended",
+          "reason": "สมการสอบเทียบและหน่วยของค่าคงที่สื่อด้วยข้อความและตารางได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. สมการเทอร์โมเคมีและปริมาณสัมพันธ์",
+          "need": "required",
+          "reason": "การกลับทิศและคูณสมการต้องจับคู่กับการเปลี่ยนค่าเอนทัลปี",
+          "image_count": 1,
+          "assets": [
+            "/images/ch15/thermochemical-equation-rules.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. กฎของเฮสส์",
+          "need": "required",
+          "reason": "ต้องเห็นการจัดทิศสมการย่อยและการตัดสารกลางเป็นลำดับ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch15/hess-law-workflow.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. เอนทัลปีมาตรฐานของการเกิด",
+          "need": "not_needed",
+          "reason": "สูตรผลิตภัณฑ์ลบสารตั้งต้นและตารางค่ามาตรฐานสื่อสารได้ตรงกว่า",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. พลังงานพันธะ",
+          "need": "required",
+          "reason": "ต้องแยกบัญชีพันธะที่แตกออกจากพันธะที่เกิดเพื่อไม่กลับเครื่องหมาย",
+          "image_count": 1,
+          "assets": [
+            "/images/ch15/bond-enthalpy-ledger.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. การเปลี่ยนสถานะและกราฟการให้ความร้อน",
+          "need": "required",
+          "reason": "ต้องเห็นช่วงเอียงและช่วงราบเพื่อเลือกสมการต่างชนิด",
+          "image_count": 1,
+          "assets": [
+            "/images/ch15/heating-curve.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. เชื้อเพลิง ประสิทธิภาพ และการประเมินเชิงระบบ",
+          "need": "recommended",
+          "reason": "การเปรียบเทียบฐานพลังงานและประสิทธิภาพใช้ตารางตัวเลขได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. การออกแบบการทดลองและกราฟอุณหภูมิ–เวลา",
+          "need": "recommended",
+          "reason": "กราฟอุณหภูมิกับเวลาควรเพิ่มเมื่อสร้างกิจกรรมทดลองเต็มรูปแบบ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 11,
+          "title": "11. ตรวจคุณภาพคำตอบ",
+          "need": "not_needed",
+          "reason": "รายการตรวจคำตอบควรเป็น checklist ที่เหลือพื้นที่ทำงาน",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 12,
+          "title": "12. โจทย์สังเคราะห์และการตัดสินใจ",
+          "need": "not_needed",
+          "reason": "โจทย์สังเคราะห์ต้องใช้พื้นที่เขียน ledger มากกว่าภาพตกแต่ง",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 13,
+          "title": "13. Error log",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียนและแผนซ่อม",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "16-analytical-chemistry",
+      "title": "เคมีวิเคราะห์เชิงปริมาณ",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. คุณภาพการวัด เลขนัยสำคัญ และสถิติ",
+          "need": "recommended",
+          "reason": "นิยาม accuracy precision และสมการสถิติใช้ข้อความกับตารางได้ตรง",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. Sampling การเตรียมตัวอย่าง และการเจือจาง",
+          "need": "required",
+          "reason": "ต้องเห็นว่าความคลาดอาจเกิดตั้งแต่ประชากรจนถึง aliquot ไม่ใช่เฉพาะเครื่องมือ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch16/sampling-chain.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. Gravimetric analysis",
+          "need": "required",
+          "reason": "กระบวนการหลายขั้นและทิศของ bias ต้องเห็นเป็นลำดับ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch16/gravimetric-workflow.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. ไทเทรตกรด–เบส",
+          "need": "required",
+          "reason": "ต้องแบ่งกราฟเป็นสี่บริเวณเพื่อเลือกสมการให้ถูก",
+          "image_count": 1,
+          "assets": [
+            "/images/ch16/acid-base-titration-regions.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. ไทเทรตรีดอกซ์",
+          "need": "required",
+          "reason": "อัตราส่วนโมลต้องตามจำนวนอิเล็กตรอนจากครึ่งปฏิกิริยา",
+          "image_count": 1,
+          "assets": [
+            "/images/ch16/redox-electron-ledger.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. Complexometric titration ด้วย EDTA",
+          "need": "required",
+          "reason": "ต้องเห็นการแข่งขันระหว่าง EDTA โลหะ อินดิเคเตอร์ และผลของ pH",
+          "image_count": 1,
+          "assets": [
+            "/images/ch16/edta-endpoint.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. Precipitation titration",
+          "need": "recommended",
+          "reason": "สมการ direct และ back titration สื่อด้วย ledger ตัวเลขได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. Calibration และ standard addition",
+          "need": "required",
+          "reason": "ต้องเห็นเส้นสอบเทียบควบคู่ residual เพื่อไม่ตัดสินจาก R2 อย่างเดียว",
+          "image_count": 1,
+          "assets": [
+            "/images/ch16/calibration-residuals.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. Spectrophotometry และ Beer–Lambert",
+          "need": "required",
+          "reason": "เส้นทางแสง path length และความสัมพันธ์สัญญาณเป็นแกนภาพ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch16/beer-lambert.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. Chromatography",
+          "need": "required",
+          "reason": "retention ความกว้างพีก และ resolution เป็นข้อมูลเชิงพื้นที่",
+          "image_count": 1,
+          "assets": [
+            "/images/ch16/chromatography-resolution.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 11,
+          "title": "11. Potentiometry และ ion-selective electrode",
+          "need": "required",
+          "reason": "ต้องแยกบทบาท indicator กับ reference electrode และวงจรวัดศักย์",
+          "image_count": 1,
+          "assets": [
+            "/images/ch16/potentiometry-cell.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 12,
+          "title": "12. Method validation และ routine QC",
+          "need": "required",
+          "reason": "validation และ routine QC มีหน้าที่ต่างกันและเชื่อมเป็นวงจร",
+          "image_count": 1,
+          "assets": [
+            "/images/ch16/validation-qc-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 13,
+          "title": "13. Error log และแผนซ่อม",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียนและแผนซ่อม",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "17-inorganic-advanced",
+      "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. แนวโน้มธาตุและกรด–เบสของออกไซด์",
+          "need": "required",
+          "reason": "ต้องเห็นการเปลี่ยนจากออกไซด์เบสผ่าน amphoteric ไปกรดตามคาบ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/oxide-trend.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. พลังงานโครงผลึกและวงจร Born–Haber",
+          "need": "required",
+          "reason": "วงจรพลังงานหลายขั้นเสี่ยงกลับเครื่องหมายถ้าไม่เห็นเส้นทาง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/born-haber-cycle.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. เลขออกซิเดชันและบัญชีรีดอกซ์",
+          "need": "required",
+          "reason": "ต้องแยกบัญชีประจุ oxidation state และ d count เป็นลำดับ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/oxidation-ledger.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. สูตร ชื่อ เลขโคออร์ดิเนชัน และรูปร่าง",
+          "need": "required",
+          "reason": "วงเล็บ coordination sphere และ counterion เป็นข้อมูลเชิงตำแหน่ง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/coordination-language.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. Isomerism ของสารเชิงซ้อน",
+          "need": "required",
+          "reason": "ชนิดไอโซเมอร์ขึ้นกับตำแหน่ง donor atom และภาพสะท้อน",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/isomerism-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. Crystal field splitting",
+          "need": "required",
+          "reason": "ระดับพลังงานและ degeneracy ต้องเห็นบนแกนเดียวกัน",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/cft-splitting.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. High spin, low spin และ pairing",
+          "need": "required",
+          "reason": "การเลือก spin state เป็นการแข่งขันระหว่าง Δ กับ pairing energy",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/spin-choice.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. สมบัติแม่เหล็ก",
+          "need": "required",
+          "reason": "ต้องเชื่อม d count ผ่าน spin state ไปจำนวน unpaired และ magnetic moment",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/magnetism-workflow.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. สีและ spectrochemical series",
+          "need": "required",
+          "reason": "ต้องเห็นทิศสัมพันธ์ระหว่าง field strength พลังงาน ความยาวคลื่น และสี",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/color-field-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. Formation constant และ chelate effect",
+          "need": "required",
+          "reason": "ค่าคงที่ทีละขั้น ค่ารวม และ conditional constant ต้องแยกกัน",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/formation-chelate.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 11,
+          "title": "11. การแทนที่ลิแกนด์และ organometallic",
+          "need": "required",
+          "reason": "เส้นทาง associative/dissociative และการนับอิเล็กตรอนเป็นขั้นตัดสินใจ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/substitution-organometallic.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 12,
+          "title": "12. Qualitative analysis และการสังเคราะห์",
+          "need": "required",
+          "reason": "การแยกไอออนและยืนยันสูตรต้องอาศัยหลักฐานหลายขั้น",
+          "image_count": 1,
+          "assets": [
+            "/images/ch17/qualitative-synthesis.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 13,
+          "title": "13. Error log และแผนซ่อม",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียนและแผนซ่อม",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "18-industrial-chemistry",
+      "title": "ธาตุ สารประกอบ และเคมีอุตสาหกรรม",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. แผนผังกระบวนการและดุลมวล",
+          "need": "required",
+          "reason": "ดุลมวลและสายป้อน-ผลิตภัณฑ์ต้องติดตามบนขอบเขตกระบวนการ",
+          "image_count": 1,
+          "assets": [
+            "/images/ch18/process-mass-balance.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. กระบวนการฮาเบอร์",
+          "need": "recommended",
+          "reason": "สมดุลฮาเบอร์อธิบายด้วยสมการและเงื่อนไขได้ในฉบับแรก",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. กระบวนการคอนแทกต์",
+          "need": "required",
+          "reason": "กระบวนการผลิตกรดซัลฟิวริกเป็นเส้นทางหลายขั้นและมีสารกลาง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch18/contact-process.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. กระบวนการโซลเวย์และคลอร์-แอลคาไล",
+          "need": "recommended",
+          "reason": "สองกระบวนการสรุปด้วยสมการและตารางเปรียบเทียบได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. โลหะวิทยา",
+          "need": "required",
+          "reason": "ต้องเห็นลำดับเตรียมแร่ รีดักชัน และทำให้บริสุทธิ์",
+          "image_count": 1,
+          "assets": [
+            "/images/ch18/metallurgy-route.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. ปุ๋ยและองค์ประกอบ N-P-K",
+          "need": "not_needed",
+          "reason": "องค์ประกอบ N-P-K และสัดส่วนมวลใช้ตารางคำนวณได้ตรงกว่า",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. แก้ว ซีเมนต์ และเซรามิก",
+          "need": "recommended",
+          "reason": "การเทียบองค์ประกอบวัสดุใช้ตารางช่วยจำได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. น้ำอุตสาหกรรมและการแยก",
+          "need": "recommended",
+          "reason": "ลำดับการบำบัดเหมาะกับ flowchart ในฉบับขยาย",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. พลังงาน ความปลอดภัย และสิ่งแวดล้อม",
+          "need": "not_needed",
+          "reason": "ตัวชี้วัดพลังงาน ความปลอดภัย และของเสียใช้ checklist ชัดกว่า",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. Error log และแผนซ่อม",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียนและแผนซ่อม",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "19-petroleum-fuels",
+      "title": "เชื้อเพลิงซากดึกดำบรรพ์และผลิตภัณฑ์",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. กำเนิดและองค์ประกอบของเชื้อเพลิงซากดึกดำบรรพ์",
+          "need": "recommended",
+          "reason": "องค์ประกอบและแหล่งกำเนิดสรุปเป็นข้อความสั้นได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. การกลั่นลำดับส่วน",
+          "need": "required",
+          "reason": "ตำแหน่งส่วนกลั่นสัมพันธ์กับช่วงจุดเดือดและขนาดโมเลกุล",
+          "image_count": 1,
+          "assets": [
+            "/images/ch19/fractional-distillation.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. Cracking, reforming และ isomerization",
+          "need": "required",
+          "reason": "ต้องเห็นการเปลี่ยนโครงสร้างระหว่าง cracking reforming และ isomerization",
+          "image_count": 1,
+          "assets": [
+            "/images/ch19/cracking-reforming.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. การเผาไหม้สมบูรณ์และไม่สมบูรณ์",
+          "need": "not_needed",
+          "reason": "การดุลสมการเผาไหม้ต้องใช้พื้นที่ทำสมการ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. ค่าความร้อนและประสิทธิภาพ",
+          "need": "not_needed",
+          "reason": "ค่าความร้อนและประสิทธิภาพเป็นความสัมพันธ์เชิงตัวเลข",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. เลขออกเทนและคุณภาพเชื้อเพลิง",
+          "need": "recommended",
+          "reason": "การเทียบเลขออกเทนใช้ตารางและข้อความกำกับได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. วัตถุดิบปิโตรเคมี",
+          "need": "recommended",
+          "reason": "แผนที่วัตถุดิบปิโตรเคมีควรเพิ่มในฉบับเนื้อหาเต็ม",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. เชื้อเพลิงทางเลือก",
+          "need": "not_needed",
+          "reason": "ข้อดีข้อจำกัดของเชื้อเพลิงทางเลือกเหมาะกับตารางเปรียบเทียบ",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. มลพิษและวัฏจักรคาร์บอน",
+          "need": "required",
+          "reason": "ต้องแยกคาร์บอนหมุนเวียนระยะสั้นออกจากคาร์บอนฟอสซิล",
+          "image_count": 1,
+          "assets": [
+            "/images/ch19/carbon-cycle-fuels.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. Error log และแผนซ่อม",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียนและแผนซ่อม",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "lesson_id": "20-biomolecules",
+      "title": "สารชีวโมเลกุล",
+      "sections": [
+        {
+          "section": 1,
+          "title": "1. คาร์โบไฮเดรต",
+          "need": "required",
+          "reason": "ต้องเห็นความสัมพันธ์ระหว่าง mono- di- และ polysaccharide",
+          "image_count": 1,
+          "assets": [
+            "/images/ch20/carbohydrate-map.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 2,
+          "title": "2. กรดอะมิโนและสภาพ zwitterion",
+          "need": "recommended",
+          "reason": "สภาพ zwitterion สื่อด้วยสมการกรด-เบสได้ในฉบับแรก",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 3,
+          "title": "3. พันธะเพปไทด์",
+          "need": "required",
+          "reason": "ตำแหน่งพันธะเพปไทด์และน้ำที่หลุดออกขึ้นกับโครงสร้าง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch20/peptide-bond.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 4,
+          "title": "4. ระดับโครงสร้างโปรตีน",
+          "need": "recommended",
+          "reason": "ระดับโครงสร้างโปรตีนควรเพิ่มภาพสามมิติในฉบับเนื้อหาเต็ม",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 5,
+          "title": "5. การเสียสภาพและเอนไซม์",
+          "need": "recommended",
+          "reason": "ปัจจัยเสียสภาพและการทำงานเอนไซม์สรุปด้วยกราฟในฉบับขยายได้",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 6,
+          "title": "6. ลิพิดและไตรกลีเซอไรด์",
+          "need": "required",
+          "reason": "ต้องติดตามพันธะเอสเทอร์และผลิตภัณฑ์ของ saponification",
+          "image_count": 1,
+          "assets": [
+            "/images/ch20/lipid-saponification.svg"
+          ],
+          "status": "pass"
+        },
+        {
+          "section": 7,
+          "title": "7. กรดนิวคลีอิก",
+          "need": "recommended",
+          "reason": "ส่วนประกอบนิวคลีโอไทด์ควรมีภาพเมื่อขยายบท",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 8,
+          "title": "8. การทดสอบสารชีวโมเลกุล",
+          "need": "not_needed",
+          "reason": "ผลทดสอบสารชีวโมเลกุลเหมาะกับตารางสีและข้อสังเกต",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 9,
+          "title": "9. สมบัติ การละลาย และโภชนาการ",
+          "need": "not_needed",
+          "reason": "สมบัติและโภชนาการสรุปด้วยตารางเปรียบเทียบได้ตรงกว่า",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        },
+        {
+          "section": 10,
+          "title": "10. Error log และแผนซ่อม",
+          "need": "not_needed",
+          "reason": "Error log ต้องเก็บพื้นที่เขียนและแผนซ่อม",
+          "image_count": 0,
+          "assets": [],
+          "status": "pass"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

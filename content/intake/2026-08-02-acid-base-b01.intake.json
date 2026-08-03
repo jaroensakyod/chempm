@@ -1,0 +1,786 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-acid-base-b01",
+    "title": "กรด–เบส — Batch 01 ข้อ 001–020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint กรด–เบส 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ABM-001",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "theories-conjugates",
+      "subtopic": "ทฤษฎีอาร์เรเนียส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.85,
+      "stem": "สารใดเป็นกรดตามนิยามอาร์เรเนียสเมื่ออยู่ในน้ำ",
+      "explanation": "$\\mathrm{HCl}$ เพิ่มความเข้มข้นของไฮโดรเนียมไอออนในน้ำ จึงเป็นกรดอาร์เรเนียส",
+      "misconception": "เลือกสารมีขั้วทุกชนิดเป็นกรด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "HCl",
+        "NH3",
+        "NaCl",
+        "CH4"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-002",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "theories-conjugates",
+      "subtopic": "ทฤษฎีบรอนสเตด–ลาวรี",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.85,
+      "stem": "ใน $\\mathrm{NH_3+H_2O\\rightleftharpoons NH_4^++OH^-}$ สารใดเป็นเบสบรอนสเตด",
+      "explanation": "$\\mathrm{NH_3}$ รับโปรตอนจากน้ำกลายเป็น $\\mathrm{NH_4^{+}}$ จึงเป็นเบสบรอนสเตด",
+      "misconception": "ดูจากประจุลบเท่านั้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "NH3",
+        "H2O",
+        "NH4+",
+        "OH−"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-003",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "theories-conjugates",
+      "subtopic": "คู่กรด–เบสสัมพันธุ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.85,
+      "stem": "คู่เบสสัมพันธุ์ของ $\\mathrm{H_2PO_4^-}$ คือข้อใด",
+      "explanation": "คู่เบสสัมพันธุ์เกิดจากกรดเสียโปรตอนหนึ่งตัว\n\n$$\n\\mathrm{H_2PO_4^- \\rightarrow HPO_4^{2-}+H^+}\n$$\n\nดังนั้นคำตอบคือ $\\mathrm{HPO_4^{2-}}$",
+      "misconception": "ตัดโปรตอนมากกว่าหนึ่งตัว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\mathrm{H_3PO_4}$",
+        "$\\mathrm{HPO_4^{2-}}$",
+        "$\\mathrm{PO_4^{3-}}$",
+        "$\\mathrm{H_3O^+}$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-004",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "theories-conjugates",
+      "subtopic": "คู่กรด–เบสสัมพันธุ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "คู่กรดสัมพันธุ์ของ $\\mathrm{CO_3^{2-}}$ คือข้อใด",
+      "explanation": "คู่กรดสัมพันธุ์เกิดจากเบสรับโปรตอนหนึ่งตัว\n\n$$\n\\mathrm{CO_3^{2-}+H^+ \\rightarrow HCO_3^-}\n$$\n\nดังนั้นคำตอบคือ $\\mathrm{HCO_3^-}$",
+      "misconception": "เติมโปรตอนสองตัวในขั้นเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\mathrm{CO_2}$",
+        "$\\mathrm{HCO_3^-}$",
+        "$\\mathrm{H_2CO_3}$",
+        "$\\mathrm{OH^-}$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-005",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "theories-conjugates",
+      "subtopic": "ทฤษฎีลิวอิส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "ในปฏิกิริยาระหว่าง $\\mathrm{BF_3}$ กับ $\\mathrm{NH_3}$ สารใดเป็นกรดลิวอิส",
+      "explanation": "$\\mathrm{BF_3}$ มีออร์บิทัลว่างและรับคู่อิเล็กตรอนจาก $\\mathrm{NH_3}$",
+      "misconception": "บังคับใช้การถ่ายโอนโปรตอนกับนิยามลิวอิส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "BF3 เพราะรับคู่อิเล็กตรอน",
+        "NH3 เพราะรับคู่อิเล็กตรอน",
+        "BF3 เพราะให้โปรตอน",
+        "NH3 เพราะให้โปรตอน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-006",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strength-ka-kb",
+      "subtopic": "ความแรงและ Ka",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.85,
+      "stem": "กรดชนิดใดแรงกว่าที่อุณหภูมิเดียวกัน",
+      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ มากบ่งชี้การแตกตัวไปทางผลิตภัณฑ์มากกว่าและกรดแรงกว่า",
+      "misconception": "สับสนความแรงกับความเข้มข้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "กรดที่มี Ka มากกว่า",
+        "กรดที่มี Ka น้อยกว่า",
+        "กรดที่มีมวลโมเลกุลมากกว่าเสมอ",
+        "กรดที่เข้มข้นกว่าเสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-007",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strength-ka-kb",
+      "subtopic": "pKa และความแรง",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.85,
+      "stem": "กรด A มี pKa=2.0 และกรด B มี pKa=5.0 ข้อใดถูกต้อง",
+      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ ต่ำหมายถึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@ สูงและกรดแรงกว่า",
+      "misconception": "คิดว่า pKa มากหมายถึงกรดแรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "A แรงกว่า B",
+        "B แรงกว่า A",
+        "แรงเท่ากัน",
+        "บอกไม่ได้"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-008",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strength-ka-kb",
+      "subtopic": "คู่สัมพันธุ์ KaKb",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "สำหรับคู่ $\\mathrm{HA/A^-}$ ที่ 25 °C ความสัมพันธ์ใดถูกต้อง",
+      "explanation": "ค่าคงที่ของคู่กรด–เบสสัมพันธุ์มีผลคูณเท่ากับ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@",
+      "misconception": "บวกค่าคงที่แทนคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$K_a+K_b=K_w$",
+        "$K_aK_b=K_w$",
+        "$K_a/K_b=K_w$",
+        "$K_a=K_b$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-009",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strength-ka-kb",
+      "subtopic": "ความแรงกับความเข้มข้น",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "ข้อความใดถูกต้อง",
+      "explanation": "ความแรงอธิบายแนวโน้มการแตกตัว ส่วนความเข้มข้นอธิบายปริมาณสาร ทั้งสองเป็นคนละสมบัติ",
+      "misconception": "ใช้คำว่าแรงและเข้มข้นแทนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "กรดแรงทุกสารต้องมีความเข้มข้นสูง",
+        "กรดเจือจางอาจเป็นกรดแรงได้",
+        "กรดอ่อนมี pH มากกว่า 7 เสมอ",
+        "กรดเข้มข้นต้องแตกตัวสมบูรณ์"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-010",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strength-ka-kb",
+      "subtopic": "ร้อยละการแตกตัว",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เมื่อเจือจางกรดอ่อนโดยอุณหภูมิคงที่ โดยทั่วไปเกิดอะไรขึ้น",
+      "explanation": "การเจือจางเอื้อการแตกตัวและเพิ่มร้อยละการแตกตัว แต่ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ คงเดิม",
+      "misconception": "คิดว่าเปอร์เซ็นต์เพิ่มต้องมาจาก Ka เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ร้อยละการแตกตัวเพิ่ม",
+        "Ka เพิ่ม",
+        "Ka ลด",
+        "ร้อยละการแตกตัวเป็นศูนย์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-011",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strong-ph",
+      "subtopic": "pH กรดแก่",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.85,
+      "stem": "HCl $1.0\\times10^{-3}$ M มี pH โดยประมาณเท่าใด",
+      "explanation": "กรดแก่ให้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=10^-3 M จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=3",
+      "misconception": "สลับ pH กับ pOH",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "1",
+        "3",
+        "11",
+        "13"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-012",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strong-ph",
+      "subtopic": "pH เบสแก่",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.85,
+      "stem": "NaOH 0.010 M ที่ 25 °C มี pH เท่าใด",
+      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=2 และ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=14−2=12",
+      "misconception": "ตอบ pOH เป็น pH",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "2",
+        "7",
+        "12",
+        "14"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ABM-013",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strong-ph",
+      "subtopic": "เบสแก่หลายไฮดรอกไซด์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "Ba(OH)2 0.0050 M ให้ $[OH^-]$ เท่าใดเมื่อแตกตัวสมบูรณ์",
+      "explanation": "หนึ่งสูตรให้ $\\mathrm{OH^{-}}$ สองตัว จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=2(0.0050)=0.0100 M",
+      "misconception": "ลืมสัมประสิทธิ์ของ OH−",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.0025 M",
+        "0.0050 M",
+        "0.0100 M",
+        "0.0200 M"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ABM-014",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strong-ph",
+      "subtopic": "การเจือจางกรดแก่",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "เจือจาง HNO3 ให้ความเข้มข้นลดลงสิบเท่า pH เปลี่ยนอย่างไรในช่วงที่ละเลยการแตกตัวของน้ำได้",
+      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ ลดสิบเท่าทำให้ −log@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@ เพิ่มหนึ่งหน่วย",
+      "misconception": "คิดว่าสเกล pH เป็นเชิงเส้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ลด 1",
+        "เพิ่ม 1",
+        "เพิ่ม 10",
+        "คงเดิม"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-015",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strong-ph",
+      "subtopic": "กรดแก่หลายโปรตอนแบบกำหนดสมมติฐาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "ถ้าสมมติให้ H2SO4 0.010 M ให้โปรตอนครบสองตัว $[H^+]$ เท่าใด",
+      "explanation": "ภายใต้สมมติฐานที่กำหนด หนึ่งโมลให้ $\\mathrm{H^{+}}$ สองโมลจึงได้ 0.020 M",
+      "misconception": "ไม่อ่านสมมติฐานการแตกตัวขั้นที่สอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.005 M",
+        "0.010 M",
+        "0.020 M",
+        "0.100 M"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ABM-016",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "weak-equilibria",
+      "subtopic": "สมดุลกรดอ่อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.85,
+      "stem": "สำหรับกรดอ่อน HA ความเข้มข้น C และแตกตัวน้อย ค่าประมาณใดใช้หา $[H^+]$",
+      "explanation": "จาก $K_a=x^2/(C-x)$ และ $x\\ll C$ ได้ $x\\approx\\sqrt{K_aC}$",
+      "misconception": "ลืมถอดราก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$K_aC$",
+        "$\\sqrt{K_aC}$",
+        "$K_a/C$",
+        "$C/K_a$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-017",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "weak-equilibria",
+      "subtopic": "ร้อยละการแตกตัว",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "ร้อยละการแตกตัวของกรดอ่อนคำนวณจากข้อใด",
+      "explanation": "ส่วนที่แตกตัวเท่ากับ x หรือ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ จากกรด เทียบกับความเข้มข้นเริ่มต้น",
+      "misconception": "ใช้ Ka แทนปริมาณที่แตกตัวโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$K_a/C\\times100$",
+        "$[H^+]_{eq}/C_{initial}\\times100$",
+        "$C/[H^+]\\times100$",
+        "$pH/C\\times100$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-018",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "weak-equilibria",
+      "subtopic": "การตรวจ small-x",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.2,
+      "stem": "หลังใช้ $C-x\\approx C$ ควรตรวจอะไร",
+      "explanation": "กฎ 5% ตรวจว่าพจน์ที่ละเลยเล็กพอเมื่อเทียบกับค่าเริ่มต้น",
+      "misconception": "เห็น Ka เล็กแล้วไม่ตรวจสมมติฐาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$x/C\\times100$ ไม่เกินประมาณ 5%",
+        "pH ต้องเท่ากับ 7",
+        "Ka ต้องมากกว่า 1",
+        "x ต้องเป็นจำนวนเต็ม"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ABM-019",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "weak-equilibria",
+      "subtopic": "ผลไอออนร่วมต่อกรดอ่อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เติม NaA ลงในสารละลาย HA โดยอุณหภูมิคงที่ ผลใดเกิดขึ้น",
+      "explanation": "$\\mathrm{A^{-}}$ เป็นผลิตภัณฑ์ร่วม ทำให้สมดุลเลื่อนไปทาง $\\mathrm{HA}$ และลดการแตกตัว โดย @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ คงเดิม",
+      "misconception": "คิดว่าเติมเกลือเปลี่ยน Ka",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "HA แตกตัวเพิ่ม",
+        "HA แตกตัวลด",
+        "Ka เพิ่ม",
+        "Ka ลด"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ABM-020",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "weak-equilibria",
+      "subtopic": "สมการกำลังสอง",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.55,
+      "stem": "เมื่อแก้ ICE ของกรดอ่อนได้ราก x สองค่า ควรเลือกรากใด",
+      "explanation": "รากต้องผ่านข้อจำกัดทางกายภาพและสโตอิชิโอเมทรี",
+      "misconception": "เลือกจากเครื่องหมายอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "รากที่ทำให้ความเข้มข้นทุกชนิดไม่ติดลบ",
+        "รากที่มากกว่าเสมอ",
+        "รากลบเสมอ",
+        "รากที่ทำให้ pH=7"
+      ],
+      "correct_index": 0
+    }
+  ]
+}

@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-organic-chemistry-b01",
+    "title": "เคมีอินทรีย์ — Batch 01 ข้อ 001–020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอินทรีย์ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "โครงสร้าง สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ORM-001",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "bonding-functional-groups",
+      "subtopic": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "คาร์บอนในหมู่คาร์บอนิลมีไฮบริไดเซชันใด",
+      "explanation": "คาร์บอนิลมีสามบริเวณอิเล็กตรอนและมีรูปร่างสามเหลี่ยมแบนราบ จึงเป็น $sp^2$",
+      "misconception": "นับพันธะคู่เป็นสองทิศแล้วตอบ $sp^3$",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$sp$",
+        "$sp^2$",
+        "$sp^3$",
+        "$dsp^2$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-002",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "bonding-functional-groups",
+      "subtopic": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ข้อใดเป็นหมู่ฟังก์ชันของเอสเทอร์",
+      "explanation": "เอสเทอร์มีโครงหลัก $\\mathrm{RCOOR'}$ โดย O ต่อกับหมู่คาร์บอนอีกด้าน",
+      "misconception": "สับสนเอสเทอร์กับกรดคาร์บอกซิลิก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\mathrm{-COOH}$",
+        "$\\mathrm{-COO-}$ ระหว่างคาร์บอนสองด้าน",
+        "$\\mathrm{-CHO}$",
+        "$\\mathrm{-CONH_2}$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-003",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "bonding-functional-groups",
+      "subtopic": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "พันธะสาม C≡C ประกอบด้วยพันธะชนิดใด",
+      "explanation": "พันธะระหว่างอะตอมคู่หนึ่งมีแกน $\\sigma$ ได้หนึ่งพันธะ ที่เหลือเป็น $\\pi$ สองพันธะ",
+      "misconception": "นับเส้นทุกเส้นเป็นพันธะ sigma",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$3\\sigma$",
+        "$2\\sigma+1\\pi$",
+        "$1\\sigma+2\\pi$",
+        "$3\\pi$"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ORM-004",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "bonding-functional-groups",
+      "subtopic": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "ในสูตรเส้นพันธะ ตำแหน่งใดแทนอะตอมคาร์บอนโดยปริยาย",
+      "explanation": "ปลายเส้นและมุมหักทุกจุดเป็น C และเติม H ให้ครบวาเลนซ์สี่",
+      "misconception": "คิดว่าต้องเขียน C ทุกอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เฉพาะตัวอักษร C",
+        "ปลายเส้นและมุมหัก",
+        "เฉพาะจุดที่มี H",
+        "เฉพาะพันธะคู่"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-005",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "bonding-functional-groups",
+      "subtopic": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "สารใดมีหมู่คาร์บอนิลแต่ไม่ใช่ aldehyde หรือ ketone",
+      "explanation": "ethyl ethanoate เป็นเอสเทอร์และมีหมู่ $\\mathrm{C=O}$",
+      "misconception": "จำว่าคาร์บอนิลมีเฉพาะ aldehyde และ ketone",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ethanol",
+        "ethyl ethanoate",
+        "ethene",
+        "ethylamine"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-006",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "nomenclature",
+      "subtopic": "การเรียกชื่อสารอินทรีย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ชื่อที่ถูกต้องของ $\\mathrm{CH_3CH_2CH(CH_3)CH_2OH}$ คือข้อใด",
+      "explanation": "โซ่หลักที่มี OH ยาว 4 C และนับจาก OH ได้หมู่ methyl ที่ C2",
+      "misconception": "เลือกโซ่ยาวเกินจริงหรือเริ่มนับผิดด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "2-methylpentan-1-ol",
+        "2-methylbutan-1-ol",
+        "3-methylbutan-1-ol",
+        "2-ethylpropan-1-ol"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-007",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "nomenclature",
+      "subtopic": "การเรียกชื่อสารอินทรีย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "ชื่อของ $\\mathrm{CH_3COOCH_2CH_3}$ คือข้อใด",
+      "explanation": "หมู่ฝั่ง O คือ ethyl และส่วนกรดคือ ethanoate",
+      "misconception": "สลับชื่อสองฝั่งของเอสเทอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "methyl propanoate",
+        "ethyl ethanoate",
+        "ethyl propanoate",
+        "ethanoic ether"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-008",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "nomenclature",
+      "subtopic": "การเรียกชื่อสารอินทรีย์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "เมื่อตั้งชื่อสารที่มีทั้ง C=C และ OH ควรให้เลขตำแหน่งต่ำแก่สิ่งใดก่อน",
+      "explanation": "หมู่ alcohol เป็น suffix หลักจึงมีลำดับความสำคัญเหนือพันธะคู่ในการกำหนดเลข",
+      "misconception": "ใช้กฎเลขต่ำสุดกับพันธะคู่โดยไม่ดูหมู่หลัก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ alkyl",
+        "OH ซึ่งเป็นหมู่หลัก",
+        "พันธะคู่เสมอ",
+        "เรียงตามตัวอักษร"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-009",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "nomenclature",
+      "subtopic": "การเรียกชื่อสารอินทรีย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ชื่อใดสอดคล้องกับ ketone โซ่ 5 C ที่คาร์บอนิลตำแหน่ง 2",
+      "explanation": "ketone ใช้คำลงท้าย -one และระบุตำแหน่งคาร์บอนิลเป็น 2",
+      "misconception": "สับสนคำลงท้ายของหมู่ฟังก์ชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "pentan-2-one",
+        "pentan-2-al",
+        "2-pentanol",
+        "pentanoic acid"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-010",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "nomenclature",
+      "subtopic": "การเรียกชื่อสารอินทรีย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "ข้อใดเป็นชื่อที่ไม่ถูกต้องตามหลักเลือกโซ่",
+      "explanation": "3-methylbutane ต้องกลับเลขเป็น 2-methylbutane เพื่อให้ตำแหน่งต่ำกว่า",
+      "misconception": "ไม่ตรวจว่ากลับทิศการนับแล้วได้เลขต่ำกว่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "3-methylbutane",
+        "2-methylbutane",
+        "butan-2-ol",
+        "propanoic acid"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-011",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "isomerism",
+      "subtopic": "ไอโซเมอร์และสเตอริโอเคมี",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "ethanol กับ dimethyl ether เป็นไอโซเมอร์ชนิดใด",
+      "explanation": "ทั้งคู่มีสูตร $\\mathrm{C_2H_6O}$ แต่เป็น alcohol กับ ether",
+      "misconception": "เห็นสูตรเหมือนกันแล้วเรียกไอโซเมอร์โซ่ทุกกรณี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไอโซเมอร์โซ่",
+        "ไอโซเมอร์ตำแหน่ง",
+        "ไอโซเมอร์หมู่ฟังก์ชัน",
+        "เอนานทิโอเมอร์"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ORM-012",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "isomerism",
+      "subtopic": "ไอโซเมอร์และสเตอริโอเคมี",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "สารใดเกิด E/Z isomerism ได้",
+      "explanation": "คาร์บอนแต่ละตัวของ C=C ใน but-2-ene ต่อกับหมู่ต่างกันสองชนิด",
+      "misconception": "ตรวจเพียงว่ามีพันธะคู่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "propene",
+        "2-methylpropene",
+        "but-2-ene",
+        "ethene"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ORM-013",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "isomerism",
+      "subtopic": "ไอโซเมอร์และสเตอริโอเคมี",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "คาร์บอนไครัลทั่วไปต้องมีลักษณะใด",
+      "explanation": "ศูนย์ไครัลเตตระฮีดรัลต้องมีหมู่แทนที่สี่ชนิดต่างกัน",
+      "misconception": "นับหมู่เหมือนกันที่เขียนคนละทิศว่าแตกต่าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เป็น $sp^2$ ต่อสามหมู่",
+        "เป็น $sp^3$ ต่อสี่หมู่ต่างกัน",
+        "อยู่ในวงเบนซีน",
+        "ต่อกับ O เสมอ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-014",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "isomerism",
+      "subtopic": "ไอโซเมอร์และสเตอริโอเคมี",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "สูตร $\\mathrm{C_5H_{10}}$ อาจแทนสารกลุ่มใดได้ทั้งคู่",
+      "explanation": "ทั้ง alkene สายเปิดหนึ่งพันธะคู่และ cycloalkane วงเดียวมีสูตร $\\mathrm{C_nH_{2n}}$",
+      "misconception": "ใช้สูตรทั่วไปชี้หมู่เดียวโดยไม่ดู DBE",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "alkane และ alcohol",
+        "alkene และ cycloalkane",
+        "alkyne และ aldehyde",
+        "benzene และ alkane"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-015",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "isomerism",
+      "subtopic": "ไอโซเมอร์และสเตอริโอเคมี",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "ข้อใดอธิบาย enantiomers ถูกต้อง",
+      "explanation": "enantiomers เป็นภาพสะท้อนกันและไม่สามารถซ้อนทับได้",
+      "misconception": "สับสนกับ conformers ที่หมุนพันธะเดี่ยว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มีการเชื่อมต่ออะตอมต่างกัน",
+        "เป็นภาพสะท้อนที่ซ้อนทับกันไม่ได้",
+        "มีสูตรโมเลกุลต่างกัน",
+        "เกิดจากการหมุนพันธะเดี่ยวเท่านั้น"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-016",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkanes-cycloalkanes",
+      "subtopic": "แอลเคนและไซโคลแอลเคน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "เมื่อจำนวนคาร์บอนเท่ากัน การแตกแขนงมากขึ้นมักทำให้จุดเดือดของแอลเคนเปลี่ยนอย่างไร",
+      "explanation": "การแตกแขนงลดพื้นที่ผิวสัมผัสและแรงลอนดอนโดยรวม",
+      "misconception": "คิดว่ามวลเท่ากันจึงจุดเดือดเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "สูงขึ้นมาก",
+        "ต่ำลง",
+        "ไม่เปลี่ยน",
+        "เป็นศูนย์"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-017",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkanes-cycloalkanes",
+      "subtopic": "แอลเคนและไซโคลแอลเคน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "ขั้น initiation ของ chlorination ของ methane ทำหน้าที่ใด",
+      "explanation": "แสงทำให้ $\\mathrm{Cl_2}$ แตกแบบ homolysis เป็นอนุมูลคลอรีน",
+      "misconception": "สับสน initiation กับ propagation",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "สร้างอนุมูล Cl จาก $\\mathrm{Cl_2}$",
+        "สร้าง methanol",
+        "หยุดปฏิกิริยา",
+        "สร้างพันธะ C=C"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-018",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkanes-cycloalkanes",
+      "subtopic": "แอลเคนและไซโคลแอลเคน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "ผลิตภัณฑ์การเผาไหม้สมบูรณ์ของ hydrocarbon คืออะไร",
+      "explanation": "คาร์บอนถูกออกซิไดส์เป็น CO2 และไฮโดรเจนเป็น H2O เมื่อ O2 เพียงพอ",
+      "misconception": "ละเลยน้ำในสมการเผาไหม้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "CO และ H2",
+        "C และ H2O",
+        "CO2 และ H2O",
+        "CO2 เท่านั้น"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ORM-019",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkanes-cycloalkanes",
+      "subtopic": "แอลเคนและไซโคลแอลเคน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "cyclohexane กับ hex-1-ene มีความสัมพันธ์ใด",
+      "explanation": "ทั้งคู่มีสูตร $\\mathrm{C_6H_{12}}$ แต่หนึ่งเป็นวงและอีกหนึ่งมี C=C",
+      "misconception": "ใช้สูตรทั่วไปสรุปว่าเป็นสารเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เป็นสารเดียวกัน",
+        "มีสูตรโมเลกุลเดียวกันแต่ต่างโครงสร้าง",
+        "มีมวลโมลาร์ต่างกัน 2",
+        "เป็น enantiomers"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-020",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkanes-cycloalkanes",
+      "subtopic": "แอลเคนและไซโคลแอลเคน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ข้อใดเพิ่มความเสถียรของ radical โดยทั่วไป",
+      "explanation": "radical ที่แทนที่มากมักเสถียรขึ้นจาก hyperconjugation และการให้อิเล็กตรอน",
+      "misconception": "เรียงเสถียรภาพ radical ตรงข้ามกับ carbocation",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ alkyl ช่วย hyperconjugation",
+        "ลดจำนวนหมู่ alkyl เสมอ",
+        "เปลี่ยน C เป็น O ทุกกรณี",
+        "ตัดพันธะ sigma ทั้งหมด"
+      ],
+      "correct_index": 0
+    }
+  ]
+}

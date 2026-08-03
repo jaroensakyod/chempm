@@ -1,0 +1,865 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-equilibrium-exam-b05",
+    "title": "สมดุลเคมี — Batch 05 แนว A-Level และ สอวน. ต้นฉบับ 20 ข้อ",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint สมดุลเคมี 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ทั้งหมด"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    },
+    "distribution": {
+      "count": 20,
+      "response": {
+        "multiple_choice": 12,
+        "numeric": 3,
+        "short_answer": 3,
+        "written_solution": 2
+      },
+      "difficulty": {
+        "1": 4,
+        "2": 3,
+        "3": 5,
+        "4": 5,
+        "5": 3
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "EQM-081",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "การเขียนนิพจน์ Kc และ Kp",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1,
+      "stem": "สำหรับ $\\mathrm{H_2(g)+I_2(g)\\rightleftharpoons2HI(g)}$ นิพจน์ $K_c$ คือข้อใด",
+      "explanation": "ผลิตภัณฑ์อยู่ด้านบนและ HI มีเลขชี้กำลัง 2 ตามสัมประสิทธิ์ จึงได้ $K_c=[HI]^2/([H_2][I_2])$",
+      "misconception": "ใช้สัมประสิทธิ์เป็นตัวคูณหรือกลับด้านนิพจน์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$[HI]^2/([H_2][I_2])$",
+        "$2[HI]/([H_2]+[I_2])$",
+        "$[H_2][I_2]/[HI]^2$",
+        "$[HI]/([H_2][I_2])$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-082",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "สมดุลไดนามิกและกราฟอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1,
+      "stem": "ทันทีหลังเติมสารตั้งต้นลงในระบบที่สมดุล โดยปริมาตรคงที่ ข้อใดเกิดขึ้นก่อน",
+      "explanation": "ความเข้มข้นสารตั้งต้นเพิ่มทันทีจึงเพิ่มอัตราไปข้างหน้า ส่วนผลิตภัณฑ์ยังไม่เปลี่ยนในชั่วขณะแรก อัตราย้อนกลับจึงยังเท่าเดิม ก่อนทั้งสองจะปรับจนเท่ากันอีกครั้ง",
+      "misconception": "คิดว่าอัตราทั้งสองต้องเท่ากันตลอดแม้ในช่วงหลังรบกวน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "อัตราไปข้างหน้ากระโดดเพิ่ม ส่วนอัตราย้อนกลับยังไม่เปลี่ยนทันที",
+        "อัตราทั้งสองลดเป็นศูนย์",
+        "K เพิ่มทันที",
+        "อัตราย้อนกลับกระโดดเพิ่มเพียงอย่างเดียว"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-083",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ผลของความเข้มข้นต่อสมดุล",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1,
+      "stem": "ระบบ $\\mathrm{A(aq)\\rightleftharpoons B(aq)}$ อยู่ที่สมดุล หากเติม A โดยอุณหภูมิคงที่ ข้อใดถูกต้อง",
+      "explanation": "$Q=[B]/[A]$ การเติม A เพิ่มตัวส่วนทำให้ Q ลดต่ำกว่า K ระบบจึงเปลี่ยน A เป็น B เพิ่ม ส่วน K คงเดิม",
+      "misconception": "สับสนระหว่าง Q กับ K",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "Q ลดและเกิด B เพิ่ม",
+        "Q เพิ่มและเกิด A เพิ่ม",
+        "K เพิ่ม",
+        "K ลด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-084",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ความสัมพันธ์ระหว่าง Kp และ Kc",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.5,
+      "stem": "ปฏิกิริยาแก๊สข้อใดมี $K_p=K_c$ ที่ทุกอุณหภูมิ",
+      "explanation": "เมื่อ $\\Delta n_{gas}=0$ พจน์ $(RT)^{\\Delta n}=1$ ปฏิกิริยา $\\mathrm{A+B\\rightleftharpoons C+D}$ มีโมลแก๊สสองต่อสองจึง $K_p=K_c$",
+      "misconception": "ดูว่าสัมประสิทธิ์เหมือนกันบางตัวแทนการหาผลรวมแต่ละด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\mathrm{A\\rightleftharpoons2B}$",
+        "$\\mathrm{2A\\rightleftharpoons B}$",
+        "$\\mathrm{A+B\\rightleftharpoons C+D}$",
+        "$\\mathrm{3A\\rightleftharpoons2B}$"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "EQM-085",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ผลของอุณหภูมิต่อสมดุลและค่า K",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 1.5,
+      "stem": "ปฏิกิริยาไปข้างหน้าเป็นดูดความร้อน ข้อมูลใดสอดคล้องเมื่อเพิ่มอุณหภูมิ",
+      "explanation": "เพิ่มอุณหภูมิเอื้อทิศดูดความร้อน จึงเพิ่มสัดส่วนผลิตภัณฑ์และเพิ่ม K ของปฏิกิริยาไปข้างหน้า",
+      "misconception": "พิจารณาเฉพาะอัตราโดยไม่แยกผลต่อองค์ประกอบสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "K ลดและผลิตภัณฑ์ลด",
+        "K เพิ่มและผลิตภัณฑ์ที่สมดุลมีแนวโน้มเพิ่ม",
+        "K คงเดิมแต่ผลิตภัณฑ์เพิ่ม",
+        "K เพิ่มเพราะตัวเร่งทำงานดีขึ้น"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "EQM-086",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "สมดุลต่างวัฏภาค",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "สมดุล $\\mathrm{CaCO_3(s)\\rightleftharpoons CaO(s)+CO_2(g)}$ มีของแข็งทั้งสองชนิดอยู่ หากดึง CO2 ออกบางส่วนที่อุณหภูมิคงที่ ระบบตอบสนองอย่างไร",
+      "explanation": "การดึง CO2 ทำให้ $Q_p=P_{CO_2}<K_p$ จึงเกิดทิศขวา CaCO3 สลายและสร้าง CO2 จนความดันกลับเท่าค่า Kp",
+      "misconception": "คิดว่าของแข็งไม่อยู่ใน K จึงไม่มีทางตอบสนอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "CaCO3 สลายเพิ่มเพื่อสร้าง CO2",
+        "CaO สลายเป็น CaCO3",
+        "ไม่เปลี่ยนเพราะของแข็งไม่อยู่ใน K",
+        "K ลด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-087",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "Reaction quotient Q และทิศทางปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 1.5,
+      "stem": "ระบบหนึ่งมี $Q=K$ ณ ขณะวัด ข้อใดสรุปได้",
+      "explanation": "นิยามของสมดุลเชิงองค์ประกอบคือ Q เท่ากับ K ที่อุณหภูมินั้น ไม่ได้บังคับให้ความเข้มข้นเท่ากันหรือปฏิกิริยาหยุด",
+      "misconception": "ตีความ Q=K เป็น K=1 หรือความเข้มข้นเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ระบบอยู่ที่สมดุลภายใต้เงื่อนไขนั้น",
+        "ความเข้มข้นทุกชนิดเท่ากัน",
+        "K เท่ากับหนึ่ง",
+        "ปฏิกิริยาหยุด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-088",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "การเขียนนิพจน์ Kc และ Kp",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "สำหรับ $\\mathrm{NH_4HS(s)\\rightleftharpoons NH_3(g)+H_2S(g)}$ ข้อใดถูกต้อง",
+      "explanation": "NH4HS เป็นของแข็งบริสุทธิ์จึงตัดออก เหลือผลคูณความดันย่อยของแก๊สสองชนิด",
+      "misconception": "ใช้ความดันรวมแทนผลคูณความดันย่อยหรือใส่ของแข็ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$K_p=P_{NH_3}P_{H_2S}$",
+        "$K_p=P_{NH_3}P_{H_2S}/P_{NH_4HS}$",
+        "$K_p=(P_{NH_3}+P_{H_2S})^2$",
+        "$K_p=P_{NH_4HS}$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "EQM-089",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "การแปลงสมการและค่าคงที่สมดุล",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "ถ้า $\\mathrm{2A\\rightleftharpoons B}$ มี $K=9.00$ ค่าคงที่ของ $\\mathrm{B\\rightleftharpoons2A}$ คือข้อใด",
+      "explanation": "การกลับสมการทำให้นิพจน์กลับเศษส่วน จึงได้ $K_{reverse}=1/K=1/9.00$",
+      "misconception": "เปลี่ยนเครื่องหมาย K หรือถอดรากเพราะเห็นสัมประสิทธิ์ 2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "−9.00",
+        "1/9.00",
+        "3.00",
+        "1/3.00"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "EQM-090",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ผลของความดันและปริมาตรต่อสมดุลแก๊ส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "สำหรับ $\\mathrm{2NO_2(g)\\rightleftharpoons N_2O_4(g)}$ การลดปริมาตรที่อุณหภูมิคงที่ทำให้สมดุลเลื่อนไปทางใด",
+      "explanation": "การลดปริมาตรเพิ่มความดัน ระบบลดผลรบกวนโดยเอื้อด้านที่มีโมลแก๊สน้อยกว่า คือ N2O4 ทางขวา แม้ K จะคงเดิม",
+      "misconception": "คิดว่า K คงเดิมแปลว่าองค์ประกอบไม่เปลี่ยน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ซ้าย เพราะ NO2 เข้มขึ้น",
+        "ขวา เพราะด้านขวามีโมลแก๊สน้อยกว่า",
+        "ไม่เลื่อนเพราะ K คงที่",
+        "บอกไม่ได้"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "EQM-091",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "Ksp และความสามารถละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3,
+      "stem": "เกลือ MX และ $M_2X$ มีค่า $K_{sp}$ เท่ากัน ข้อใดถูกต้องที่สุด",
+      "explanation": "MX มี $K_{sp}=s^2$ ส่วน M2X มี $K_{sp}=(2s)^2(s)=4s^3$ ดังนั้นค่า Ksp เท่ากันไม่ได้แปลว่า s เท่ากัน ต้องแก้ตามสโตอิชิโอเมทรี",
+      "misconception": "ใช้ค่า Ksp เปรียบเทียบสภาพละลายได้โดยไม่ดูสูตรเกลือ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มีสภาพละลายได้เชิงโมลเท่ากันเสมอ",
+        "$M_2X$ ละลายได้น้อยกว่าเสมอ",
+        "ต้องคำนึงถึงสัดส่วนการแตกตัว เพราะความสัมพันธ์ระหว่าง Ksp กับ s ต่างกัน",
+        "เปรียบเทียบไม่ได้เพราะ Ksp ไม่มีความหมาย"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "EQM-092",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ตาราง ICE และการตรวจราก",
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3,
+      "stem": "เมื่อแก้สมการ ICE ได้ราก x สองค่า เกณฑ์ใดสำคัญที่สุดในการเลือกราก",
+      "explanation": "รากทางคณิตศาสตร์ต้องผ่านข้อจำกัดทางกายภาพ ทั้งขอบเขตสโตอิชิโอเมทรี ความเข้มข้นไม่ติดลบ และทิศการเปลี่ยนที่สอดคล้องกับ Q",
+      "misconception": "เลือกเพียงเพราะรากเป็นบวกโดยไม่แทนกลับในตาราง ICE",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เลือกรากที่มีค่ามากกว่า",
+        "เลือกรากบวกเสมอ",
+        "เลือกรากที่ทำให้ความเข้มข้นทุกชนิดไม่ติดลบและสอดคล้องกับทิศที่ Q ทำนาย",
+        "เลือกรากที่ทำให้ K ใกล้หนึ่ง"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "EQN-093",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ผลของอุณหภูมิต่อสมดุลและสมการ van't Hoff",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "ปฏิกิริยาดูดความร้อนมี $\\Delta H^\\circ=+50.0$ kJ mol$^{-1}$ และ $K_1=0.200$ ที่ 300 K จงประมาณ $K_2$ ที่ 330 K โดยใช้ $R=8.314$ J mol$^{-1}$ K$^{-1}$ และ $\\ln(K_2/K_1)=-\\Delta H^\\circ/R(1/T_2-1/T_1)$",
+      "explanation": "แทนค่าได้ $\\ln(K_2/K_1)=-(50000/8.314)(1/330-1/300)=1.822$ ดังนั้น $K_2=0.200e^{1.822}=1.237$ ซึ่งเพิ่มตามการเพิ่มอุณหภูมิของปฏิกิริยาดูดความร้อน",
+      "misconception": "ใช้ kJ กับ R หน่วย J โดยไม่แปลง หรือสลับเครื่องหมายผลต่างอุณหภูมิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1.237,
+        "unit": "",
+        "tolerance": 0.02
+      }
+    },
+    {
+      "id": "EQN-094",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ความสัมพันธ์ระหว่าง Kp และ Kc",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "ปฏิกิริยาแก๊สหนึ่งมี $\\Delta n=-2$, $K_c=1.50\\times10^3$ ที่ 400 K จงหา $K_p$ โดยใช้ $R=0.08206$ L atm mol$^{-1}$ K$^{-1}$",
+      "explanation": "$K_p=K_c(RT)^{-2}=1500/(0.08206\\times400)^2=1.392$",
+      "misconception": "คูณด้วย $(RT)^2$ แทนหารเมื่อเดลตา n ติดลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1.392,
+        "unit": "",
+        "tolerance": 0.02
+      }
+    },
+    {
+      "id": "EQN-095",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "Ksp และสโตอิชิโอเมทรีการละลาย",
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5,
+      "stem": "เกลือ $\\mathrm{M_2X_3(s)\\rightleftharpoons2M^{3+}+3X^{2-}}$ มี $K_{sp}=1.08\\times10^{-18}$ จงหาสภาพละลายได้เชิงโมลในน้ำบริสุทธิ์",
+      "explanation": "ให้สภาพละลายได้เป็น s จะมี $[M^{3+}]=2s$, $[X^{2-}]=3s$ และ $K_{sp}=(2s)^2(3s)^3=108s^5$ ดังนั้น $s=(1.08\\times10^{-18}/108)^{1/5}=1.00\\times10^{-4}$ M",
+      "misconception": "บวกสัมประสิทธิ์เป็นเลขชี้กำลังเดียวหรือใช้ Ksp=s^5 โดยลืมตัวคูณ 108",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.0001,
+        "unit": "M",
+        "tolerance": 0.000002
+      }
+    },
+    {
+      "id": "EQS-096",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "สมดุลไดนามิกและหลักฐานระดับอนุภาค",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3,
+      "stem": "ยกตัวอย่างหลักฐานเชิงทดลองหนึ่งแบบที่แสดงว่าปฏิกิริยายังเกิดทั้งสองทิศแม้ความเข้มข้นรวมคงที่",
+      "explanation": "หลักฐานต้องติดตามอนุภาคหรืออัตราแยกทิศ ไม่ใช่เพียงกราฟความเข้มข้นแบนซึ่งบอกแค่การเปลี่ยนสุทธิเป็นศูนย์",
+      "misconception": "อ้างเพียงว่าความเข้มข้นคงที่เป็นหลักฐานว่าปฏิกิริยายังเกิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ใช้สารติดฉลากไอโซโทปแล้วตรวจพบฉลากแลกเปลี่ยนไปยังชนิดสารอีกด้าน หรือวัดอัตราไปและย้อนกลับพบว่าเท่ากันแต่ไม่เป็นศูนย์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "EQS-097",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ผลของความเข้มข้นต่อสมดุล",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "เหตุใดการเติมสารตั้งต้นจึงเปลี่ยนองค์ประกอบสมดุล แต่ไม่เปลี่ยนค่า K เมื่ออุณหภูมิคงที่",
+      "explanation": "ต้องแยกค่าบอกสภาวะปัจจุบัน Q ออกจากค่ากำหนดสมดุล K การรบกวนเปลี่ยน Q ก่อน ไม่ได้เปลี่ยน K",
+      "misconception": "คิดว่าองค์ประกอบใหม่ต้องมาจาก K ค่าใหม่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "การเติมสารเปลี่ยน Q ให้ต่างจาก K ระบบจึงปรับความเข้มข้นจน Q กลับมาเท่ากับ K ส่วน K เป็นสมบัติของปฏิกิริยาที่อุณหภูมิกำหนด จึงไม่เปลี่ยนจากการเติมสาร",
+        "unit": ""
+      }
+    },
+    {
+      "id": "EQS-098",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "การเขียนนิพจน์ Kc และ Kp",
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "อธิบายว่าทำไมสัมประสิทธิ์ในสมการดุลจึงกลายเป็นเลขชี้กำลังในนิพจน์ K ไม่ใช่ตัวคูณหน้าความเข้มข้น",
+      "explanation": "นิพจน์ K มาจากผลคูณกิจกรรม ไม่ใช่ผลบวกเชิงปริมาณ สัมประสิทธิ์จึงกำหนดกำลังของแต่ละพจน์",
+      "misconception": "จำรูปนิพจน์โดยไม่เชื่อมกับผลคูณกิจกรรมและใช้สัมประสิทธิ์เป็นตัวคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ตามกฎมวลกิริยา กิจกรรมของแต่ละชนิดถูกยกกำลังตามจำนวนหน่วยสโตอิชิโอเมทรีที่เข้าร่วม จึงเกิดผลคูณของกิจกรรมซ้ำกันและเขียนย่อเป็นเลขชี้กำลัง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "EQS-099",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "ผลของความดันและปริมาตรต่อสมดุลแก๊ส",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "ระบบ $\\mathrm{N_2O_4(g)\\rightleftharpoons2NO_2(g)}$ อยู่ที่สมดุลในภาชนะ 2.00 L แล้วถูกอัดทันทีเหลือ 1.00 L ที่อุณหภูมิเดิม จงอธิบายด้วย Q ว่าเหตุใดระบบจึงเลื่อนไปซ้าย",
+      "explanation": "ต้องคำนวณผลของการคูณความเข้มข้นตามเลขชี้กำลัง จึงเห็นว่า Q เพิ่มเป็นสองเท่า ไม่ใช่คงเดิมเพราะทุกชนิดเพิ่มเท่ากัน",
+      "misconception": "คิดว่าทุกความเข้มข้นเพิ่มสองเท่าจึงตัดกันหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "หลังอัด ความดันย่อยหรือความเข้มข้นของแก๊สทุกชนิดเพิ่มเป็นสองเท่า ดังนั้น $Q'=(2[NO_2])^2/(2[N_2O_4])=2Q=2K>K$ ระบบจึงใช้ NO2 สร้าง N2O4 และเลื่อนไปซ้าย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "EQS-100",
+      "unit_id": "equilibrium",
+      "topic": "สมดุลเคมี",
+      "subtopic": "โจทย์ผสมอุณหภูมิและองค์ประกอบสมดุล",
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5,
+      "stem": "ปฏิกิริยา $\\mathrm{A(g)\\rightleftharpoons2B(g)}$ มีค่า K เพิ่มจาก 0.80 เป็น 3.20 เมื่ออุณหภูมิเพิ่ม และที่อุณหภูมิสูงพบสัดส่วน B มากขึ้น จงสรุปเครื่องหมายของ $\\Delta H$ ทิศไปข้างหน้าและอธิบายว่าข้อมูลสองส่วนสอดคล้องกันอย่างไร",
+      "explanation": "K ที่เพิ่มหมายถึงอัตราส่วนกิจกรรมผลิตภัณฑ์ต่อสารตั้งต้นที่สมดุลเพิ่ม ซึ่งตรงกับการพบ B มากขึ้น ทั้งสองเป็นผลเทอร์โมไดนามิกเดียวกัน ไม่ใช่แค่ผลของอัตราเร็ว",
+      "misconception": "สรุปว่าคายความร้อนเพราะอุณหภูมิสูงทำให้ปฏิกิริยาเร็ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "checks": [
+          "chemistry_reasoning",
+          "answer_recalculated",
+          "distractors_or_rubric_checked",
+          "original_wording_checked"
+        ],
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "ผ่านการตรวจรอบแรกโดย Codex; รอเจ้าของยืนยันก่อนเผยแพร่"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "ปฏิกิริยาไปข้างหน้าเป็นดูดความร้อน ($\\Delta H>0$); การเพิ่มอุณหภูมิเอื้อทิศดูดความร้อน ทำให้ K และสัดส่วนผลิตภัณฑ์ B เพิ่มพร้อมกัน",
+        "unit": ""
+      }
+    }
+  ]
+}

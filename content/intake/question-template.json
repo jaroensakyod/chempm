@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "YYYY-MM-DD-topic-name",
+    "title": "ชื่อชุดโจทย์",
+    "created_by": "ชื่อผู้สร้าง",
+    "created_at": "2026-08-02",
+    "status": "draft",
+    "source": {
+      "kind": "original",
+      "label": "แต่งใหม่โดย CHEM P'M",
+      "reference_url": "",
+      "license": "owner_copyright",
+      "commercial_use_confirmed": false,
+      "evidence_note": "อธิบายว่าแต่งใหม่หรือใช้แหล่งใดเพื่อเช็กข้อเท็จจริง"
+    }
+  },
+  "questions": [
+    {
+      "id": "TEMP-001",
+      "unit_id": "mole-stoichiometry",
+      "topic": "โมลและปริมาณสารสัมพันธ์",
+      "subtopic": "โมล อนุภาค และการแปลงหน่วยพื้นฐาน",
+      "tracks": ["core", "alevel", "posn_selection"],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "เขียนโจทย์ต้นฉบับที่นี่ โดยระบุข้อมูลและสิ่งที่ถามให้ครบ",
+      "choices": ["ตัวเลือก ก", "ตัวเลือก ข", "ตัวเลือก ค", "ตัวเลือก ง"],
+      "correct_index": 0,
+      "explanation": "อธิบายแนวคิด วิธีคำนวณ หน่วย และเหตุผลที่ตัวเลือกอื่นไม่ถูกต้อง",
+      "misconception": "ความเข้าใจผิดหลักที่ข้อนี้ต้องการตรวจ",
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": ""
+      }
+    }
+  ]
+}

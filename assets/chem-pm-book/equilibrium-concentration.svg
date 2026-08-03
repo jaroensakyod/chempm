@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Tahoma, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFEFA"/>
+  
+      <text x="42" y="38" font-size="17" font-weight="700" fill="#202B33">สมดุลพลวัต: ค่าคงที่ แต่อัตราไม่หยุด</text>
+      <line x1="92" y1="350" x2="850" y2="350" stroke="#202B33" stroke-width="3"/>
+      <line x1="92" y1="350" x2="92" y2="70" stroke="#202B33" stroke-width="3"/>
+      <text x="810" y="386" font-size="14" fill="#747B7F">เวลา</text>
+      <text x="30" y="88" font-size="14" fill="#747B7F">ความเข้มข้น</text>
+      <path d="M95 101 C210 153 294 208 405 238 C540 274 679 277 850 277" fill="none" stroke="#C86543" stroke-width="7"/>
+      <path d="M95 329 C220 298 303 245 405 214 C536 174 690 172 850 172" fill="none" stroke="#202B33" stroke-width="7"/>
+      <line x1="548" y1="78" x2="548" y2="350" stroke="#DDB75F" stroke-width="3" stroke-dasharray="9 8"/>
+      <text x="564" y="102" font-size="14" font-weight="700" fill="#DDB75F">เข้าสู่สมดุล</text>
+      <text x="708" y="265" font-size="14" font-weight="700" fill="#C86543">สารตั้งต้นคงที่</text>
+      <text x="714" y="160" font-size="14" font-weight="700" fill="#202B33">ผลิตภัณฑ์คงที่</text>
+    
+</svg>

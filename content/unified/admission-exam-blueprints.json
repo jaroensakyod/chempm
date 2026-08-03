@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "policy": "Use official documents only for structure, skills, counts, and timing. Every practice item must be newly written.",
+  "exams": [
+    {
+      "id": "alevel",
+      "label": "A-Level เคมี",
+      "source": { "publisher": "ทปอ. / MyTCAS", "url": "https://www.mytcas.com/blueprint/a-level-65-chem/" },
+      "duration_minutes": 90,
+      "total_questions": 35,
+      "response_shape": {
+        "multiple_choice": { "count": 30, "choices": 5, "points": 75 },
+        "numeric": { "count": 5, "points": 25 }
+      },
+      "sections": [
+        { "id": "properties", "label": "สมบัติของธาตุและสารประกอบ", "official_range": [15, 17], "mock_quota": 16, "units": ["atomic-structure", "periodic-table", "chemical-bonding", "gases", "organic-chemistry", "polymers"] },
+        { "id": "chemical-change", "label": "สมการเคมีและการเปลี่ยนแปลงทางเคมี", "official_range": [15, 17], "mock_quota": 16, "units": ["mole-stoichiometry", "kinetics", "equilibrium", "acid-base", "electrochemistry"] },
+        { "id": "lab-calculation", "label": "ทักษะปฏิบัติการและการคำนวณปริมาณสาร", "official_range": [2, 4], "mock_quota": 3, "units": ["lab-basics", "mole-stoichiometry", "solutions"] }
+      ]
+    },
+    {
+      "id": "nine_subject_chem",
+      "label": "เคมี 9 วิชาสามัญ",
+      "source": { "publisher": "สถาบันทดสอบทางการศึกษาแห่งชาติ (สทศ.)", "url": "https://www.niets.or.th/th/content/view/9745", "reference_year": 2562 },
+      "duration_minutes": 90,
+      "total_questions": 50,
+      "response_shape": { "multiple_choice": { "count": 50, "choices": 5, "points": 100 } },
+      "categories": [
+        { "id": "atom-periodic", "label": "อะตอมและตารางธาตุ", "mock_quota": 5, "units": ["atomic-structure", "periodic-table"] },
+        { "id": "bonding", "label": "พันธะเคมี", "mock_quota": 5, "units": ["chemical-bonding"] },
+        { "id": "element-compounds", "label": "สมบัติของธาตุและสารประกอบ", "mock_quota": 4, "units": ["periodic-table", "industrial-chemistry"] },
+        { "id": "stoichiometry", "label": "ปริมาณสัมพันธ์ในปฏิกิริยาเคมี", "mock_quota": 5, "units": ["mole-stoichiometry", "solutions"] },
+        { "id": "states-gases", "label": "ของแข็ง ของเหลว และแก๊ส", "mock_quota": 4, "units": ["solids-liquids", "gases"] },
+        { "id": "kinetics", "label": "อัตราการเกิดปฏิกิริยาเคมี", "mock_quota": 3, "units": ["kinetics"] },
+        { "id": "equilibrium", "label": "สมดุลเคมี", "mock_quota": 4, "units": ["equilibrium"] },
+        { "id": "acid-base", "label": "กรด-เบส", "mock_quota": 4, "units": ["acid-base"] },
+        { "id": "electrochemistry", "label": "ไฟฟ้าเคมี", "mock_quota": 3, "units": ["electrochemistry"] },
+        { "id": "industrial", "label": "ธาตุและสารประกอบในอุตสาหกรรม", "mock_quota": 3, "units": ["industrial-chemistry"] },
+        { "id": "organic", "label": "เคมีอินทรีย์", "mock_quota": 4, "units": ["organic-chemistry"] },
+        { "id": "petroleum", "label": "เชื้อเพลิงซากดึกดำบรรพ์และผลิตภัณฑ์", "mock_quota": 3, "units": ["petroleum-fuels", "polymers"] },
+        { "id": "biomolecules", "label": "สารชีวโมเลกุล", "mock_quota": 3, "units": ["biomolecules"] }
+      ]
+    }
+  ]
+}

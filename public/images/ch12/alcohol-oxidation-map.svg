@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" font-family="Sarabun, Leelawadee UI, sans-serif">
+  <rect width="1000" height="450" fill="#fffefa"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#c86543"/></marker></defs>
+  <style>.h{font-size:27px;font-weight:700;fill:#203b4d}.k{font-size:15px;font-weight:700;fill:#c86543}.t{font-size:19px;fill:#203b4d}.s{font-size:15px;fill:#687077}.rx{stroke:#c86543;stroke-width:3;marker-end:url(#a)}.base{stroke:#d6d0c5;stroke-width:2}</style>
+  <text x="52" y="48" class="k">OXIDATION LADDER</text><text x="52" y="82" class="h">ตามจำนวนพันธะ C–O ที่เพิ่ม และ C–H ที่ลด</text>
+  <text x="70" y="150" class="k">PRIMARY</text><text x="70" y="205" class="t">R–CH₂OH</text><line x1="190" y1="197" x2="345" y2="197" class="rx"/><text x="230" y="178" class="s">[O] อ่อน</text><text x="375" y="205" class="t">R–CHO</text><line x1="465" y1="197" x2="620" y2="197" class="rx"/><text x="505" y="178" class="s">[O] ต่อ</text><text x="650" y="205" class="t">R–COOH</text>
+  <text x="70" y="285" class="k">SECONDARY</text><text x="70" y="340" class="t">R₂CHOH</text><line x1="190" y1="332" x2="345" y2="332" class="rx"/><text x="245" y="313" class="s">[O]</text><text x="375" y="340" class="t">R₂C=O</text><text x="505" y="340" class="s">หยุดที่ ketone</text>
+  <text x="650" y="285" class="k">TERTIARY</text><text x="650" y="340" class="t">R₃COH</text><line x1="755" y1="332" x2="865" y2="332" class="base"/><text x="890" y="340" class="t">ไม่เกิดง่าย</text>
+  <line x1="52" y1="390" x2="948" y2="390" class="base"/><text x="52" y="422" class="s">เหตุผล: C ที่จับ –OH ต้องมี H ให้ดึงออก จึงเกิด carbonyl ได้โดยไม่ตัดพันธะ C–C</text>
+</svg>

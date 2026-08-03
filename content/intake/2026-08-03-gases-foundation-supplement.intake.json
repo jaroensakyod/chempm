@@ -1,0 +1,1472 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-gases-foundation-supplement",
+    "title": "แก๊สเสริมเป้าหมาย",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์เสริมแต่งใหม่เพื่อปิด target รายบท",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่จากหลักวิชามาตรฐาน ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "GASS-001",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "ideal-gas-law",
+      "subtopic": "ideal gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สอุดมคติ 0.20 mol ที่ 280 K และ 1.00 atm มีปริมาตรกี่ลิตร กำหนด R=0.082057",
+      "misconception": "ใช้หน่วยอุณหภูมิผิดหรือย้าย P ผิดข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "4.6 L",
+        "5.152 L",
+        "4.048 L",
+        "5.704 L"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $V=nRT/P=(0.20)(0.082057)(280)/1.00=4.6 \\mathrm{L}$\n\nจึงเลือกคำตอบ 4.6 L"
+    },
+    {
+      "id": "GASS-002",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "combined-gas-law",
+      "subtopic": "combined gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สที่ความดันคงที่มีปริมาตร 2.05 L ที่ 281 K เมื่ออุณหภูมิเป็น 321 K จะมีปริมาตรกี่ลิตร",
+      "misconception": "ใช้อุณหภูมิเซลเซียสหรือกลับอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "2.621 L",
+        "2.059 L",
+        "2.902 L",
+        "2.34 L"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ $V_1/T_1=V_2/T_2$ จึงได้ $V_2=2.05(321)/281=2.34 \\mathrm{L}$\n\nจึงเลือกคำตอบ 2.34 L"
+    },
+    {
+      "id": "GASS-003",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "dalton-law",
+      "subtopic": "dalton law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ส่วนผสมแก๊สมีความดันย่อย 0.22 และ 0.360 atm จงหาความดันรวม",
+      "misconception": "คูณความดันย่อยเข้าด้วยกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.5104 atm",
+        "0.7192 atm",
+        "0.58 atm",
+        "0.6496 atm"
+      ],
+      "correct_index": 2,
+      "explanation": "กฎของดอลตันให้ $P_T=\\sum P_i=0.22+0.360=0.58 \\mathrm{atm}$\n\nจึงเลือกคำตอบ 0.58 atm"
+    },
+    {
+      "id": "GASS-004",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "gas-density",
+      "subtopic": "gas density",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แก๊สมวลโมลาร์ 31 g mol−1 ที่ 1.0 atm และ 303 K มีความหนาแน่นเท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้มวลโมลาร์เป็นจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "1.546 g L^-1",
+        "1.247 g L^-1",
+        "1.397 g L^-1",
+        "1.097 g L^-1"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้ $d=PM/RT=(1.0)(31)/(0.082057\\times303)=1.247 \\mathrm{g,L^{-1}}$\n\nจึงเลือกคำตอบ 1.247 g L^-1"
+    },
+    {
+      "id": "GASS-005",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "ideal-gas-law",
+      "subtopic": "ideal gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สอุดมคติ 0.24 mol ที่ 288 K และ 1.00 atm มีปริมาตรกี่ลิตร กำหนด R=0.082057",
+      "misconception": "ใช้หน่วยอุณหภูมิผิดหรือย้าย P ผิดข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "5.67 L",
+        "6.35 L",
+        "4.99 L",
+        "7.031 L"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $V=nRT/P=(0.24)(0.082057)(288)/1.00=5.67 \\mathrm{L}$\n\nจึงเลือกคำตอบ 5.67 L"
+    },
+    {
+      "id": "GASS-006",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "combined-gas-law",
+      "subtopic": "combined gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สที่ความดันคงที่มีปริมาตร 2.25 L ที่ 285 K เมื่ออุณหภูมิเป็น 325 K จะมีปริมาตรกี่ลิตร",
+      "misconception": "ใช้อุณหภูมิเซลเซียสหรือกลับอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2.57,
+        "unit": "L",
+        "tolerance": 0.01542
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2.57
+      },
+      "explanation": "ใช้ $V_1/T_1=V_2/T_2$ จึงได้ $V_2=2.25(325)/285=2.57 \\mathrm{L}$\n\nคำตอบ 2.57 L"
+    },
+    {
+      "id": "GASS-007",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "dalton-law",
+      "subtopic": "dalton law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ส่วนผสมแก๊สมีความดันย่อย 0.26 และ 0.380 atm จงหาความดันรวม",
+      "misconception": "คูณความดันย่อยเข้าด้วยกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.64,
+        "unit": "atm",
+        "tolerance": 0.00384
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.64
+      },
+      "explanation": "กฎของดอลตันให้ $P_T=\\sum P_i=0.26+0.380=0.64 \\mathrm{atm}$\n\nคำตอบ 0.64 atm"
+    },
+    {
+      "id": "GASS-008",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "gas-density",
+      "subtopic": "gas density",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แก๊สมวลโมลาร์ 35 g mol−1 ที่ 1.5 atm และ 307 K มีความหนาแน่นเท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้มวลโมลาร์เป็นจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2.084,
+        "unit": "g L^-1",
+        "tolerance": 0.012504000000000001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2.084
+      },
+      "explanation": "ใช้ $d=PM/RT=(1.5)(35)/(0.082057\\times307)=2.084 \\mathrm{g,L^{-1}}$\n\nคำตอบ 2.084 g L^-1"
+    },
+    {
+      "id": "GASS-009",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "ideal-gas-law",
+      "subtopic": "ideal gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สอุดมคติ 0.28 mol ที่ 296 K และ 1.00 atm มีปริมาตรกี่ลิตร กำหนด R=0.082057",
+      "misconception": "ใช้หน่วยอุณหภูมิผิดหรือย้าย P ผิดข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "6.8 L",
+        "unit": ""
+      },
+      "explanation": "ใช้ $V=nRT/P=(0.28)(0.082057)(296)/1.00=6.8 \\mathrm{L}$"
+    },
+    {
+      "id": "GASS-010",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "combined-gas-law",
+      "subtopic": "combined gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สที่ความดันคงที่มีปริมาตร 2.45 L ที่ 289 K เมื่ออุณหภูมิเป็น 329 K จะมีปริมาตรกี่ลิตร",
+      "misconception": "ใช้อุณหภูมิเซลเซียสหรือกลับอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "2.79 L",
+        "unit": ""
+      },
+      "explanation": "2.79 L\n\nเกณฑ์ตรวจคำตอบ: ใช้ $V_1/T_1=V_2/T_2$ จึงได้ $V_2=2.45(329)/289=2.79 \\mathrm{L}$"
+    },
+    {
+      "id": "GASS-011",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "dalton-law",
+      "subtopic": "dalton law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ส่วนผสมแก๊สมีความดันย่อย 0.30 และ 0.400 atm จงหาความดันรวม",
+      "misconception": "คูณความดันย่อยเข้าด้วยกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.616 atm",
+        "0.868 atm",
+        "0.7 atm",
+        "0.784 atm"
+      ],
+      "correct_index": 2,
+      "explanation": "กฎของดอลตันให้ $P_T=\\sum P_i=0.30+0.400=0.7 \\mathrm{atm}$\n\nจึงเลือกคำตอบ 0.7 atm"
+    },
+    {
+      "id": "GASS-012",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "gas-density",
+      "subtopic": "gas density",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แก๊สมวลโมลาร์ 39 g mol−1 ที่ 2.0 atm และ 311 K มีความหนาแน่นเท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้มวลโมลาร์เป็นจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "3.789 g L^-1",
+        "3.056 g L^-1",
+        "3.423 g L^-1",
+        "2.689 g L^-1"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้ $d=PM/RT=(2.0)(39)/(0.082057\\times311)=3.056 \\mathrm{g,L^{-1}}$\n\nจึงเลือกคำตอบ 3.056 g L^-1"
+    },
+    {
+      "id": "GASS-013",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "ideal-gas-law",
+      "subtopic": "ideal gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สอุดมคติ 0.32 mol ที่ 304 K และ 1.00 atm มีปริมาตรกี่ลิตร กำหนด R=0.082057",
+      "misconception": "ใช้หน่วยอุณหภูมิผิดหรือย้าย P ผิดข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "7.98 L",
+        "8.938 L",
+        "7.022 L",
+        "9.895 L"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $V=nRT/P=(0.32)(0.082057)(304)/1.00=7.98 \\mathrm{L}$\n\nจึงเลือกคำตอบ 7.98 L"
+    },
+    {
+      "id": "GASS-014",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "combined-gas-law",
+      "subtopic": "combined gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สที่ความดันคงที่มีปริมาตร 2.65 L ที่ 293 K เมื่ออุณหภูมิเป็น 333 K จะมีปริมาตรกี่ลิตร",
+      "misconception": "ใช้อุณหภูมิเซลเซียสหรือกลับอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "3.371 L",
+        "2.649 L",
+        "3.732 L",
+        "3.01 L"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ $V_1/T_1=V_2/T_2$ จึงได้ $V_2=2.65(333)/293=3.01 \\mathrm{L}$\n\nจึงเลือกคำตอบ 3.01 L"
+    },
+    {
+      "id": "GASS-015",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "dalton-law",
+      "subtopic": "dalton law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ส่วนผสมแก๊สมีความดันย่อย 0.34 และ 0.420 atm จงหาความดันรวม",
+      "misconception": "คูณความดันย่อยเข้าด้วยกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.6688 atm",
+        "0.9424 atm",
+        "0.76 atm",
+        "0.8512 atm"
+      ],
+      "correct_index": 2,
+      "explanation": "กฎของดอลตันให้ $P_T=\\sum P_i=0.34+0.420=0.76 \\mathrm{atm}$\n\nจึงเลือกคำตอบ 0.76 atm"
+    },
+    {
+      "id": "GASS-016",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "gas-density",
+      "subtopic": "gas density",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แก๊สมวลโมลาร์ 43 g mol−1 ที่ 1.0 atm และ 315 K มีความหนาแน่นเท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้มวลโมลาร์เป็นจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1.664,
+        "unit": "g L^-1",
+        "tolerance": 0.009984
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 1.664
+      },
+      "explanation": "ใช้ $d=PM/RT=(1.0)(43)/(0.082057\\times315)=1.664 \\mathrm{g,L^{-1}}$\n\nคำตอบ 1.664 g L^-1"
+    },
+    {
+      "id": "GASS-017",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "ideal-gas-law",
+      "subtopic": "ideal gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สอุดมคติ 0.36 mol ที่ 312 K และ 1.00 atm มีปริมาตรกี่ลิตร กำหนด R=0.082057",
+      "misconception": "ใช้หน่วยอุณหภูมิผิดหรือย้าย P ผิดข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 9.22,
+        "unit": "L",
+        "tolerance": 0.05532000000000001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 9.22
+      },
+      "explanation": "ใช้ $V=nRT/P=(0.36)(0.082057)(312)/1.00=9.22 \\mathrm{L}$\n\nคำตอบ 9.22 L"
+    },
+    {
+      "id": "GASS-018",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "combined-gas-law",
+      "subtopic": "combined gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สที่ความดันคงที่มีปริมาตร 2.85 L ที่ 297 K เมื่ออุณหภูมิเป็น 337 K จะมีปริมาตรกี่ลิตร",
+      "misconception": "ใช้อุณหภูมิเซลเซียสหรือกลับอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 3.23,
+        "unit": "L",
+        "tolerance": 0.01938
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 3.23
+      },
+      "explanation": "ใช้ $V_1/T_1=V_2/T_2$ จึงได้ $V_2=2.85(337)/297=3.23 \\mathrm{L}$\n\nคำตอบ 3.23 L"
+    },
+    {
+      "id": "GASS-019",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "dalton-law",
+      "subtopic": "dalton law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ส่วนผสมแก๊สมีความดันย่อย 0.38 และ 0.440 atm จงหาความดันรวม",
+      "misconception": "คูณความดันย่อยเข้าด้วยกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "0.82 atm",
+        "unit": ""
+      },
+      "explanation": "กฎของดอลตันให้ $P_T=\\sum P_i=0.38+0.440=0.82 \\mathrm{atm}$"
+    },
+    {
+      "id": "GASS-020",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "gas-density",
+      "subtopic": "gas density",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แก๊สมวลโมลาร์ 47 g mol−1 ที่ 1.5 atm และ 319 K มีความหนาแน่นเท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้มวลโมลาร์เป็นจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "2.693 g L^-1",
+        "unit": ""
+      },
+      "explanation": "2.693 g L^-1\n\nเกณฑ์ตรวจคำตอบ: ใช้ $d=PM/RT=(1.5)(47)/(0.082057\\times319)=2.693 \\mathrm{g,L^{-1}}$"
+    },
+    {
+      "id": "GASS-021",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "ideal-gas-law",
+      "subtopic": "ideal gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สอุดมคติ 0.40 mol ที่ 320 K และ 1.00 atm มีปริมาตรกี่ลิตร กำหนด R=0.082057",
+      "misconception": "ใช้หน่วยอุณหภูมิผิดหรือย้าย P ผิดข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "10.5 L",
+        "11.76 L",
+        "9.24 L",
+        "13.02 L"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $V=nRT/P=(0.40)(0.082057)(320)/1.00=10.5 \\mathrm{L}$\n\nจึงเลือกคำตอบ 10.5 L"
+    },
+    {
+      "id": "GASS-022",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "combined-gas-law",
+      "subtopic": "combined gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สที่ความดันคงที่มีปริมาตร 3.05 L ที่ 301 K เมื่ออุณหภูมิเป็น 341 K จะมีปริมาตรกี่ลิตร",
+      "misconception": "ใช้อุณหภูมิเซลเซียสหรือกลับอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "3.875 L",
+        "3.045 L",
+        "4.29 L",
+        "3.46 L"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ $V_1/T_1=V_2/T_2$ จึงได้ $V_2=3.05(341)/301=3.46 \\mathrm{L}$\n\nจึงเลือกคำตอบ 3.46 L"
+    },
+    {
+      "id": "GASS-023",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "dalton-law",
+      "subtopic": "dalton law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ส่วนผสมแก๊สมีความดันย่อย 0.42 และ 0.460 atm จงหาความดันรวม",
+      "misconception": "คูณความดันย่อยเข้าด้วยกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.7744 atm",
+        "1.0912 atm",
+        "0.88 atm",
+        "0.9856 atm"
+      ],
+      "correct_index": 2,
+      "explanation": "กฎของดอลตันให้ $P_T=\\sum P_i=0.42+0.460=0.88 \\mathrm{atm}$\n\nจึงเลือกคำตอบ 0.88 atm"
+    },
+    {
+      "id": "GASS-024",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "gas-density",
+      "subtopic": "gas density",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แก๊สมวลโมลาร์ 51 g mol−1 ที่ 2.0 atm และ 323 K มีความหนาแน่นเท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้มวลโมลาร์เป็นจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "4.772 g L^-1",
+        "3.848 g L^-1",
+        "4.31 g L^-1",
+        "3.386 g L^-1"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้ $d=PM/RT=(2.0)(51)/(0.082057\\times323)=3.848 \\mathrm{g,L^{-1}}$\n\nจึงเลือกคำตอบ 3.848 g L^-1"
+    },
+    {
+      "id": "GASS-025",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "ideal-gas-law",
+      "subtopic": "ideal gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สอุดมคติ 0.44 mol ที่ 328 K และ 1.00 atm มีปริมาตรกี่ลิตร กำหนด R=0.082057",
+      "misconception": "ใช้หน่วยอุณหภูมิผิดหรือย้าย P ผิดข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "11.84 L",
+        "13.26 L",
+        "10.42 L",
+        "14.68 L"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $V=nRT/P=(0.44)(0.082057)(328)/1.00=11.84 \\mathrm{L}$\n\nจึงเลือกคำตอบ 11.84 L"
+    },
+    {
+      "id": "GASS-026",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "combined-gas-law",
+      "subtopic": "combined gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สที่ความดันคงที่มีปริมาตร 3.25 L ที่ 305 K เมื่ออุณหภูมิเป็น 345 K จะมีปริมาตรกี่ลิตร",
+      "misconception": "ใช้อุณหภูมิเซลเซียสหรือกลับอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 3.68,
+        "unit": "L",
+        "tolerance": 0.022080000000000002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 3.68
+      },
+      "explanation": "ใช้ $V_1/T_1=V_2/T_2$ จึงได้ $V_2=3.25(345)/305=3.68 \\mathrm{L}$\n\nคำตอบ 3.68 L"
+    },
+    {
+      "id": "GASS-027",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "dalton-law",
+      "subtopic": "dalton law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ส่วนผสมแก๊สมีความดันย่อย 0.46 และ 0.480 atm จงหาความดันรวม",
+      "misconception": "คูณความดันย่อยเข้าด้วยกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.94,
+        "unit": "atm",
+        "tolerance": 0.00564
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.94
+      },
+      "explanation": "กฎของดอลตันให้ $P_T=\\sum P_i=0.46+0.480=0.94 \\mathrm{atm}$\n\nคำตอบ 0.94 atm"
+    },
+    {
+      "id": "GASS-028",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "gas-density",
+      "subtopic": "gas density",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แก๊สมวลโมลาร์ 55 g mol−1 ที่ 1.0 atm และ 327 K มีความหนาแน่นเท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้มวลโมลาร์เป็นจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2.05,
+        "unit": "g L^-1",
+        "tolerance": 0.012299999999999998
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2.05
+      },
+      "explanation": "ใช้ $d=PM/RT=(1.0)(55)/(0.082057\\times327)=2.05 \\mathrm{g,L^{-1}}$\n\nคำตอบ 2.05 g L^-1"
+    },
+    {
+      "id": "GASS-029",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "ideal-gas-law",
+      "subtopic": "ideal gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สอุดมคติ 0.48 mol ที่ 336 K และ 1.00 atm มีปริมาตรกี่ลิตร กำหนด R=0.082057",
+      "misconception": "ใช้หน่วยอุณหภูมิผิดหรือย้าย P ผิดข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "13.23 L",
+        "unit": ""
+      },
+      "explanation": "ใช้ $V=nRT/P=(0.48)(0.082057)(336)/1.00=13.23 \\mathrm{L}$"
+    },
+    {
+      "id": "GASS-030",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "combined-gas-law",
+      "subtopic": "combined gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สที่ความดันคงที่มีปริมาตร 3.45 L ที่ 309 K เมื่ออุณหภูมิเป็น 349 K จะมีปริมาตรกี่ลิตร",
+      "misconception": "ใช้อุณหภูมิเซลเซียสหรือกลับอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "3.9 L",
+        "unit": ""
+      },
+      "explanation": "3.9 L\n\nเกณฑ์ตรวจคำตอบ: ใช้ $V_1/T_1=V_2/T_2$ จึงได้ $V_2=3.45(349)/309=3.9 \\mathrm{L}$"
+    },
+    {
+      "id": "GASS-031",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "dalton-law",
+      "subtopic": "dalton law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ส่วนผสมแก๊สมีความดันย่อย 0.50 และ 0.500 atm จงหาความดันรวม",
+      "misconception": "คูณความดันย่อยเข้าด้วยกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.88 atm",
+        "1.24 atm",
+        "1 atm",
+        "1.12 atm"
+      ],
+      "correct_index": 2,
+      "explanation": "กฎของดอลตันให้ $P_T=\\sum P_i=0.50+0.500=1 \\mathrm{atm}$\n\nจึงเลือกคำตอบ 1 atm"
+    },
+    {
+      "id": "GASS-032",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "gas-density",
+      "subtopic": "gas density",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แก๊สมวลโมลาร์ 59 g mol−1 ที่ 1.5 atm และ 331 K มีความหนาแน่นเท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้มวลโมลาร์เป็นจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "4.04 g L^-1",
+        "3.258 g L^-1",
+        "3.649 g L^-1",
+        "2.867 g L^-1"
+      ],
+      "correct_index": 1,
+      "explanation": "ใช้ $d=PM/RT=(1.5)(59)/(0.082057\\times331)=3.258 \\mathrm{g,L^{-1}}$\n\nจึงเลือกคำตอบ 3.258 g L^-1"
+    },
+    {
+      "id": "GASS-033",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "ideal-gas-law",
+      "subtopic": "ideal gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สอุดมคติ 0.52 mol ที่ 344 K และ 1.00 atm มีปริมาตรกี่ลิตร กำหนด R=0.082057",
+      "misconception": "ใช้หน่วยอุณหภูมิผิดหรือย้าย P ผิดข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "14.68 L",
+        "16.44 L",
+        "12.92 L",
+        "18.2 L"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $V=nRT/P=(0.52)(0.082057)(344)/1.00=14.68 \\mathrm{L}$\n\nจึงเลือกคำตอบ 14.68 L"
+    },
+    {
+      "id": "GASS-034",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "combined-gas-law",
+      "subtopic": "combined gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สที่ความดันคงที่มีปริมาตร 3.65 L ที่ 313 K เมื่ออุณหภูมิเป็น 353 K จะมีปริมาตรกี่ลิตร",
+      "misconception": "ใช้อุณหภูมิเซลเซียสหรือกลับอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "4.614 L",
+        "3.626 L",
+        "5.109 L",
+        "4.12 L"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ $V_1/T_1=V_2/T_2$ จึงได้ $V_2=3.65(353)/313=4.12 \\mathrm{L}$\n\nจึงเลือกคำตอบ 4.12 L"
+    },
+    {
+      "id": "GASS-035",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "dalton-law",
+      "subtopic": "dalton law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ส่วนผสมแก๊สมีความดันย่อย 0.54 และ 0.520 atm จงหาความดันรวม",
+      "misconception": "คูณความดันย่อยเข้าด้วยกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.933 atm",
+        "1.314 atm",
+        "1.06 atm",
+        "1.187 atm"
+      ],
+      "correct_index": 2,
+      "explanation": "กฎของดอลตันให้ $P_T=\\sum P_i=0.54+0.520=1.06 \\mathrm{atm}$\n\nจึงเลือกคำตอบ 1.06 atm"
+    },
+    {
+      "id": "GASS-036",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "gas-density",
+      "subtopic": "gas density",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แก๊สมวลโมลาร์ 63 g mol−1 ที่ 2.0 atm และ 335 K มีความหนาแน่นเท่าใด กำหนด R=0.082057",
+      "misconception": "ใช้มวลโมลาร์เป็นจำนวนโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4.584,
+        "unit": "g L^-1",
+        "tolerance": 0.027503999999999997
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4.584
+      },
+      "explanation": "ใช้ $d=PM/RT=(2.0)(63)/(0.082057\\times335)=4.584 \\mathrm{g,L^{-1}}$\n\nคำตอบ 4.584 g L^-1"
+    },
+    {
+      "id": "GASS-037",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "ideal-gas-law",
+      "subtopic": "ideal gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สอุดมคติ 0.56 mol ที่ 352 K และ 1.00 atm มีปริมาตรกี่ลิตร กำหนด R=0.082057",
+      "misconception": "ใช้หน่วยอุณหภูมิผิดหรือย้าย P ผิดข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 16.18,
+        "unit": "L",
+        "tolerance": 0.09708
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 16.18
+      },
+      "explanation": "ใช้ $V=nRT/P=(0.56)(0.082057)(352)/1.00=16.18 \\mathrm{L}$\n\nคำตอบ 16.18 L"
+    },
+    {
+      "id": "GASS-038",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "combined-gas-law",
+      "subtopic": "combined gas law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แก๊สที่ความดันคงที่มีปริมาตร 3.85 L ที่ 317 K เมื่ออุณหภูมิเป็น 357 K จะมีปริมาตรกี่ลิตร",
+      "misconception": "ใช้อุณหภูมิเซลเซียสหรือกลับอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4.34,
+        "unit": "L",
+        "tolerance": 0.02604
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4.34
+      },
+      "explanation": "ใช้ $V_1/T_1=V_2/T_2$ จึงได้ $V_2=3.85(357)/317=4.34 \\mathrm{L}$\n\nคำตอบ 4.34 L"
+    },
+    {
+      "id": "GASS-039",
+      "unit_id": "gases",
+      "topic": "แก๊สและสมบัติของแก๊ส",
+      "blueprint_subtopic_id": "dalton-law",
+      "subtopic": "dalton law",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ส่วนผสมแก๊สมีความดันย่อย 0.58 และ 0.540 atm จงหาความดันรวม",
+      "misconception": "คูณความดันย่อยเข้าด้วยกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "1.12 atm",
+        "unit": ""
+      },
+      "explanation": "กฎของดอลตันให้ $P_T=\\sum P_i=0.58+0.540=1.12 \\mathrm{atm}$"
+    }
+  ]
+}

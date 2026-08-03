@@ -1,0 +1,940 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-08-03T11:15:14.841Z",
+  "summary": {
+    "preset_count": 10,
+    "per_unit_presets": 5,
+    "track_presets": 5,
+    "content_ready": 10,
+    "needs_more_content": 0,
+    "publication_ready": 0
+  },
+  "presets": [
+    {
+      "id": "daily-free",
+      "scope": "per_unit",
+      "label": "โจทย์ฟรีรายวัน",
+      "tier": "free",
+      "purpose": "สร้างความสม่ำเสมอและพาคนเข้าคลัง",
+      "track": "core",
+      "requirements": {
+        "question_count": 1,
+        "lesson_units": 0,
+        "topic_breadth": 1,
+        "numeric_count": 0
+      },
+      "format": {
+        "student": true,
+        "tutor": true,
+        "writing_space": "small",
+        "solutions": "next_day"
+      },
+      "evaluation_basis": "ต้องครบภายในบทเดียว ห้ามรวมหลายบท",
+      "selected_unit": {
+        "id": "organic-chemistry",
+        "title": "เคมีอินทรีย์"
+      },
+      "available": {
+        "id": "organic-chemistry",
+        "title": "เคมีอินทรีย์",
+        "questions": 164,
+        "staged_questions": 164,
+        "lesson_units": 1,
+        "topic_breadth": 37,
+        "numeric_questions": 32,
+        "readiness": 100
+      },
+      "content_ready": true,
+      "publication_ready": false,
+      "content_gaps": [],
+      "publication_gaps": [
+        "ยังไม่ยืนยันสิทธิ์เชิงพาณิชย์ของคลังหลัก",
+        "ยังรอครูตรวจเคมี 533 ข้อ",
+        "ยังไม่ผ่าน render QA ของแพ็กนี้"
+      ],
+      "suggested_units": [
+        {
+          "id": "organic-chemistry",
+          "title": "เคมีอินทรีย์",
+          "questions": 164,
+          "staged_questions": 164,
+          "lesson_units": 1,
+          "topic_breadth": 37,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "equilibrium",
+          "title": "สมดุลเคมีและสมดุลการละลาย",
+          "questions": 134,
+          "staged_questions": 134,
+          "lesson_units": 1,
+          "topic_breadth": 63,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "atomic-structure",
+          "title": "โครงสร้างอะตอมและนิวเคลียร์",
+          "questions": 134,
+          "staged_questions": 36,
+          "lesson_units": 1,
+          "topic_breadth": 20,
+          "numeric_questions": 9,
+          "readiness": 100
+        },
+        {
+          "id": "mole-stoichiometry",
+          "title": "โมลและปริมาณสารสัมพันธ์",
+          "questions": 134,
+          "staged_questions": 70,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 18,
+          "readiness": 100
+        },
+        {
+          "id": "periodic-table",
+          "title": "ตารางธาตุและสมบัติของธาตุ",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 2,
+          "readiness": 100
+        }
+      ]
+    },
+    {
+      "id": "lead-magnet",
+      "scope": "track",
+      "label": "ของแจกเก็บรายชื่อ",
+      "tier": "free",
+      "purpose": "ให้ผู้เรียนทดลองคุณภาพก่อนซื้อ",
+      "track": "posn_selection",
+      "requirements": {
+        "question_count": 5,
+        "lesson_units": 0,
+        "topic_breadth": 4,
+        "numeric_count": 0
+      },
+      "format": {
+        "student": true,
+        "tutor": true,
+        "writing_space": "large",
+        "solutions": "detailed"
+      },
+      "evaluation_basis": "นับรวมทั้งเส้นทาง",
+      "selected_unit": null,
+      "available": {
+        "questions": 1246,
+        "staged_questions": 713,
+        "lesson_units": 10,
+        "topic_breadth": 10,
+        "numeric_questions": 150
+      },
+      "content_ready": true,
+      "publication_ready": false,
+      "content_gaps": [],
+      "publication_gaps": [
+        "ยังไม่ยืนยันสิทธิ์เชิงพาณิชย์ของคลังหลัก",
+        "ยังรอครูตรวจเคมี 533 ข้อ",
+        "ยังไม่ผ่าน render QA ของแพ็กนี้"
+      ],
+      "suggested_units": [
+        {
+          "id": "equilibrium",
+          "title": "สมดุลเคมีและสมดุลการละลาย",
+          "questions": 134,
+          "staged_questions": 134,
+          "lesson_units": 1,
+          "topic_breadth": 63,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "atomic-structure",
+          "title": "โครงสร้างอะตอมและนิวเคลียร์",
+          "questions": 134,
+          "staged_questions": 36,
+          "lesson_units": 1,
+          "topic_breadth": 20,
+          "numeric_questions": 9,
+          "readiness": 100
+        },
+        {
+          "id": "mole-stoichiometry",
+          "title": "โมลและปริมาณสารสัมพันธ์",
+          "questions": 134,
+          "staged_questions": 70,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 18,
+          "readiness": 100
+        },
+        {
+          "id": "periodic-table",
+          "title": "ตารางธาตุและสมบัติของธาตุ",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 2,
+          "readiness": 100
+        },
+        {
+          "id": "chemical-bonding",
+          "title": "พันธะเคมีและแรงยึดเหนี่ยว",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 14,
+          "numeric_questions": 8,
+          "readiness": 100
+        }
+      ]
+    },
+    {
+      "id": "diagnostic-30",
+      "scope": "track",
+      "label": "ชุดวัดระดับ 30 ข้อ",
+      "tier": "low_ticket",
+      "purpose": "วัดจุดแข็ง จุดอ่อน และแนะนำบทเรียนต่อ",
+      "track": "posn_selection",
+      "requirements": {
+        "question_count": 30,
+        "lesson_units": 0,
+        "topic_breadth": 6,
+        "numeric_count": 0
+      },
+      "format": {
+        "student": true,
+        "tutor": true,
+        "writing_space": "medium",
+        "solutions": "diagnostic"
+      },
+      "evaluation_basis": "นับรวมทั้งเส้นทาง",
+      "selected_unit": null,
+      "available": {
+        "questions": 1246,
+        "staged_questions": 713,
+        "lesson_units": 10,
+        "topic_breadth": 10,
+        "numeric_questions": 150
+      },
+      "content_ready": true,
+      "publication_ready": false,
+      "content_gaps": [],
+      "publication_gaps": [
+        "ยังไม่ยืนยันสิทธิ์เชิงพาณิชย์ของคลังหลัก",
+        "ยังรอครูตรวจเคมี 533 ข้อ",
+        "ยังไม่ผ่าน render QA ของแพ็กนี้"
+      ],
+      "suggested_units": [
+        {
+          "id": "equilibrium",
+          "title": "สมดุลเคมีและสมดุลการละลาย",
+          "questions": 134,
+          "staged_questions": 134,
+          "lesson_units": 1,
+          "topic_breadth": 63,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "atomic-structure",
+          "title": "โครงสร้างอะตอมและนิวเคลียร์",
+          "questions": 134,
+          "staged_questions": 36,
+          "lesson_units": 1,
+          "topic_breadth": 20,
+          "numeric_questions": 9,
+          "readiness": 100
+        },
+        {
+          "id": "mole-stoichiometry",
+          "title": "โมลและปริมาณสารสัมพันธ์",
+          "questions": 134,
+          "staged_questions": 70,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 18,
+          "readiness": 100
+        },
+        {
+          "id": "periodic-table",
+          "title": "ตารางธาตุและสมบัติของธาตุ",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 2,
+          "readiness": 100
+        },
+        {
+          "id": "chemical-bonding",
+          "title": "พันธะเคมีและแรงยึดเหนี่ยว",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 14,
+          "numeric_questions": 8,
+          "readiness": 100
+        }
+      ]
+    },
+    {
+      "id": "summary-sheet",
+      "scope": "per_unit",
+      "label": "ชีทสรุปรายบท",
+      "tier": "low_ticket",
+      "purpose": "ทบทวนแกนคิด สูตร และจุดพลาดในเวลาสั้น",
+      "track": "core",
+      "requirements": {
+        "question_count": 10,
+        "lesson_units": 1,
+        "topic_breadth": 1,
+        "numeric_count": 0
+      },
+      "format": {
+        "student": true,
+        "tutor": true,
+        "writing_space": "medium",
+        "solutions": "detailed"
+      },
+      "evaluation_basis": "ต้องครบภายในบทเดียว ห้ามรวมหลายบท",
+      "selected_unit": {
+        "id": "organic-chemistry",
+        "title": "เคมีอินทรีย์"
+      },
+      "available": {
+        "id": "organic-chemistry",
+        "title": "เคมีอินทรีย์",
+        "questions": 164,
+        "staged_questions": 164,
+        "lesson_units": 1,
+        "topic_breadth": 37,
+        "numeric_questions": 32,
+        "readiness": 100
+      },
+      "content_ready": true,
+      "publication_ready": false,
+      "content_gaps": [],
+      "publication_gaps": [
+        "ยังไม่ยืนยันสิทธิ์เชิงพาณิชย์ของคลังหลัก",
+        "ยังรอครูตรวจเคมี 533 ข้อ",
+        "ยังไม่ผ่าน render QA ของแพ็กนี้"
+      ],
+      "suggested_units": [
+        {
+          "id": "organic-chemistry",
+          "title": "เคมีอินทรีย์",
+          "questions": 164,
+          "staged_questions": 164,
+          "lesson_units": 1,
+          "topic_breadth": 37,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "equilibrium",
+          "title": "สมดุลเคมีและสมดุลการละลาย",
+          "questions": 134,
+          "staged_questions": 134,
+          "lesson_units": 1,
+          "topic_breadth": 63,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "atomic-structure",
+          "title": "โครงสร้างอะตอมและนิวเคลียร์",
+          "questions": 134,
+          "staged_questions": 36,
+          "lesson_units": 1,
+          "topic_breadth": 20,
+          "numeric_questions": 9,
+          "readiness": 100
+        },
+        {
+          "id": "mole-stoichiometry",
+          "title": "โมลและปริมาณสารสัมพันธ์",
+          "questions": 134,
+          "staged_questions": 70,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 18,
+          "readiness": 100
+        },
+        {
+          "id": "periodic-table",
+          "title": "ตารางธาตุและสมบัติของธาตุ",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 2,
+          "readiness": 100
+        }
+      ]
+    },
+    {
+      "id": "mini-course",
+      "scope": "per_unit",
+      "label": "คอร์สราคาถูกรายบท",
+      "tier": "low_ticket",
+      "purpose": "เนื้อหากระชับพร้อมแบบฝึกไล่ระดับ",
+      "track": "core",
+      "requirements": {
+        "question_count": 30,
+        "lesson_units": 1,
+        "topic_breadth": 3,
+        "numeric_count": 0
+      },
+      "format": {
+        "student": true,
+        "tutor": true,
+        "writing_space": "large",
+        "solutions": "worked"
+      },
+      "evaluation_basis": "ต้องครบภายในบทเดียว ห้ามรวมหลายบท",
+      "selected_unit": {
+        "id": "organic-chemistry",
+        "title": "เคมีอินทรีย์"
+      },
+      "available": {
+        "id": "organic-chemistry",
+        "title": "เคมีอินทรีย์",
+        "questions": 164,
+        "staged_questions": 164,
+        "lesson_units": 1,
+        "topic_breadth": 37,
+        "numeric_questions": 32,
+        "readiness": 100
+      },
+      "content_ready": true,
+      "publication_ready": false,
+      "content_gaps": [],
+      "publication_gaps": [
+        "ยังไม่ยืนยันสิทธิ์เชิงพาณิชย์ของคลังหลัก",
+        "ยังรอครูตรวจเคมี 533 ข้อ",
+        "ยังไม่ผ่าน render QA ของแพ็กนี้"
+      ],
+      "suggested_units": [
+        {
+          "id": "organic-chemistry",
+          "title": "เคมีอินทรีย์",
+          "questions": 164,
+          "staged_questions": 164,
+          "lesson_units": 1,
+          "topic_breadth": 37,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "equilibrium",
+          "title": "สมดุลเคมีและสมดุลการละลาย",
+          "questions": 134,
+          "staged_questions": 134,
+          "lesson_units": 1,
+          "topic_breadth": 63,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "atomic-structure",
+          "title": "โครงสร้างอะตอมและนิวเคลียร์",
+          "questions": 134,
+          "staged_questions": 36,
+          "lesson_units": 1,
+          "topic_breadth": 20,
+          "numeric_questions": 9,
+          "readiness": 100
+        },
+        {
+          "id": "mole-stoichiometry",
+          "title": "โมลและปริมาณสารสัมพันธ์",
+          "questions": 134,
+          "staged_questions": 70,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 18,
+          "readiness": 100
+        },
+        {
+          "id": "periodic-table",
+          "title": "ตารางธาตุและสมบัติของธาตุ",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 2,
+          "readiness": 100
+        }
+      ]
+    },
+    {
+      "id": "topic-workbook",
+      "scope": "per_unit",
+      "label": "ตะลุยโจทย์รายบท",
+      "tier": "core_product",
+      "purpose": "ฝึกจากพื้นฐานถึงโจทย์ยากในหัวข้อเดียว",
+      "track": "posn_selection",
+      "requirements": {
+        "question_count": 80,
+        "lesson_units": 1,
+        "topic_breadth": 6,
+        "numeric_count": 0
+      },
+      "format": {
+        "student": true,
+        "tutor": true,
+        "writing_space": "large",
+        "solutions": "worked"
+      },
+      "evaluation_basis": "ต้องครบภายในบทเดียว ห้ามรวมหลายบท",
+      "selected_unit": {
+        "id": "equilibrium",
+        "title": "สมดุลเคมีและสมดุลการละลาย"
+      },
+      "available": {
+        "id": "equilibrium",
+        "title": "สมดุลเคมีและสมดุลการละลาย",
+        "questions": 134,
+        "staged_questions": 134,
+        "lesson_units": 1,
+        "topic_breadth": 63,
+        "numeric_questions": 32,
+        "readiness": 100
+      },
+      "content_ready": true,
+      "publication_ready": false,
+      "content_gaps": [],
+      "publication_gaps": [
+        "ยังไม่ยืนยันสิทธิ์เชิงพาณิชย์ของคลังหลัก",
+        "ยังรอครูตรวจเคมี 533 ข้อ",
+        "ยังไม่ผ่าน render QA ของแพ็กนี้"
+      ],
+      "suggested_units": [
+        {
+          "id": "equilibrium",
+          "title": "สมดุลเคมีและสมดุลการละลาย",
+          "questions": 134,
+          "staged_questions": 134,
+          "lesson_units": 1,
+          "topic_breadth": 63,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "atomic-structure",
+          "title": "โครงสร้างอะตอมและนิวเคลียร์",
+          "questions": 134,
+          "staged_questions": 36,
+          "lesson_units": 1,
+          "topic_breadth": 20,
+          "numeric_questions": 9,
+          "readiness": 100
+        },
+        {
+          "id": "mole-stoichiometry",
+          "title": "โมลและปริมาณสารสัมพันธ์",
+          "questions": 134,
+          "staged_questions": 70,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 18,
+          "readiness": 100
+        },
+        {
+          "id": "periodic-table",
+          "title": "ตารางธาตุและสมบัติของธาตุ",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 2,
+          "readiness": 100
+        },
+        {
+          "id": "chemical-bonding",
+          "title": "พันธะเคมีและแรงยึดเหนี่ยว",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 14,
+          "numeric_questions": 8,
+          "readiness": 100
+        }
+      ]
+    },
+    {
+      "id": "posn-selection-mock",
+      "scope": "track",
+      "label": "Mock คัดเลือก สอวน.",
+      "tier": "core_product",
+      "purpose": "จำลองการตัดสินใจภายใต้เวลา โดยปรับจำนวนข้อให้ตรงศูนย์สอบได้",
+      "track": "posn_selection",
+      "requirements": {
+        "question_count": 50,
+        "lesson_units": 0,
+        "topic_breadth": 8,
+        "numeric_count": 0
+      },
+      "format": {
+        "student": true,
+        "tutor": true,
+        "writing_space": "answer_sheet",
+        "solutions": "worked",
+        "configurable_count": true
+      },
+      "evaluation_basis": "นับรวมทั้งเส้นทาง",
+      "selected_unit": null,
+      "available": {
+        "questions": 1246,
+        "staged_questions": 713,
+        "lesson_units": 10,
+        "topic_breadth": 10,
+        "numeric_questions": 150
+      },
+      "content_ready": true,
+      "publication_ready": false,
+      "content_gaps": [],
+      "publication_gaps": [
+        "ยังไม่ยืนยันสิทธิ์เชิงพาณิชย์ของคลังหลัก",
+        "ยังรอครูตรวจเคมี 533 ข้อ",
+        "ยังไม่ผ่าน render QA ของแพ็กนี้"
+      ],
+      "suggested_units": [
+        {
+          "id": "equilibrium",
+          "title": "สมดุลเคมีและสมดุลการละลาย",
+          "questions": 134,
+          "staged_questions": 134,
+          "lesson_units": 1,
+          "topic_breadth": 63,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "atomic-structure",
+          "title": "โครงสร้างอะตอมและนิวเคลียร์",
+          "questions": 134,
+          "staged_questions": 36,
+          "lesson_units": 1,
+          "topic_breadth": 20,
+          "numeric_questions": 9,
+          "readiness": 100
+        },
+        {
+          "id": "mole-stoichiometry",
+          "title": "โมลและปริมาณสารสัมพันธ์",
+          "questions": 134,
+          "staged_questions": 70,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 18,
+          "readiness": 100
+        },
+        {
+          "id": "periodic-table",
+          "title": "ตารางธาตุและสมบัติของธาตุ",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 2,
+          "readiness": 100
+        },
+        {
+          "id": "chemical-bonding",
+          "title": "พันธะเคมีและแรงยึดเหนี่ยว",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 14,
+          "numeric_questions": 8,
+          "readiness": 100
+        }
+      ]
+    },
+    {
+      "id": "alevel-official-shape",
+      "scope": "track",
+      "label": "Mock A-Level 35 ข้อ",
+      "tier": "core_product",
+      "purpose": "ยึดโครงปัจจุบัน 30 ปรนัยและ 5 ระบายตัวเลข ภายใน 90 นาที",
+      "track": "alevel",
+      "requirements": {
+        "question_count": 35,
+        "multiple_choice_count": 30,
+        "numeric_count": 5,
+        "lesson_units": 0,
+        "topic_breadth": 10
+      },
+      "format": {
+        "student": true,
+        "tutor": true,
+        "writing_space": "answer_sheet",
+        "solutions": "worked",
+        "time_minutes": 90
+      },
+      "evaluation_basis": "นับรวมทั้งเส้นทาง",
+      "selected_unit": null,
+      "available": {
+        "questions": 1752,
+        "staged_questions": 1279,
+        "lesson_units": 14,
+        "topic_breadth": 14,
+        "numeric_questions": 270
+      },
+      "content_ready": true,
+      "publication_ready": false,
+      "content_gaps": [],
+      "publication_gaps": [
+        "ยังไม่ยืนยันสิทธิ์เชิงพาณิชย์ของคลังหลัก",
+        "ยังรอครูตรวจเคมี 533 ข้อ",
+        "ยังไม่ผ่าน render QA ของแพ็กนี้"
+      ],
+      "suggested_units": [
+        {
+          "id": "organic-chemistry",
+          "title": "เคมีอินทรีย์",
+          "questions": 164,
+          "staged_questions": 164,
+          "lesson_units": 1,
+          "topic_breadth": 37,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "equilibrium",
+          "title": "สมดุลเคมีและสมดุลการละลาย",
+          "questions": 134,
+          "staged_questions": 134,
+          "lesson_units": 1,
+          "topic_breadth": 63,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "atomic-structure",
+          "title": "โครงสร้างอะตอมและนิวเคลียร์",
+          "questions": 134,
+          "staged_questions": 36,
+          "lesson_units": 1,
+          "topic_breadth": 20,
+          "numeric_questions": 9,
+          "readiness": 100
+        },
+        {
+          "id": "mole-stoichiometry",
+          "title": "โมลและปริมาณสารสัมพันธ์",
+          "questions": 134,
+          "staged_questions": 70,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 18,
+          "readiness": 100
+        },
+        {
+          "id": "periodic-table",
+          "title": "ตารางธาตุและสมบัติของธาตุ",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 2,
+          "readiness": 100
+        }
+      ]
+    },
+    {
+      "id": "nine-subject-official-shape",
+      "scope": "track",
+      "label": "Mock เคมี 9 วิชาสามัญ 50 ข้อ",
+      "tier": "core_product",
+      "purpose": "จำลองข้อสอบเคมี 9 วิชาสามัญ 50 ข้อ 5 ตัวเลือก ภายใน 90 นาที",
+      "track": "nine_subject_chem",
+      "requirements": {
+        "question_count": 50,
+        "multiple_choice_count": 50,
+        "numeric_count": 0,
+        "lesson_units": 0,
+        "topic_breadth": 13
+      },
+      "format": {
+        "student": true,
+        "tutor": true,
+        "writing_space": "answer_sheet",
+        "solutions": "worked",
+        "time_minutes": 90,
+        "choices_per_question": 5
+      },
+      "evaluation_basis": "นับรวมทั้งเส้นทาง",
+      "selected_unit": null,
+      "available": {
+        "questions": 1898,
+        "staged_questions": 1434,
+        "lesson_units": 16,
+        "topic_breadth": 16,
+        "numeric_questions": 252
+      },
+      "content_ready": true,
+      "publication_ready": false,
+      "content_gaps": [],
+      "publication_gaps": [
+        "ยังไม่ยืนยันสิทธิ์เชิงพาณิชย์ของคลังหลัก",
+        "ยังรอครูตรวจเคมี 533 ข้อ",
+        "ยังไม่ผ่าน render QA ของแพ็กนี้"
+      ],
+      "suggested_units": [
+        {
+          "id": "organic-chemistry",
+          "title": "เคมีอินทรีย์",
+          "questions": 164,
+          "staged_questions": 164,
+          "lesson_units": 1,
+          "topic_breadth": 37,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "equilibrium",
+          "title": "สมดุลเคมีและสมดุลการละลาย",
+          "questions": 134,
+          "staged_questions": 134,
+          "lesson_units": 1,
+          "topic_breadth": 63,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "atomic-structure",
+          "title": "โครงสร้างอะตอมและนิวเคลียร์",
+          "questions": 134,
+          "staged_questions": 36,
+          "lesson_units": 1,
+          "topic_breadth": 20,
+          "numeric_questions": 9,
+          "readiness": 100
+        },
+        {
+          "id": "mole-stoichiometry",
+          "title": "โมลและปริมาณสารสัมพันธ์",
+          "questions": 134,
+          "staged_questions": 70,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 18,
+          "readiness": 100
+        },
+        {
+          "id": "periodic-table",
+          "title": "ตารางธาตุและสมบัติของธาตุ",
+          "questions": 134,
+          "staged_questions": 74,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 2,
+          "readiness": 100
+        }
+      ]
+    },
+    {
+      "id": "full-chapter-book",
+      "scope": "per_unit",
+      "label": "หนังสือเนื้อหาเต็มรายบท",
+      "tier": "premium",
+      "purpose": "บทเรียนเต็ม ตัวอย่าง แบบฝึก และเฉลยคู่ขนาน",
+      "track": "posn_camp",
+      "requirements": {
+        "question_count": 120,
+        "lesson_units": 1,
+        "topic_breadth": 8,
+        "numeric_count": 0
+      },
+      "format": {
+        "student": true,
+        "tutor": true,
+        "writing_space": "large",
+        "solutions": "worked"
+      },
+      "evaluation_basis": "ต้องครบภายในบทเดียว ห้ามรวมหลายบท",
+      "selected_unit": {
+        "id": "organic-chemistry",
+        "title": "เคมีอินทรีย์"
+      },
+      "available": {
+        "id": "organic-chemistry",
+        "title": "เคมีอินทรีย์",
+        "questions": 164,
+        "staged_questions": 164,
+        "lesson_units": 1,
+        "topic_breadth": 37,
+        "numeric_questions": 32,
+        "readiness": 100
+      },
+      "content_ready": true,
+      "publication_ready": false,
+      "content_gaps": [],
+      "publication_gaps": [
+        "ยังไม่ยืนยันสิทธิ์เชิงพาณิชย์ของคลังหลัก",
+        "ยังรอครูตรวจเคมี 533 ข้อ",
+        "ยังไม่ผ่าน render QA ของแพ็กนี้"
+      ],
+      "suggested_units": [
+        {
+          "id": "organic-chemistry",
+          "title": "เคมีอินทรีย์",
+          "questions": 164,
+          "staged_questions": 164,
+          "lesson_units": 1,
+          "topic_breadth": 37,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "inorganic-advanced",
+          "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน",
+          "questions": 150,
+          "staged_questions": 150,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 30,
+          "readiness": 100
+        },
+        {
+          "id": "equilibrium",
+          "title": "สมดุลเคมีและสมดุลการละลาย",
+          "questions": 134,
+          "staged_questions": 134,
+          "lesson_units": 1,
+          "topic_breadth": 63,
+          "numeric_questions": 32,
+          "readiness": 100
+        },
+        {
+          "id": "atomic-structure",
+          "title": "โครงสร้างอะตอมและนิวเคลียร์",
+          "questions": 134,
+          "staged_questions": 36,
+          "lesson_units": 1,
+          "topic_breadth": 20,
+          "numeric_questions": 9,
+          "readiness": 100
+        },
+        {
+          "id": "mole-stoichiometry",
+          "title": "โมลและปริมาณสารสัมพันธ์",
+          "questions": 134,
+          "staged_questions": 70,
+          "lesson_units": 1,
+          "topic_breadth": 15,
+          "numeric_questions": 18,
+          "readiness": 100
+        }
+      ]
+    }
+  ]
+}

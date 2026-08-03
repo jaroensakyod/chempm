@@ -1,0 +1,35 @@
+{
+  "files": [
+    "2026-08-03-polymers-b01.intake.json",
+    "2026-08-03-polymers-b02.intake.json",
+    "2026-08-03-polymers-b03.intake.json",
+    "2026-08-03-polymers-b04.intake.json"
+  ],
+  "total": 80,
+  "response_types": {
+    "multiple_choice": 40,
+    "numeric": 20,
+    "short_answer": 10,
+    "written_solution": 10
+  },
+  "difficulty": {
+    "1": 10,
+    "2": 20,
+    "3": 20,
+    "4": 20,
+    "5": 10
+  },
+  "subtopics": {
+    "fundamentals-repeat-unit": 8,
+    "addition-polymerization": 8,
+    "condensation-polymerization": 8,
+    "chain-architecture": 8,
+    "molar-mass-distribution": 8,
+    "thermal-properties": 8,
+    "copolymer-architecture": 8,
+    "natural-biopolymers": 8,
+    "materials-circularity": 8,
+    "data-material-design": 8
+  },
+  "errors": []
+}

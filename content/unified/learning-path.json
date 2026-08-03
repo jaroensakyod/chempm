@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "mastery_threshold": 75,
+  "minimum_attempts_for_mastery": 5,
+  "units": [
+    { "id": "lab-basics", "order": 1, "prerequisites": [], "repair": "ทบทวนเลขนัยสำคัญ หน่วย การอ่านอุปกรณ์ และความปลอดภัย" },
+    { "id": "atomic-structure", "order": 2, "prerequisites": ["lab-basics"], "repair": "แยกเลขอะตอม มวล ไอโซโทป และการจัดเรียงอิเล็กตรอนให้แม่น" },
+    { "id": "periodic-table", "order": 3, "prerequisites": ["atomic-structure"], "repair": "โยง electronic configuration เข้ากับแนวโน้มสมบัติธาตุ" },
+    { "id": "chemical-bonding", "order": 4, "prerequisites": ["atomic-structure", "periodic-table"], "repair": "ฝึก Lewis, formal charge, VSEPR, polarity และแรงยึดเหนี่ยวเป็นลำดับ" },
+    { "id": "mole-stoichiometry", "order": 5, "prerequisites": ["lab-basics"], "repair": "ตั้งหน่วยและอัตราส่วนโมลก่อนแทนตัวเลขทุกครั้ง" },
+    { "id": "gases", "order": 6, "prerequisites": ["mole-stoichiometry"], "repair": "จัดหน่วย P–V–T แล้วเลือกกฎแก๊สจากตัวแปรที่คงที่" },
+    { "id": "solutions", "order": 7, "prerequisites": ["mole-stoichiometry"], "repair": "แยกตัวถูกละลาย/สารละลาย และฝึกแปลงหน่วยความเข้มข้น" },
+    { "id": "solids-liquids", "order": 8, "prerequisites": ["chemical-bonding"], "repair": "โยงแรงยึดเหนี่ยวกับสมบัติของเหลว ผลึก และแผนภาพวัฏภาค" },
+    { "id": "thermochemistry", "order": 9, "prerequisites": ["mole-stoichiometry"], "repair": "กำหนดระบบ เครื่องหมาย q/ΔH และฐานต่อโมลก่อนคำนวณ" },
+    { "id": "kinetics", "order": 10, "prerequisites": ["mole-stoichiometry"], "repair": "อ่านตารางอัตรา แยกอันดับปฏิกิริยา k และกลไกจากหลักฐาน" },
+    { "id": "equilibrium", "order": 11, "prerequisites": ["mole-stoichiometry", "solutions"], "repair": "เขียน K/Q และตาราง ICE ให้ครบก่อนตัดสินทิศทาง" },
+    { "id": "acid-base", "order": 12, "prerequisites": ["equilibrium", "solutions"], "repair": "จำแนกชนิดสารและช่วงไทเทรตก่อนเลือกสมการ pH" },
+    { "id": "electrochemistry", "order": 13, "prerequisites": ["mole-stoichiometry", "equilibrium"], "repair": "ดุลครึ่งปฏิกิริยา ระบุ anode/cathode แล้วจึงคำนวณ E หรือปริมาณไฟฟ้า" },
+    { "id": "organic-chemistry", "order": 14, "prerequisites": ["chemical-bonding", "acid-base"], "repair": "อ่านโครงสร้าง หมู่ฟังก์ชัน stereochemistry และเส้นทางปฏิกิริยาจาก electron flow" },
+    { "id": "polymers", "order": 15, "prerequisites": ["organic-chemistry"], "repair": "ย้อนจากหน่วยซ้ำไป monomer และโยงโครงสร้างกับสมบัติ" },
+    { "id": "inorganic-advanced", "order": 16, "prerequisites": ["periodic-table", "chemical-bonding", "equilibrium"], "repair": "เริ่มจาก oxidation state และ d count ก่อน geometry, CFT, สี และแม่เหล็ก" },
+    { "id": "analytical-chemistry", "order": 17, "prerequisites": ["lab-basics", "solutions", "acid-base", "equilibrium"], "repair": "ตรวจ sampling, calibration, blank, uncertainty และหน่วยของผลรายงาน" }
+  ]
+}

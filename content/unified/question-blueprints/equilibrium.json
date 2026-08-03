@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "unit_id": "equilibrium",
+  "title": "Blueprint คลังโจทย์สมดุลเคมี",
+  "target_questions": 120,
+  "copyright_policy": "ใช้หลักสูตรและแนวทักษะเป็นแผนที่ เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+  "subtopic_quotas": [
+    { "id": "dynamic-equilibrium", "label": "สมดุลไดนามิกและกราฟ", "target": 8 },
+    { "id": "kc-kp-expression", "label": "การเขียนนิพจน์ Kc และ Kp", "target": 12 },
+    { "id": "equation-transform", "label": "การแปลงสมการและค่า K", "target": 8 },
+    { "id": "reaction-quotient", "label": "Q และทิศทางปฏิกิริยา", "target": 10 },
+    { "id": "ice-table", "label": "ตาราง ICE และองค์ประกอบสมดุล", "target": 20 },
+    { "id": "concentration-shift", "label": "ผลของความเข้มข้น", "target": 8 },
+    { "id": "pressure-volume", "label": "ความดัน ปริมาตร และแก๊สเฉื่อย", "target": 10 },
+    { "id": "temperature", "label": "อุณหภูมิและการเปลี่ยนค่า K", "target": 8 },
+    { "id": "kp-kc-relation", "label": "ความสัมพันธ์ Kp และ Kc", "target": 8 },
+    { "id": "heterogeneous", "label": "สมดุลต่างวัฏภาค", "target": 6 },
+    { "id": "ksp-solubility", "label": "Ksp และความสามารถละลาย", "target": 10 },
+    { "id": "common-ion-precipitation", "label": "ไอออนร่วมและการเกิดตะกอน", "target": 6 },
+    { "id": "mixed-synthesis", "label": "โจทย์ผสมหลายแนวคิดและวิเคราะห์ข้อผิดพลาด", "target": 6 }
+  ],
+  "difficulty_quotas": [
+    { "difficulty": 1, "target": 12 },
+    { "difficulty": 2, "target": 24 },
+    { "difficulty": 3, "target": 36 },
+    { "difficulty": 4, "target": 30 },
+    { "difficulty": 5, "target": 18 }
+  ],
+  "response_type_quotas": [
+    { "response_type": "multiple_choice", "target": 60 },
+    { "response_type": "numeric", "target": 30 },
+    { "response_type": "short_answer", "target": 15 },
+    { "response_type": "written_solution", "target": 15 }
+  ],
+  "batch_plan": [
+    { "batch": 1, "range": "001-015", "purpose": "แกนแนวคิดและการคำนวณพื้นฐาน", "status": "created" },
+    { "batch": 2, "range": "016-040", "purpose": "ขยาย K, Q, ความดัน, Kp/Kc, Ksp และคำตอบเขียน", "status": "created" },
+    { "batch": 3, "range": "041-060", "purpose": "ICE หลายขั้นและสมดุลผสม", "status": "created" },
+    { "batch": 4, "range": "061-080", "purpose": "โจทย์ข้อมูลทดลอง กราฟ และตาราง", "status": "created" },
+    { "batch": 5, "range": "081-100", "purpose": "A-Level และคัดเลือก สอวน. แบบแต่งใหม่", "status": "created" },
+    { "batch": 6, "range": "101-120", "purpose": "ระดับยาก ข้ามบท และ remediation", "status": "created" }
+  ]
+}

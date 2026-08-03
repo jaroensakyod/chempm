@@ -1,0 +1,736 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-polymers-b01",
+    "title": "พอลิเมอร์ — Batch 01 ข้อ 001–020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint พอลิเมอร์ 80 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีพอลิเมอร์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "POL-001",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "fundamentals-repeat-unit",
+      "subtopic": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ข้อใดอธิบายคำว่า “หน่วยซ้ำ” ได้ถูกต้องที่สุด",
+      "explanation": "หน่วยซ้ำคือส่วนโครงสร้างที่เมื่อเลื่อนไปตามสายแล้วพบรูปแบบเดิมซ้ำ โดยพันธะที่ผ่านวงเล็บต้องต่อกับหน่วยข้างเคียงได้จริง",
+      "misconception": "คิดว่าหน่วยซ้ำต้องเท่ากับมอนอเมอร์ทุกอะตอมเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "โมเลกุลตัวเร่งปฏิกิริยา",
+        "ส่วนโครงสร้างที่ต่อซ้ำตามสายพอลิเมอร์",
+        "มอนอเมอร์ที่ยังไม่ทำปฏิกิริยา",
+        "หมู่ปลายสายเท่านั้น"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "POL-002",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "fundamentals-repeat-unit",
+      "subtopic": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "พอลิเมอร์ที่เกิดจากมอนอเมอร์ชนิดเดียวเรียกว่าอะไร",
+      "explanation": "เกณฑ์นี้นับชนิดมอนอเมอร์ โฮโมพอลิเมอร์ใช้มอนอเมอร์ชนิดเดียว ส่วนโคพอลิเมอร์ใช้มากกว่าหนึ่งชนิด",
+      "misconception": "สับสนเกณฑ์ชนิดมอนอเมอร์กับเกณฑ์การตอบสนองต่อความร้อน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "โฮโมพอลิเมอร์",
+        "โคพอลิเมอร์",
+        "เทอร์มอเซต",
+        "คอมโพสิต"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-003",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "fundamentals-repeat-unit",
+      "subtopic": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุใดวงเล็บของหน่วยซ้ำต้องมีพันธะตัดผ่านทั้งด้านซ้ายและขวา",
+      "explanation": "พันธะที่ตัดผ่านวงเล็บเป็นจุดเชื่อมต่อของหน่วยซ้ำ จึงต้องทำให้เมื่อนำหลายหน่วยมาต่อกันแล้ววาเลนซ์ถูกต้อง",
+      "misconception": "ใส่วงเล็บรอบสูตรโมเลกุลโดยไม่ตรวจจุดต่อสาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เพื่อแสดงประจุ",
+        "เพื่อแสดงว่าส่วนนี้ต่อกับหน่วยก่อนและหน่วยถัดไป",
+        "เพื่อบอกจำนวนมอนอเมอร์คงเหลือ",
+        "เพื่อแทนพันธะไฮโดรเจน"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "POL-004",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "fundamentals-repeat-unit",
+      "subtopic": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับพอลิเมอร์หนึ่งตัวอย่าง",
+      "explanation": "ตัวอย่างพอลิเมอร์ทั่วไปมีการกระจายความยาวสาย จึงใช้มวลโมเลกุลเฉลี่ยหลายแบบอธิบาย",
+      "misconception": "นำแนวคิดสารบริสุทธิ์โมเลกุลเล็กมาใช้กับพอลิเมอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ทุกสายต้องยาวเท่ากัน",
+        "มีมวลโมเลกุลค่าเดียวเสมอ",
+        "มักประกอบด้วยสายหลายขนาด",
+        "ค่า Mn ต้องมากกว่า Mw"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "POL-005",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "fundamentals-repeat-unit",
+      "subtopic": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "พอลิเอทิลีนมี $M_n=112{,}000\\ \\mathrm{g\\,mol^{-1}}$ และมวลหน่วยซ้ำ $M_0=28.0\\ \\mathrm{g\\,mol^{-1}}$ จงหา $X_n$",
+      "explanation": "ใช้ความสัมพันธ์\n\n$$\nX_n=\\frac{M_n}{M_0}=\\frac{112{,}000}{28.0}=4{,}000\n$$",
+      "misconception": "ใช้มวลของมอนอเมอร์เป็นกรัมแทนมวลโมลาร์ของหน่วยซ้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 4000,
+        "unit": "",
+        "tolerance": 1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4000
+      }
+    },
+    {
+      "id": "POL-006",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "fundamentals-repeat-unit",
+      "subtopic": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "พอลิโพรพิลีนมีหน่วยซ้ำมวล $42.0\\ \\mathrm{g\\,mol^{-1}}$ และ $X_n=2{,}500$ จงประมาณ $M_n$",
+      "explanation": "จัดรูปสมการก่อนแทนค่า\n\n$$\nM_n=X_nM_0=(2{,}500)(42.0)=105{,}000\\ \\mathrm{g\\,mol^{-1}}\n$$",
+      "misconception": "หารด้วยระดับการเกิดพอลิเมอร์แทนการคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 105000,
+        "unit": "g/mol",
+        "tolerance": 1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 105000
+      }
+    },
+    {
+      "id": "POL-007",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "fundamentals-repeat-unit",
+      "subtopic": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "เหตุใดมวลของหน่วยซ้ำในพอลิเมอร์แบบควบแน่นจึงอาจไม่เท่ากับผลรวมมวลมอนอเมอร์โดยตรง",
+      "explanation": "ตรวจสมดุลมวลของหน่วยซ้ำหลังเกิดพันธะ ไม่ใช้ชื่อมอนอเมอร์ตัดสิน",
+      "misconception": "คิดว่าพอลิเมอไรเซชันทุกชนิดอนุรักษ์สูตรมอนอเมอร์ไว้ในหน่วยซ้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เพราะการสร้างพันธะระหว่างมอนอเมอร์อาจมีโมเลกุลเล็ก เช่น น้ำ หลุดออก จึงต้องหักมวลส่วนที่สูญเสียตามพันธะที่เกิด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-008",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "fundamentals-repeat-unit",
+      "subtopic": "มอนอเมอร์ หน่วยซ้ำ และระดับการเกิดพอลิเมอร์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "พอลิเมอร์มีหน่วยซ้ำ $[-\\mathrm{CH_2-C(CH_3)_2-}]_n$ จงเสนอมอนอเมอร์แบบเติมและอธิบายวิธีย้อนโครงสร้าง",
+      "explanation": "เลือกคาร์บอนโซ่หลักสองอะตอมของหนึ่งหน่วย ตัดพันธะที่ต่อหน่วยข้างเคียง แล้วคืนพันธะคู่ระหว่างคาร์บอนคู่นั้น ได้มอนอเมอร์ $\\mathrm{CH_2=C(CH_3)_2}$ หรือ 2-methylpropene\n\nเกณฑ์ตรวจคำตอบ: คำตอบต้องรักษาหมู่เมทิลทั้งสองไว้บนคาร์บอนเดิมและแสดงการคืน $\\mathrm{C=C}$\n\nตรวจว่าวาเลนซ์ของคาร์บอนทั้งสองครบสี่หลังสร้างพันธะคู่",
+      "misconception": "ย้ายหมู่เมทิลไปคนละคาร์บอนเพื่อให้สูตรดูสมมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เลือกคาร์บอนโซ่หลักสองอะตอมของหนึ่งหน่วย ตัดพันธะที่ต่อหน่วยข้างเคียง แล้วคืนพันธะคู่ระหว่างคาร์บอนคู่นั้น ได้มอนอเมอร์ $\\mathrm{CH_2=C(CH_3)_2}$ หรือ 2-methylpropene",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-009",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "addition-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบเติม",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "มอนอเมอร์ของพอลิไวนิลคลอไรด์ $[-\\mathrm{CH_2-CHCl-}]_n$ คือข้อใด",
+      "explanation": "คืนพันธะคู่ระหว่างคาร์บอนโซ่หลักสองอะตอมและคง Cl ไว้ที่คาร์บอนเดิม จึงได้ไวนิลคลอไรด์",
+      "misconception": "สร้างพันธะคู่ผิดตำแหน่งหรือเพิ่มจำนวน Cl",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$\\mathrm{CH_3CH_2Cl}$",
+        "$\\mathrm{CH_2=CHCl}$",
+        "$\\mathrm{CHCl_2CHCl_2}$",
+        "$\\mathrm{ClCH=CHCl}$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "POL-010",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "addition-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบเติม",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "หน่วยซ้ำของพอลิเตตระฟลูออโรเอทิลีนจาก $\\mathrm{CF_2=CF_2}$ คือข้อใด",
+      "explanation": "พันธะคู่เปิดเป็นพันธะเดี่ยวในโซ่หลัก โดยอะตอม F ทั้งสี่ยังคงอยู่ในหน่วยซ้ำ",
+      "misconception": "ลบ F ออกหรือคงพันธะคู่ไว้ในสายหลัก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$[-\\mathrm{CF_2-CF_2-}]_n$",
+        "$[-\\mathrm{CH_2-CH_2-}]_n$",
+        "$[-\\mathrm{CF=CF-}]_n$",
+        "$[-\\mathrm{CCl_2-CCl_2-}]_n$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-011",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "addition-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบเติม",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ลักษณะเด่นของพอลิเมอไรเซชันแบบเติมของมอนอเมอร์ไวนิลคืออะไร",
+      "explanation": "อิเล็กตรอนพันธะ pi ถูกใช้สร้างพันธะ sigma ระหว่างหน่วย จึงรวมมอนอเมอร์เข้าสู่สายโดยทั่วไปไม่มีผลพลอยได้โมเลกุลเล็ก",
+      "misconception": "สับสนแบบเติมกับแบบควบแน่น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เกิดน้ำทุกพันธะ",
+        "ใช้พันธะคู่สร้างสายโดยทั่วไปไม่มีโมเลกุลเล็กหลุดออก",
+        "ต้องใช้มอนอเมอร์สามฟังก์ชัน",
+        "เกิดเฉพาะพอลิเมอร์ธรรมชาติ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "POL-012",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "addition-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบเติม",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เมื่อสไตรีน $\\mathrm{CH_2=CHC_6H_5}$ เกิดพอลิเมอร์ หมู่ใดต้องคงเป็นหมู่ข้างของหน่วยซ้ำ",
+      "explanation": "วงฟีนิลไม่ได้เป็นส่วนของพันธะคู่ที่เปิด จึงคงเป็นหมู่ข้างบนคาร์บอนของสายหลัก",
+      "misconception": "นำวงฟีนิลเข้าเป็นส่วนโซ่หลักโดยไม่รักษาการเชื่อมเดิม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$\\mathrm{C_6H_5}$",
+        "$\\mathrm{OH}$",
+        "$\\mathrm{Cl}$",
+        "$\\mathrm{COOH}$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-013",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "addition-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบเติม",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "นำเอทิลีน 5.60 kg มาพอลิเมอไรซ์แบบเติมโดยไม่มีการสูญเสียและเปลี่ยนเป็นพอลิเมอร์สมบูรณ์ จะได้พอลิเอทิลีนตามทฤษฎีกี่กิโลกรัม",
+      "explanation": "พอลิเมอไรเซชันแบบเติมไม่มีโมเลกุลเล็กหลุดออก ดังนั้นตามสมดุลมวล\n\n$$\nm_{polymer}=m_{monomer}=5.60\\ \\mathrm{kg}\n$$",
+      "misconception": "หักมวลน้ำออกทั้งที่ไม่มีปฏิกิริยาควบแน่น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 5.6,
+        "unit": "kg",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 5.6
+      }
+    },
+    {
+      "id": "POL-014",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "addition-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบเติม",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "โพรพีน 2.00 mol เปลี่ยนเป็นหน่วยซ้ำของพอลิโพรพิลีนได้ 70.0% จงหาจำนวนโมลหน่วยซ้ำที่เกิด",
+      "explanation": "มอนอเมอร์หนึ่งโมเลกุลให้หนึ่งหน่วยซ้ำ จึงได้\n\n$$\nn_{repeat}=(2.00)(0.700)=1.40\\ \\mathrm{mol}\n$$",
+      "misconception": "คิดร้อยละที่ไม่เกิดปฏิกิริยาเป็นปริมาณผลิตภัณฑ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 1.4,
+        "unit": "mol repeat unit",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 1.4
+      }
+    },
+    {
+      "id": "POL-015",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "addition-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบเติม",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "อธิบายขั้นตอนทั่วไปในการย้อนจากหน่วยซ้ำของพอลิเมอร์ไวนิลไปหามอนอเมอร์",
+      "explanation": "ขั้นตอนต้องตรวจทั้งจุดตัดวงเล็บและตำแหน่งหมู่แทนที่",
+      "misconception": "สร้างพันธะคู่ระหว่างคาร์บอนกับหมู่ข้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เลือกคาร์บอนติดกันสองอะตอมบนโซ่หลักที่เป็นหนึ่งหน่วย ตัดพันธะต่อกับหน่วยข้างเคียง แล้วเปลี่ยนพันธะระหว่างคาร์บอนคู่นั้นกลับเป็นพันธะคู่ โดยคงหมู่แทนที่เดิม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-016",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "addition-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบเติม",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เปรียบเทียบโครงสร้างหน่วยซ้ำของ PE กับ PVC แล้วอธิบายเหตุผลเชิงโมเลกุลที่ PVC มีขั้วมากกว่า",
+      "explanation": "PE มีหน่วย $[-\\mathrm{CH_2-CH_2-}]_n$ ส่วน PVC มี $[-\\mathrm{CH_2-CHCl-}]_n$\n\nพันธะ C–Cl มีความต่างค่าอิเล็กโทรเนกาติวิตีและให้ไดโพล ขณะที่ PE มีแต่ C–C และ C–H จึงไม่ขั้วกว่า\n\nเกณฑ์ตรวจคำตอบ: เชื่อมองค์ประกอบพันธะกับแรงยึดเหนี่ยวระหว่างสาย ไม่ใช้เพียงชื่อวัสดุ",
+      "misconception": "อธิบายจากมวลอะตอม Cl อย่างเดียวโดยไม่กล่าวถึงขั้วพันธะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "PE มีหน่วย $[-\\mathrm{CH_2-CH_2-}]_n$ ส่วน PVC มี $[-\\mathrm{CH_2-CHCl-}]_n$\n\nพันธะ C–Cl มีความต่างค่าอิเล็กโทรเนกาติวิตีและให้ไดโพล ขณะที่ PE มีแต่ C–C และ C–H จึงไม่ขั้วกว่า",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-017",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "condensation-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบควบแน่น",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "คู่มอนอเมอร์ใดเหมาะสร้างพอลิเอสเตอร์สายยาว",
+      "explanation": "มอนอเมอร์ต้องมีหมู่ทำปฏิกิริยาอย่างน้อยสองด้านเพื่อให้ต่อสายได้ต่อเนื่อง ไดออลกับกรดไดคาร์บอกซิลิกสร้างพันธะเอสเทอร์",
+      "misconception": "เลือกสารที่มีหมู่ฟังก์ชันเพียงด้านเดียวเป็นมอนอเมอร์หลัก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "แอลกอฮอล์หนึ่งหมู่กับแอลเคน",
+        "ไดออลกับกรดไดคาร์บอกซิลิก",
+        "เอมีนหนึ่งหมู่กับอัลคีน",
+        "เอทิลีนเพียงชนิดเดียว"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "POL-018",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "condensation-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบควบแน่น",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "พันธะเชื่อมสำคัญในไนลอน-6,6 คือพันธะชนิดใด",
+      "explanation": "ไดเอมีนทำปฏิกิริยากับกรดไดคาร์บอกซิลิกให้หมู่ $\\mathrm{-CO-NH-}$ ซึ่งเป็นพันธะเอไมด์",
+      "misconception": "สับสนไนลอนกับพอลิเอสเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เอไมด์",
+        "อีเทอร์",
+        "พันธะคู่คาร์บอน",
+        "ไดซัลไฟด์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-019",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "condensation-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบควบแน่น",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ข้อใดมักเกิดร่วมกับการสร้างพันธะในพอลิเมอไรเซชันแบบควบแน่น",
+      "explanation": "การสร้างพันธะเอสเทอร์หรือเอไมด์มักมีน้ำหรือโมเลกุลเล็กอื่นหลุดออกตามเคมีของมอนอเมอร์",
+      "misconception": "ใช้กฎของพอลิเมอร์แบบเติมกับทุกระบบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "โมเลกุลเล็กหลุดออก",
+        "พันธะคู่ทุกตำแหน่งคงเดิม",
+        "ไม่มีการเปลี่ยนหมู่ฟังก์ชัน",
+        "มวลพอลิเมอร์มากกว่ามวลสารตั้งต้นรวม"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-020",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "condensation-polymerization",
+      "subtopic": "พอลิเมอไรเซชันแบบควบแน่น",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "การเติมสารโมโนฟังก์ชันลงในระบบควบแน่นแบบสายตรงมักมีผลอย่างไร",
+      "explanation": "สารโมโนฟังก์ชันทำปฏิกิริยาได้เพียงด้านเดียว จึงหยุดการเติบโตที่ปลายนั้นและทำหน้าที่เป็น chain stopper",
+      "misconception": "คิดว่าสารทุกชนิดที่ทำปฏิกิริยาได้ช่วยเพิ่มความยาวสาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ทำหน้าที่ต่อสายได้ไม่จำกัด",
+        "ปิดปลายสายและลดมวลโมเลกุล",
+        "เพิ่มจำนวนหมู่ฟังก์ชันเฉลี่ย",
+        "ทำให้เกิดพันธะคู่ทันที"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

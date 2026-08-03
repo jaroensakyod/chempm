@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="Sarabun, Leelawadee UI, sans-serif">
+  <rect width="1000" height="480" fill="#fffefa"/>
+  <style>.h{font-size:27px;font-weight:700;fill:#203b4d}.k{font-size:15px;font-weight:700;fill:#c86543}.t{font-size:18px;fill:#203b4d}.s{font-size:15px;fill:#687077}.yes{fill:#c86543;font-weight:700}.line{stroke:#d6d0c5;stroke-width:2}.v{stroke:#203b4d;stroke-width:3}</style>
+  <text x="52" y="48" class="k">CARBONYL IDENTIFICATION</text><text x="52" y="82" class="h">ใช้ผลทดสอบเป็นชุด อย่าฟันธงจากผลเดียว</text><line x1="52" y1="108" x2="948" y2="108" class="line"/>
+  <text x="190" y="155" class="k" text-anchor="middle">สารไม่ทราบชนิด</text><line x1="190" y1="170" x2="190" y2="220" class="v"/><text x="190" y="250" class="t" text-anchor="middle">2,4-DNP ให้ตะกอน?</text>
+  <line x1="190" y1="270" x2="190" y2="330" class="v"/><text x="210" y="306" class="yes">ใช่</text><text x="190" y="360" class="h" text-anchor="middle">มี aldehyde / ketone</text>
+  <line x1="410" y1="130" x2="410" y2="420" class="line"/>
+  <text x="560" y="155" class="k" text-anchor="middle">TOLLENS</text><text x="560" y="210" class="t" text-anchor="middle">เกิด silver mirror</text><text x="560" y="250" class="h" text-anchor="middle">aldehyde</text><text x="560" y="285" class="s" text-anchor="middle">R–CHO ถูกออกซิไดซ์เป็น R–COO⁻</text>
+  <text x="825" y="155" class="k" text-anchor="middle">IODOFORM</text><text x="825" y="210" class="t" text-anchor="middle">ตะกอนเหลือง CHI₃</text><text x="825" y="250" class="h" text-anchor="middle">มี CH₃CO–</text><text x="825" y="285" class="s" text-anchor="middle">หรือ CH₃CH(OH)– ก่อนถูกออกซิไดซ์</text>
+  <line x1="450" y1="330" x2="930" y2="330" class="line"/><text x="450" y="370" class="s">สรุปชื่อสารหลังตรวจครบ:</text><text x="450" y="405" class="t">สูตรโมเลกุล + 2,4-DNP + Tollens + iodoform + สมบัติอื่น</text>
+</svg>

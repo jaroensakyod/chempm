@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-lab-basics-foundation-supplement",
+    "title": "ปฏิบัติการเคมีเสริมเป้าหมาย",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์เสริมแต่งใหม่เพื่อปิด target รายบท",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่จากหลักวิชามาตรฐาน ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "LABS-001",
+      "unit_id": "lab-basics",
+      "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "blueprint_subtopic_id": "volumetric-glassware",
+      "subtopic": "volumetric glassware",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ต้องเตรียมสารละลายมาตรฐานปริมาตร 250.0 mL อุปกรณ์ใดควรใช้กำหนดปริมาตรสุดท้าย",
+      "misconception": "เลือกอุปกรณ์จากความจุที่พิมพ์เท่ากันโดยไม่ดูความแม่น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ขวดวัดปริมาตร 250.0 mL",
+        "บีกเกอร์ 250 mL",
+        "กระบอกตวง 250 mL",
+        "ขวดรูปชมพู่ 250 mL"
+      ],
+      "correct_index": 0,
+      "explanation": "ขวดวัดปริมาตรถูกสอบเทียบให้มีปริมาตรถึงขีดที่อุณหภูมิกำหนด จึงเหมาะกับการเตรียมสารละลายมาตรฐาน"
+    },
+    {
+      "id": "LABS-002",
+      "unit_id": "lab-basics",
+      "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "blueprint_subtopic_id": "laboratory-safety",
+      "subtopic": "laboratory safety",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "เมื่อเจือจางกรดเข้มข้นด้วยน้ำ วิธีใดปลอดภัยกว่า",
+      "misconception": "จำคำว่าเติมน้ำก่อนโดยไม่พิจารณาทิศการเติม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เติมน้ำลงกรดรวดเดียว",
+        "ผสมในภาชนะปิดสนิท",
+        "อุ่นกรดก่อนเติมน้ำ",
+        "เติมกรดลงในน้ำช้า ๆ พร้อมคนและระบายความร้อน"
+      ],
+      "correct_index": 3,
+      "explanation": "การเจือจางคายความร้อน การให้กรดปริมาณน้อยกระจายในน้ำมากช่วยลดการเดือดเฉพาะที่และการกระเด็น"
+    },
+    {
+      "id": "LABS-003",
+      "unit_id": "lab-basics",
+      "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "blueprint_subtopic_id": "spill-response",
+      "subtopic": "spill response",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สารละลายหกรดลงบนโต๊ะ ขั้นแรกควรทำอย่างไร",
+      "misconception": "รีบทำความสะอาดโดยไม่ประเมินความเสี่ยง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เทลงอ่างทันที",
+        "เปิดพัดลมเป่าให้แห้ง",
+        "แจ้งผู้ควบคุมและกั้นพื้นที่ก่อนใช้ชุดจัดการสารหกที่เหมาะสม",
+        "เช็ดด้วยมือเปล่า"
+      ],
+      "correct_index": 2,
+      "explanation": "ต้องประเมินชนิด ปริมาณ และอันตรายก่อนจัดการตาม SDS และแผนฉุกเฉินของห้องปฏิบัติการ"
+    },
+    {
+      "id": "LABS-004",
+      "unit_id": "lab-basics",
+      "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "blueprint_subtopic_id": "volume-reading",
+      "subtopic": "volume reading",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "การอ่านก้น meniscus ของสารละลายใสควรวางตาอย่างไร",
+      "misconception": "ลดความคลาดด้วยการมองใกล้ที่สุดแม้มุมเอียง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เอียงภาชนะเข้าหาตา",
+        "ระดับสายตาเดียวกับก้น meniscus",
+        "มองจากด้านบน",
+        "มองจากด้านล่าง"
+      ],
+      "correct_index": 1,
+      "explanation": "วางตาระดับเดียวกับผิวโค้งช่วยลด parallax error และอ่านตำแหน่งก้น meniscus ได้สม่ำเสมอ"
+    },
+    {
+      "id": "LABS-005",
+      "unit_id": "lab-basics",
+      "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "blueprint_subtopic_id": "measurement-error",
+      "subtopic": "measurement error",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ค่าที่ยอมรับคือ 20.00 mL แต่วัดได้ 19.86 mL จงหาร้อยละความคลาดเคลื่อนสัมบูรณ์",
+      "misconception": "หารด้วยค่าที่วัดแทนค่ารับรอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.7 %",
+        "0.784 %",
+        "0.616 %",
+        "0.868 %"
+      ],
+      "correct_index": 0,
+      "explanation": "ใช้ $|19.86-20.00|/20.00\\times100=0.700%$\n\nจึงเลือกคำตอบ 0.7 %"
+    },
+    {
+      "id": "LABS-006",
+      "unit_id": "lab-basics",
+      "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "blueprint_subtopic_id": "weighing-by-difference",
+      "subtopic": "weighing by difference",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ชั่งภาชนะเปล่า 32.418 g และภาชนะพร้อมสาร 35.672 g จงหามวลสาร",
+      "misconception": "บวกมวลภาชนะแทนการหัก tare",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 3.254,
+        "unit": "g",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 3.254
+      },
+      "explanation": "หักมวลภาชนะ $35.672-32.418=3.254 \\mathrm{g}$ และรักษาตำแหน่งทศนิยม\n\nคำตอบ 3.254 g"
+    },
+    {
+      "id": "LABS-007",
+      "unit_id": "lab-basics",
+      "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "blueprint_subtopic_id": "bias-and-calibration",
+      "subtopic": "bias and calibration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ปิเปตมีค่ารับรอง 10.00 mL แต่วัดน้ำได้เฉลี่ย 9.94 mL จงหาค่า bias แบบ measured−accepted",
+      "misconception": "ใช้ค่าสัมบูรณ์จนทิศของ bias หายไป",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": -0.06,
+        "unit": "mL",
+        "tolerance": 0.003
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -0.06
+      },
+      "explanation": "คำนวณ bias $=9.94-10.00=-0.060 \\mathrm{mL}$ เครื่องมือให้ค่าต่ำกว่าค่ารับรอง\n\nคำตอบ -0.06 mL"
+    },
+    {
+      "id": "LABS-008",
+      "unit_id": "lab-basics",
+      "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "blueprint_subtopic_id": "replicate-statistics",
+      "subtopic": "replicate statistics",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "การวัดซ้ำ 4 ครั้งได้ 10.02, 10.00, 9.98 และ 10.00 mL จงหาค่าเฉลี่ย",
+      "misconception": "เลือกค่ากลางหนึ่งค่ามาแทนค่าเฉลี่ย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 10,
+        "unit": "mL",
+        "tolerance": 0.003
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 10
+      },
+      "explanation": "รวมค่าได้ 40.00 mL แล้วหาร 4 จึงได้ค่าเฉลี่ย 10.000 mL\n\nคำตอบ 10 mL"
+    },
+    {
+      "id": "LABS-009",
+      "unit_id": "lab-basics",
+      "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "blueprint_subtopic_id": "pipetting-safety",
+      "subtopic": "pipetting safety",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "เหตุใดไม่ควรดูดสารด้วยปาก",
+      "misconception": "คิดว่าทำได้ถ้าสารไม่มีสีหรือกลิ่น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เสี่ยงรับสารเข้าสู่ร่างกายและควบคุมปริมาตรไม่ได้",
+        "ทำให้แก้วเปลี่ยนสี",
+        "ทำให้สารมีมวลโมลาร์ลดลง",
+        "ทำให้ความดันบรรยากาศเพิ่ม"
+      ],
+      "correct_index": 0,
+      "explanation": "ต้องใช้ pipette aid เพราะช่วยแยกผู้ใช้จากสารและควบคุมการดูด–ปล่อยอย่างปลอดภัย"
+    },
+    {
+      "id": "LABS-010",
+      "unit_id": "lab-basics",
+      "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "blueprint_subtopic_id": "waste-segregation",
+      "subtopic": "waste segregation",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ของเสียที่มีไอออนโลหะหนักควรจัดการอย่างไร",
+      "misconception": "คิดว่าความเข้มข้นต่ำทำให้เททิ้งได้เสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เทลงท่อน้ำพร้อมน้ำมาก ๆ",
+        "รวมกับขยะทั่วไป",
+        "ระเหยให้แห้งกลางโต๊ะ",
+        "แยกลงภาชนะของเสียที่ติดฉลากตามระบบห้องปฏิบัติการ"
+      ],
+      "correct_index": 3,
+      "explanation": "โลหะหนักต้องแยกเก็บเพื่อป้องกันการปนเปื้อนและส่งกำจัดตามข้อกำหนด ไม่ควรเจือจางเพื่อหลีกเลี่ยงการจัดการ"
+    }
+  ]
+}

@@ -1,0 +1,687 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-electrochemistry-b06",
+    "title": "เคมีไฟฟ้า — Batch 06 ข้อ 101–120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีไฟฟ้า 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ECS-101",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "plating-refining",
+      "subtopic": "การชุบและทำโลหะให้บริสุทธิ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "เหตุใดการกวนสารละลายช่วยให้ผิวชุบสม่ำเสมอ",
+      "explanation": "การถ่ายโอนมวลที่ดีลดบริเวณขาดไอออน",
+      "misconception": "คิดว่าการกวนเพิ่มจำนวนอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ช่วยลดชั้นแพร่และส่งไอออนโลหะมายังผิวแคโทดสม่ำเสมอขึ้น",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-102",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "batteries-fuel-cells",
+      "subtopic": "แบตเตอรี่และเซลล์เชื้อเพลิง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "เหตุใดเซลล์เชื้อเพลิงจึงต่างจากแบตเตอรี่ที่เก็บสารตั้งต้นไว้ภายใน",
+      "explanation": "ตำแหน่งเก็บสารตั้งต้นเป็นความต่างเชิงระบบ",
+      "misconception": "คิดว่าเซลล์เชื้อเพลิงไม่มีขั้วไฟฟ้า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "เซลล์เชื้อเพลิงรับเชื้อเพลิงและตัวออกซิไดส์จากภายนอกอย่างต่อเนื่อง จึงทำงานได้ตราบใดที่ยังป้อนสาร",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-103",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "corrosion-protection",
+      "subtopic": "การกัดกร่อนและการป้องกัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "สังกะสีป้องกันเหล็กได้อย่างไรเมื่อผิวเคลือบเป็นรอย",
+      "explanation": "เป็นทั้งชั้นกั้นและการป้องกันแบบสละตัว",
+      "misconception": "คิดว่ารอยทำให้ Zn ไม่มีประโยชน์ทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "Zn ยังออกซิไดส์แทน Fe และส่งอิเล็กตรอนให้ Fe เป็นแคโทด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-104",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "corrosion-protection",
+      "subtopic": "การกัดกร่อนและการป้องกัน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "ระบุสองปัจจัยแวดล้อมที่เร่งการกัดกร่อน",
+      "explanation": "ปัจจัยเหล่านี้ช่วยการถ่ายโอนไอออนหรือครึ่งปฏิกิริยา",
+      "misconception": "ตอบเฉพาะชนิดโลหะโดยไม่กล่าวสภาพแวดล้อม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ตัวอย่างเช่น ความชื้น ออกซิเจน เกลือ ความเป็นกรด หรืออุณหภูมิสูง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECS-105",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "data-experiment-synthesis",
+      "subtopic": "ข้อมูลทดลองและโจทย์สังเคราะห์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "หากค่าศักย์ที่วัดแกว่งมาก ควรตรวจอะไรบ้าง",
+      "explanation": "ความไม่เสถียรอาจมาจากวงจรหรือสภาวะเคมี",
+      "misconception": "ตีความค่าทุกจุดทันทีโดยไม่ตรวจเครื่องมือ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ตรวจหน้าสัมผัสสายวัด ความสะอาดขั้ว สะพานเกลือ อุณหภูมิ ความเข้มข้น และให้ระบบนิ่ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-106",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "oxidation-numbers",
+      "subtopic": "เลขออกซิเดชันและสารรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "วิเคราะห์ $\\mathrm{2Fe^{3+}+2I^-\\rightarrow2Fe^{2+}+I_2}$ ระบุชนิดที่ถูกออกซิไดส์ ถูกรีดิวซ์ ตัวออกซิไดส์ และตัวรีดิวซ์",
+      "explanation": "ติดตามเลขออกซิเดชัน: I จาก −1 เป็น 0 ส่วน Fe จาก +3 เป็น +2",
+      "misconception": "สลับบทบาทตัวออกซิไดส์กับสารที่ถูกออกซิไดส์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "$\\mathrm{I^-}$ ถูกออกซิไดส์และเป็นตัวรีดิวซ์; $\\mathrm{Fe^{3+}}$ ถูกรีดิวซ์และเป็นตัวออกซิไดส์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-107",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "redox-balancing",
+      "subtopic": "การดุลสมการรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "ดุล $\\mathrm{MnO_4^-+C_2O_4^{2-}\\rightarrow Mn^{2+}+CO_2}$ ในสารละลายกรด",
+      "explanation": "ดุลครึ่งปฏิกิริยา Mn รับ 5e− และออกซาเลตให้ 2e− แล้วใช้ ค.ร.น. 10",
+      "misconception": "ดุล C และ Mn แล้วไม่ตรวจ H, O และประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "$\\mathrm{2MnO_4^-+5C_2O_4^{2-}+16H^+\\rightarrow2Mn^{2+}+10CO_2+8H_2O}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-108",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "galvanic-cells",
+      "subtopic": "เซลล์กัลวานิกและสัญกรณ์เซลล์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายการทำงานของเซลล์ $\\mathrm{Mg|Mg^{2+}||Ag^+|Ag}$ ทั้งครึ่งปฏิกิริยา ทิศอิเล็กตรอน และการเปลี่ยนมวลขั้ว",
+      "explanation": "ระบุแอโนด/แคโทดจากแนวโน้มรีดักชัน แล้วติดตามมวลจากครึ่งปฏิกิริยา",
+      "misconception": "ใช้เครื่องหมายขั้วโดยไม่เขียนครึ่งปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "Mg เป็นแอโนด: $\\mathrm{Mg\\rightarrow Mg^{2+}+2e^-}$; Ag เป็นแคโทด: $\\mathrm{2Ag^++2e^-\\rightarrow2Ag}$; อิเล็กตรอนไหล Mg ไป Ag; มวล Mg ลดและมวล Ag เพิ่ม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-109",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "standard-potentials",
+      "subtopic": "ศักย์รีดักชันมาตรฐาน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "จากค่า $E^\\circ_{Fe^{3+}/Fe^{2+}}=0.77$ V และ $E^\\circ_{Sn^{4+}/Sn^{2+}}=0.15$ V จงเขียนสมการรวมที่เกิดเองและหา E°cell",
+      "explanation": "Fe³⁺ เป็นแคโทด ส่วน Sn²⁺ ถูกออกซิไดส์ แล้วคำนวณ $0.77-0.15$",
+      "misconception": "คูณ 0.77 ด้วย 2 ตามสัมประสิทธิ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "$\\mathrm{2Fe^{3+}+Sn^{2+}\\rightarrow2Fe^{2+}+Sn^{4+}}$, $E^\\circ_{cell}=0.62$ V",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-110",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "nernst-concentration",
+      "subtopic": "สมการเนิร์นสต์และเซลล์ความเข้มข้น",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "เซลล์ $\\mathrm{Zn|Zn^{2+}(0.010M)||Cu^{2+}(1.0M)|Cu}$ มี E°=1.10 V ที่ 25 °C จงหา E และอธิบายว่าเหตุใดต่างจาก E°",
+      "explanation": "ใช้ $E=E^\\circ-(0.05916/2)\\log Q$ โดยไม่ใส่ของแข็งใน Q",
+      "misconception": "กลับอัตราส่วน Q หรือใส่ความเข้มข้นของโลหะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "$Q=0.010$, $E=1.159$ V; E สูงกว่า E° เพราะ Q<1",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-111",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "thermodynamics-equilibrium",
+      "subtopic": "E, ΔG และ K",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "พิสูจน์ความสัมพันธ์ $\\log K=nE^\\circ/0.05916$ ที่ 25 °C จากสมการอุณหพลศาสตร์",
+      "explanation": "ตั้งสองนิพจน์ของ ΔG° เท่ากันและใช้ $\\ln K=2.303\\log K$",
+      "misconception": "ใช้ 0.05916 โดยไม่ระบุอุณหภูมิหรือฐานลอการิทึม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "เทียบ $\\Delta G^\\circ=-nFE^\\circ$ กับ $\\Delta G^\\circ=-RT\\ln K$ ได้ $\\ln K=nFE^\\circ/RT$ แล้วแปลงเป็น log ฐานสิบ; ที่ 298 K ได้ตัวส่วนประมาณ 0.05916 V",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-112",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "faraday-stoichiometry",
+      "subtopic": "กฎของฟาราเดย์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ผ่านกระแส 4.00 A ในน้ำเป็นเวลา 4825 s จงหาปริมาตร H₂ ที่ STP",
+      "explanation": "เริ่มจาก Q=It แล้วใช้ครึ่งปฏิกิริยา $\\mathrm{2H_2O+2e^-\\rightarrow H_2+2OH^-}$",
+      "misconception": "ใช้ 1 mol e− ต่อ 1 mol H₂",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "ได้ $Q=19300$ C =0.200 mol e−; $\\mathrm{2e^-}$ ให้ H₂ 1 mol จึงได้ H₂ 0.100 mol หรือ 2.24 L",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-113",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "aqueous-electrolysis",
+      "subtopic": "อิเล็กโทรลิซิสในสารละลายน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายผลิตภัณฑ์และการเปลี่ยน pH ใกล้ขั้วของ NaCl(aq) เข้มข้นด้วยขั้วเฉื่อย",
+      "explanation": "เขียนครึ่งปฏิกิริยาทั้งสองและติดตาม H⁺/OH−",
+      "misconception": "ตอบเพียงชื่อแก๊สโดยไม่อธิบาย pH",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "แคโทดให้น้ำรับ e− เกิด H₂ และ OH− จึงเป็นเบสใกล้ขั้ว; แอโนดให้ Cl− เป็น Cl₂",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-114",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "aqueous-electrolysis",
+      "subtopic": "อิเล็กโทรลิซิสในสารละลายน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "เปรียบเทียบอิเล็กโทรลิซิส CuSO₄ เมื่อใช้ขั้ว Pt กับขั้ว Cu",
+      "explanation": "ความต่างอยู่ที่ปฏิกิริยาแอโนด",
+      "misconception": "คิดว่าชนิดขั้วไม่กระทบผลิตภัณฑ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "ทั้งสองกรณี Cu²⁺ ถูกรีดิวซ์ที่แคโทด; ขั้ว Pt ทำให้น้ำถูกออกซิไดส์เกิด O₂ และ Cu²⁺ ลดลง ส่วนขั้ว Cu ละลายเป็น Cu²⁺ ชดเชย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-115",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "plating-refining",
+      "subtopic": "การชุบและทำโลหะให้บริสุทธิ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ออกแบบการชุบทองแดงบนช้อนโลหะ ระบุขั้ว สารละลาย และครึ่งปฏิกิริยา",
+      "explanation": "ออกแบบให้แหล่ง Cu²⁺ ถูกเติมกลับขณะชุบ",
+      "misconception": "ให้ช้อนเป็นแอโนดทำให้ช้อนละลาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "ช้อนเป็นแคโทด แผ่น Cu เป็นแอโนด ใช้สารละลายที่มี Cu²⁺; แคโทด $\\mathrm{Cu^{2+}+2e^-\\rightarrow Cu}$ และแอโนด $\\mathrm{Cu\\rightarrow Cu^{2+}+2e^-}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-116",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "batteries-fuel-cells",
+      "subtopic": "แบตเตอรี่และเซลล์เชื้อเพลิง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายความต่างระหว่างช่วงจ่ายไฟและชาร์จของแบตเตอรี่ทุติยภูมิในแง่เซลล์และทิศปฏิกิริยา",
+      "explanation": "แยกทิศพลังงานและทิศปฏิกิริยาในสองโหมด",
+      "misconception": "ใช้ชื่อแอโนด/แคโทดคงกับแผ่นเดิมโดยไม่ดูปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "จ่ายไฟเป็นกัลวานิก ปฏิกิริยาเกิดเองและอิเล็กตรอนไหลสู่โหลด; ชาร์จเป็นอิเล็กโทรลิติก แหล่งภายนอกบังคับปฏิกิริยาย้อนกลับ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-117",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "batteries-fuel-cells",
+      "subtopic": "แบตเตอรี่และเซลล์เชื้อเพลิง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "เซลล์เชื้อเพลิง H₂/O₂ ในสภาวะกรด เขียนครึ่งปฏิกิริยาและสมการรวม",
+      "explanation": "ดุลอิเล็กตรอนและตัด H⁺ ที่เกิดและถูกใช้",
+      "misconception": "รวมสมการแล้วเหลืออิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "แอโนด $\\mathrm{2H_2\\rightarrow4H^++4e^-}$; แคโทด $\\mathrm{O_2+4H^++4e^-\\rightarrow2H_2O}$; รวม $\\mathrm{2H_2+O_2\\rightarrow2H_2O}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-118",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "corrosion-protection",
+      "subtopic": "การกัดกร่อนและการป้องกัน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "เปรียบเทียบการเคลือบ Zn กับ Sn บนเหล็กเมื่อชั้นเคลือบเกิดรอย",
+      "explanation": "วิเคราะห์คู่กัลวานิกที่เกิดหลังชั้นเคลือบขาด",
+      "misconception": "พิจารณาเพียงความทนของสารเคลือบก่อนเกิดรอย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "Zn มีศักย์ต่ำกว่าและสละตัวป้องกัน Fe แต่ Sn มีตระกูลกว่า ทำให้ Fe บริเวณรอยเป็นแอโนดและอาจกัดกร่อนเร็ว",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-119",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "data-experiment-synthesis",
+      "subtopic": "ข้อมูลทดลองและโจทย์สังเคราะห์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ออกแบบการทดลองตรวจว่า E ของเซลล์ Daniell เปลี่ยนตาม Q ตามสมการเนิร์นสต์",
+      "explanation": "ระบุตัวแปรต้น ตัวแปรควบคุม และรูปกราฟที่ทดสอบสมการ",
+      "misconception": "เปลี่ยนทั้งอุณหภูมิและความเข้มข้นพร้อมกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "คงอุณหภูมิและชนิดขั้ว เปลี่ยนอัตราส่วน [Zn²⁺]/[Cu²⁺] หลายค่า วัด E วงจรเปิด แล้วพล็อต E กับ log Q ซึ่งควรเป็นเส้นตรงความชัน −0.05916/2",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ECW-120",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "data-experiment-synthesis",
+      "subtopic": "ข้อมูลทดลองและโจทย์สังเคราะห์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "นักเรียนคูณ E° ของครึ่งปฏิกิริยา Cu²⁺/Cu ด้วย 2 ก่อนรวมกับ Ag⁺/Ag จงชี้ข้อผิดพลาดและแก้",
+      "explanation": "แยกการปรับปริมาณสารออกจากศักย์ต่อหน่วยประจุ",
+      "misconception": "แก้ด้วยการหารศักย์อีกขั้วแทน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "E° เป็นสมบัติเข้มจึงไม่คูณตามสัมประสิทธิ์ ให้ดุลอิเล็กตรอนในสมการแล้วใช้ $E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode}$ โดยค่าเดิม",
+        "unit": ""
+      }
+    }
+  ]
+}

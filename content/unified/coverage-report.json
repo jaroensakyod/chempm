@@ -1,0 +1,1571 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-08-03T11:15:00.673Z",
+  "scoring": {
+    "lesson": 35,
+    "question_volume": 40,
+    "subtopic_breadth": 15,
+    "difficulty_ladder": 10,
+    "milestones": [
+      {
+        "id": "starter",
+        "minimum_questions": 20,
+        "label": "เริ่มต้น",
+        "meaning": "พอทดสอบแนวและคุณภาพ ยังไม่ใช่สินค้าหลัก"
+      },
+      {
+        "id": "foundation",
+        "minimum_questions": 50,
+        "label": "มีฐาน",
+        "meaning": "ทำชุดเริ่มต้นหรือคอร์สราคาถูกได้"
+      },
+      {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      }
+    ],
+    "note": "20 ข้อเป็นเพียงชุดเริ่มต้น ไม่ใช่เกณฑ์ว่าสินค้ารายบทครบ readiness_score นับ pipeline ทั้งคลังหลักและ intake ที่ผ่าน AI review; verified_readiness_score แยกเฉพาะคลังหลัก ส่วนการเผยแพร่ยังต้องผ่านสิทธิ์และเจ้าของตรวจเคมี"
+  },
+  "summary": {
+    "total_units": 20,
+    "units_with_lessons": 20,
+    "units_with_questions": 20,
+    "strong_units": 20,
+    "foundation_units": 0,
+    "partial_units": 0,
+    "missing_units": 0,
+    "total_original_questions": 533,
+    "intake_questions": 1829,
+    "pipeline_questions": 2362,
+    "target_questions": 2160,
+    "mapped_questions": 533,
+    "unmapped_questions": 0
+  },
+  "tracks": [
+    {
+      "id": "core",
+      "label": "เคมีพื้นฐาน ม.ปลาย",
+      "unit_count": 15,
+      "average_readiness": 100,
+      "strong_units": 15,
+      "missing_units": []
+    },
+    {
+      "id": "alevel",
+      "label": "A-Level เคมี",
+      "unit_count": 14,
+      "average_readiness": 100,
+      "strong_units": 14,
+      "missing_units": []
+    },
+    {
+      "id": "nine_subject_chem",
+      "label": "เคมี 9 วิชาสามัญ",
+      "unit_count": 16,
+      "average_readiness": 100,
+      "strong_units": 16,
+      "missing_units": []
+    },
+    {
+      "id": "posn_selection",
+      "label": "สอบคัดเลือก สอวน.",
+      "unit_count": 10,
+      "average_readiness": 100,
+      "strong_units": 10,
+      "missing_units": []
+    },
+    {
+      "id": "posn_camp",
+      "label": "สอวน. ค่ายและโอลิมปิก",
+      "unit_count": 16,
+      "average_readiness": 100,
+      "strong_units": 16,
+      "missing_units": []
+    }
+  ],
+  "units": [
+    {
+      "id": "mole-stoichiometry",
+      "title": "โมลและปริมาณสารสัมพันธ์",
+      "group": "การคำนวณเคมี",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "lesson_ids": [
+        "05-mole-stoichiometry"
+      ],
+      "question_topics": [
+        "โมลและปริมาณสารสัมพันธ์"
+      ],
+      "priority": 1,
+      "lesson_present": true,
+      "intake_lesson_present": false,
+      "lesson_sections": 16,
+      "intake_lesson_sections": 0,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 16,
+      "question_count": 64,
+      "intake_question_count": 70,
+      "pipeline_question_count": 134,
+      "target_question_count": 120,
+      "milestone": {
+        "id": "foundation",
+        "minimum_questions": 50,
+        "label": "มีฐาน",
+        "meaning": "ทำชุดเริ่มต้นหรือคอร์สราคาถูกได้"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 9,
+      "intake_subtopic_count": 7,
+      "pipeline_subtopic_count": 15,
+      "difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 18,
+      "verified_readiness_score": 81,
+      "verified_status": "foundation",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "organic-chemistry",
+      "title": "เคมีอินทรีย์",
+      "group": "เคมีอินทรีย์และชีวโมเลกุล",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_camp"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "เคมีอินทรีย์"
+      ],
+      "priority": 1,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 13,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 13,
+      "question_count": 0,
+      "intake_question_count": 164,
+      "pipeline_question_count": 164,
+      "target_question_count": 150,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 37,
+      "pipeline_subtopic_count": 37,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 32,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "polymers",
+      "title": "พอลิเมอร์",
+      "group": "เคมีอินทรีย์และชีวโมเลกุล",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "พอลิเมอร์"
+      ],
+      "priority": 1,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 13,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 13,
+      "question_count": 0,
+      "intake_question_count": 94,
+      "pipeline_question_count": 94,
+      "target_question_count": 80,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 12,
+      "pipeline_subtopic_count": 12,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 22,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "chemical-bonding",
+      "title": "พันธะเคมีและแรงยึดเหนี่ยว",
+      "group": "โครงสร้างและสมบัติสาร",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "lesson_ids": [
+        "04-chemical-bonding"
+      ],
+      "question_topics": [
+        "พันธะเคมี"
+      ],
+      "priority": 1,
+      "lesson_present": true,
+      "intake_lesson_present": false,
+      "lesson_sections": 13,
+      "intake_lesson_sections": 0,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 13,
+      "question_count": 60,
+      "intake_question_count": 74,
+      "pipeline_question_count": 134,
+      "target_question_count": 120,
+      "milestone": {
+        "id": "foundation",
+        "minimum_questions": 50,
+        "label": "มีฐาน",
+        "meaning": "ทำชุดเริ่มต้นหรือคอร์สราคาถูกได้"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 6,
+      "intake_subtopic_count": 8,
+      "pipeline_subtopic_count": 14,
+      "difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 8,
+      "verified_readiness_score": 76,
+      "verified_status": "foundation",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "acid-base",
+      "title": "กรด–เบส บัฟเฟอร์ และไทเทรต",
+      "group": "ปฏิกิริยาเคมี",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "กรด–เบส"
+      ],
+      "priority": 1,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 13,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 13,
+      "question_count": 0,
+      "intake_question_count": 134,
+      "pipeline_question_count": 134,
+      "target_question_count": 120,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 14,
+      "pipeline_subtopic_count": 14,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 32,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "electrochemistry",
+      "title": "เคมีไฟฟ้า",
+      "group": "ปฏิกิริยาเคมี",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_camp"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "เคมีไฟฟ้า"
+      ],
+      "priority": 1,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 13,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 13,
+      "question_count": 0,
+      "intake_question_count": 134,
+      "pipeline_question_count": 134,
+      "target_question_count": 100,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 14,
+      "pipeline_subtopic_count": 14,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 32,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "equilibrium",
+      "title": "สมดุลเคมีและสมดุลการละลาย",
+      "group": "ปฏิกิริยาเคมี",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "สมดุลเคมี"
+      ],
+      "priority": 1,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 13,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 13,
+      "question_count": 0,
+      "intake_question_count": 134,
+      "pipeline_question_count": 134,
+      "target_question_count": 120,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 63,
+      "pipeline_subtopic_count": 63,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 32,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "kinetics",
+      "title": "อัตราการเกิดปฏิกิริยาเคมี",
+      "group": "ปฏิกิริยาเคมี",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_camp"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "อัตราการเกิดปฏิกิริยาเคมี"
+      ],
+      "priority": 1,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 13,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 13,
+      "question_count": 0,
+      "intake_question_count": 114,
+      "pipeline_question_count": 114,
+      "target_question_count": 100,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 13,
+      "pipeline_subtopic_count": 13,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 22,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "lab-basics",
+      "title": "ทักษะพื้นฐานปฏิบัติการเคมี",
+      "group": "พื้นฐานและการวัด",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "lesson_ids": [
+        "01-lab-basics"
+      ],
+      "question_topics": [
+        "ทักษะพื้นฐานปฏิบัติการเคมี"
+      ],
+      "priority": 1,
+      "lesson_present": true,
+      "intake_lesson_present": false,
+      "lesson_sections": 9,
+      "intake_lesson_sections": 0,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 9,
+      "question_count": 69,
+      "intake_question_count": 25,
+      "pipeline_question_count": 94,
+      "target_question_count": 80,
+      "milestone": {
+        "id": "foundation",
+        "minimum_questions": 50,
+        "label": "มีฐาน",
+        "meaning": "ทำชุดเริ่มต้นหรือคอร์สราคาถูกได้"
+      },
+      "pipeline_milestone": {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      "subtopic_count": 6,
+      "intake_subtopic_count": 14,
+      "pipeline_subtopic_count": 19,
+      "difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 6,
+      "verified_readiness_score": 91,
+      "verified_status": "foundation",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "gases",
+      "title": "แก๊สและสมบัติของแก๊ส",
+      "group": "สถานะและพลังงาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "lesson_ids": [
+        "06-gases"
+      ],
+      "question_topics": [
+        "แก๊สและสมบัติของแก๊ส"
+      ],
+      "priority": 1,
+      "lesson_present": true,
+      "intake_lesson_present": false,
+      "lesson_sections": 14,
+      "intake_lesson_sections": 0,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 14,
+      "question_count": 60,
+      "intake_question_count": 54,
+      "pipeline_question_count": 114,
+      "target_question_count": 100,
+      "milestone": {
+        "id": "foundation",
+        "minimum_questions": 50,
+        "label": "มีฐาน",
+        "meaning": "ทำชุดเริ่มต้นหรือคอร์สราคาถูกได้"
+      },
+      "pipeline_milestone": {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      "subtopic_count": 7,
+      "intake_subtopic_count": 7,
+      "pipeline_subtopic_count": 13,
+      "difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 15,
+      "verified_readiness_score": 82,
+      "verified_status": "foundation",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "solutions",
+      "title": "สารละลายและสมบัติคอลลิเกทีฟ",
+      "group": "สถานะและพลังงาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "lesson_ids": [
+        "07-solutions"
+      ],
+      "question_topics": [
+        "สารละลาย"
+      ],
+      "priority": 1,
+      "lesson_present": true,
+      "intake_lesson_present": false,
+      "lesson_sections": 11,
+      "intake_lesson_sections": 0,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 11,
+      "question_count": 62,
+      "intake_question_count": 72,
+      "pipeline_question_count": 134,
+      "target_question_count": 120,
+      "milestone": {
+        "id": "foundation",
+        "minimum_questions": 50,
+        "label": "มีฐาน",
+        "meaning": "ทำชุดเริ่มต้นหรือคอร์สราคาถูกได้"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 7,
+      "intake_subtopic_count": 8,
+      "pipeline_subtopic_count": 14,
+      "difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 20,
+      "verified_readiness_score": 79,
+      "verified_status": "foundation",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "atomic-structure",
+      "title": "โครงสร้างอะตอมและนิวเคลียร์",
+      "group": "อะตอมและธาตุ",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "lesson_ids": [
+        "02-atomic-structure"
+      ],
+      "question_topics": [
+        "โครงสร้างอะตอม"
+      ],
+      "priority": 1,
+      "lesson_present": true,
+      "intake_lesson_present": false,
+      "lesson_sections": 10,
+      "intake_lesson_sections": 0,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 10,
+      "question_count": 98,
+      "intake_question_count": 36,
+      "pipeline_question_count": 134,
+      "target_question_count": 120,
+      "milestone": {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 12,
+      "intake_subtopic_count": 9,
+      "pipeline_subtopic_count": 20,
+      "difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 9,
+      "verified_readiness_score": 93,
+      "verified_status": "strong",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "periodic-table",
+      "title": "ตารางธาตุและสมบัติของธาตุ",
+      "group": "อะตอมและธาตุ",
+      "tracks": [
+        "core",
+        "alevel",
+        "nine_subject_chem",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "lesson_ids": [
+        "03-periodic-table"
+      ],
+      "question_topics": [
+        "ตารางธาตุและสมบัติของธาตุ"
+      ],
+      "priority": 1,
+      "lesson_present": true,
+      "intake_lesson_present": false,
+      "lesson_sections": 15,
+      "intake_lesson_sections": 0,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 15,
+      "question_count": 60,
+      "intake_question_count": 74,
+      "pipeline_question_count": 134,
+      "target_question_count": 120,
+      "milestone": {
+        "id": "foundation",
+        "minimum_questions": 50,
+        "label": "มีฐาน",
+        "meaning": "ทำชุดเริ่มต้นหรือคอร์สราคาถูกได้"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 8,
+      "intake_subtopic_count": 7,
+      "pipeline_subtopic_count": 15,
+      "difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 2,
+      "verified_readiness_score": 80,
+      "verified_status": "foundation",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "petroleum-fuels",
+      "title": "เชื้อเพลิงซากดึกดำบรรพ์และผลิตภัณฑ์",
+      "group": "เคมี 9 วิชาสามัญ",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "เชื้อเพลิงและปิโตรเคมี"
+      ],
+      "priority": 2,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 10,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 10,
+      "question_count": 0,
+      "intake_question_count": 80,
+      "pipeline_question_count": 80,
+      "target_question_count": 80,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 8,
+      "pipeline_subtopic_count": 8,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 0,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "industrial-chemistry",
+      "title": "ธาตุ สารประกอบ และเคมีอุตสาหกรรม",
+      "group": "เคมี 9 วิชาสามัญ",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "เคมีอุตสาหกรรม"
+      ],
+      "priority": 2,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 10,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 10,
+      "question_count": 0,
+      "intake_question_count": 80,
+      "pipeline_question_count": 80,
+      "target_question_count": 80,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 8,
+      "pipeline_subtopic_count": 8,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 0,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "biomolecules",
+      "title": "สารชีวโมเลกุล",
+      "group": "เคมี 9 วิชาสามัญ",
+      "tracks": [
+        "nine_subject_chem"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "สารชีวโมเลกุล"
+      ],
+      "priority": 2,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 10,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 10,
+      "question_count": 0,
+      "intake_question_count": 80,
+      "pipeline_question_count": 80,
+      "target_question_count": 80,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 8,
+      "pipeline_subtopic_count": 8,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 0,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "solids-liquids",
+      "title": "ของแข็ง ของเหลว และแผนภาพวัฏภาค",
+      "group": "สถานะและพลังงาน",
+      "tracks": [
+        "core",
+        "nine_subject_chem",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "lesson_ids": [
+        "08-solids-liquids"
+      ],
+      "question_topics": [
+        "ของแข็งและของเหลว"
+      ],
+      "priority": 2,
+      "lesson_present": true,
+      "intake_lesson_present": false,
+      "lesson_sections": 12,
+      "intake_lesson_sections": 0,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 12,
+      "question_count": 60,
+      "intake_question_count": 40,
+      "pipeline_question_count": 100,
+      "target_question_count": 100,
+      "milestone": {
+        "id": "foundation",
+        "minimum_questions": 50,
+        "label": "มีฐาน",
+        "meaning": "ทำชุดเริ่มต้นหรือคอร์สราคาถูกได้"
+      },
+      "pipeline_milestone": {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      "subtopic_count": 5,
+      "intake_subtopic_count": 11,
+      "pipeline_subtopic_count": 16,
+      "difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 8,
+      "verified_readiness_score": 78,
+      "verified_status": "foundation",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "thermochemistry",
+      "title": "เทอร์โมเคมีและอุณหพลศาสตร์",
+      "group": "สถานะและพลังงาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "เทอร์โมเคมี"
+      ],
+      "priority": 2,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 13,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 13,
+      "question_count": 0,
+      "intake_question_count": 100,
+      "pipeline_question_count": 100,
+      "target_question_count": 100,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "product_ready",
+        "minimum_questions": 80,
+        "label": "พร้อมทำสินค้ารายบท",
+        "meaning": "มีโจทย์หลากหลายพอสำหรับตะลุยโจทย์"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 10,
+      "pipeline_subtopic_count": 10,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 20,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "analytical-chemistry",
+      "title": "เคมีวิเคราะห์เชิงปริมาณ",
+      "group": "โอลิมปิกขั้นสูง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "เคมีวิเคราะห์"
+      ],
+      "priority": 3,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 13,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 13,
+      "question_count": 0,
+      "intake_question_count": 120,
+      "pipeline_question_count": 120,
+      "target_question_count": 120,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 12,
+      "pipeline_subtopic_count": 12,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 24,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    },
+    {
+      "id": "inorganic-advanced",
+      "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน",
+      "group": "โอลิมปิกขั้นสูง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "lesson_ids": [],
+      "question_topics": [
+        "เคมีอนินทรีย์",
+        "สารประกอบเชิงซ้อน"
+      ],
+      "priority": 3,
+      "lesson_present": false,
+      "intake_lesson_present": true,
+      "lesson_sections": 0,
+      "intake_lesson_sections": 13,
+      "pipeline_lesson_present": true,
+      "pipeline_lesson_sections": 13,
+      "question_count": 0,
+      "intake_question_count": 150,
+      "pipeline_question_count": 150,
+      "target_question_count": 150,
+      "milestone": {
+        "id": "not_started",
+        "minimum_questions": 0,
+        "label": "ยังไม่ถึงชุดเริ่มต้น",
+        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+      },
+      "pipeline_milestone": {
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
+      },
+      "subtopic_count": 0,
+      "intake_subtopic_count": 15,
+      "pipeline_subtopic_count": 15,
+      "difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 30,
+      "verified_readiness_score": 0,
+      "verified_status": "missing",
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
+      "content_stage": "ai_reviewed_pending_owner",
+      "product_readiness": {
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
+      }
+    }
+  ]
+}

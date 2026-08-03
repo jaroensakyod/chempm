@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "unit_id": "acid-base",
+  "title": "Blueprint คลังโจทย์กรด–เบส",
+  "target_questions": 120,
+  "copyright_policy": "ใช้หลักสูตรและทักษะเป็นแผนที่ เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+  "subtopic_quotas": [
+    { "id": "theories-conjugates", "label": "ทฤษฎีกรด–เบสและคู่กรด–เบส", "target": 10 },
+    { "id": "strength-ka-kb", "label": "ความแรง Ka, Kb, pKa และ pKb", "target": 10 },
+    { "id": "strong-ph", "label": "pH กรด–เบสแก่", "target": 10 },
+    { "id": "weak-equilibria", "label": "สมดุลกรด–เบสอ่อน", "target": 10 },
+    { "id": "polyprotic-amphiprotic", "label": "กรดหลายโปรตอนและสารแอมฟิโพรติก", "target": 10 },
+    { "id": "buffers", "label": "สารละลายบัฟเฟอร์", "target": 10 },
+    { "id": "titration", "label": "การไทเทรตและกราฟไทเทรต", "target": 10 },
+    { "id": "indicators", "label": "อินดิเคเตอร์และการเลือกช่วงเปลี่ยนสี", "target": 10 },
+    { "id": "salts-hydrolysis", "label": "เกลือและไฮโดรลิซิส", "target": 10 },
+    { "id": "neutralization-mixing", "label": "การผสมและปริมาณสัมพันธ์กรด–เบส", "target": 10 },
+    { "id": "data-experiment", "label": "ข้อมูลทดลอง ตาราง และกราฟ", "target": 10 },
+    { "id": "mixed-synthesis", "label": "โจทย์ผสม วิเคราะห์ข้อผิดพลาด และประยุกต์", "target": 10 }
+  ],
+  "difficulty_quotas": [
+    { "difficulty": 1, "target": 12 },
+    { "difficulty": 2, "target": 24 },
+    { "difficulty": 3, "target": 36 },
+    { "difficulty": 4, "target": 30 },
+    { "difficulty": 5, "target": 18 }
+  ],
+  "response_type_quotas": [
+    { "response_type": "multiple_choice", "target": 60 },
+    { "response_type": "numeric", "target": 30 },
+    { "response_type": "short_answer", "target": 15 },
+    { "response_type": "written_solution", "target": 15 }
+  ],
+  "batch_plan": [
+    { "batch": 1, "range": "001-020", "purpose": "ทฤษฎี ความแรง และ pH พื้นฐาน", "status": "created" },
+    { "batch": 2, "range": "021-040", "purpose": "กรด–เบสอ่อนและกรดหลายโปรตอน", "status": "created" },
+    { "batch": 3, "range": "041-060", "purpose": "บัฟเฟอร์ ไทเทรต และอินดิเคเตอร์", "status": "created" },
+    { "batch": 4, "range": "061-080", "purpose": "คำนวณเชิงปริมาณและไฮโดรลิซิส", "status": "created" },
+    { "batch": 5, "range": "081-100", "purpose": "คำตอบสั้นและแสดงวิธีทำ", "status": "created" },
+    { "batch": 6, "range": "101-120", "purpose": "ข้อมูลทดลอง ข้อผสม และระดับยาก", "status": "created" }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430">
+<rect width="960" height="430" rx="28" fill="#F8F6F0"/>
+<rect x="65" y="80" width="360" height="250" rx="24" fill="#FFF" stroke="#176B5B" stroke-width="4"/><rect x="535" y="80" width="360" height="250" rx="24" fill="#E8F5F1" stroke="#176B5B" stroke-width="4"/>
+<g font-family="Arial,sans-serif"><text x="245" y="125" text-anchor="middle" font-size="27" font-weight="700" fill="#123C46">Validation</text><text x="715" y="125" text-anchor="middle" font-size="27" font-weight="700" fill="#123C46">Routine QC</text>
+<text x="105" y="175" font-size="21" fill="#62717A">• พิสูจน์ก่อนใช้งาน</text><text x="105" y="210" font-size="21" fill="#62717A">• accuracy · precision</text><text x="105" y="245" font-size="21" fill="#62717A">• range · LOD/LOQ</text><text x="105" y="280" font-size="21" fill="#62717A">• robustness · uncertainty</text>
+<text x="575" y="175" font-size="21" fill="#62717A">• เฝ้าระวังทุก batch</text><text x="575" y="210" font-size="21" fill="#62717A">• blank · check standard</text><text x="575" y="245" font-size="21" fill="#62717A">• duplicate · spike</text><text x="575" y="280" font-size="21" fill="#62717A">• control chart · trend</text><text x="480" y="390" text-anchor="middle" font-size="24" font-weight="700" fill="#D96848">ผ่าน validation แล้ว ยังต้องมี QC ระหว่างใช้งานจริง</text></g>
+<path d="M425 205H525" stroke="#D96848" stroke-width="7" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#D96848"/></marker></defs>
+</svg>

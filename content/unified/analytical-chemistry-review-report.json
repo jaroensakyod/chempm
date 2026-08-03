@@ -1,0 +1,40 @@
+{
+  "unit_id": "analytical-chemistry",
+  "files": [
+    "2026-08-03-analytical-chemistry-b01.intake.json",
+    "2026-08-03-analytical-chemistry-b02.intake.json",
+    "2026-08-03-analytical-chemistry-b03.intake.json",
+    "2026-08-03-analytical-chemistry-b04.intake.json",
+    "2026-08-03-analytical-chemistry-b05.intake.json",
+    "2026-08-03-analytical-chemistry-b06.intake.json"
+  ],
+  "total": 120,
+  "response_types": {
+    "multiple_choice": 60,
+    "numeric": 24,
+    "short_answer": 12,
+    "written_solution": 24
+  },
+  "difficulty": {
+    "1": 12,
+    "2": 24,
+    "3": 36,
+    "4": 24,
+    "5": 24
+  },
+  "subtopics": {
+    "measurement-uncertainty-statistics": 10,
+    "sampling-preparation-dilution": 10,
+    "gravimetric-analysis": 10,
+    "acid-base-titration": 10,
+    "redox-titration": 10,
+    "complexometric-edta": 10,
+    "precipitation-titration": 10,
+    "calibration-standard-addition": 10,
+    "spectrophotometry-beer-lambert": 10,
+    "chromatography-separation": 10,
+    "potentiometry-electroanalysis": 10,
+    "method-validation-quality-control": 10
+  },
+  "errors": []
+}

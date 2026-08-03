@@ -1,0 +1,344 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Sarabun";
+  src: url("/fonts/sarabun/Sarabun-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Sarabun";
+  src: url("/fonts/sarabun/Sarabun-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Sarabun";
+  src: url("/fonts/sarabun/Sarabun-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Sarabun";
+  src: url("/fonts/sarabun/Sarabun-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+}
+
+body {
+  font-family: "Sarabun", "Leelawadee UI", Tahoma, Arial, sans-serif;
+}
+
+/* สมการยาวบนจอมือถือ: เลื่อนแนวนอนแทนการล้น */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+.md-body p {
+  margin: 0.5rem 0;
+}
+.md-body p:first-child {
+  margin-top: 0;
+}
+.md-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* เฉลยคำนวณ: ให้แต่ละขั้นหายใจได้ และคงสมการเป็นบล็อกอ่านง่าย */
+.solution-body p + p {
+  margin-top: 0.8rem;
+}
+.solution-body .katex-display {
+  margin: 0.65rem 0;
+  padding: 0.2rem 0;
+}
+.solution-body .katex-display .katex-html {
+  min-width: max-content;
+}
+.md-body ul,
+.md-body ol {
+  margin: 0.5rem 0 0.5rem 1.5rem;
+}
+.md-body ul {
+  list-style: disc;
+}
+.md-body ol {
+  list-style: decimal;
+}
+.md-body li {
+  margin: 0.25rem 0;
+}
+.md-body strong {
+  font-weight: 700;
+}
+.md-body code {
+  background: rgb(241 245 249);
+  border-radius: 0.25rem;
+  padding: 0.1rem 0.3rem;
+  font-size: 0.9em;
+}
+
+/* สไตล์สำหรับหน้าบทเรียน (heading / ตาราง / blockquote) */
+.md-body h1 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin: 1rem 0 0.5rem;
+  line-height: 1.35;
+}
+.md-body h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 1.75rem 0 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgb(226 232 240);
+  line-height: 1.4;
+}
+.md-body h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 1.25rem 0 0.4rem;
+}
+.md-body blockquote {
+  border-left: 4px solid rgb(129 140 248);
+  background: rgb(238 242 255);
+  border-radius: 0 0.75rem 0.75rem 0;
+  padding: 0.6rem 1rem;
+  margin: 0.75rem 0;
+  color: rgb(55 48 163);
+}
+.md-body blockquote p {
+  margin: 0.25rem 0;
+}
+.md-body .table-wrap,
+.md-body table {
+  margin: 0.75rem 0;
+}
+.md-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+  display: block;
+  overflow-x: auto;
+}
+.md-body th,
+.md-body td {
+  border: 1px solid rgb(226 232 240);
+  padding: 0.45rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+.md-body th {
+  background: rgb(248 250 252);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.md-body hr {
+  border: none;
+  border-top: 1px solid rgb(226 232 240);
+  margin: 1.5rem 0;
+}
+
+/* ไดอะแกรมประกอบเฉลย (SVG) */
+.md-body img {
+  display: block;
+  max-width: 100%;
+  margin: 0.85rem auto;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(226 232 240);
+  background: rgb(248 250 252);
+  padding: 0.5rem;
+}
+
+/* กล่องเน้น (หลักคิด/ขั้นที่/ตรวจสอบ/ระวัง/ตอบ) — คู่สีเดียวกับ scripts/build-worksheet.mjs
+   ให้เว็บกับ PDF หน้าตาสอดคล้องกัน (ดู styleCallouts() ในไฟล์นั้น) */
+.md-body .cal {
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.85rem;
+  margin: 0.6rem 0 !important;
+}
+.md-body .cal-info {
+  background: #eff6ff;
+  border-left: 4px solid #2563eb;
+}
+.md-body .cal-info strong {
+  color: #2563eb;
+}
+.md-body .cal-check {
+  background: #ecfdf5;
+  border-left: 4px solid #059669;
+}
+.md-body .cal-check strong {
+  color: #059669;
+}
+.md-body .cal-warn {
+  background: #fff7ed;
+  border-left: 4px solid #ea580c;
+}
+.md-body .cal-warn strong {
+  color: #ea580c;
+}
+.md-body .cal-step {
+  border-left: 3px solid #0d9488;
+  padding-left: 0.6rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.md-body .step-badge {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4em;
+  height: 1.4em;
+  border-radius: 50%;
+  background: #0d9488;
+  color: #fff;
+  font-size: 0.75em;
+  font-weight: 700;
+}
+.md-body .cal-answer {
+  background: #f0fdfa;
+  border: 2px solid #99f6e4;
+  border-radius: 0.6rem;
+  padding: 0.5rem 0.85rem;
+}
+.md-body .cal-answer strong {
+  color: #115e59;
+  font-size: 1.05em;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: white !important;
+  }
+
+  .builder-topbar,
+  .builder-controls,
+  .builder-preview > div:first-child {
+    display: none !important;
+  }
+
+  .builder-screen,
+  .builder-preview {
+    background: white !important;
+    min-height: 0 !important;
+  }
+
+  .builder-screen > div {
+    display: block !important;
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .print-document {
+    width: 210mm !important;
+    max-width: none !important;
+    min-height: 297mm !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .worksheet-question {
+    break-inside: avoid;
+  }
+
+  .content-question,
+  .content-note-space {
+    break-inside: avoid;
+  }
+
+  .content-practice-page {
+    break-before: page;
+    min-height: 245mm;
+    margin-top: 0 !important;
+    padding-top: 13mm;
+  }
+}
+
+.content-print .md-body h1,
+.content-print .md-body h2,
+.content-print .md-body h3 {
+  color: #203b4d;
+  margin-top: 1.3rem;
+  margin-bottom: 0.55rem;
+  font-weight: 700;
+}
+
+.content-print .md-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.8rem 0 1rem;
+  font-size: 0.92em;
+}
+
+.content-print .md-body th,
+.content-print .md-body td {
+  border: 1px solid #8c8c86;
+  padding: 0.45rem 0.55rem;
+  vertical-align: top;
+}
+
+.content-print .md-body th {
+  background: #f8f5ee;
+  color: #203b4d;
+}
+
+.content-print .md-body .cal {
+  border-radius: 0;
+}
+
+.content-print .md-body .cal-info,
+.content-print .md-body .cal-check {
+  background: #f8f5ee;
+  border-left-color: #203b4d;
+}
+
+.content-print .md-body .cal-warn,
+.content-print .md-body .cal-answer {
+  background: #f3e5bd;
+  border-color: #c86543;
+}
+
+.content-print .md-body .cal-step {
+  border-left-color: #c86543;
+}
+
+.content-print .md-body .step-badge {
+  background: #c86543;
+}
+
+.content-print .md-body img {
+  border-radius: 0;
+  border-color: #d6d0c5;
+  background: #fffefa;
+}
+
+.content-print .content-body img {
+  width: 100%;
+  max-height: 132mm;
+  object-fit: contain;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  break-inside: avoid;
+}
+
+.content-print .content-body p:has(> img) {
+  margin: 1.1rem 0 0.35rem;
+  break-inside: avoid;
+}
+
+.content-print .content-body p:has(> em:only-child) {
+  margin-top: 0.15rem;
+  color: #687077;
+  font-size: 0.9em;
+  text-align: center;
+  break-after: avoid;
+}

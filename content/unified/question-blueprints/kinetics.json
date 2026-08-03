@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "unit_id": "kinetics",
+  "title": "Blueprint คลังโจทย์อัตราการเกิดปฏิกิริยาเคมี",
+  "target_questions": 100,
+  "copyright_policy": "ใช้ขอบเขตทักษะตามหลักสูตรเป็นแผนที่ และเขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด",
+  "subtopic_quotas": [
+    { "id": "rate-definition-stoichiometry", "label": "นิยามอัตราและความสัมพันธ์ตามสัมประสิทธิ์", "target": 10 },
+    { "id": "rate-law-order-units", "label": "กฎอัตรา อันดับปฏิกิริยา และหน่วยของ k", "target": 10 },
+    { "id": "initial-rate-method", "label": "วิธีอัตราเริ่มต้นและการหากฎอัตรา", "target": 10 },
+    { "id": "integrated-rate-half-life", "label": "กฎอัตราอินทิเกรตและครึ่งชีวิต", "target": 10 },
+    { "id": "arrhenius-temperature", "label": "สมการอาร์เรเนียสและผลของอุณหภูมิ", "target": 10 },
+    { "id": "collision-factors", "label": "ทฤษฎีการชนและปัจจัยที่มีผลต่ออัตรา", "target": 10 },
+    { "id": "mechanism-elementary-step", "label": "กลไกปฏิกิริยา ขั้นมูลฐาน และขั้นกำหนดอัตรา", "target": 10 },
+    { "id": "energy-profile-catalyst", "label": "แผนภาพพลังงานและตัวเร่งปฏิกิริยา", "target": 10 },
+    { "id": "experimental-data-graphs", "label": "การออกแบบทดลอง ตารางข้อมูล และกราฟจลน์", "target": 10 },
+    { "id": "kinetic-synthesis-design", "label": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์", "target": 10 }
+  ],
+  "difficulty_quotas": [
+    { "difficulty": 1, "target": 10 },
+    { "difficulty": 2, "target": 20 },
+    { "difficulty": 3, "target": 30 },
+    { "difficulty": 4, "target": 20 },
+    { "difficulty": 5, "target": 20 }
+  ],
+  "response_type_quotas": [
+    { "response_type": "multiple_choice", "target": 50 },
+    { "response_type": "numeric", "target": 20 },
+    { "response_type": "short_answer", "target": 10 },
+    { "response_type": "written_solution", "target": 20 }
+  ],
+  "batch_plan": [
+    { "batch": 1, "range": "001-020", "purpose": "นิยามอัตรา กฎอัตรา และอันดับปฏิกิริยา", "status": "created" },
+    { "batch": 2, "range": "021-040", "purpose": "อัตราเริ่มต้น กฎอินทิเกรต และครึ่งชีวิต", "status": "created" },
+    { "batch": 3, "range": "041-060", "purpose": "อาร์เรเนียส ทฤษฎีการชน และปัจจัยต่ออัตรา", "status": "created" },
+    { "batch": 4, "range": "061-080", "purpose": "กลไก แผนภาพพลังงาน และตัวเร่ง", "status": "created" },
+    { "batch": 5, "range": "081-100", "purpose": "ข้อมูลทดลอง กราฟ และโจทย์สังเคราะห์", "status": "created" }
+  ]
+}

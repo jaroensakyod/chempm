@@ -1,0 +1,763 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-organic-chemistry-b03",
+    "title": "เคมีอินทรีย์ — Batch 03 ข้อ 041–060",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอินทรีย์ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "โครงสร้าง สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ORM-041",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aldehydes-ketones",
+      "subtopic": "แอลดีไฮด์และคีโตน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "สารใดให้ผลบวกกับ Tollens reagent โดยทั่วไป",
+      "explanation": "aldehyde ถูกออกซิไดส์ได้ง่ายและรีดิวซ์ Ag(I) เป็น Ag",
+      "misconception": "คิดว่าสารที่มี carbonyl ทุกชนิดให้ผลบวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "propanone",
+        "propanal",
+        "propan-2-ol",
+        "propane"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-042",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aldehydes-ketones",
+      "subtopic": "แอลดีไฮด์และคีโตน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "2,4-DNP ใช้ตรวจหมู่ใด",
+      "explanation": "2,4-DNP ให้ตะกอนอนุพันธ์กับสาร carbonyl ประเภท aldehyde และ ketone",
+      "misconception": "ใช้ผลนี้แยก aldehyde ออกจาก ketone โดยลำพัง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "alkene เท่านั้น",
+        "aldehyde และ ketone",
+        "amine",
+        "carboxylate เท่านั้น"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-043",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aldehydes-ketones",
+      "subtopic": "แอลดีไฮด์และคีโตน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "การรีดิวซ์ propanone ให้ผลิตภัณฑ์ใด",
+      "explanation": "ketone ถูกรีดิวซ์เป็น secondary alcohol ที่คาร์บอนเดิม",
+      "misconception": "ย้ายตำแหน่ง OH ไปคาร์บอนปลาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "propan-1-ol",
+        "propan-2-ol",
+        "propanoic acid",
+        "propene เท่านั้น"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-044",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aldehydes-ketones",
+      "subtopic": "แอลดีไฮด์และคีโตน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "เหตุใด aldehyde มักว่องไวต่อ nucleophilic addition มากกว่า ketone",
+      "explanation": "คาร์บอนylของ aldehyde เข้าถึงง่ายและ electrophilic กว่าโดยทั่วไป",
+      "misconception": "อธิบายจากมวลโมเลกุลเท่านั้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "กีดขวางน้อยและมีหมู่ alkyl ให้อิเล็กตรอนน้อยกว่า",
+        "ไม่มี carbonyl",
+        "เป็น aromatic เสมอ",
+        "มีประจุลบเต็มบน C"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-045",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aldehydes-ketones",
+      "subtopic": "แอลดีไฮด์และคีโตน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "สารใดเป็น carbonyl compound แต่ไม่มี H ติด carbonyl carbon",
+      "explanation": "ketone มีหมู่คาร์บอนสองด้านของ carbonyl carbon จึงไม่มี aldehydic H",
+      "misconception": "ดูจำนวน H ทั้งโมเลกุลแทนตำแหน่งเฉพาะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ethanal",
+        "methanal",
+        "propanone",
+        "benzaldehyde"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ORM-046",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carboxylic-derivatives",
+      "subtopic": "กรดคาร์บอกซิลิกและอนุพันธ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุใด carboxylic acid เป็นกรดกว่า alcohol",
+      "explanation": "ประจุลบของ carboxylate กระจายบน O สองอะตอมผ่าน resonance",
+      "misconception": "เปรียบเทียบจำนวน O โดยไม่กล่าวถึงเสถียรภาพเบสคู่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "carboxylate มี resonance ทำให้เบสคู่สัมพันธุ์เสถียร",
+        "มี H มากกว่าเสมอ",
+        "alcohol ไม่มี O",
+        "carboxylic acid เป็น ionic ก่อนแตกตัว"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-047",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carboxylic-derivatives",
+      "subtopic": "กรดคาร์บอกซิลิกและอนุพันธ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "ปฏิกิริยาระหว่าง carboxylic acid กับ alcohol ภายใต้กรดให้ผลิตภัณฑ์ใด",
+      "explanation": "Fischer esterification ให้ ester และน้ำและเป็นสมดุล",
+      "misconception": "สับสน esterification กับ neutralization",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ester และน้ำ",
+        "amide และ H2",
+        "alkene และ CO2",
+        "ether เท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-048",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carboxylic-derivatives",
+      "subtopic": "กรดคาร์บอกซิลิกและอนุพันธ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "base hydrolysis ของ ester ให้ผลิตภัณฑ์สำคัญใด",
+      "explanation": "ในเบสผลิตภัณฑ์กรดอยู่เป็น carboxylate ทำให้ปฏิกิริยาไปข้างหน้า",
+      "misconception": "เขียน carboxylic acid โดยไม่พิจารณา pH",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "aldehyde",
+        "carboxylate และ alcohol",
+        "alkane",
+        "amine เท่านั้น"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-049",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carboxylic-derivatives",
+      "subtopic": "กรดคาร์บอกซิลิกและอนุพันธ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "amide เป็นเบสอ่อนกว่า amine เพราะเหตุใด",
+      "explanation": "resonance ทำให้ lone pair บน N พร้อมรับโปรตอนน้อยลง",
+      "misconception": "พิจารณาเฉพาะหมู่ alkyl บน N",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "lone pair บน N กระจายกับ carbonyl",
+        "amide ไม่มี N",
+        "amide เป็นกรดแรงเสมอ",
+        "N ของ amide เป็น $sp$ เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-050",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carboxylic-derivatives",
+      "subtopic": "กรดคาร์บอกซิลิกและอนุพันธ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "ชื่อของ ester ที่เกิดจาก ethanoic acid และ propan-1-ol คืออะไร",
+      "explanation": "หมู่จาก alcohol คือ propyl และส่วน acid คือ ethanoate",
+      "misconception": "สลับฝั่ง alcohol กับ acid",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ethyl propanoate",
+        "propyl ethanoate",
+        "propyl propanoate",
+        "ethanoyl propane"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-051",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amines",
+      "subtopic": "เอมีนและสมบัติกรด–เบส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "เหตุใด amine จึงเป็นเบสได้",
+      "explanation": "lone pair บน N สามารถสร้างพันธะกับ H+ ได้",
+      "misconception": "คิดว่าเบสต้องมี OH ในสูตรเท่านั้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "N มี lone pair รับโปรตอน",
+        "N ให้ OH− โดยตรงเสมอ",
+        "มี carbonyl ทุกชนิด",
+        "พันธะ C–N เป็น ionic"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-052",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amines",
+      "subtopic": "เอมีนและสมบัติกรด–เบส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "สารใดเป็นเบสอ่อนที่สุดโดยทั่วไป",
+      "explanation": "lone pair ของ amide กระจายกับ carbonyl มาก จึงพร้อมรับโปรตอนน้อยมาก",
+      "misconception": "เรียงจากจำนวนคาร์บอนเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ethylamine",
+        "methylamine",
+        "aniline",
+        "acetamide"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ORM-053",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amines",
+      "subtopic": "เอมีนและสมบัติกรด–เบส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "aniline เป็นเบสอ่อนกว่า cyclohexylamine เพราะเหตุใด",
+      "explanation": "resonance ลดความพร้อมของ lone pair บน N ของ aniline",
+      "misconception": "คิดว่าวง aromatic เพิ่มเบสจากจำนวนอิเล็กตรอน pi",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "lone pair กระจายเข้าสู่วง aromatic",
+        "aniline ไม่มี N",
+        "วง benzene ให้โปรตอน",
+        "cyclohexylamine เป็น acid"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-054",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amines",
+      "subtopic": "เอมีนและสมบัติกรด–เบส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "เมื่อ amine ทำปฏิกิริยากับ HCl ผลิตภัณฑ์เป็นอะไร",
+      "explanation": "amine รับ H+ เป็น substituted ammonium ion จับคู่กับ Cl−",
+      "misconception": "เขียนพันธะ C–N แตกแทน protonation",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "alkene",
+        "ammonium salt",
+        "ester",
+        "aldehyde"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-055",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amines",
+      "subtopic": "เอมีนและสมบัติกรด–เบส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "หลักการใดใช้สกัด amine ออกจากสารอินทรีย์เป็นกลาง",
+      "explanation": "protonation เปลี่ยน amine เป็น ionic ammonium salt ที่ย้ายไปชั้นน้ำ",
+      "misconception": "คิดว่า amine เป็น ionic อยู่แล้วทุก pH",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ทำ amine เป็นเกลือละลายน้ำด้วยกรด",
+        "เติม Br2 ให้ทุกสารตกตะกอน",
+        "เผาไหม้",
+        "ลดความดันอย่างเดียว"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-056",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "analysis-synthesis",
+      "subtopic": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "ข้อมูลใดควรใช้เป็นขั้นแรกเมื่อหาสูตรโครงสร้างจากสูตรโมเลกุล",
+      "explanation": "DBE จำกัดจำนวนวงและพันธะ pi ที่โครงสร้างต้องมี",
+      "misconception": "เริ่มเดาโครงสร้างโดยไม่ใช้ข้อจำกัดสูตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "DBE",
+        "สีของกระดาษ",
+        "ชื่อผู้ทดลอง",
+        "มวลภาชนะเปล่าเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-057",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "analysis-synthesis",
+      "subtopic": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "แถบ IR กว้างของ O–H ร่วมกับ C=O และสมบัติเป็นกรดชี้หมู่ใด",
+      "explanation": "การมี O–H แบบกรดและ carbonyl พร้อมกันสอดคล้องกับ COOH",
+      "misconception": "ใช้แถบ C=O เพียงอย่างเดียวตอบ ketone",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ether",
+        "carboxylic acid",
+        "alkene",
+        "amine ตติยภูมิ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-058",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "analysis-synthesis",
+      "subtopic": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "การเผาไหม้สารที่มี C,H,O เหตุใดจึงหามวล O จาก CO2 โดยตรงไม่ได้",
+      "explanation": "ออกซิเจนผลิตภัณฑ์ส่วนหนึ่งมาจากตัวออกซิไดส์ จึงต้องหามวล O ในสารด้วยผลต่าง",
+      "misconception": "ถือว่า O ทุกอะตอมในผลิตภัณฑ์มาจากสารตัวอย่าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "O ใน CO2 มาจากทั้งสารและ O2",
+        "CO2 ไม่มี O",
+        "C ไม่อนุรักษ์",
+        "น้ำไม่มี H"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ORM-059",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "analysis-synthesis",
+      "subtopic": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ลำดับวาง synthesis ที่ลดข้อผิดพลาดที่สุดคืออะไร",
+      "explanation": "การย้อนจากผลิตภัณฑ์ทำให้ระบุ transformation ที่ต้องการก่อนเลือกรีเอเจนต์",
+      "misconception": "รวบรวมรายชื่อรีเอเจนต์โดยไม่ติดตามโครงสร้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เดาสารตั้งต้นสุ่ม",
+        "ทำ retrosynthesis จากพันธะและหมู่ในผลิตภัณฑ์",
+        "เริ่มจากรีเอเจนต์ที่จำได้",
+        "เปลี่ยนโครง C ทุกขั้น"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ORM-060",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "analysis-synthesis",
+      "subtopic": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "โครงสร้างที่เสนอควรผ่านเงื่อนไขใด",
+      "explanation": "โครงสร้างที่ถูกต้องต้องไม่ขัดกับข้อมูลใด ๆ ที่เชื่อถือได้",
+      "misconception": "หยุดเมื่อพบโครงสร้างที่เข้ากับข้อมูลบางส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "อธิบายข้อมูลเด่นเพียงหนึ่งข้อ",
+        "อธิบายสูตร DBE ผลทดสอบ และสเปกตรัมทั้งหมด",
+        "มีชื่อยาวที่สุด",
+        "มีหมู่ฟังก์ชันมากที่สุด"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

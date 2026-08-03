@@ -1,0 +1,2258 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-chemical-bonding-foundation-supplement",
+    "title": "พันธะเคมีเสริมเป้าหมาย",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์เสริมแต่งใหม่เพื่อปิด target รายบท",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่จากหลักวิชามาตรฐาน ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "BNDS-001",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "CO2 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "linear",
+        "trigonal planar",
+        "bent",
+        "tetrahedral"
+      ],
+      "correct_index": 0,
+      "explanation": "CO2 มีพันธะรอบอะตอมกลาง 2 บริเวณและ lone pair 0 คู่ จึงมีรูปร่าง linear"
+    },
+    {
+      "id": "BNDS-002",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "CO2 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มีขั้ว",
+        "สรุปจากชนิดพันธะไม่ได้เลย",
+        "มีขั้วเฉพาะสถานะแก๊ส",
+        "ไม่มีขั้ว"
+      ],
+      "correct_index": 3,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง linear สำหรับ CO2 ผลรวมทำให้โมเลกุลไม่มีขั้ว"
+    },
+    {
+      "id": "BNDS-003",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "CO2 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "1.76 บริเวณ",
+        "2.48 บริเวณ",
+        "2 บริเวณ",
+        "2.24 บริเวณ"
+      ],
+      "correct_index": 2,
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 2+0=2 บริเวณ\n\nจึงเลือกคำตอบ 2 บริเวณ"
+    },
+    {
+      "id": "BNDS-004",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ CO2 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "trigonal bipyramidal",
+        "linear",
+        "trigonal planar",
+        "tetrahedral"
+      ],
+      "correct_index": 1,
+      "explanation": "จำนวน electron domains เท่ากับ 2 จึงจัดเป็น linear ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-005",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 2 electron domains ของ CO2 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp",
+        "sp2",
+        "sp3",
+        "sp3d"
+      ],
+      "correct_index": 0,
+      "explanation": "2 electron domains สอดคล้องกับแบบจำลอง sp ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-006",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "BF3 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "linear",
+        "bent",
+        "tetrahedral",
+        "trigonal planar"
+      ],
+      "correct_index": 3,
+      "explanation": "BF3 มีพันธะรอบอะตอมกลาง 3 บริเวณและ lone pair 0 คู่ จึงมีรูปร่าง trigonal planar"
+    },
+    {
+      "id": "BNDS-007",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "BF3 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "สรุปจากชนิดพันธะไม่ได้เลย",
+        "มีขั้วเฉพาะสถานะแก๊ส",
+        "ไม่มีขั้ว",
+        "มีขั้ว"
+      ],
+      "correct_index": 2,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง trigonal planar สำหรับ BF3 ผลรวมทำให้โมเลกุลไม่มีขั้ว"
+    },
+    {
+      "id": "BNDS-008",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "BF3 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 3,
+        "unit": "บริเวณ",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 3
+      },
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 3+0=3 บริเวณ\n\nคำตอบ 3 บริเวณ"
+    },
+    {
+      "id": "BNDS-009",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ BF3 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "trigonal planar",
+        "linear",
+        "tetrahedral",
+        "trigonal bipyramidal"
+      ],
+      "correct_index": 0,
+      "explanation": "จำนวน electron domains เท่ากับ 3 จึงจัดเป็น trigonal planar ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-010",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 3 electron domains ของ BF3 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp",
+        "sp3",
+        "sp3d",
+        "sp2"
+      ],
+      "correct_index": 3,
+      "explanation": "3 electron domains สอดคล้องกับแบบจำลอง sp2 ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-011",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "CH4 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "trigonal planar",
+        "bent",
+        "tetrahedral",
+        "linear"
+      ],
+      "correct_index": 2,
+      "explanation": "CH4 มีพันธะรอบอะตอมกลาง 4 บริเวณและ lone pair 0 คู่ จึงมีรูปร่าง tetrahedral"
+    },
+    {
+      "id": "BNDS-012",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "CH4 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มีขั้วเฉพาะสถานะแก๊ส",
+        "ไม่มีขั้ว",
+        "มีขั้ว",
+        "สรุปจากชนิดพันธะไม่ได้เลย"
+      ],
+      "correct_index": 1,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง tetrahedral สำหรับ CH4 ผลรวมทำให้โมเลกุลไม่มีขั้ว"
+    },
+    {
+      "id": "BNDS-013",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "CH4 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "4 บริเวณ",
+        "4.48 บริเวณ",
+        "3.52 บริเวณ",
+        "4.96 บริเวณ"
+      ],
+      "correct_index": 0,
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 4+0=4 บริเวณ\n\nจึงเลือกคำตอบ 4 บริเวณ"
+    },
+    {
+      "id": "BNDS-014",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ CH4 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "linear",
+        "trigonal planar",
+        "trigonal bipyramidal",
+        "tetrahedral"
+      ],
+      "correct_index": 3,
+      "explanation": "จำนวน electron domains เท่ากับ 4 จึงจัดเป็น tetrahedral ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-015",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 4 electron domains ของ CH4 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp2",
+        "sp3d",
+        "sp3",
+        "sp"
+      ],
+      "correct_index": 2,
+      "explanation": "4 electron domains สอดคล้องกับแบบจำลอง sp3 ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-016",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "NH3 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "bent",
+        "trigonal pyramidal",
+        "linear",
+        "trigonal planar"
+      ],
+      "correct_index": 1,
+      "explanation": "NH3 มีพันธะรอบอะตอมกลาง 3 บริเวณและ lone pair 1 คู่ จึงมีรูปร่าง trigonal pyramidal"
+    },
+    {
+      "id": "BNDS-017",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "NH3 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มีขั้ว",
+        "ไม่มีขั้ว",
+        "สรุปจากชนิดพันธะไม่ได้เลย",
+        "มีขั้วเฉพาะสถานะแก๊ส"
+      ],
+      "correct_index": 0,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง trigonal pyramidal สำหรับ NH3 ผลรวมทำให้โมเลกุลมีขั้ว"
+    },
+    {
+      "id": "BNDS-018",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "NH3 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4,
+        "unit": "บริเวณ",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4
+      },
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 3+1=4 บริเวณ\n\nคำตอบ 4 บริเวณ"
+    },
+    {
+      "id": "BNDS-019",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ NH3 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "trigonal planar",
+        "trigonal bipyramidal",
+        "tetrahedral",
+        "linear"
+      ],
+      "correct_index": 2,
+      "explanation": "จำนวน electron domains เท่ากับ 4 จึงจัดเป็น tetrahedral ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-020",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 4 electron domains ของ NH3 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp3d",
+        "sp3",
+        "sp",
+        "sp2"
+      ],
+      "correct_index": 1,
+      "explanation": "4 electron domains สอดคล้องกับแบบจำลอง sp3 ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-021",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "H2O มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "bent",
+        "linear",
+        "trigonal planar",
+        "tetrahedral"
+      ],
+      "correct_index": 0,
+      "explanation": "H2O มีพันธะรอบอะตอมกลาง 2 บริเวณและ lone pair 2 คู่ จึงมีรูปร่าง bent"
+    },
+    {
+      "id": "BNDS-022",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "H2O มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่มีขั้ว",
+        "สรุปจากชนิดพันธะไม่ได้เลย",
+        "มีขั้วเฉพาะสถานะแก๊ส",
+        "มีขั้ว"
+      ],
+      "correct_index": 3,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง bent สำหรับ H2O ผลรวมทำให้โมเลกุลมีขั้ว"
+    },
+    {
+      "id": "BNDS-023",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "H2O มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "3.52 บริเวณ",
+        "4.96 บริเวณ",
+        "4 บริเวณ",
+        "4.48 บริเวณ"
+      ],
+      "correct_index": 2,
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 2+2=4 บริเวณ\n\nจึงเลือกคำตอบ 4 บริเวณ"
+    },
+    {
+      "id": "BNDS-024",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ H2O คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "trigonal bipyramidal",
+        "tetrahedral",
+        "linear",
+        "trigonal planar"
+      ],
+      "correct_index": 1,
+      "explanation": "จำนวน electron domains เท่ากับ 4 จึงจัดเป็น tetrahedral ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-025",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 4 electron domains ของ H2O คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp3",
+        "sp",
+        "sp2",
+        "sp3d"
+      ],
+      "correct_index": 0,
+      "explanation": "4 electron domains สอดคล้องกับแบบจำลอง sp3 ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-026",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "PCl5 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "linear",
+        "trigonal planar",
+        "bent",
+        "trigonal bipyramidal"
+      ],
+      "correct_index": 3,
+      "explanation": "PCl5 มีพันธะรอบอะตอมกลาง 5 บริเวณและ lone pair 0 คู่ จึงมีรูปร่าง trigonal bipyramidal"
+    },
+    {
+      "id": "BNDS-027",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "PCl5 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "สรุปจากชนิดพันธะไม่ได้เลย",
+        "มีขั้วเฉพาะสถานะแก๊ส",
+        "ไม่มีขั้ว",
+        "มีขั้ว"
+      ],
+      "correct_index": 2,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง trigonal bipyramidal สำหรับ PCl5 ผลรวมทำให้โมเลกุลไม่มีขั้ว"
+    },
+    {
+      "id": "BNDS-028",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "PCl5 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 5,
+        "unit": "บริเวณ",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 5
+      },
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 5+0=5 บริเวณ\n\nคำตอบ 5 บริเวณ"
+    },
+    {
+      "id": "BNDS-029",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ PCl5 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "trigonal bipyramidal",
+        "linear",
+        "trigonal planar",
+        "tetrahedral"
+      ],
+      "correct_index": 0,
+      "explanation": "จำนวน electron domains เท่ากับ 5 จึงจัดเป็น trigonal bipyramidal ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-030",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 5 electron domains ของ PCl5 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp",
+        "sp2",
+        "sp3",
+        "sp3d"
+      ],
+      "correct_index": 3,
+      "explanation": "5 electron domains สอดคล้องกับแบบจำลอง sp3d ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-031",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "SF6 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "trigonal planar",
+        "bent",
+        "octahedral",
+        "linear"
+      ],
+      "correct_index": 2,
+      "explanation": "SF6 มีพันธะรอบอะตอมกลาง 6 บริเวณและ lone pair 0 คู่ จึงมีรูปร่าง octahedral"
+    },
+    {
+      "id": "BNDS-032",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "SF6 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มีขั้วเฉพาะสถานะแก๊ส",
+        "ไม่มีขั้ว",
+        "มีขั้ว",
+        "สรุปจากชนิดพันธะไม่ได้เลย"
+      ],
+      "correct_index": 1,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง octahedral สำหรับ SF6 ผลรวมทำให้โมเลกุลไม่มีขั้ว"
+    },
+    {
+      "id": "BNDS-033",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "SF6 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "6 บริเวณ",
+        "6.72 บริเวณ",
+        "5.28 บริเวณ",
+        "7.44 บริเวณ"
+      ],
+      "correct_index": 0,
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 6+0=6 บริเวณ\n\nจึงเลือกคำตอบ 6 บริเวณ"
+    },
+    {
+      "id": "BNDS-034",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ SF6 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "linear",
+        "trigonal planar",
+        "tetrahedral",
+        "octahedral"
+      ],
+      "correct_index": 3,
+      "explanation": "จำนวน electron domains เท่ากับ 6 จึงจัดเป็น octahedral ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-035",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 6 electron domains ของ SF6 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp2",
+        "sp3",
+        "sp3d2",
+        "sp"
+      ],
+      "correct_index": 2,
+      "explanation": "6 electron domains สอดคล้องกับแบบจำลอง sp3d2 ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-036",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "SO2 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "tetrahedral",
+        "bent",
+        "linear",
+        "trigonal planar"
+      ],
+      "correct_index": 1,
+      "explanation": "SO2 มีพันธะรอบอะตอมกลาง 2 บริเวณและ lone pair 1 คู่ จึงมีรูปร่าง bent"
+    },
+    {
+      "id": "BNDS-037",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "SO2 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มีขั้ว",
+        "ไม่มีขั้ว",
+        "สรุปจากชนิดพันธะไม่ได้เลย",
+        "มีขั้วเฉพาะสถานะแก๊ส"
+      ],
+      "correct_index": 0,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง bent สำหรับ SO2 ผลรวมทำให้โมเลกุลมีขั้ว"
+    },
+    {
+      "id": "BNDS-038",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "SO2 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 3,
+        "unit": "บริเวณ",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 3
+      },
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 2+1=3 บริเวณ\n\nคำตอบ 3 บริเวณ"
+    },
+    {
+      "id": "BNDS-039",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ SO2 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "tetrahedral",
+        "trigonal bipyramidal",
+        "trigonal planar",
+        "linear"
+      ],
+      "correct_index": 2,
+      "explanation": "จำนวน electron domains เท่ากับ 3 จึงจัดเป็น trigonal planar ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-040",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 3 electron domains ของ SO2 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp3d",
+        "sp2",
+        "sp",
+        "sp3"
+      ],
+      "correct_index": 1,
+      "explanation": "3 electron domains สอดคล้องกับแบบจำลอง sp2 ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-041",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ClF3 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "T-shaped",
+        "linear",
+        "trigonal planar",
+        "bent"
+      ],
+      "correct_index": 0,
+      "explanation": "ClF3 มีพันธะรอบอะตอมกลาง 3 บริเวณและ lone pair 2 คู่ จึงมีรูปร่าง T-shaped"
+    },
+    {
+      "id": "BNDS-042",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ClF3 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่มีขั้ว",
+        "สรุปจากชนิดพันธะไม่ได้เลย",
+        "มีขั้วเฉพาะสถานะแก๊ส",
+        "มีขั้ว"
+      ],
+      "correct_index": 3,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง T-shaped สำหรับ ClF3 ผลรวมทำให้โมเลกุลมีขั้ว"
+    },
+    {
+      "id": "BNDS-043",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ClF3 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "4.4 บริเวณ",
+        "6.2 บริเวณ",
+        "5 บริเวณ",
+        "5.6 บริเวณ"
+      ],
+      "correct_index": 2,
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 3+2=5 บริเวณ\n\nจึงเลือกคำตอบ 5 บริเวณ"
+    },
+    {
+      "id": "BNDS-044",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ ClF3 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "tetrahedral",
+        "trigonal bipyramidal",
+        "linear",
+        "trigonal planar"
+      ],
+      "correct_index": 1,
+      "explanation": "จำนวน electron domains เท่ากับ 5 จึงจัดเป็น trigonal bipyramidal ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-045",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 5 electron domains ของ ClF3 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp3d",
+        "sp",
+        "sp2",
+        "sp3"
+      ],
+      "correct_index": 0,
+      "explanation": "5 electron domains สอดคล้องกับแบบจำลอง sp3d ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-046",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "XeF4 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "linear",
+        "trigonal planar",
+        "bent",
+        "square planar"
+      ],
+      "correct_index": 3,
+      "explanation": "XeF4 มีพันธะรอบอะตอมกลาง 4 บริเวณและ lone pair 2 คู่ จึงมีรูปร่าง square planar"
+    },
+    {
+      "id": "BNDS-047",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "XeF4 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "สรุปจากชนิดพันธะไม่ได้เลย",
+        "มีขั้วเฉพาะสถานะแก๊ส",
+        "ไม่มีขั้ว",
+        "มีขั้ว"
+      ],
+      "correct_index": 2,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง square planar สำหรับ XeF4 ผลรวมทำให้โมเลกุลไม่มีขั้ว"
+    },
+    {
+      "id": "BNDS-048",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "XeF4 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 6,
+        "unit": "บริเวณ",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 6
+      },
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 4+2=6 บริเวณ\n\nคำตอบ 6 บริเวณ"
+    },
+    {
+      "id": "BNDS-049",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ XeF4 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "octahedral",
+        "linear",
+        "trigonal planar",
+        "tetrahedral"
+      ],
+      "correct_index": 0,
+      "explanation": "จำนวน electron domains เท่ากับ 6 จึงจัดเป็น octahedral ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-050",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 6 electron domains ของ XeF4 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp",
+        "sp2",
+        "sp3",
+        "sp3d2"
+      ],
+      "correct_index": 3,
+      "explanation": "6 electron domains สอดคล้องกับแบบจำลอง sp3d2 ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-051",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "SF4 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "trigonal planar",
+        "bent",
+        "seesaw",
+        "linear"
+      ],
+      "correct_index": 2,
+      "explanation": "SF4 มีพันธะรอบอะตอมกลาง 4 บริเวณและ lone pair 1 คู่ จึงมีรูปร่าง seesaw"
+    },
+    {
+      "id": "BNDS-052",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "SF4 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มีขั้วเฉพาะสถานะแก๊ส",
+        "มีขั้ว",
+        "ไม่มีขั้ว",
+        "สรุปจากชนิดพันธะไม่ได้เลย"
+      ],
+      "correct_index": 1,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง seesaw สำหรับ SF4 ผลรวมทำให้โมเลกุลมีขั้ว"
+    },
+    {
+      "id": "BNDS-053",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "SF4 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "5 บริเวณ",
+        "5.6 บริเวณ",
+        "4.4 บริเวณ",
+        "6.2 บริเวณ"
+      ],
+      "correct_index": 0,
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 4+1=5 บริเวณ\n\nจึงเลือกคำตอบ 5 บริเวณ"
+    },
+    {
+      "id": "BNDS-054",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ SF4 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "linear",
+        "trigonal planar",
+        "tetrahedral",
+        "trigonal bipyramidal"
+      ],
+      "correct_index": 3,
+      "explanation": "จำนวน electron domains เท่ากับ 5 จึงจัดเป็น trigonal bipyramidal ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-055",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 5 electron domains ของ SF4 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp2",
+        "sp3",
+        "sp3d",
+        "sp"
+      ],
+      "correct_index": 2,
+      "explanation": "5 electron domains สอดคล้องกับแบบจำลอง sp3d ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    },
+    {
+      "id": "BNDS-056",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "vsepr-geometry",
+      "subtopic": "vsepr geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "BeCl2 มีรูปร่างโมเลกุลใดตาม VSEPR",
+      "misconception": "ใช้ electron-domain geometry แทน molecular geometry เมื่อมี lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "tetrahedral",
+        "linear",
+        "trigonal planar",
+        "bent"
+      ],
+      "correct_index": 1,
+      "explanation": "BeCl2 มีพันธะรอบอะตอมกลาง 2 บริเวณและ lone pair 0 คู่ จึงมีรูปร่าง linear"
+    },
+    {
+      "id": "BNDS-057",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "molecular-polarity",
+      "subtopic": "molecular polarity",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "BeCl2 มีขั้วโมเลกุลหรือไม่",
+      "misconception": "เห็นพันธะมีขั้วแล้วสรุปโมเลกุลมีขั้วโดยไม่รวมเวกเตอร์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่มีขั้ว",
+        "มีขั้ว",
+        "สรุปจากชนิดพันธะไม่ได้เลย",
+        "มีขั้วเฉพาะสถานะแก๊ส"
+      ],
+      "correct_index": 0,
+      "explanation": "ต้องรวมเวกเตอร์ dipole ตามรูปร่าง linear สำหรับ BeCl2 ผลรวมทำให้โมเลกุลไม่มีขั้ว"
+    },
+    {
+      "id": "BNDS-058",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-domains",
+      "subtopic": "electron domains",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "BeCl2 มี electron domains รอบอะตอมกลางทั้งหมดกี่บริเวณ",
+      "misconception": "นับเส้นพันธะแต่ละเส้นแทนบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 2,
+        "unit": "บริเวณ",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      },
+      "explanation": "นับพันธะหลายเป็นหนึ่งบริเวณต่อทิศและนับ lone pair ด้วย จึงได้ 2+0=2 บริเวณ\n\nคำตอบ 2 บริเวณ"
+    },
+    {
+      "id": "BNDS-059",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "electron-geometry",
+      "subtopic": "electron geometry",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "electron-domain geometry รอบอะตอมกลางของ BeCl2 คือข้อใด",
+      "misconception": "ใช้ molecular geometry เป็น electron geometry โดยไม่คืน lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "tetrahedral",
+        "trigonal bipyramidal",
+        "linear",
+        "trigonal planar"
+      ],
+      "correct_index": 2,
+      "explanation": "จำนวน electron domains เท่ากับ 2 จึงจัดเป็น linear ก่อนหักตำแหน่ง lone pair ออกจากชื่อรูปร่างโมเลกุล"
+    },
+    {
+      "id": "BNDS-060",
+      "unit_id": "chemical-bonding",
+      "topic": "พันธะเคมี",
+      "blueprint_subtopic_id": "hybridization-model",
+      "subtopic": "hybridization model",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แบบจำลอง hybridization ที่สอดคล้องกับ 2 electron domains ของ BeCl2 คือข้อใด",
+      "misconception": "นับจำนวนพันธะ π เป็น hybrid orbital เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "sp3d",
+        "sp",
+        "sp2",
+        "sp3"
+      ],
+      "correct_index": 1,
+      "explanation": "2 electron domains สอดคล้องกับแบบจำลอง sp ในกรอบ VSEPR/hybridization ระดับมัธยม"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-08-03T11:14:57.906Z",
+  "summary": {
+    "files_scanned": 66,
+    "official_rows": 422,
+    "alevel_new_bank": {
+      "total": 182,
+      "multiple_choice": 156,
+      "numeric": 26,
+      "section_pools": {
+        "chemical-change": 70,
+        "lab-calculation": 28,
+        "properties": 84
+      }
+    },
+    "nine_subject_bank": {
+      "total": 384,
+      "category_pools": {
+        "acid-base": 12,
+        "atom-periodic": 24,
+        "biomolecules": 80,
+        "bonding": 12,
+        "electrochemistry": 12,
+        "element-compounds": 20,
+        "equilibrium": 12,
+        "industrial": 60,
+        "kinetics": 12,
+        "organic": 12,
+        "petroleum": 92,
+        "states-gases": 12,
+        "stoichiometry": 24
+      }
+    },
+    "errors": 0,
+    "owner_review_pending": 422
+  },
+  "errors": [],
+  "rights_gate": "locked_until_owner_approval"
+}

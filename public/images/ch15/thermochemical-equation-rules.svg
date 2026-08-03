@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+<rect width="960" height="420" rx="28" fill="#F8F6F0"/>
+<rect x="70" y="65" width="360" height="285" rx="24" fill="#FFFFFF" stroke="#176B5B" stroke-width="4"/>
+<text x="250" y="115" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#123C46">กลับทิศสมการ</text>
+<text x="250" y="185" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" fill="#176B5B">A → B</text>
+<path d="M170 220H330M170 220l18-12M170 220l18 12" stroke="#D96848" stroke-width="5"/>
+<text x="250" y="282" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#D96848">ΔH → −ΔH</text>
+<rect x="530" y="65" width="360" height="285" rx="24" fill="#FFFFFF" stroke="#176B5B" stroke-width="4"/>
+<text x="710" y="115" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#123C46">คูณสมการด้วย k</text>
+<text x="710" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" fill="#176B5B">kA → kB</text>
+<text x="710" y="282" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#D96848">ΔH → kΔH</text>
+<text x="480" y="392" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#62717A">สมการ สถานะ และพลังงานต้องเปลี่ยนไปด้วยกัน</text>
+</svg>

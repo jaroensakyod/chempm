@@ -1,0 +1,736 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-polymers-b03",
+    "title": "พอลิเมอร์ — Batch 03 ข้อ 041–060",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint พอลิเมอร์ 80 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีพอลิเมอร์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "POL-041",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "thermal-properties",
+      "subtopic": "Tg Tm และพฤติกรรมเชิงกล",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "พอลิเมอร์อสัณฐานโดยสมบูรณ์ควรแสดงการเปลี่ยนใดเด่น",
+      "explanation": "$T_g$ เกี่ยวกับการเคลื่อนไหวของส่วนอสัณฐาน ส่วน $T_m$ เกี่ยวกับการหลอมบริเวณผลึก",
+      "misconception": "เรียก $T_g$ ว่าจุดหลอมเหลว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "มี $T_g$ แต่ไม่มี $T_m$ ผลึกที่คมชัด",
+        "มีแต่ $T_m$ ไม่มี $T_g$",
+        "ไม่มีการเปลี่ยนใด",
+        "หลอมที่ $0^\\circ\\mathrm{C}$ เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-042",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "thermal-properties",
+      "subtopic": "Tg Tm และพฤติกรรมเชิงกล",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "พอลิเมอร์กึ่งผลึกที่อุณหภูมิสูงกว่า $T_g$ แต่ต่ำกว่า $T_m$ มักอยู่ในสภาพใด",
+      "explanation": "บริเวณอสัณฐานผ่าน glass transition แล้ว แต่ผลึกยังไม่หลอม จึงยังคงรูปร่างได้บางส่วน",
+      "misconception": "ใช้ค่า $T_g$ เป็นเส้นแบ่งของการหลอมทั้งชิ้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ส่วนอสัณฐานเคลื่อนไหวได้มากขึ้นแต่ผลึกยังยึดวัสดุไว้",
+        "หลอมไหลทั้งหมด",
+        "แข็งแก้วทุกส่วน",
+        "สลายเป็นมอนอเมอร์ทันที"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-043",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "thermal-properties",
+      "subtopic": "Tg Tm และพฤติกรรมเชิงกล",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "การเติม plasticizer ที่เข้ากันได้มักทำให้ $T_g$ เปลี่ยนอย่างไร",
+      "explanation": "plasticizer เพิ่ม free volume และการเคลื่อนไหวของสาย จึงทำให้เกิด glass transition ที่อุณหภูมิต่ำลง",
+      "misconception": "คิดว่าสารเติมทุกชนิดเพิ่มความแข็ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ลดลง",
+        "เพิ่มเป็นอนันต์",
+        "ไม่เปลี่ยนเสมอ",
+        "กลายเป็น $T_m$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-044",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "thermal-properties",
+      "subtopic": "Tg Tm และพฤติกรรมเชิงกล",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "จุดเชื่อมขวางหนาแน่นมีผลต่อการไหลเหนือ $T_g$ อย่างไร",
+      "explanation": "แม้ช่วงสายเคลื่อนไหวได้ จุดเชื่อมขวางยังยึดโครงข่ายและป้องกันการไหลแบบเทอร์มอพลาสติก",
+      "misconception": "คิดว่าเหนือ $T_g$ พอลิเมอร์ทุกชนิดไหลเหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "จำกัดการไหลระยะไกลของสาย",
+        "ทำให้สายแยกเป็นมอนอเมอร์",
+        "ทำให้ไม่มีพันธะระหว่างอะตอม",
+        "รับประกันว่าละลายในน้ำ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-045",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "thermal-properties",
+      "subtopic": "Tg Tm และพฤติกรรมเชิงกล",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ใช้สมการ Fox $1/T_g=w_1/T_{g1}+w_2/T_{g2}$ สำหรับส่วนผสมมวลเท่ากัน โดย $T_{g1}=250\\ \\mathrm{K}$ และ $T_{g2}=350\\ \\mathrm{K}$ จงหา $T_g$",
+      "explanation": "อุณหภูมิต้องอยู่ในเคลวิน\n\n$$\n\\frac{1}{T_g}=\\frac{0.5}{250}+\\frac{0.5}{350}\n$$\n\n$$\nT_g=291.7\\ \\mathrm{K}\n$$",
+      "misconception": "เฉลี่ยเลขคณิตเป็น 300 K โดยไม่ใช้ส่วนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 291.67,
+        "unit": "K",
+        "tolerance": 0.2
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 291.67
+      }
+    },
+    {
+      "id": "POL-046",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "thermal-properties",
+      "subtopic": "Tg Tm และพฤติกรรมเชิงกล",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "วัสดุมี $T_g=80^\\circ\\mathrm{C}$ และใช้งานที่ $25^\\circ\\mathrm{C}$ อุณหภูมิใช้งานต่ำกว่า $T_g$ กี่องศาเซลเซียส",
+      "explanation": "หาค่าระยะห่างของอุณหภูมิ\n\n$$\n\\Delta T=80-25=55^\\circ\\mathrm{C}\n$$",
+      "misconception": "แปลงเป็นเคลวินแล้วบวก 273 ในผลต่างทั้งที่ผลต่างองศาเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 55,
+        "unit": "°C",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 55
+      }
+    },
+    {
+      "id": "POL-047",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "thermal-properties",
+      "subtopic": "Tg Tm และพฤติกรรมเชิงกล",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "เหตุใดกราฟ DSC ของพอลิเมอร์กึ่งผลึกอาจแสดงทั้ง $T_g$ และ $T_m$",
+      "explanation": "ระบุส่วนโครงสร้างที่รับผิดชอบต่อแต่ละการเปลี่ยน",
+      "misconception": "สรุปว่าเป็นพอลิเมอร์สองชนิดปนกันเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตัวอย่างมีทั้งบริเวณอสัณฐานซึ่งเกิด glass transition และบริเวณผลึกซึ่งดูดความร้อนเพื่อหลอม จึงให้สัญญาณสองชนิด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-048",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "thermal-properties",
+      "subtopic": "Tg Tm และพฤติกรรมเชิงกล",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "มีอีลาสโตเมอร์สามชนิด A, B, C ที่มี $T_g=-10, 30, 80^\\circ\\mathrm{C}$ ตามลำดับ ต้องใช้งานยืดหยุ่นที่ $20^\\circ\\mathrm{C}$ ควรเลือกชนิดใดและต้องมีเงื่อนไขโครงสร้างอะไรเพิ่ม",
+      "explanation": "เลือก A เพราะอุณหภูมิใช้งานสูงกว่า $T_g$ อยู่ 30°C ทำให้ช่วงสายเคลื่อนไหวได้\n\nนอกจากนี้ A ต้องมีจุดเชื่อมขวางเล็กน้อยเพื่อป้องกันการไหลถาวรและช่วยคืนรูป\n\nเกณฑ์ตรวจคำตอบ: ใช้ทั้งตำแหน่งอุณหภูมิเทียบ $T_g$ และเงื่อนไขจุดเชื่อมขวาง",
+      "misconception": "เลือกชนิดที่ $T_g$ สูงที่สุดเพราะคิดว่ายิ่งสูงยิ่งยืดหยุ่น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เลือก A เพราะอุณหภูมิใช้งานสูงกว่า $T_g$ อยู่ 30°C ทำให้ช่วงสายเคลื่อนไหวได้\n\nนอกจากนี้ A ต้องมีจุดเชื่อมขวางเล็กน้อยเพื่อป้องกันการไหลถาวรและช่วยคืนรูป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-049",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "copolymer-architecture",
+      "subtopic": "โคพอลิเมอร์และลำดับหน่วย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ลำดับหน่วย A–B–A–B–A–B สอดคล้องกับโคพอลิเมอร์แบบใด",
+      "explanation": "หน่วย A และ B สลับกันเป็นคาบตลอดสาย จึงเป็น alternating copolymer",
+      "misconception": "เห็นมอนอเมอร์สองชนิดแล้วตอบ random",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "random",
+        "alternating",
+        "block",
+        "graft"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "POL-050",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "copolymer-architecture",
+      "subtopic": "โคพอลิเมอร์และลำดับหน่วย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ลำดับ A–A–A–A–B–B–B–B เป็นตัวอย่างแบบใด",
+      "explanation": "หน่วยชนิดเดียวกันรวมเป็นช่วงยาวก่อนต่อกับช่วงอีกชนิด จึงเป็น block copolymer",
+      "misconception": "นับเพียงสัดส่วน A:B แล้วละเลยลำดับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "block",
+        "alternating",
+        "homopolymer",
+        "network เท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-051",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "copolymer-architecture",
+      "subtopic": "โคพอลิเมอร์และลำดับหน่วย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "โคพอลิเมอร์ที่มีโซ่หลักชนิด A และมีกิ่งชนิด B ต่อออกจากโซ่หลักเรียกว่าอะไร",
+      "explanation": "คำว่า graft อธิบายโซ่กิ่งขององค์ประกอบหนึ่งที่ถูกต่อบนโซ่หลักอีกองค์ประกอบ",
+      "misconception": "สับสนกิ่งโคพอลิเมอร์กับการแตกกิ่งของมอนอเมอร์ชนิดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "graft copolymer",
+        "alternating copolymer",
+        "linear homopolymer",
+        "thermoset เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-052",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "copolymer-architecture",
+      "subtopic": "โคพอลิเมอร์และลำดับหน่วย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เหตุใดโคพอลิเมอร์สองชนิดที่มีองค์ประกอบ A:B เท่ากันจึงอาจมีสมบัติต่างกัน",
+      "explanation": "random, alternating, block และ graft จัดหน่วยต่างกัน ทำให้การแยกเฟส การเคลื่อนไหว และแรงยึดเหนี่ยวต่างกัน",
+      "misconception": "ใช้ร้อยละองค์ประกอบเพียงค่าเดียวทำนายสมบัติ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ลำดับหน่วยและสถาปัตยกรรมต่างกัน",
+        "สูตรองค์ประกอบกำหนดสมบัติทั้งหมด",
+        "อะตอมเปลี่ยนเลขอะตอม",
+        "มวลรวมต้องต่างกันเสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-053",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "copolymer-architecture",
+      "subtopic": "โคพอลิเมอร์และลำดับหน่วย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "alternating copolymer ที่มีหน่วยรวม 120 หน่วยและเริ่มกับ A จะมีหน่วย A กี่หน่วย",
+      "explanation": "การสลับ A–B ทำให้สัดส่วนเท่ากันเมื่อจำนวนหน่วยเป็นเลขคู่\n\n$$\nN_A=120/2=60\n$$",
+      "misconception": "นับ A เป็น 120 เพราะ A ปรากฏก่อน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 60,
+        "unit": "repeat units A",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 60
+      }
+    },
+    {
+      "id": "POL-054",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "copolymer-architecture",
+      "subtopic": "โคพอลิเมอร์และลำดับหน่วย",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "random copolymer มวล 2.00 kg มีหน่วย B ร้อยละ 30.0 โดยมวล จงหามวลส่วน B",
+      "explanation": "คูณมวลรวมด้วยเศษส่วนโดยมวล\n\n$$\nm_B=(2.00)(0.300)=0.600\\ \\mathrm{kg}\n$$",
+      "misconception": "ใช้ 30 เป็นตัวคูณแทน 0.300",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 0.6,
+        "unit": "kg",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.6
+      }
+    },
+    {
+      "id": "POL-055",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "copolymer-architecture",
+      "subtopic": "โคพอลิเมอร์และลำดับหน่วย",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "เหตุใด block copolymer จึงอาจแยกเฟสระดับนาโนทั้งที่หน่วย A และ B อยู่ในโมเลกุลเดียวกัน",
+      "explanation": "อธิบายทั้งแรงผลักให้แยกเฟสและข้อจำกัดจากการเชื่อมโซ่",
+      "misconception": "คิดว่าพันธะโคเวเลนต์ทำให้ทุกบล็อกผสมเป็นเนื้อเดียวเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ช่วง A และ B อาจไม่เข้ากันทางอุณหพลศาสตร์จึงรวมตัวเป็นโดเมนแยกกัน แต่พันธะโคเวเลนต์ที่เชื่อมบล็อกป้องกันการแยกเป็นสองชั้นระดับมหภาค",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-056",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "copolymer-architecture",
+      "subtopic": "โคพอลิเมอร์และลำดับหน่วย",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ออกแบบแนวคิด block copolymer สำหรับวัสดุทนกระแทกที่ยังคงรูปร่าง โดยระบุหน้าที่ของ hard block และ soft block",
+      "explanation": "ใช้ hard block ที่มี $T_g$ สูงหรือรวมเป็นโดเมนแข็งทำหน้าที่เป็นจุดยึดและรับแรง\n\nsoft block มี $T_g$ ต่ำกว่าอุณหภูมิใช้งานจึงยืดและดูดซับพลังงาน โดเมนแข็งทำหน้าที่คล้ายจุดเชื่อมขวางเชิงกายภาพ\n\nเกณฑ์ตรวจคำตอบ: เชื่อมสถาปัตยกรรมบล็อกกับอุณหภูมิใช้งานและกลไกรับแรง",
+      "misconception": "เลือกทั้งสองบล็อกให้แข็งแก้วเพื่อเพิ่มมอดูลัสอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ใช้ hard block ที่มี $T_g$ สูงหรือรวมเป็นโดเมนแข็งทำหน้าที่เป็นจุดยึดและรับแรง\n\nsoft block มี $T_g$ ต่ำกว่าอุณหภูมิใช้งานจึงยืดและดูดซับพลังงาน โดเมนแข็งทำหน้าที่คล้ายจุดเชื่อมขวางเชิงกายภาพ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "POL-057",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "natural-biopolymers",
+      "subtopic": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ข้อใดอธิบายความต่างหลักของเซลลูโลสกับแป้งได้ถูกต้อง",
+      "explanation": "ทั้งคู่สร้างจากกลูโคส แต่การเชื่อมแบบ beta ในเซลลูโลสให้สายตรงแข็งแรง ขณะที่แป้งใช้การเชื่อมแบบ alpha และอาจแตกกิ่ง",
+      "misconception": "เห็นมอนอเมอร์กลูโคสเหมือนกันแล้วสรุปว่าสมบัติต้องเหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ชนิดการเชื่อมไกลโคซิดิกและสถาปัตยกรรมสายต่างกัน",
+        "เซลลูโลสไม่มีคาร์บอน",
+        "แป้งเป็นโลหะ",
+        "ทั้งสองมีมอนอเมอร์ต่างธาตุกันทั้งหมด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-058",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "natural-biopolymers",
+      "subtopic": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "พันธะเชื่อมหน่วยกรดอะมิโนในโปรตีนคือพันธะใด",
+      "explanation": "หมู่คาร์บอกซิลของกรดอะมิโนหนึ่งทำปฏิกิริยากับหมู่อะมิโนของอีกหน่วยให้พันธะเพปไทด์ $\\mathrm{-CO-NH-}$",
+      "misconception": "สับสนโปรตีนกับพอลิแซ็กคาไรด์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เพปไทด์หรือเอไมด์",
+        "เอสเทอร์เท่านั้น",
+        "ไกลโคซิดิก",
+        "โลหะ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-059",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "natural-biopolymers",
+      "subtopic": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ยางธรรมชาติมีองค์ประกอบหลักเป็นพอลิเมอร์ใด",
+      "explanation": "น้ำยางธรรมชาติมีพอลิไอโซพรีนเป็นองค์ประกอบหลัก และพันธะคู่ที่เหลืออยู่ช่วยให้ปรับสมบัติด้วยการวัลคาไนซ์ได้",
+      "misconception": "คิดว่าวัสดุธรรมชาติต้องเป็นพอลิแซ็กคาไรด์เท่านั้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "พอลิไอโซพรีน",
+        "พอลิเอทิลีน",
+        "พอลิสไตรีน",
+        "พอลิเตตระฟลูออโรเอทิลีน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "POL-060",
+      "unit_id": "polymers",
+      "topic": "พอลิเมอร์",
+      "blueprint_subtopic_id": "natural-biopolymers",
+      "subtopic": "พอลิเมอร์ธรรมชาติและชีวพอลิเมอร์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อความใดถูกต้องที่สุดเกี่ยวกับคำว่า bio-based และ biodegradable",
+      "explanation": "แหล่งคาร์บอนและปลายทางการสลายเป็นคนละมิติ ต้องระบุเงื่อนไข เวลา และระบบจัดการ",
+      "misconception": "ใช้คำว่า bio เป็นหลักฐานว่าย่อยสลายได้ทุกสภาพแวดล้อม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เป็นคำเดียวกันเสมอ",
+        "bio-based บอกแหล่งวัตถุดิบ ส่วน biodegradable บอกความสามารถสลายภายใต้เงื่อนไข",
+        "biodegradable หมายถึงละลายน้ำทันที",
+        "bio-based รับประกันว่ารีไซเคิลได้ทุกระบบ"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

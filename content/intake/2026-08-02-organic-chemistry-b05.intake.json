@@ -1,0 +1,768 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-organic-chemistry-b05",
+    "title": "เคมีอินทรีย์ — Batch 05 ข้อ 081–100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอินทรีย์ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "โครงสร้าง สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ORN-081",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alcohols-ethers",
+      "subtopic": "แอลกอฮอล์และอีเทอร์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "ethanol 0.300 mol คายน้ำเป็น ethene แบบ 1:1 ที่ผลได้ 60% จะได้ ethene กี่กรัม กำหนด $M=28$",
+      "explanation": "ได้จริง 0.180 mol ethene หรือ 5.04 g",
+      "misconception": "ลบมวลน้ำจากมวล ethanol โดยไม่ใช้โมลและผลได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 5.04,
+        "unit": "g",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "product_mass",
+        "substrate_moles": 0.3,
+        "stoich": 1,
+        "molar_mass": 28,
+        "yield_fraction": 0.6
+      }
+    },
+    {
+      "id": "ORN-082",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alcohols-ethers",
+      "subtopic": "แอลกอฮอล์และอีเทอร์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "ออกซิไดส์ propan-2-ol 12.0 g ได้ propanone ทฤษฎี 11.6 g แต่ได้จริง 8.70 g จงหาร้อยละผลได้",
+      "explanation": "$%yield=8.70/11.6\\times100=75.0%$",
+      "misconception": "สลับมวลจริงกับมวลทฤษฎี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 75,
+        "unit": "%",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "percent_yield",
+        "actual": 8.7,
+        "theoretical": 11.6
+      }
+    },
+    {
+      "id": "ORN-083",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aldehydes-ketones",
+      "subtopic": "แอลดีไฮด์และคีโตน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "ethanal 0.200 mol ถูกรีดิวซ์เป็น ethanol แบบ 1:1 ที่ผลได้ 90% จะได้ ethanol กี่กรัม",
+      "explanation": "ได้ ethanol 0.180 mol หรือ 8.28 g",
+      "misconception": "ใช้มวลโมลาร์ ethanal แทน ethanol",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 8.28,
+        "unit": "g",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "product_mass",
+        "substrate_moles": 0.2,
+        "stoich": 1,
+        "molar_mass": 46,
+        "yield_fraction": 0.9
+      }
+    },
+    {
+      "id": "ORN-084",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aldehydes-ketones",
+      "subtopic": "แอลดีไฮด์และคีโตน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "propanone 0.150 mol ต้องใช้ $\\mathrm{H_2}$ กี่ mol เมื่อรีดิวซ์เป็น propan-2-ol แบบสมบูรณ์",
+      "explanation": "carbonyl หนึ่งตำแหน่งใช้ H2 หนึ่งสมมูล จึงใช้ 0.150 mol",
+      "misconception": "นับ O หนึ่งอะตอมแล้วใช้ H2 สองโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.15,
+        "unit": "mol",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "hydrogenation_moles",
+        "substrate_moles": 0.15,
+        "equivalents": 1
+      }
+    },
+    {
+      "id": "ORN-085",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carboxylic-derivatives",
+      "subtopic": "กรดคาร์บอกซิลิกและอนุพันธ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "ethanoic acid 0.250 mol ทำ esterification ได้ ethyl ethanoate ผลได้ 64% จงหามวล ester กำหนด $M=88$",
+      "explanation": "ได้ ester 0.160 mol หรือ 14.08 g",
+      "misconception": "ใช้ผลได้ 64 เป็นตัวคูณแทน 0.64",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 14.08,
+        "unit": "g",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "product_mass",
+        "substrate_moles": 0.25,
+        "stoich": 1,
+        "molar_mass": 88,
+        "yield_fraction": 0.64
+      }
+    },
+    {
+      "id": "ORN-086",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carboxylic-derivatives",
+      "subtopic": "กรดคาร์บอกซิลิกและอนุพันธ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "สารละลาย NaOH 0.500 M ปริมาตร 40.0 mL ใช้ hydrolyze ester หนึ่งหมู่แบบ 1:1 ได้ ester สูงสุดกี่ mol",
+      "explanation": "$n=CV=0.500(0.0400)=0.0200$ mol จึง hydrolyze ester ได้ 0.0200 mol",
+      "misconception": "ใช้ปริมาตรเป็น mL โดยไม่แปลง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.02,
+        "unit": "mol",
+        "tolerance": 0.0001
+      },
+      "verification": {
+        "kind": "solution_moles",
+        "volume_l": 0.04,
+        "concentration": 0.5,
+        "stoich": 1
+      }
+    },
+    {
+      "id": "ORN-087",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amines",
+      "subtopic": "เอมีนและสมบัติกรด–เบส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.4,
+      "stem": "จงหามวลโมลาร์ของ ethylamine $\\mathrm{C_2H_7N}$",
+      "explanation": "$M=24+7+14=45$ g/mol",
+      "misconception": "ลืม H บน N",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 45,
+        "unit": "g/mol",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "molar_mass",
+        "atoms": {
+          "C": 2,
+          "H": 7,
+          "N": 1
+        },
+        "masses": {
+          "C": 12,
+          "H": 1,
+          "N": 14
+        }
+      }
+    },
+    {
+      "id": "ORN-088",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amines",
+      "subtopic": "เอมีนและสมบัติกรด–เบส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "ethylamine 0.120 mol ทำปฏิกิริยากับ HCl สมบูรณ์แบบ 1:1 ต้องใช้ HCl กี่ mol",
+      "explanation": "amine หนึ่งหมู่รับโปรตอนหนึ่งตัว จึงใช้ HCl 0.120 mol",
+      "misconception": "ใช้จำนวน H เดิมในสูตรกำหนดสัมประสิทธิ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.12,
+        "unit": "mol",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.12
+      }
+    },
+    {
+      "id": "ORN-089",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "analysis-synthesis",
+      "subtopic": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.1,
+      "stem": "เผาไหม้สารได้ $\\mathrm{CO_2}$ 8.80 g จงหาโมลของ C ในสารตัวอย่าง",
+      "explanation": "$n(C)=n(CO_2)=8.80/44.0=0.200$ mol",
+      "misconception": "ใช้มวล C เท่ากับมวล CO2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.2,
+        "unit": "mol C",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "combustion_c_moles",
+        "co2_mass": 8.8
+      }
+    },
+    {
+      "id": "ORN-090",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "analysis-synthesis",
+      "subtopic": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.8,
+      "stem": "เผาไหม้สารได้ $\\mathrm{H_2O}$ 5.40 g จงหาโมลอะตอม H ในสารตัวอย่าง",
+      "explanation": "$n(H_2O)=0.300$ mol จึงมี H 0.600 mol อะตอม",
+      "misconception": "ลืมคูณสองจาก H2O",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.6,
+        "unit": "mol H",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "combustion_h_moles",
+        "h2o_mass": 5.4
+      }
+    },
+    {
+      "id": "ORS-091",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "bonding-functional-groups",
+      "subtopic": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "เหตุใดพันธะ $\\pi$ จึงเป็นตำแหน่งเกิดปฏิกิริยาเติมได้ง่ายกว่าพันธะ $\\sigma$",
+      "explanation": "ตำแหน่งและความแข็งแรงของพันธะอธิบายความว่องไวได้",
+      "misconception": "ตอบเพียงว่าพันธะคู่ไม่เสถียรโดยไม่กล่าวถึงอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "อิเล็กตรอน $\\pi$ อยู่เหนือและใต้แกนพันธะ ยึดเหนี่ยวน้อยกว่าและเข้าถึงสารเข้าทำปฏิกิริยาได้ง่ายกว่า",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-092",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "nomenclature",
+      "subtopic": "การเรียกชื่อสารอินทรีย์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "เหตุใดจึงต้องเลือกโซ่ที่มีหมู่ฟังก์ชันหลัก แม้อีกโซ่หนึ่งอาจมีคาร์บอนมากกว่า",
+      "explanation": "หมู่หลักควบคุมโครงชื่อมากกว่าความยาวเพียงอย่างเดียว",
+      "misconception": "ใช้กฎโซ่ยาวที่สุดโดยไม่มีเงื่อนไข",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ชื่อระบบต้องรักษาหมู่หลักไว้ในโซ่แม่เพื่อกำหนด suffix และตำแหน่งที่ถูกต้อง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-093",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "isomerism",
+      "subtopic": "ไอโซเมอร์และสเตอริโอเคมี",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "เหตุใด propene จึงไม่มี E/Z isomerism",
+      "explanation": "ต้องตรวจหมู่สองด้านของคาร์บอนแต่ละอะตอมใน C=C",
+      "misconception": "คิดว่าสารทุกตัวที่มี C=C มี E/Z",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "คาร์บอนปลายของพันธะคู่เป็น $\\mathrm{CH_2}$ จึงต่อกับ H เหมือนกันสองหมู่",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-094",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkanes-cycloalkanes",
+      "subtopic": "แอลเคนและไซโคลแอลเคน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "เหตุใด cyclopropane จึงว่องไวกว่า cyclohexane",
+      "explanation": "ความเครียดวงแหวนทำให้พันธะมีพลังงานสูงและเปิดวงได้ง่าย",
+      "misconception": "อธิบายจากจำนวนคาร์บอนเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "cyclopropane มี angle strain สูงเพราะมุมพันธะถูกบีบห่างจากมุมเตตระฮีดรัลมาก",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-095",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkenes-alkynes",
+      "subtopic": "แอลคีนและแอลไคน์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "เงื่อนไขใดทำให้ HBr เติม propene แบบ anti-Markovnikov และเพราะเหตุใด",
+      "explanation": "ต้องระบุทั้งเงื่อนไขและชนิดกลไก",
+      "misconception": "ใช้กฎ anti-Markovnikov กับ HCl และ HI โดยอัตโนมัติ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "มี peroxide และเงื่อนไขอนุมูลอิสระ ทำให้ลำดับการเติมที่สร้าง radical เสถียรกว่านำไปสู่ 1-bromopropane",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-096",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aromatic",
+      "subtopic": "สารอะโรมาติก",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "เหตุใด bromine ไม่ทำปฏิกิริยากับ benzene ได้รวดเร็วเหมือน alkene หากไม่มีตัวเร่ง",
+      "explanation": "เปรียบเทียบเสถียรภาพ aromatic กับพันธะคู่เฉพาะที่",
+      "misconception": "สรุปว่า benzene ไม่มีอิเล็กตรอน pi",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "วง aromatic เสถียรและต้องสร้าง electrophile ที่แรงพอด้วย Lewis acid เช่น FeBr3 เพื่อเกิด substitution",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-097",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "haloalkanes",
+      "subtopic": "แฮโลแอลเคนและการแข่งขันแทนที่–กำจัด",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "เหตุใด tertiary haloalkane จึงไม่เหมาะกับ $S_N2$",
+      "explanation": "SN2 ต้องเข้าถึงด้านตรงข้าม leaving group ในขั้นเดียว",
+      "misconception": "อธิบายจากความไม่เสถียรของ carbocationซึ่งไม่ใช่ตัวกลาง SN2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "หมู่ alkyl สามด้านกีดขวางการโจมตีด้านหลังของ nucleophile อย่างรุนแรง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-098",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "haloalkanes",
+      "subtopic": "แฮโลแอลเคนและการแข่งขันแทนที่–กำจัด",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "บอกข้อมูลอย่างน้อยสองอย่างที่ต้องทราบก่อนตัดสิน substitution กับ elimination",
+      "explanation": "หลายปัจจัยร่วมกันกำหนดการแข่งขันของกลไก",
+      "misconception": "ตัดสินจากชนิด leaving group เพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "โครงสร้าง substrate ความแรงและขนาดของ nucleophile/base ตัวทำละลาย และอุณหภูมิ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-099",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alcohols-ethers",
+      "subtopic": "แอลกอฮอล์และอีเทอร์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "จะแยก primary กับ secondary alcohol ด้วยผล oxidation อย่างไร",
+      "explanation": "ชนิดผลิตภัณฑ์หลัง oxidation บอกชนิดคาร์บอนที่จับ OH",
+      "misconception": "ใช้เพียงอัตราการละลายน้ำแยก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "primary alcohol ให้ aldehyde แล้วอาจเป็น acid ส่วน secondary alcohol ให้ ketone; ตรวจผลิตภัณฑ์ carbonyl/acid ร่วมกับเงื่อนไข",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-100",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alcohols-ethers",
+      "subtopic": "แอลกอฮอล์และอีเทอร์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "เหตุใด ether รับ hydrogen bond จากน้ำได้แต่ให้ hydrogen bond เองไม่ได้",
+      "explanation": "แยก donor กับ acceptor จากพันธะที่มีจริง",
+      "misconception": "คิดว่ามี O แล้วต้องเป็น donor เสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "O ของ ether มี lone pair จึงเป็น acceptor แต่ไม่มีพันธะ O–H จึงไม่มี H ที่เป็น donor",
+        "unit": ""
+      }
+    }
+  ]
+}

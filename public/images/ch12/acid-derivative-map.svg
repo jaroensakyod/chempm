@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" font-family="Sarabun, Leelawadee UI, sans-serif">
+  <rect width="1000" height="500" fill="#fffefa"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#c86543"/></marker></defs>
+  <style>.h{font-size:27px;font-weight:700;fill:#203b4d}.k{font-size:15px;font-weight:700;fill:#c86543}.t{font-size:19px;fill:#203b4d}.s{font-size:15px;fill:#687077}.rx{stroke:#c86543;stroke-width:3;fill:none;marker-end:url(#a)}.guide{stroke:#d6d0c5;stroke-width:2}</style>
+  <text x="52" y="48" class="k">CARBOXYLIC ACID DERIVATIVES</text><text x="52" y="82" class="h">ทุกเส้นทางมีแกนเดียว: เติมที่ carbonyl แล้วแทนที่ leaving group</text>
+  <text x="500" y="170" class="h" text-anchor="middle">R–COOH</text>
+  <path d="M455 190 Q300 230 220 305" class="rx"/><text x="285" y="226" class="s">ROH / H⁺</text><text x="120" y="350" class="h">R–COOR′</text><text x="135" y="382" class="s">ester</text>
+  <path d="M545 190 Q700 230 780 305" class="rx"/><text x="675" y="226" class="s">R′NH₂ / activation</text><text x="755" y="350" class="h">R–CONHR′</text><text x="815" y="382" class="s">amide</text>
+  <path d="M500 195 V320" class="rx"/><text x="520" y="260" class="s">SOCl₂</text><text x="500" y="365" class="h" text-anchor="middle">R–COCl</text><text x="500" y="397" class="s" text-anchor="middle">acyl chloride · ไวต่อ nucleophile สูง</text>
+  <line x1="52" y1="430" x2="948" y2="430" class="guide"/><text x="52" y="465" class="s">อ่านโจทย์โดยวง: nucleophile · carbonyl carbon · leaving group · ผลิตภัณฑ์หลัง proton transfer</text>
+</svg>

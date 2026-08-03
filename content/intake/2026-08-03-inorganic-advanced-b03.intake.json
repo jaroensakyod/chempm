@@ -1,0 +1,716 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-inorganic-advanced-b03",
+    "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน — Batch 03",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอนินทรีย์ขั้นสูง 150 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ สูตรสาร ตัวเลข ตัวเลือก และเฉลยเขียนใหม่ ใช้หลักเคมีอนินทรีย์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "INO-041",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-number-geometry",
+      "subtopic": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "coordination number นับอะไร",
+      "explanation": "ลิแกนด์หนึ่งตัวอาจให้ donor atom หลายตำแหน่ง จึงต้องนับพันธะ donor–metal ไม่ใช่จำนวนโมเลกุลลิแกนด์",
+      "misconception": "นับ EDTA หนึ่งตัวเป็น coordination number หนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "จำนวน donor atoms ที่จับโลหะโดยตรง",
+        "จำนวนลิแกนด์เท่านั้น",
+        "oxidation state",
+        "จำนวน counterions"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-042",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-number-geometry",
+      "subtopic": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "ลิแกนด์ bidentate ให้ donor atoms กี่ตำแหน่งต่อโมเลกุล",
+      "explanation": "คำว่า bidentate หมายถึงลิแกนด์จับโลหะผ่าน donor atoms สองตำแหน่งและมักเกิดวง chelate",
+      "misconception": "สับสน denticity กับประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "2",
+        "1",
+        "4",
+        "6 เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-043",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-number-geometry",
+      "subtopic": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "coordination number 6 พบบ่อยกับ geometry ใด",
+      "explanation": "ลิแกนด์หกตำแหน่งจัดรอบโลหะเป็น octahedral ในเชิงซ้อนจำนวนมาก แม้ distortion อาจเกิดได้",
+      "misconception": "วาดหกตำแหน่งเป็น hexagon ระนาบเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "octahedral",
+        "linear",
+        "trigonal planar",
+        "tetrahedral เท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-044",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-number-geometry",
+      "subtopic": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "coordination number 4 อาจมี geometry ใด",
+      "explanation": "CN 4 มีทั้ง tetrahedral และ square planar โดยเลือกตาม d count โลหะ ligand field และ steric/electronic factors",
+      "misconception": "สรุป CN 4 ต้อง tetrahedral เสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "tetrahedral หรือ square planar",
+        "octahedral เท่านั้น",
+        "linear เท่านั้น",
+        "trigonal bipyramidal เท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-045",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-number-geometry",
+      "subtopic": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "เหตุใด chelating ligand มักสร้างวง",
+      "explanation": "โครงลิแกนด์เชื่อม donor atoms ไว้ เมื่อจับโลหะเดียวกันจึงปิดเป็นวง chelate ขนาดต่าง ๆ",
+      "misconception": "คิดว่าวงเกิดจากพันธะระหว่างลิแกนด์สองตัวเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "donor atoms หลายตำแหน่งของลิแกนด์เดียวจับโลหะเดียวกัน",
+        "ลิแกนด์ไม่มี lone pair",
+        "counterion เชื่อมกัน",
+        "โลหะไม่มีออร์บิทัล"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-046",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-number-geometry",
+      "subtopic": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "$[M(en)_3]^{n+}$ มี en เป็น bidentate จงหา coordination number",
+      "explanation": "en หนึ่งตัวให้ donor atoms 2 ตำแหน่ง\n\nสามตัวจึงให้ $3\\times2=6$",
+      "misconception": "นับจำนวนโมเลกุล en เป็น coordination number",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 6
+      }
+    },
+    {
+      "id": "INO-047",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-number-geometry",
+      "subtopic": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "complex มี ligand monodentate 2 ตัวและ tridentate 1 ตัว จงหา coordination number",
+      "explanation": "monodentate สองตัวให้ 2 ตำแหน่ง และ tridentate ให้ 3\n\nรวมเป็น $2+3=5$",
+      "misconception": "นับลิแกนด์รวมเพียงสามตัว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 5
+      }
+    },
+    {
+      "id": "INO-048",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-number-geometry",
+      "subtopic": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "แยก denticity กับ coordination number",
+      "explanation": "ลิแกนด์หลายตัวและหลาย denticity รวมกันกำหนด CN จึงไม่เท่ากับจำนวนลิแกนด์เสมอ",
+      "misconception": "ใช้คำสองคำแทนกันใน chelating complex",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "denticity เป็นจำนวน donor atoms ที่ลิแกนด์หนึ่งตัวใช้จับ ส่วน coordination number เป็นจำนวน donor atoms ทั้งหมดรอบโลหะ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-049",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-number-geometry",
+      "subtopic": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "เปรียบเทียบ square planar กับ tetrahedral complex ที่มี CN 4",
+      "explanation": "square planar มี donor atoms ในระนาบ 90° และพบบ่อยกับ d8 field แข็งบางโลหะ ส่วน tetrahedral มีมุมประมาณ 109.5° และพบกว้างกับ field อ่อน\n\nเกณฑ์ตรวจคำตอบ: เริ่มจาก CN เท่ากันแต่ geometry ต่าง\n\nพิจารณา d count และ splitting energy\n\nsquare planar มักให้ splitting ใหญ่และอาจ diamagnetic\n\ntetrahedral มัก high spin\n\nใช้ข้อมูลแม่เหล็กหรือ isomerism ช่วยจำแนก",
+      "misconception": "เลือก geometry จาก coordination number อย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "square planar มี donor atoms ในระนาบ 90° และพบบ่อยกับ d8 field แข็งบางโลหะ ส่วน tetrahedral มีมุมประมาณ 109.5° และพบกว้างกับ field อ่อน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-050",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-number-geometry",
+      "subtopic": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วางวิธีอนุมาน geometry จากสูตรและข้อมูลทดลอง",
+      "explanation": "หา oxidation state และ d count นับ coordination number พิจารณาลิแกนด์/โลหะ แล้วใช้ magnetic moment สี spectrum และ isomer count ตรวจ\n\nเกณฑ์ตรวจคำตอบ: แยก coordination sphere\n\nหา CN กับ denticity\n\nสร้าง candidate geometries\n\nทำนาย unpaired electrons และ isomers ของแต่ละแบบ\n\nเปรียบเทียบกับข้อมูลจริงและระบุความไม่แน่นอน",
+      "misconception": "สรุปรูปร่างจากสูตรโดยไม่ใช้ข้อมูลอิเล็กทรอนิกส์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "หา oxidation state และ d count นับ coordination number พิจารณาลิแกนด์/โลหะ แล้วใช้ magnetic moment สี spectrum และ isomer count ตรวจ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-051",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-isomerism",
+      "subtopic": "ไอโซเมอริซึมของสารเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "สารเชิงซ้อนชนิดใดมีโอกาสเกิด cis–trans isomerism",
+      "explanation": "square planar ชนิด [MA2B2] จัดลิแกนด์ A ให้อยู่ติดกันหรืออยู่ตรงข้ามกันได้ จึงให้ cis และ trans ที่ต่างกัน",
+      "misconception": "พิจารณาเพียงสูตรรวมโดยไม่ตรวจ geometry",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "[MA2B2] แบบ square planar",
+        "[MA4] แบบ tetrahedral",
+        "[MA2] แบบ linear",
+        "[MA6] แบบ octahedral"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-052",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-isomerism",
+      "subtopic": "ไอโซเมอริซึมของสารเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "ไอโซเมอร์ fac และ mer พบกับสูตรทั่วไปใดใน octahedral complex",
+      "explanation": "ใน [MA3B3] แบบ octahedral ลิแกนด์ A สามตัวอาจอยู่บนหนึ่งหน้าเป็น fac หรืออยู่ในระนาบผ่านโลหะเป็น mer",
+      "misconception": "สับสน fac–mer กับ cis–trans ของ square planar",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "[MA3B3]",
+        "[MA4]",
+        "[MA2]",
+        "[MAB3] แบบ tetrahedral"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-053",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-isomerism",
+      "subtopic": "ไอโซเมอริซึมของสารเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "เงื่อนไขสำคัญของ optical isomerism คือข้อใด",
+      "explanation": "คู่ enantiomers เกิดเมื่อโครงสร้างและภาพสะท้อนไม่สามารถซ้อนทับกันได้ แม้สูตรและการเชื่อมต่อจะเหมือนกัน",
+      "misconception": "ใช้การมีคาร์บอนไครัลเป็นเงื่อนไขจำเป็นเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "โครงสร้างกับภาพสะท้อนไม่สามารถซ้อนทับกันได้",
+        "ต้องมีประจุรวมเป็นศูนย์",
+        "ต้องมีลิแกนด์ชนิดเดียวเท่านั้น",
+        "ต้องเป็น square planar เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-054",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-isomerism",
+      "subtopic": "ไอโซเมอริซึมของสารเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "ลิแกนด์ ambidentate NO2− ทำให้เกิดไอโซเมอร์ชนิดใดได้",
+      "explanation": "NO2− จับผ่าน N เป็น nitro หรือผ่าน O เป็น nitrito ได้ การเปลี่ยน donor atom จึงเป็น linkage isomerism",
+      "misconception": "คิดว่าลิแกนด์หนึ่งชนิดจับโลหะได้เพียงอะตอมเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "linkage isomerism",
+        "hydrate isomerism เท่านั้น",
+        "coordination isomerism เท่านั้น",
+        "ไม่มีไอโซเมอร์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-055",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-isomerism",
+      "subtopic": "ไอโซเมอริซึมของสารเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "ionization isomerism เกิดจากการเปลี่ยนแปลงใด",
+      "explanation": "การสลับแอนไอออนที่จับในวงเล็บกับแอนไอออนนอกวงเล็บทำให้สารให้ไอออนต่างชนิดกันเมื่ออยู่ในสารละลาย",
+      "misconception": "นับการหมุนโครงสร้างเป็น ionization isomerism",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "สลับลิแกนด์ใน coordination sphere กับ counterion",
+        "หมุนพันธะเดี่ยวภายในลิแกนด์",
+        "เปลี่ยนเลขออกซิเดชันของโลหะ",
+        "สลับตำแหน่งโปรตอนเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-056",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-isomerism",
+      "subtopic": "ไอโซเมอริซึมของสารเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "[MA2B2] แบบ square planar มี geometric isomers กี่แบบ",
+      "explanation": "จัด A ติดกันได้ cis และจัด A ตรงข้ามกันได้ trans\n\nดังนั้นมีทั้งหมด 2 แบบ",
+      "misconception": "นับภาพที่หมุนได้ตรงกันเป็นไอโซเมอร์ใหม่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "แบบ",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "INO-057",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-isomerism",
+      "subtopic": "ไอโซเมอริซึมของสารเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "[MA3B3] แบบ octahedral มี geometric isomers กี่แบบ",
+      "explanation": "จัดลิแกนด์ A ทั้งสามบนหน้าเดียวได้ fac หรือให้อยู่ตามแนว meridian ได้ mer\n\nจึงมี 2 แบบ",
+      "misconception": "นับทุกภาพวาดจากมุมมองต่างกันเป็นคนละโครงสร้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "แบบ",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "INO-058",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-isomerism",
+      "subtopic": "ไอโซเมอริซึมของสารเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายความต่างระหว่าง coordination isomerism กับ linkage isomerism",
+      "explanation": "ต้องพิจารณาว่าสิ่งที่เปลี่ยนคือ coordination sphere ทั้งสองฝั่งหรืออะตอมที่ใช้จับภายในลิแกนด์",
+      "misconception": "เรียกการสลับตำแหน่งทุกแบบว่า linkage isomerism",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "coordination isomerism สลับลิแกนด์ระหว่าง complex cation และ complex anion ส่วน linkage isomerism เปลี่ยน donor atom ของลิแกนด์ ambidentate ตัวเดิม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-059",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-isomerism",
+      "subtopic": "ไอโซเมอริซึมของสารเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "แสดงวิธีตัดสินว่า [M(en)3]n+ อาจมี optical isomers หรือไม่",
+      "explanation": "วาด octahedral complex ที่มีวง chelate สามวง แล้วสร้างภาพสะท้อน จะพบรูปเกลียวสองทิศซึ่งซ้อนทับกันไม่ได้ จึงมีคู่ Δ และ Λ\n\nเกณฑ์ตรวจคำตอบ: เริ่มจากยืนยันว่า en เป็น bidentate และ CN เท่ากับ 6\n\nติดตามทิศการพันของวง chelate รอบแกนสามเท่า\n\nภาพสะท้อนให้เกลียวตรงข้ามและหมุนให้ซ้อนกันไม่ได้ จึงเป็น enantiomers",
+      "misconception": "สรุปว่าไม่มี optical isomer เพราะลิแกนด์ทั้งสามเหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "วาด octahedral complex ที่มีวง chelate สามวง แล้วสร้างภาพสะท้อน จะพบรูปเกลียวสองทิศซึ่งซ้อนทับกันไม่ได้ จึงมีคู่ Δ และ Λ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-060",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-isomerism",
+      "subtopic": "ไอโซเมอริซึมของสารเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วางขั้นตอนตรวจจำนวนไอโซเมอร์ของ octahedral complex โดยไม่ได้นับภาพซ้ำ",
+      "explanation": "กำหนดชนิดและ denticity ของลิแกนด์ สร้างตำแหน่ง octahedral แจกแจงการจัดวาง แล้วตัดแบบที่หมุนซ้อนกันได้ออก ก่อนตรวจภาพสะท้อน\n\nเกณฑ์ตรวจคำตอบ: ยึดโลหะที่ศูนย์กลางและกำหนดแกน x y z\n\nแจกแจงตำแหน่งลิแกนด์โดยรักษาการเชื่อมต่อของ chelate\n\nใช้การหมุนของ octahedron รวมรูปที่เท่ากัน\n\nสุดท้ายตรวจ chirality แยกคู่ enantiomers",
+      "misconception": "นับภาพวาดทุกภาพโดยไม่ใช้สมมาตรช่วยตัดซ้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "กำหนดชนิดและ denticity ของลิแกนด์ สร้างตำแหน่ง octahedral แจกแจงการจัดวาง แล้วตัดแบบที่หมุนซ้อนกันได้ออก ก่อนตรวจภาพสะท้อน",
+        "unit": ""
+      }
+    }
+  ]
+}

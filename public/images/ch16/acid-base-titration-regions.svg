@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+<rect width="960" height="440" rx="28" fill="#F8F6F0"/>
+<path d="M100 350V70M100 350H880" stroke="#123C46" stroke-width="4"/>
+<path d="M130 315C250 290 390 260 560 235C650 220 690 185 705 105C720 78 790 70 850 68" fill="none" stroke="#176B5B" stroke-width="8"/>
+<line x1="705" y1="85" x2="705" y2="350" stroke="#D96848" stroke-width="4" stroke-dasharray="8 7"/>
+<g font-family="Arial,sans-serif" text-anchor="middle"><text x="45" y="220" transform="rotate(-90 45 220)" font-size="23" fill="#62717A">pH</text><text x="730" y="405" font-size="22" fill="#62717A">ปริมาตรเบส</text><text x="195" y="260" font-size="21" fill="#123C46">กรดอ่อน</text><text x="430" y="210" font-size="21" fill="#123C46">บัฟเฟอร์</text><text x="620" y="185" font-size="20" fill="#D96848">ครึ่งสมมูล</text><text x="705" y="375" font-size="20" fill="#D96848">สมมูล</text><text x="800" y="120" font-size="21" fill="#123C46">OH− ส่วนเกิน</text><text x="480" y="45" font-size="28" font-weight="700" fill="#123C46">ทำ stoichiometry ก่อนเลือกสมดุล</text></g>
+</svg>

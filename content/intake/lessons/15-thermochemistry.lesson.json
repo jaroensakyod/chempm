@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "lesson_id": "15-thermochemistry",
+  "unit_id": "thermochemistry",
+  "title": "เทอร์โมเคมีและการถ่ายเทพลังงาน",
+  "tracks": ["core", "alevel", "posn_camp"],
+  "status": "ai_reviewed_pending_owner",
+  "markdown_file": "15-thermochemistry.lesson.intake.md",
+  "created_at": "2026-08-03",
+  "created_by": "CHEM P'M content pipeline",
+  "visual_policy": "required",
+  "source": {
+    "kind": "original",
+    "label": "เรียบเรียงใหม่จากหลักเทอร์โมเคมีมาตรฐานและ Blueprint CHEM P'M",
+    "license": "owner_copyright_pending_confirmation",
+    "commercial_use_confirmed": false,
+    "evidence_note": "เนื้อหา ตัวอย่าง สมการ ตาราง Error log และภาพ SVG เขียนหรือวาดใหม่ทั้งหมด ใช้หลักสูตรเป็นขอบเขตทักษะเท่านั้น ไม่คัดลอกข้อความ โจทย์ หรือภาพจากภายนอก"
+  },
+  "ai_review": {
+    "status": "passed_first_review",
+    "reviewed_by": "Codex chemistry QA",
+    "reviewed_at": "2026-08-03",
+    "final_owner_approval_required": true
+  },
+  "review": {
+    "chemistry_status": "pending",
+    "reviewer": "",
+    "reviewed_at": "",
+    "notes": "Codex ตรวจระบบและเครื่องหมาย แคลอริเมตรี สมการเทอร์โมเคมี กฎของเฮสส์ เอนทัลปีการเกิด พลังงานพันธะ และกราฟการให้ความร้อนรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+  }
+}

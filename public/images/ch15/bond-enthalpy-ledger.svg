@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430">
+<rect width="960" height="430" rx="28" fill="#F8F6F0"/>
+<rect x="75" y="80" width="350" height="250" rx="24" fill="#FFF3EE" stroke="#D96848" stroke-width="4"/>
+<rect x="535" y="80" width="350" height="250" rx="24" fill="#E8F5F1" stroke="#176B5B" stroke-width="4"/>
+<text x="250" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#D96848">พันธะที่แตก (+)</text>
+<text x="710" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#176B5B">พันธะที่เกิด (−)</text>
+<g stroke="#123C46" stroke-width="7"><circle cx="180" cy="220" r="29" fill="#FFF"/><circle cx="320" cy="220" r="29" fill="#FFF"/><path d="M210 220H290"/><circle cx="640" cy="220" r="29" fill="#FFF"/><circle cx="780" cy="220" r="29" fill="#FFF"/><path d="M670 216H750M670 226H750"/></g>
+<text x="480" y="385" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#123C46">ΔH ≈ ΣDแตก − ΣDเกิด</text>
+</svg>

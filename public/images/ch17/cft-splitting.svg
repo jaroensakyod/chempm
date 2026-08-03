@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#12645b"/></marker><style>
+.t{font-family:'Noto Sans Thai','Leelawadee UI',sans-serif;fill:#183c4b}.h{font-size:34px;font-weight:700}.k{font-size:16px;font-weight:700;letter-spacing:1.5px;fill:#d36545}.b{font-size:22px}.s{font-size:18px}.x{font-size:16px;fill:#55717b}.line{stroke:#12645b;stroke-width:3;fill:none}.dash{stroke:#86aaa2;stroke-width:2;fill:none;stroke-dasharray:8 7}.soft{fill:#edf6f2}.warm{fill:#fff3e6}.ink{fill:#183c4b}.teal{fill:#12645b}.coral{fill:#d36545}text[fill="#ffffff"]{fill:#fff}text[fill="#dcece6"]{fill:#dcece6}
+</style></defs><rect width="1200" height="680" fill="#fffdf9"/><text x="70" y="58" class="t k">ORBITAL ENERGY</text><text x="70" y="105" class="t h">Crystal field splitting: ชุดต่ำ–ชุดสูง</text><path d="M70 126H1130" stroke="#c9d9d3" stroke-width="2"/><text x="325" y="180" text-anchor="middle" class="t b">octahedral</text><text x="875" y="180" text-anchor="middle" class="t b">tetrahedral</text>
+  <path d="M185 470L465 470" class="line" /><path d="M185 495L465 495" class="line" /><path d="M185 520L465 520" class="line" /><text x="485" y="500" text-anchor="start" class="t s">t₂g  −0.4Δo</text>
+  <path d="M235 285L415 285" class="line" /><path d="M235 310L415 310" class="line" /><text x="435" y="305" text-anchor="start" class="t s">e g  +0.6Δo</text>
+  <path d="M735 465L1015 465" class="line" /><path d="M735 490L1015 490" class="line" /><text x="1035" y="485" text-anchor="start" class="t s">e  −0.6Δt</text>
+  <path d="M765 275L985 275" class="line" /><path d="M765 300L985 300" class="line" /><path d="M765 325L985 325" class="line" /><text x="1005" y="307" text-anchor="start" class="t s">t₂  +0.4Δt</text>
+  <text x="600" y="595" text-anchor="middle" class="t b">barycenter คงเดิม  •  Δt ≈ 4Δo/9</text></svg>

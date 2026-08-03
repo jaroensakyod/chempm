@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-kinetics-b02",
+    "title": "อัตราการเกิดปฏิกิริยาเคมี — Batch 02",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint อัตราการเกิดปฏิกิริยาเคมี 100 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักจลน์เคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "KIN-021",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "initial-rate-method",
+      "subtopic": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "หาอันดับต่อ A ด้วยวิธีอัตราเริ่มต้นควรเลือกคู่ใด",
+      "explanation": "ต้องตรึงสารอื่นให้คงที่เพื่อให้อัตราส่วนสะท้อนผลของ A เพียงตัวเดียว",
+      "misconception": "เลือกคู่ที่หลายตัวแปรเปลี่ยนพร้อมกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "[B] คงที่และ [A] เปลี่ยน",
+        "[A] และ [B] เปลี่ยนพร้อมกัน",
+        "อัตราเท่ากัน",
+        "อุณหภูมิต่างกัน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-022",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "initial-rate-method",
+      "subtopic": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เพิ่ม [A] สองเท่าโดย [B] คงที่แล้วอัตราไม่เปลี่ยน อันดับต่อ A คือเท่าใด",
+      "explanation": "$2^m=1$ จึงได้ $m=0$ ภายใต้สภาวะที่ศึกษา",
+      "misconception": "สรุปว่า A ไม่ใช่สารตั้งต้นเพราะอันดับเป็นศูนย์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "หาไม่ได้"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-023",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "initial-rate-method",
+      "subtopic": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เพิ่ม [B] สามเท่าแล้วอัตราเพิ่มสามเท่า อันดับต่อ B คือข้อใด",
+      "explanation": "จากอัตราส่วนได้ $3^n=3$ จึงแก้เลขชี้กำลังได้ $n=1$ เป็นลำดับหนึ่งต่อ B",
+      "misconception": "ตอบอันดับสามเพราะเห็นความเข้มข้นเพิ่มสามเท่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "KIN-024",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "initial-rate-method",
+      "subtopic": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เหตุใดนิยมใช้อัตราเริ่มต้นแทนอัตราช่วงปลาย",
+      "explanation": "ช่วงเริ่มต้นผลิตภัณฑ์ยังน้อย จึงลดผลจากปฏิกิริยาย้อนกลับและสภาวะที่เปลี่ยน",
+      "misconception": "คิดว่าอัตราเริ่มต้นไม่ต้องควบคุมตัวแปร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ลดผลจากผลิตภัณฑ์และปฏิกิริยาย้อนกลับ",
+        "อัตราเริ่มต้นเป็นศูนย์",
+        "ไม่ต้องวัดความเข้มข้น",
+        "อุณหภูมิไม่มีผล"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-025",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "initial-rate-method",
+      "subtopic": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เมื่อ [A] คงที่ เพิ่ม [B] สองเท่าแล้วอัตราเพิ่มแปดเท่า อันดับต่อ B เท่าใด",
+      "explanation": "จากอัตราส่วนได้ $2^n=8$ จึงแก้เลขชี้กำลังได้ $n=3$ เป็นลำดับสามต่อ B",
+      "misconception": "นำตัวคูณแปดมาเป็นอันดับโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "8"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "KIN-026",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "initial-rate-method",
+      "subtopic": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "เมื่อ [A] คงที่ [B] เพิ่ม 0.10 เป็น 0.20 M และอัตราเพิ่ม $1.5\\times10^{-3}$ เป็น $6.0\\times10^{-3}$ M s$^{-1}$ จงหาอันดับต่อ B",
+      "explanation": "ใช้อัตราส่วน\n\n$$4=\\left(\\frac{0.20}{0.10}\\right)^n=2^n\\Rightarrow n=2$$",
+      "misconception": "หารค่าความเข้มข้นแทนการใช้อัตราส่วนอัตรา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "order",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "KIN-027",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "initial-rate-method",
+      "subtopic": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "จาก $r=k[A]^2[B]$ เมื่อ [A]=0.20 M, [B]=0.10 M และ $r=4.0\\times10^{-3}$ M s$^{-1}$ จงหา k",
+      "explanation": "แทนค่า\n\n$$k=\\frac{4.0\\times10^{-3}}{(0.20)^2(0.10)}=1.0\\ \\mathrm{M^{-2}s^{-1}}$$",
+      "misconception": "ลืมยกกำลังสองให้ A",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 1,
+        "unit": "M^-2 s^-1",
+        "tolerance": 0.001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 1
+      }
+    },
+    {
+      "id": "KIN-028",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "initial-rate-method",
+      "subtopic": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "ถ้าไม่มีคู่ทดลองที่ตรึงตัวแปรอื่นคงที่ ควรหาอันดับอย่างไร",
+      "explanation": "ข้อมูลยังใช้ได้เมื่อมีสมการอิสระเพียงพอ แต่การเปลี่ยนทีละตัวแปรอ่านง่ายกว่า",
+      "misconception": "เดาอันดับจากสัมประสิทธิ์เพราะไม่มีคู่เปรียบเทียบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ตั้งสมการอัตราส่วนหลายคู่แล้วแก้เลขชี้กำลังพร้อมกัน หรือออกแบบทดลองเพิ่มให้เปลี่ยนทีละตัวแปร",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-029",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "initial-rate-method",
+      "subtopic": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ข้อมูล: (1) [A]=0.10 [B]=0.10 r=0.0020; (2) 0.20,0.10,0.0040; (3) 0.20,0.20,0.0160 จงหากฎอัตรา",
+      "explanation": "เทียบ 1–2 ได้อันดับ A=1 เทียบ 2–3 ได้อันดับ B=2 ดังนั้น $r=k[A][B]^2$\n\nเกณฑ์ตรวจคำตอบ: แสดงคู่เปรียบเทียบและตัวแปรที่ตรึงคงที่",
+      "misconception": "เปรียบเทียบ 1 กับ 3 แล้วแยกผล A และ B ไม่ได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เทียบ 1–2 ได้อันดับ A=1 เทียบ 2–3 ได้อันดับ B=2 ดังนั้น $r=k[A][B]^2$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-030",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "initial-rate-method",
+      "subtopic": "วิธีอัตราเริ่มต้นและการหากฎอัตรา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ออกแบบชุดทดลองขั้นต่ำเพื่อหา m และ n ใน $r=k[A]^m[B]^n$",
+      "explanation": "ใช้ชุดฐานหนึ่งชุด ชุดสองเปลี่ยนเฉพาะ [A] ชุดสามเปลี่ยนเฉพาะ [B] ที่อุณหภูมิและปริมาตรรวมเท่ากัน แล้ววัดอัตราเริ่มต้น\n\nเกณฑ์ตรวจคำตอบ: ระบุการควบคุมอุณหภูมิ ปริมาตร และการเปลี่ยนทีละความเข้มข้น",
+      "misconception": "เปลี่ยนทั้งความเข้มข้นและอุณหภูมิพร้อมกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ใช้ชุดฐานหนึ่งชุด ชุดสองเปลี่ยนเฉพาะ [A] ชุดสามเปลี่ยนเฉพาะ [B] ที่อุณหภูมิและปริมาตรรวมเท่ากัน แล้ววัดอัตราเริ่มต้น",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-031",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "integrated-rate-half-life",
+      "subtopic": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "กราฟใดเป็นเส้นตรงสำหรับปฏิกิริยาลำดับหนึ่ง",
+      "explanation": "$\\ln[A]_t=\\ln[A]_0-kt$ จึงได้เส้นตรงความชัน $-k$",
+      "misconception": "จำกราฟอันดับศูนย์มาสลับกับอันดับหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$\\ln[A]$ กับ t",
+        "$[A]$ กับ t",
+        "$1/[A]^2$ กับ t",
+        "$[A]^2$ กับ t"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-032",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "integrated-rate-half-life",
+      "subtopic": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ครึ่งชีวิตของปฏิกิริยาลำดับหนึ่งขึ้นกับสิ่งใด",
+      "explanation": "$t_{1/2}=\\ln2/k$ จึงไม่ขึ้นกับความเข้มข้นเริ่มต้น",
+      "misconception": "ใช้สูตรครึ่งชีวิตลำดับสอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "k เท่านั้น",
+        "[A] เริ่มต้นเท่านั้น",
+        "ทั้ง k และ [A]",
+        "ปริมาตรเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-033",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "integrated-rate-half-life",
+      "subtopic": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ถ้ากราฟ [A] กับ t เป็นเส้นตรงลาดลง ปฏิกิริยามีอันดับใด",
+      "explanation": "$[A]_t=[A]_0-kt$ เป็นสมการลำดับศูนย์",
+      "misconception": "คิดว่าความเข้มข้นลดเส้นตรงทุกอันดับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ศูนย์",
+        "หนึ่ง",
+        "สอง",
+        "สาม"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-034",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "integrated-rate-half-life",
+      "subtopic": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "สำหรับปฏิกิริยาลำดับสองต่อ A กราฟใดใช้หา k",
+      "explanation": "$1/[A]_t=1/[A]_0+kt$ ให้ความชันเท่ากับ k",
+      "misconception": "ใช้กราฟของลำดับหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$1/[A]$ กับ t",
+        "$\\ln[A]$ กับ t",
+        "$[A]$ กับ t",
+        "$\\ln k$ กับ t"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-035",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "integrated-rate-half-life",
+      "subtopic": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ลำดับหนึ่งผ่านสามครึ่งชีวิต เหลือ A กี่ส่วน",
+      "explanation": "ทุกหนึ่งครึ่งชีวิตปริมาณจะลดลงครึ่งหนึ่ง ดังนั้นหลังสามครึ่งชีวิตจึงเหลือ $(1/2)^3=1/8$",
+      "misconception": "หารด้วยจำนวนครึ่งชีวิตแทนยกกำลัง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "$1/8$",
+        "$1/3$",
+        "$1/6$",
+        "$3/8$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "KIN-036",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "integrated-rate-half-life",
+      "subtopic": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.65,
+      "stem": "ปฏิกิริยาลำดับหนึ่งมี $k=0.0350\\ \\mathrm{min^{-1}}$ จงหาครึ่งชีวิต",
+      "explanation": "ใช้สูตร\n\n$$t_{1/2}=\\frac{0.693}{0.0350}=19.8\\ \\mathrm{min}$$",
+      "misconception": "ใช้ $1/k$ โดยไม่คูณ 0.693",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 19.8,
+        "unit": "min",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 19.8
+      }
+    },
+    {
+      "id": "KIN-037",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "integrated-rate-half-life",
+      "subtopic": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.2,
+      "stem": "ลำดับศูนย์มี [A]$_0$=0.80 M, $k=0.020\\ \\mathrm{M\\,s^{-1}}$ จงหาเวลาที่ [A]=0.30 M",
+      "explanation": "ใช้สมการลำดับศูนย์\n\n$$t=\\frac{0.80-0.30}{0.020}=25\\ \\mathrm{s}$$",
+      "misconception": "ใช้ลอการิทึมแบบลำดับหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 25,
+        "unit": "s",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 25
+      }
+    },
+    {
+      "id": "KIN-038",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "integrated-rate-half-life",
+      "subtopic": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "ความชันและจุดตัดแกนของกราฟ $\\ln[A]$ กับ t คืออะไร",
+      "explanation": "เปรียบเทียบกับรูปเส้นตรง $y=mx+b$",
+      "misconception": "รายงานความชันเป็น k บวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ความชัน $-k$ และจุดตัดแกนตั้ง $\\ln[A]_0$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-039",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "integrated-rate-half-life",
+      "subtopic": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "A สลายลำดับหนึ่งจาก 0.800 เหลือ 0.100 M ใน 90 min จงหา k และครึ่งชีวิต",
+      "explanation": "เหลือ $1/8=(1/2)^3$ จึงผ่านสามครึ่งชีวิต ทำให้ $t_{1/2}=30$ min และ $k=0.693/30=0.0231\\ \\mathrm{min^{-1}}$\n\nเกณฑ์ตรวจคำตอบ: แสดงการนับครึ่งชีวิตและความสัมพันธ์กับ k",
+      "misconception": "คิดว่าเหลือหนึ่งในแปดคือผ่านแปดครึ่งชีวิต",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "เหลือ $1/8=(1/2)^3$ จึงผ่านสามครึ่งชีวิต ทำให้ $t_{1/2}=30$ min และ $k=0.693/30=0.0231\\ \\mathrm{min^{-1}}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "KIN-040",
+      "unit_id": "kinetics",
+      "topic": "อัตราการเกิดปฏิกิริยาเคมี",
+      "blueprint_subtopic_id": "integrated-rate-half-life",
+      "subtopic": "กฎอัตราอินทิเกรตและครึ่งชีวิต",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "อธิบายวิธีตัดสินอันดับจากข้อมูล [A] กับเวลา",
+      "explanation": "สร้างกราฟ [A], $\\ln[A]$ และ $1/[A]$ กับเวลา เปรียบเทียบความเป็นเส้นตรงและเศษเหลือ แล้วเลือกอันดับศูนย์ หนึ่ง หรือสอง\n\nเกณฑ์ตรวจคำตอบ: ใช้การแปลงข้อมูลและเศษเหลือ ไม่ดูกราฟดิบอย่างเดียว",
+      "misconception": "เลือกอันดับจากรูปร่างกราฟดิบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "สร้างกราฟ [A], $\\ln[A]$ และ $1/[A]$ กับเวลา เปรียบเทียบความเป็นเส้นตรงและเศษเหลือ แล้วเลือกอันดับศูนย์ หนึ่ง หรือสอง",
+        "unit": ""
+      }
+    }
+  ]
+}

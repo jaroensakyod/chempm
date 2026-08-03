@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="Sarabun, Leelawadee UI, sans-serif">
+  <rect width="1000" height="470" fill="#fffefa"/>
+  <style>.h{font-size:27px;font-weight:700;fill:#203b4d}.k{font-size:15px;font-weight:700;fill:#c86543}.t{font-size:19px;fill:#203b4d}.s{font-size:15px;fill:#687077}.ring{stroke:#203b4d;stroke-width:4;fill:none}.hot{fill:#c86543;font-weight:700}.cool{fill:#203b4d;font-weight:700}.guide{stroke:#d6d0c5;stroke-width:2}</style>
+  <text x="52" y="48" class="k">AROMATIC SUBSTITUTION</text><text x="52" y="82" class="h">หมู่เดิมบนวงเป็นคนชี้ตำแหน่งของหมู่ใหม่</text><line x1="52" y1="107" x2="948" y2="107" class="guide"/>
+  <g transform="translate(235 275)"><polygon points="0,-105 91,-52 91,52 0,105 -91,52 -91,-52" class="ring"/><circle r="58" class="ring" stroke-width="2"/><line x1="0" y1="-105" x2="0" y2="-155" class="ring"/><text x="0" y="-172" class="t" text-anchor="middle">–OH</text><text x="98" y="-65" class="hot">o</text><text x="98" y="75" class="s">m</text><text x="0" y="132" class="hot" text-anchor="middle">p</text><text x="-110" y="75" class="s">m</text><text x="-110" y="-65" class="hot">o</text></g>
+  <text x="425" y="158" class="k">ORTHO / PARA DIRECTORS</text><text x="425" y="196" class="t">–OH, –OR, –NH₂, alkyl</text><text x="425" y="226" class="s">ให้อิเล็กตรอนแก่วง → ช่วยเสถียรตัวกลางที่ o,p</text>
+  <text x="425" y="300" class="k">META DIRECTORS</text><text x="425" y="338" class="t">–NO₂, –COOH, –CHO, –COR, –CN</text><text x="425" y="368" class="s">ดึงอิเล็กตรอนจากวง → หลีกเลี่ยงตัวกลาง o,p ที่ไม่เสถียร</text>
+  <text x="425" y="424" class="s"><tspan class="cool">ข้อยกเว้นสำคัญ:</tspan> halogen ลดความไวของวง แต่ยังชี้ ortho/para</text>
+</svg>

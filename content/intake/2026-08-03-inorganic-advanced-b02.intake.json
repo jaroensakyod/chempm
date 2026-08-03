@@ -1,0 +1,716 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-inorganic-advanced-b02",
+    "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน — Batch 02",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอนินทรีย์ขั้นสูง 150 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ สูตรสาร ตัวเลข ตัวเลือก และเฉลยเขียนใหม่ ใช้หลักเคมีอนินทรีย์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "INO-021",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "transition-oxidation-states",
+      "subtopic": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "เหตุใดโลหะแทรนซิชันมีเลขออกซิเดชันหลายค่า",
+      "explanation": "อิเล็กตรอน s และ d สามารถเข้าร่วมพันธะหรือถูกดึงออกได้หลายจำนวน จึงเกิดหลาย oxidation state",
+      "misconception": "คิดว่า d electron ทุกตัวถูกดึงออกพร้อมกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "พลังงานของ ns และ (n−1)d ใกล้กัน",
+        "มีเฉพาะออร์บิทัล s",
+        "ไม่มีอิเล็กตรอนเวเลนซ์",
+        "เลขอะตอมเป็นคู่"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-022",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "transition-oxidation-states",
+      "subtopic": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "เมื่อหา d-electron count ของโลหะแทรนซิชันในเชิงซ้อนควรทำอย่างไร",
+      "explanation": "สำหรับ transition metal แบบง่าย $d^n=$ หมู่ของโลหะลบเลขออกซิเดชัน ช่วยจัดสนามผลึกและแม่เหล็ก",
+      "misconception": "ใช้จำนวนอิเล็กตรอนของอะตอมกลางที่เป็นกลางโดยไม่หัก oxidation",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ใช้ group number ลบ oxidation state",
+        "ใช้เลขอะตอมลบประจุลิแกนด์รวมเท่านั้น",
+        "นับอิเล็กตรอนลิแกนด์เป็น d electron",
+        "ใช้ coordination number"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-023",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "transition-oxidation-states",
+      "subtopic": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "ลิแกนด์เป็นกลางเช่น NH3 มีผลต่อการหา oxidation state อย่างไร",
+      "explanation": "NH3 บริจาคคู่อิเล็กตรอนแต่ไม่มีประจุสุทธิ จึงไม่เปลี่ยนผลรวมประจุในการหา oxidation state",
+      "misconception": "สับสนการบริจาค electron pair กับประจุลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "คิดประจุเป็นศูนย์",
+        "คิดเป็น −1",
+        "คิดเป็น +1",
+        "เท่ากับ denticity"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-024",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "transition-oxidation-states",
+      "subtopic": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "oxidizing agent ถูกเปลี่ยนแปลงอย่างไร",
+      "explanation": "สารออกซิไดซ์ทำให้อีกสารเสียอิเล็กตรอน ส่วนตัวเองรับอิเล็กตรอนและเลขออกซิเดชันลดลง",
+      "misconception": "เรียกสารที่เสียอิเล็กตรอนว่า oxidizing agent",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ถูกรีดิวซ์และรับอิเล็กตรอน",
+        "ถูกออกซิไดซ์และให้อิเล็กตรอน",
+        "เลขออกซิเดชันคงที่",
+        "ต้องเป็นโลหะเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-025",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "transition-oxidation-states",
+      "subtopic": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "เลขออกซิเดชันสูงของโลหะมักเสถียรขึ้นกับลิแกนด์แบบใด",
+      "explanation": "ลิแกนด์อย่าง O หรือ F ช่วยเสถียรประจุบวกสูงผ่านพันธะและ electrostatics แต่ต้องพิจารณาโลหะกับโครงสร้างจริง",
+      "misconception": "สรุปเลขออกซิเดชันจากประจุลิแกนด์อย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ลิแกนด์ electronegative หรือ donor ที่ทำพันธะแข็งแรงเหมาะสม",
+        "ลิแกนด์ไม่มี lone pair",
+        "แก๊สมีตระกูลเท่านั้น",
+        "ไม่มีลิแกนด์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-026",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "transition-oxidation-states",
+      "subtopic": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ใน $[Fe(CN)_6]^{4-}$ ให้ CN− แต่ละตัว −1 จงหา oxidation state ของ Fe",
+      "explanation": "ให้ oxidation state เป็น x\n\n$x+6(-1)=-4$ จึงได้ $x=+2$",
+      "misconception": "นำประจุเชิงซ้อนลบหกโดยไม่ตั้งสมการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "INO-027",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "transition-oxidation-states",
+      "subtopic": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "โลหะหมู่ 7 อยู่ oxidation state +3 จงหา d-electron count",
+      "explanation": "ใช้ $d^n=$ group number − oxidation state\n\n$d^{7-3}=d^4$ จึงมี d electron 4 ตัว",
+      "misconception": "ลบ group number ออกจาก oxidation state",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "electrons",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4
+      }
+    },
+    {
+      "id": "INO-028",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "transition-oxidation-states",
+      "subtopic": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "แยก formal oxidation state กับ charge distribution จริง",
+      "explanation": "เลขออกซิเดชันมีประโยชน์ต่อสมการรีดอกซ์และ d count แต่ไม่เท่ากับประจุอะตอมที่วัดจริง",
+      "misconception": "ตีความ Fe(III) ว่ามีประจุจุด +3 เต็มเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "oxidation state เป็นแบบจำลองบัญชีอิเล็กตรอนแบบ ionic assignment ส่วนความหนาแน่นประจุจริงกระจายตาม covalency และ ligand bonding",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-029",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "transition-oxidation-states",
+      "subtopic": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วางขั้นตอนหา oxidation state และ d count ของ $[Co(NH_3)_5Cl]^{2+}$",
+      "explanation": "NH3 เป็นกลางและ Cl− เป็น −1 จึงได้ Co +3; Co อยู่หมู่ 9 จึงเป็น d6\n\nเกณฑ์ตรวจคำตอบ: ให้ Co=x\n\n$x+5(0)+(-1)=+2$ ดังนั้น $x=+3$\n\nCo อยู่หมู่ 9 จึง $d^{9-3}=d^6$\n\nค่อยใช้ d6 วิเคราะห์ spin ตาม geometry และ ligand field",
+      "misconception": "นับ NH3 เป็น −1 เพราะเป็นลิแกนด์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "NH3 เป็นกลางและ Cl− เป็น −1 จึงได้ Co +3; Co อยู่หมู่ 9 จึงเป็น d6",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-030",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "transition-oxidation-states",
+      "subtopic": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายว่าทำไมการทำนาย oxidation state ที่เสถียรต้องดูทั้งโลหะและลิแกนด์",
+      "explanation": "พลังงาน ionization, covalency, ligand electronegativity, π bonding, solvation และ lattice/geometry ร่วมกันกำหนดเสถียรภาพ ไม่ใช่กฎเดียว\n\nเกณฑ์ตรวจคำตอบ: เริ่มจากแนวโน้มหมู่และ d count\n\nตรวจชนิด donor และความสามารถ σ/π\n\nพิจารณาสภาวะตัวทำละลาย pH และคู่รีดอกซ์\n\nใช้ข้อมูลศักย์หรือสมดุลเมื่อมี\n\nสรุปพร้อมเงื่อนไข",
+      "misconception": "ใช้เลขออกซิเดชันที่พบบ่อยเป็นคำตอบทุกสภาวะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "พลังงาน ionization, covalency, ligand electronegativity, π bonding, solvation และ lattice/geometry ร่วมกันกำหนดเสถียรภาพ ไม่ใช่กฎเดียว",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-031",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-formula-naming",
+      "subtopic": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "ในการเรียกชื่อเชิงซ้อนควรเรียกลิแกนด์ก่อนหรือโลหะก่อน",
+      "explanation": "ภายใน coordination entity เรียกลิแกนด์ตามลำดับอักษรแล้วตามด้วยชื่อโลหะและ oxidation state",
+      "misconception": "เรียงลิแกนด์ตามจำนวนก่อนตัวอักษร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ลิแกนด์ก่อนแล้วโลหะ",
+        "โลหะก่อนเสมอ",
+        "เรียก counterion ก่อนเสมอโดยไม่ดูสูตร",
+        "ไม่มีลำดับ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-032",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-formula-naming",
+      "subtopic": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "เมื่อ coordination entity มีประจุลบ ชื่อโลหะโดยทั่วไปเปลี่ยนอย่างไร",
+      "explanation": "anionic complex ใช้ชื่อโลหะรูป -ate เช่น ferrate หรือ cuprate ตามหลัก nomenclature แล้วระบุ oxidation state",
+      "misconception": "เปลี่ยนชื่อลิแกนด์แทนชื่อโลหะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ใช้รูปลงท้าย -ate ตามระบบการเรียกชื่อ",
+        "เติม hydro-",
+        "ตัด oxidation state",
+        "ใช้ชื่อธาตุไทยเท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-033",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-formula-naming",
+      "subtopic": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "prefix di-, tri-, tetra- ใช้บอกอะไร",
+      "explanation": "multiplicative prefix บอกจำนวนลิแกนด์ แต่สำหรับชื่อลิแกนด์ซับซ้อนมักใช้ bis-, tris- พร้อมวงเล็บ",
+      "misconception": "นับ donor atoms ของ chelating ligand เป็นจำนวนลิแกนด์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "จำนวนลิแกนด์ชนิดเดียวกันแบบชื่อเรียบง่าย",
+        "ประจุลิแกนด์",
+        "d-electron count",
+        "coordination number เสมอทุกลิแกนด์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-034",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-formula-naming",
+      "subtopic": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "counterion มีบทบาทอย่างไรในสูตรเกลือเชิงซ้อน",
+      "explanation": "ไอออนนอก coordination sphere ชดเชยประจุของ complex ion และแยกตัวในสารละลายตามสมบัติ",
+      "misconception": "ใส่ counterion เข้า coordination sphere โดยไม่มีหลักฐาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "ทำให้ประจุรวมของสารเป็นศูนย์",
+        "เปลี่ยน coordination number ทุกครั้ง",
+        "ต้องอยู่ในวงเล็บเหลี่ยม",
+        "เป็นลิแกนด์เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-035",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-formula-naming",
+      "subtopic": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "oxidation state ในชื่อสารเชิงซ้อนเขียนอย่างไร",
+      "explanation": "เลขโรมันระบุ formal oxidation state ของโลหะ ไม่ใช่ประจุของ complex ion หรือ coordination number",
+      "misconception": "ใช้ประจุเชิงซ้อนเป็นเลข oxidation state",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "choices": [
+        "เลขโรมันในวงเล็บหลังชื่อโลหะ",
+        "เลขอารบิกหน้า ligand",
+        "ไม่ต้องระบุ",
+        "ใช้ประจุรวมแทนเสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "INO-036",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-formula-naming",
+      "subtopic": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ใน $[Co(NH_3)_6]Cl_3$ มี chloride counterion กี่ mol ต่อ formula unit",
+      "explanation": "coordination entity คือ $[Co(NH_3)_6]^{3+}$\n\nต้องใช้ Cl− สามตัวให้ประจุรวมศูนย์",
+      "misconception": "นับ chloride เป็นลิแกนด์ในวงเล็บ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 3
+      }
+    },
+    {
+      "id": "INO-037",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-formula-naming",
+      "subtopic": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "$[Pt(NH_3)_2Cl_2]$ เป็นกลาง จงหา oxidation state ของ Pt",
+      "explanation": "NH3 เป็นศูนย์และ Cl− สองตัวรวม −2\n\n$x-2=0$ จึงได้ Pt(II)",
+      "misconception": "ใช้จำนวนลิแกนด์ทั้งหมดเป็น oxidation state",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "INO-038",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-formula-naming",
+      "subtopic": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบาย coordination sphere",
+      "explanation": "การแยก sphere ช่วยหา coordination number ประจุ complex ion และจำนวนไอออนเมื่อแตกตัว",
+      "misconception": "นับทุกไอออนในสูตรเป็นลิแกนด์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "ส่วนในวงเล็บเหลี่ยมประกอบด้วยโลหะกลางและลิแกนด์ที่จับโดยตรง ส่วน counterion อยู่นอก sphere",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-039",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-formula-naming",
+      "subtopic": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "สร้างสูตรจากชื่อ tetraammine dichloridocobalt(III) chloride",
+      "explanation": "complex มี Co(III), NH3 สี่ตัวเป็นกลาง และ chlorido สองตัว −1 จึง complex +1 ต้องมี Cl− นอกวงหนึ่ง: $[Co(NH_3)_4Cl_2]Cl$\n\nเกณฑ์ตรวจคำตอบ: เริ่ม Co +3\n\nลิแกนด์ใน sphere: 4 NH3 รวม 0 และ 2 Cl− รวม −2\n\nประจุ complex = +1\n\nเติม chloride counterion หนึ่งตัวให้สารเป็นกลาง",
+      "misconception": "ใส่ chloride ทั้งสามตัวในวงเล็บ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "complex มี Co(III), NH3 สี่ตัวเป็นกลาง และ chlorido สองตัว −1 จึง complex +1 ต้องมี Cl− นอกวงหนึ่ง: $[Co(NH_3)_4Cl_2]Cl$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "INO-040",
+      "unit_id": "inorganic-advanced",
+      "topic": "สารประกอบเชิงซ้อน",
+      "blueprint_subtopic_id": "coordination-formula-naming",
+      "subtopic": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วาง checklist ตรวจชื่อกับสูตรสารเชิงซ้อน",
+      "explanation": "แยก sphere หา charge ของลิแกนด์ ตั้ง oxidation state นับ denticity/coordination number ตรวจ counterion และลำดับชื่อ\n\nเกณฑ์ตรวจคำตอบ: วงเล็บเหลี่ยมกำหนดชนิดที่จับตรง\n\nรวมประจุเพื่อหา oxidation state\n\nเรียกลิแกนด์ตามอักษรโดยไม่ใช้ prefix จัดลำดับ\n\nปรับชื่อโลหะเมื่อ complex เป็น anion\n\nตรวจประจุรวมสูตร",
+      "misconception": "อ่านชื่อจากซ้ายไปขวาโดยไม่ตรวจประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "answer": {
+        "value": "แยก sphere หา charge ของลิแกนด์ ตั้ง oxidation state นับ denticity/coordination number ตรวจ counterion และลำดับชื่อ",
+        "unit": ""
+      }
+    }
+  ]
+}

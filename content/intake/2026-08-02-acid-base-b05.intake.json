@@ -1,0 +1,777 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-acid-base-b05",
+    "title": "กรด–เบส — Batch 05 ข้อ 081–100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint กรด–เบส 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ABN-081",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "indicators",
+      "subtopic": "ขอบบนช่วงอินดิเคเตอร์",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.6,
+      "stem": "อินดิเคเตอร์มี pKa=5.20 จงประมาณขอบบนของช่วงเปลี่ยนสี",
+      "explanation": "ขอบบนประมาณ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@+1=6.20",
+      "misconception": "บวกสองหน่วย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 6.2,
+        "unit": "",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "indicator_upper",
+        "pka": 5.2
+      }
+    },
+    {
+      "id": "ABN-082",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "indicators",
+      "subtopic": "อัตราส่วนสีของอินดิเคเตอร์",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.6,
+      "stem": "สำหรับอินดิเคเตอร์ HIn ถ้า pH สูงกว่า pKa อยู่ 0.500 หน่วย จงหา $[In^-]/[HIn]$",
+      "explanation": "อัตราส่วนเท่ากับ $10^{0.500}=3.162$",
+      "misconception": "ตอบอัตราส่วน 0.5",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 3.162,
+        "unit": "",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "henderson_ratio",
+        "delta_ph": 0.5
+      }
+    },
+    {
+      "id": "ABN-083",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "salts-hydrolysis",
+      "subtopic": "pH เกลือแอมโมเนียม",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.95,
+      "stem": "NH4Cl 0.100 M มี $K_b(NH_3)=1.80\\times10^{-5}$ ที่ 25 °C จงประมาณ pH",
+      "explanation": "$K_a(NH_4^+)=K_w/K_b=5.56\\times10^{-10}$ แล้วหา @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ จากสมดุลกรดอ่อนได้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=5.128",
+      "misconception": "ใช้ Kb ของ NH3 เป็น Ka ของ NH4+",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 5.128,
+        "unit": "",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "acidic_salt_ph",
+        "concentration": 0.1,
+        "kb_conjugate": 0.000018,
+        "kw": 1e-14
+      }
+    },
+    {
+      "id": "ABN-084",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "salts-hydrolysis",
+      "subtopic": "pH เกลือฟลูออไรด์",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.6,
+      "stem": "NaF 0.100 M มี $K_a(HF)=6.80\\times10^{-4}$ ที่ 25 °C จงประมาณ pH",
+      "explanation": "$K_b(F^-)=K_w/K_a$ แล้วหา @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ จากสมดุลเบสอ่อน ได้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=8.084",
+      "misconception": "ใช้ Ka ของ HF แทน Kb ของ F−",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 8.084,
+        "unit": "",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "basic_salt_ph",
+        "concentration": 0.1,
+        "ka_conjugate": 0.00068,
+        "kw": 1e-14,
+        "pkw": 14
+      }
+    },
+    {
+      "id": "ABN-085",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "salts-hydrolysis",
+      "subtopic": "เกลือกรดอ่อน–เบสอ่อน",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.25,
+      "stem": "เกลือหนึ่งมี $K_a$ ของแคตไอออนเท่ากับ $K_b$ ของแอนไอออนพอดี ที่ 25 °C จงประมาณ pH",
+      "explanation": "เมื่อแนวโน้มกรดและเบสเท่ากัน @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@ โดยประมาณเท่ากับ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@/2=7.00",
+      "misconception": "คิดว่าเกลือชนิดนี้ต้องเป็นกรดเพราะมีแคตไอออน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 7,
+        "unit": "",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "weak_weak_salt_ph",
+        "pkw": 14,
+        "ka": 0.000001,
+        "kb": 0.000001
+      }
+    },
+    {
+      "id": "ABN-086",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "neutralization-mixing",
+      "subtopic": "ผสมกรดแก่–เบสแก่",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.6,
+      "stem": "ผสม HCl 0.100 M 30.0 mL กับ NaOH 0.100 M 20.0 mL จงหา pH",
+      "explanation": "เหลือ $\\mathrm{H^{+}}$ 0.00100 mol ใน 0.0500 L จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=0.0200 M และ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=1.699",
+      "misconception": "ใช้ปริมาตรกรดเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 1.699,
+        "unit": "",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "strong_mix_ph",
+        "acid_c": 0.1,
+        "acid_v": 30,
+        "base_c": 0.1,
+        "base_v": 20,
+        "pkw": 14
+      }
+    },
+    {
+      "id": "ABN-087",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "neutralization-mixing",
+      "subtopic": "เบสแก่ส่วนเกิน",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.6,
+      "stem": "ผสม HCl 0.0500 M 20.0 mL กับ NaOH 0.100 M 20.0 mL ที่ 25 °C จงหา pH",
+      "explanation": "เหลือ $\\mathrm{OH^{-}}$ 0.00100 mol ใน 0.0400 L ได้ 0.0250 M, @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=1.602 และ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=12.398",
+      "misconception": "สรุปเป็นกลางเพราะปริมาตรเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 12.398,
+        "unit": "",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "strong_mix_ph",
+        "acid_c": 0.05,
+        "acid_v": 20,
+        "base_c": 0.1,
+        "base_v": 20,
+        "pkw": 14
+      }
+    },
+    {
+      "id": "ABN-088",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "neutralization-mixing",
+      "subtopic": "สร้างบัฟเฟอร์ด้วยการสะเทินบางส่วน",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.25,
+      "stem": "กรดอ่อน HA มี pKa=4.76 จำนวน 0.0200 mol เติม NaOH 0.00500 mol โดยปริมาตรเปลี่ยนเล็กน้อย จงหา pH",
+      "explanation": "หลังปฏิกิริยา $\\mathrm{HA}$=0.0150 mol และ $\\mathrm{A^{-}}$=0.00500 mol จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=4.76+log(1/3)=4.283",
+      "misconception": "ใช้ HA เริ่มต้นทั้ง 0.0200 mol ในอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4.283,
+        "unit": "",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "partial_neutralization_buffer",
+        "pka": 4.76,
+        "acid": 0.02,
+        "base_added": 0.005
+      }
+    },
+    {
+      "id": "ABN-089",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "data-experiment",
+      "subtopic": "หา Ka จากข้อมูล pH",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 4.6,
+      "stem": "กรดอ่อน 0.0500 M วัดได้ pH=3.000 จงหา Ka โดยละเลยการแตกตัวของน้ำ",
+      "explanation": "$x=10^{-3}$ M และ $K_a=x^2/(0.0500-x)=2.041\\times10^{-5}$",
+      "misconception": "ใช้ 0.0500 เป็นความเข้มข้นผลิตภัณฑ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.00002041,
+        "unit": "",
+        "tolerance": 4e-7
+      },
+      "verification": {
+        "kind": "ka_from_ph",
+        "concentration": 0.05,
+        "ph": 3
+      }
+    },
+    {
+      "id": "ABN-090",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "data-experiment",
+      "subtopic": "ร้อยละการแตกตัวจาก pH",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.25,
+      "stem": "กรดอ่อน 0.0100 M วัดได้ pH=2.300 จงหาร้อยละการแตกตัว โดยละเลยการแตกตัวของน้ำ",
+      "explanation": "$[H^+]=10^{-2.300}=5.012\\times10^{-3}$ M คิดเป็น 50.12% ของความเข้มข้นเริ่มต้น",
+      "misconception": "ใช้ pH หารความเข้มข้นโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 50.12,
+        "unit": "%",
+        "tolerance": 0.3
+      },
+      "verification": {
+        "kind": "percent_ionization_from_ph",
+        "concentration": 0.01,
+        "ph": 2.3
+      }
+    },
+    {
+      "id": "ABS-091",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "theories-conjugates",
+      "subtopic": "คู่กรด–เบส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.2,
+      "stem": "คู่กรด–เบสสัมพันธุ์ต้องต่างกันอย่างไร",
+      "explanation": "การรับหรือให้โปรตอนหนึ่งตัวสร้างคู่สัมพันธุ์โดยตรง",
+      "misconception": "จับคู่สารที่อยู่คนละด้านโดยไม่ตรวจจำนวนโปรตอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ต่างกันหนึ่งโปรตอนและประจุต่างกันหนึ่งหน่วย โดยโครงหลักของชนิดสารยังสอดคล้องกัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ABS-092",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "theories-conjugates",
+      "subtopic": "บรอนสเตดกับลิวอิส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 3.2,
+      "stem": "อธิบายสั้น ๆ ว่าทำไมกรดลิวอิสจึงไม่จำเป็นต้องมีโปรตอน",
+      "explanation": "นิยามลิวอิสติดตามคู่อิเล็กตรอน ไม่ได้บังคับกลไกถ่ายโอนโปรตอน",
+      "misconception": "คิดว่ากรดทุกนิยามต้องปล่อย H+",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "เพราะกรดลิวอิสถูกนิยามเป็นผู้รับคู่อิเล็กตรอน เช่น BF3 รับคู่จาก NH3 ได้โดยไม่มีการถ่ายโอน H+",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ABS-093",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strength-ka-kb",
+      "subtopic": "ความแรงกับความเข้มข้น",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.8,
+      "stem": "แยกความหมายของกรดแรงกับกรดเข้มข้น",
+      "explanation": "ความแรงเป็นสมบัติสมดุล ส่วนความเข้มข้นเป็นปริมาณ",
+      "misconception": "ใช้คำสองคำแทนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "กรดแรงมีแนวโน้มแตกตัวมาก ส่วนกรดเข้มข้นมีจำนวนโมลต่อปริมาตรมาก สารอาจแรงแต่เจือจางหรืออ่อนแต่เข้มข้นได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ABS-094",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "strong-ph",
+      "subtopic": "ขอบเขต pH+pOH",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.8,
+      "stem": "เหตุใดความสัมพันธ์ pH+pOH=14 จึงไม่ควรใช้ทุกอุณหภูมิโดยอัตโนมัติ",
+      "explanation": "รูปทั่วไปคือ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@+@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_2@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@",
+      "misconception": "จำเลข 14 โดยไม่ตรวจอุณหภูมิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "เพราะผลรวมเท่ากับ pKw และ Kw เปลี่ยนกับอุณหภูมิ ค่า 14.00 เป็นค่าที่ใช้ที่ 25 °C โดยประมาณ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ABS-095",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "weak-equilibria",
+      "subtopic": "การตรวจสมมติฐาน",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.8,
+      "stem": "หลังใช้ $x\\ll C$ ในกรดอ่อนต้องตรวจอย่างไร",
+      "explanation": "ค่าประมาณต้องพิสูจน์ย้อนกลับด้วยสัดส่วนของพจน์ที่ละเลย",
+      "misconception": "เห็น Ka เล็กแล้วถือว่าผ่านทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "คำนวณ $x/C\\times100$ ถ้าไม่เกินประมาณ 5% จึงยอมรับได้ มิฉะนั้นต้องแก้สมการเต็มและตรวจราก",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ABS-096",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "polyprotic-amphiprotic",
+      "subtopic": "ลำดับ Ka",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 3.8,
+      "stem": "เหตุใดโดยทั่วไป Ka ของกรดหลายโปรตอนจึงลดลงในขั้นถัดไป",
+      "explanation": "แรงดึงดูดไฟฟ้าสถิตเพิ่มขึ้นตามประจุลบของคู่เบส",
+      "misconception": "คิดว่าทุกโปรตอนเท่ากันเพราะอยู่โมเลกุลเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "เมื่อเสียโปรตอนแล้วอนุภาคมีประจุลบมากขึ้น การดึงโปรตอนบวกออกจากอนุภาคลบจึงยากขึ้น ทำให้ Ka ขั้นต่อไปเล็กลง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ABS-097",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "buffers",
+      "subtopic": "pH กับความจุบัฟเฟอร์",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.4,
+      "stem": "บัฟเฟอร์สองสารมีอัตราส่วน A−/HA เท่ากัน แต่ความเข้มข้นรวมต่างกัน pH และความจุต่างกันอย่างไร",
+      "explanation": "สมการกำหนด @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ จากอัตราส่วน ส่วนจำนวนโมลรวมกำหนดความจุ",
+      "misconception": "คิดว่า pH เท่ากันแปลว่าประสิทธิภาพเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "pH ใกล้เท่ากันเพราะอัตราส่วนเท่ากัน แต่สารที่เข้มข้นกว่ามีความจุบัฟเฟอร์สูงกว่าและรับกรด–เบสได้มากกว่า",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ABS-098",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "buffers",
+      "subtopic": "บัฟเฟอร์หลังเติมสารแก่",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.4,
+      "stem": "ก่อนใช้สมการบัฟเฟอร์หลังเติม HCl ต้องทำขั้นใด",
+      "explanation": "สารแก่ตอบสนองเกือบสมบูรณ์ก่อนสมดุลบัฟเฟอร์ปรับตัว",
+      "misconception": "ใส่โมลเริ่มต้นลงสมการทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ทำปริมาณสัมพันธ์ให้ H+ ทำปฏิกิริยากับ A− ก่อน แล้วใช้อัตราส่วนโมล A− และ HA ที่เหลือหลังปฏิกิริยา",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ABS-099",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "titration",
+      "subtopic": "การแบ่งช่วงไทเทรต",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.4,
+      "stem": "เหตุใดโจทย์ไทเทรตต้องระบุก่อนว่าอยู่ก่อน ครึ่ง ที่ หรือหลังจุดสมมูล",
+      "explanation": "ตำแหน่งกำหนดแบบจำลองเคมีที่ใช้",
+      "misconception": "ใช้สูตรเดียวตลอดกราฟ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "แต่ละช่วงมีชนิดสารควบคุม pH ต่างกัน ตั้งแต่สารเริ่มต้น บัฟเฟอร์ เกลือไฮโดรลิซิส ไปจนถึงไทแทรนต์แก่ส่วนเกิน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ABS-100",
+      "unit_id": "acid-base",
+      "topic": "กรด–เบส",
+      "blueprint_subtopic_id": "indicators",
+      "subtopic": "จุดยุติกับจุดสมมูล",
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.4,
+      "stem": "อธิบายความต่างของจุดยุติและจุดสมมูล",
+      "explanation": "จุดหนึ่งเป็นทฤษฎีปริมาณสัมพันธ์ อีกจุดเป็นการวัด",
+      "misconception": "ใช้สองคำเป็นคำเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "จุดสมมูลคือโมลทำปฏิกิริยาพอดีตามสมการ ส่วนจุดยุติคือสัญญาณที่สังเกตจากสีหรือเครื่องมือ จึงอาจคลาดกันเล็กน้อย",
+        "unit": ""
+      }
+    }
+  ]
+}

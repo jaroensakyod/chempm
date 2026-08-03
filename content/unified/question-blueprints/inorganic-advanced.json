@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "unit_id": "inorganic-advanced",
+  "title": "Blueprint คลังโจทย์เคมีอนินทรีย์และสารประกอบเชิงซ้อน",
+  "target_questions": 150,
+  "copyright_policy": "เขียนสถานการณ์ สูตรสาร ตารางข้อมูล ตัวเลือก และเฉลยใหม่ทั้งหมด โดยใช้ขอบเขตทักษะมาตรฐานเป็นแผนที่เท่านั้น",
+  "subtopic_quotas": [
+    { "id": "periodic-inorganic-trends", "label": "แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์", "target": 10 },
+    { "id": "lattice-born-haber", "label": "พลังงานโครงผลึก วงจร Born–Haber และเสถียรภาพไอออนิก", "target": 10 },
+    { "id": "transition-oxidation-states", "label": "โลหะแทรนซิชัน เลขออกซิเดชัน และแนวโน้มรีดอกซ์", "target": 10 },
+    { "id": "coordination-formula-naming", "label": "สูตรและการเรียกชื่อสารประกอบเชิงซ้อน", "target": 10 },
+    { "id": "coordination-number-geometry", "label": "เลขโคออร์ดิเนชัน รูปร่าง และ denticity", "target": 10 },
+    { "id": "coordination-isomerism", "label": "ไอโซเมอริซึมเชิงเรขาคณิต เชิงแสง linkage และ ionization", "target": 10 },
+    { "id": "crystal-field-splitting", "label": "การแยกระดับพลังงานสนามผลึก octahedral และ tetrahedral", "target": 10 },
+    { "id": "high-low-spin-cfse", "label": "high/low spin การจัดอิเล็กตรอน pairing และ CFSE", "target": 10 },
+    { "id": "magnetism-unpaired-electrons", "label": "สมบัติแม่เหล็ก จำนวนอิเล็กตรอนไม่จับคู่ และ magnetic moment", "target": 10 },
+    { "id": "color-spectrochemical-series", "label": "สี การดูดกลืน และ spectrochemical series", "target": 10 },
+    { "id": "formation-stability-chelate", "label": "ค่าคงที่การเกิด เสถียรภาพ chelate effect และ conditional equilibria", "target": 10 },
+    { "id": "ligand-substitution-kinetics", "label": "จลนพลศาสตร์การแทนที่ลิแกนด์ labile/inert และกลไก", "target": 10 },
+    { "id": "organometallic-electron-counting", "label": "พื้นฐาน organometallic และการนับอิเล็กตรอน", "target": 10 },
+    { "id": "qualitative-inorganic-reactions", "label": "ปฏิกิริยาอนินทรีย์ การแยกไอออน และหลักฐานเชิงคุณภาพ", "target": 10 },
+    { "id": "inorganic-synthesis-data", "label": "การสังเคราะห์สารเชิงซ้อน ผลได้ สเปกตรัม และโจทย์บูรณาการ", "target": 10 }
+  ],
+  "difficulty_quotas": [
+    { "difficulty": 1, "target": 15 }, { "difficulty": 2, "target": 30 },
+    { "difficulty": 3, "target": 45 }, { "difficulty": 4, "target": 30 },
+    { "difficulty": 5, "target": 30 }
+  ],
+  "response_type_quotas": [
+    { "response_type": "multiple_choice", "target": 75 },
+    { "response_type": "numeric", "target": 30 },
+    { "response_type": "short_answer", "target": 15 },
+    { "response_type": "written_solution", "target": 30 }
+  ],
+  "batch_plan": [
+    { "batch": 1, "range": "001-020", "purpose": "แนวโน้มอนินทรีย์ โครงผลึก และ Born–Haber", "status": "planned" },
+    { "batch": 2, "range": "021-040", "purpose": "เลขออกซิเดชัน สูตร และการเรียกชื่อเชิงซ้อน", "status": "planned" },
+    { "batch": 3, "range": "041-060", "purpose": "เลขโคออร์ดิเนชัน รูปร่าง และไอโซเมอร์", "status": "planned" },
+    { "batch": 4, "range": "061-080", "purpose": "สนามผลึกและ high/low spin", "status": "planned" },
+    { "batch": 5, "range": "081-100", "purpose": "แม่เหล็ก สี และ spectrochemical series", "status": "planned" },
+    { "batch": 6, "range": "101-120", "purpose": "เสถียรภาพและจลนพลศาสตร์การแทนที่", "status": "planned" },
+    { "batch": 7, "range": "121-140", "purpose": "organometallic และปฏิกิริยาเชิงคุณภาพ", "status": "planned" },
+    { "batch": 8, "range": "141-150", "purpose": "การสังเคราะห์และโจทย์ข้อมูลบูรณาการ", "status": "planned" }
+  ]
+}

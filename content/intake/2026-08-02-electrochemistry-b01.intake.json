@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-electrochemistry-b01",
+    "title": "เคมีไฟฟ้า — Batch 01 ข้อ 001–020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีไฟฟ้า 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ECM-001",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "oxidation-numbers",
+      "subtopic": "เลขออกซิเดชันและสารรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "ข้อใดอธิบายออกซิเดชันได้ถูกต้อง",
+      "explanation": "ออกซิเดชันคือการเสียอิเล็กตรอนและเลขออกซิเดชันเพิ่ม",
+      "misconception": "จำคำว่าออกซิเดชันว่าเกี่ยวกับออกซิเจนเท่านั้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "รับอิเล็กตรอนและเลขออกซิเดชันลด",
+        "เสียอิเล็กตรอนและเลขออกซิเดชันเพิ่ม",
+        "รับโปรตอนเท่านั้น",
+        "เลขออกซิเดชันไม่เปลี่ยน"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-002",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "oxidation-numbers",
+      "subtopic": "เลขออกซิเดชันและสารรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ใน $\\mathrm{Zn+Cu^{2+}\\rightarrow Zn^{2+}+Cu}$ ตัวออกซิไดส์คือสารใด",
+      "explanation": "$\\mathrm{Cu^{2+}}$ รับอิเล็กตรอนและถูกรีดิวซ์ จึงเป็นตัวออกซิไดส์",
+      "misconception": "เลือก Zn เพราะเป็นสารที่ถูกออกซิไดส์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\mathrm{Zn}$",
+        "$\\mathrm{Cu^{2+}}$",
+        "$\\mathrm{Zn^{2+}}$",
+        "$\\mathrm{Cu}$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-003",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "oxidation-numbers",
+      "subtopic": "เลขออกซิเดชันและสารรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "เลขออกซิเดชันของ O ใน $\\mathrm{H_2O_2}$ เท่ากับเท่าใด",
+      "explanation": "เปอร์ออกไซด์เป็นข้อยกเว้นที่ O มีเลขออกซิเดชัน −1",
+      "misconception": "ใช้กฎ O = −2 โดยไม่ตรวจข้อยกเว้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "−2",
+        "−1",
+        "0",
+        "+1"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-004",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "oxidation-numbers",
+      "subtopic": "เลขออกซิเดชันและสารรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "ปฏิกิริยาใดเป็น disproportionation",
+      "explanation": "Cl ใน $\\mathrm{Cl_2}$ ถูกทั้งรีดิวซ์เป็น $\\mathrm{Cl^-}$ และออกซิไดส์เป็น $\\mathrm{ClO^-}$",
+      "misconception": "มองทุกปฏิกิริยาที่มีหลายผลิตภัณฑ์เป็น disproportionation",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\mathrm{2H_2+O_2\\rightarrow2H_2O}$",
+        "$\\mathrm{Cl_2+2OH^-\\rightarrow Cl^-+ClO^-+H_2O}$",
+        "$\\mathrm{Ag^++Cl^-\\rightarrow AgCl}$",
+        "$\\mathrm{H^++OH^-\\rightarrow H_2O}$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-005",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "oxidation-numbers",
+      "subtopic": "เลขออกซิเดชันและสารรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "สารใดมีเลขออกซิเดชันของ Mn สูงที่สุด",
+      "explanation": "ใน $\\mathrm{MnO_4^-}$ Mn มีเลขออกซิเดชัน +7 ซึ่งสูงที่สุด",
+      "misconception": "เปรียบเทียบจากจำนวนอะตอม O โดยไม่รวมประจุรวม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\mathrm{MnO_2}$",
+        "$\\mathrm{Mn^{2+}}$",
+        "$\\mathrm{KMnO_4}$",
+        "$\\mathrm{Mn_2O_3}$"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ECM-006",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "redox-balancing",
+      "subtopic": "การดุลสมการรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "ในการดุลครึ่งปฏิกิริยาในสารละลายกรด ควรใช้สารใดดุล O และ H ตามลำดับ",
+      "explanation": "ใช้ $\\mathrm{H_2O}$ ดุล O และใช้ $\\mathrm{H^+}$ ดุล H",
+      "misconception": "ใช้ OH− ตั้งแต่ต้นแม้โจทย์ระบุสารละลายกรด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\mathrm{O_2}$ และ $\\mathrm{H_2}$",
+        "$\\mathrm{H_2O}$ และ $\\mathrm{H^+}$",
+        "$\\mathrm{OH^-}$ และ $\\mathrm{H_2O}$",
+        "$e^-$ และ $\\mathrm{H^+}$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-007",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "redox-balancing",
+      "subtopic": "การดุลสมการรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "ในครึ่งปฏิกิริยา $\\mathrm{MnO_4^-\\rightarrow Mn^{2+}}$ ในกรด ต้องรับอิเล็กตรอนกี่ตัว",
+      "explanation": "Mn ลดจาก +7 เป็น +2 จึงรับ 5 อิเล็กตรอน",
+      "misconception": "นับจากประจุไอออนโดยไม่ดูเลขออกซิเดชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ECM-008",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "redox-balancing",
+      "subtopic": "การดุลสมการรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "หลังดุลสมการรีดอกซ์แล้ว เงื่อนไขใดต้องเป็นจริง",
+      "explanation": "สมการไอออนต้องอนุรักษ์ทั้งมวลและประจุ",
+      "misconception": "ตรวจเฉพาะชนิดอะตอมและลืมประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "จำนวนอะตอมเท่ากันอย่างเดียว",
+        "ประจุรวมเท่ากันอย่างเดียว",
+        "ทั้งอะตอมและประจุรวมเท่ากัน",
+        "สัมประสิทธิ์ทุกตัวเท่ากัน"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ECM-009",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "redox-balancing",
+      "subtopic": "การดุลสมการรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "การแปลงสมการที่ดุลในกรดให้เป็นสมการในเบสทำอย่างไร",
+      "explanation": "เติม OH− ทั้งสองด้านให้ H+ กลายเป็นน้ำแล้วตัดน้ำที่ซ้ำ",
+      "misconception": "เติม OH− เพียงด้านเดียวทำให้ประจุไม่อนุรักษ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ลบ $\\mathrm{H^+}$ ทิ้ง",
+        "เติม $\\mathrm{OH^-}$ ทั้งสองด้านเท่ากับจำนวน $\\mathrm{H^+}$",
+        "เติมอิเล็กตรอนทั้งสองด้าน",
+        "เปลี่ยน $\\mathrm{H_2O}$ เป็น $\\mathrm{O_2}$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-010",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "redox-balancing",
+      "subtopic": "การดุลสมการรีดอกซ์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "ใน $\\mathrm{Cr_2O_7^{2-}+14H^++6e^-\\rightarrow2Cr^{3+}+7H_2O}$ Cr ถูกเปลี่ยนอย่างไร",
+      "explanation": "Cr แต่ละอะตอมรับ 3 อิเล็กตรอน รวมสองอะตอมรับ 6 อิเล็กตรอน",
+      "misconception": "ใช้จำนวนอิเล็กตรอนรวมเป็นการเปลี่ยนต่อ Cr หนึ่งอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "+6 เป็น +3",
+        "+3 เป็น +6",
+        "+7 เป็น +2",
+        "+2 เป็น 0"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ECM-011",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "galvanic-cells",
+      "subtopic": "เซลล์กัลวานิกและสัญกรณ์เซลล์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "ในเซลล์กัลวานิก ปฏิกิริยาใดเกิดที่แอโนด",
+      "explanation": "แอโนดเป็นตำแหน่งออกซิเดชันในทุกเซลล์",
+      "misconception": "จำจากเครื่องหมายขั้วแทนชนิดปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "รีดักชัน",
+        "ออกซิเดชัน",
+        "สะเทิน",
+        "ตกตะกอนเสมอ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-012",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "galvanic-cells",
+      "subtopic": "เซลล์กัลวานิกและสัญกรณ์เซลล์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "อิเล็กตรอนในเซลล์ Daniell ไหลจากที่ใดไปที่ใด",
+      "explanation": "Zn เป็นแอโนดที่ปล่อยอิเล็กตรอน และ Cu เป็นแคโทดที่รับอิเล็กตรอน",
+      "misconception": "สับสนทิศอิเล็กตรอนกับกระแสตามแบบแผน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "Cu ไป Zn",
+        "Zn ไป Cu",
+        "สะพานเกลือไป Cu",
+        "สารละลาย Cu ไปสารละลาย Zn"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-013",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "galvanic-cells",
+      "subtopic": "เซลล์กัลวานิกและสัญกรณ์เซลล์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "หน้าที่หลักของสะพานเกลือคืออะไร",
+      "explanation": "ไอออนในสะพานเกลือเคลื่อนที่ชดเชยประจุสะสม",
+      "misconception": "คิดว่าอิเล็กตรอนไหลผ่านสะพานเกลือ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ส่งอิเล็กตรอน",
+        "รักษาสมดุลประจุระหว่างครึ่งเซลล์",
+        "เพิ่มค่า E°",
+        "เป็นตัวเร่งปฏิกิริยา"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-014",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "galvanic-cells",
+      "subtopic": "เซลล์กัลวานิกและสัญกรณ์เซลล์",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "สัญกรณ์ใดแทนเซลล์ Zn/Cu ที่เกิดเอง",
+      "explanation": "เขียนแอโนดด้านซ้ายและแคโทดด้านขวา",
+      "misconception": "เรียงตามตัวอักษรหรือเรียงตามประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "$\\mathrm{Cu|Cu^{2+}||Zn^{2+}|Zn}$",
+        "$\\mathrm{Zn|Zn^{2+}||Cu^{2+}|Cu}$",
+        "$\\mathrm{Zn^{2+}|Zn||Cu|Cu^{2+}}$",
+        "$\\mathrm{Cu^{2+}|Zn||Cu|Zn^{2+}}$"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-015",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "galvanic-cells",
+      "subtopic": "เซลล์กัลวานิกและสัญกรณ์เซลล์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "ในครึ่งเซลล์แอโนดของ Zn เมื่อเซลล์ทำงาน มวลขั้วและความเข้มข้น $\\mathrm{Zn^{2+}}$ เปลี่ยนอย่างไร",
+      "explanation": "$\\mathrm{Zn(s)\\rightarrow Zn^{2+}+2e^-}$ ทำให้ขั้วละลายและไอออนเพิ่ม",
+      "misconception": "คิดว่าแอโนดรับโลหะมาเกาะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "มวลเพิ่ม ความเข้มข้นลด",
+        "มวลลด ความเข้มข้นเพิ่ม",
+        "ทั้งคู่เพิ่ม",
+        "ทั้งคู่คงที่"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-016",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "standard-potentials",
+      "subtopic": "ศักย์รีดักชันมาตรฐาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "เมื่อใช้ตารางศักย์รีดักชันมาตรฐาน ครึ่งปฏิกิริยาใดเป็นแคโทดของเซลล์ที่เกิดเอง",
+      "explanation": "ครึ่งปฏิกิริยาที่มี E° รีดักชันสูงกว่าจะเกิดรีดักชัน",
+      "misconception": "เลือกจากจำนวนอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ค่าต่ำกว่า",
+        "ค่าสูงกว่า",
+        "มีอิเล็กตรอนมากกว่า",
+        "มีสัมประสิทธิ์น้อยกว่า"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-017",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "standard-potentials",
+      "subtopic": "ศักย์รีดักชันมาตรฐาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 2.7,
+      "stem": "เมื่อคูณครึ่งปฏิกิริยาด้วย 3 เพื่อดุลอิเล็กตรอน ค่า E° เปลี่ยนอย่างไร",
+      "explanation": "E° เป็นสมบัติเข้ม ไม่ขึ้นกับปริมาณสมการ",
+      "misconception": "คูณศักย์ตามสัมประสิทธิ์เหมือน ΔG",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "คูณ 3",
+        "หาร 3",
+        "ไม่เปลี่ยน",
+        "เปลี่ยนเครื่องหมาย"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ECM-018",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "standard-potentials",
+      "subtopic": "ศักย์รีดักชันมาตรฐาน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 3.1,
+      "stem": "ถ้า $E^\\circ_{cell}<0$ สำหรับปฏิกิริยาตามที่เขียน ข้อใดถูกต้อง",
+      "explanation": "เครื่องหมายลบชี้ว่าทิศย้อนกลับมีแรงขับมาตรฐาน",
+      "misconception": "คิดว่าค่าศักย์ติดลบหมายถึงไม่มีปฏิกิริยาใดเกิดได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ปฏิกิริยาตามที่เขียนเกิดเอง",
+        "ปฏิกิริยาย้อนกลับเกิดเองภายใต้มาตรฐาน",
+        "ระบบอยู่สมดุลเสมอ",
+        "ค่า K ต้องเท่ากับ 1"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-019",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "standard-potentials",
+      "subtopic": "ศักย์รีดักชันมาตรฐาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 1.9,
+      "stem": "กำหนด E°: $\\mathrm{Ag^+/Ag}=0.80$ V และ $\\mathrm{Cu^{2+}/Cu}=0.34$ V สารใดออกซิไดส์ Cu ได้",
+      "explanation": "Ag⁺ มีแนวโน้มรับอิเล็กตรอนมากกว่า จึงรับจาก Cu",
+      "misconception": "เลือก Ag(s) เพราะอยู่ในคู่ที่มี E° สูง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "Ag(s)",
+        "$\\mathrm{Ag^+}$",
+        "$\\mathrm{Cu^{2+}}$",
+        "Cu(s)"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ECM-020",
+      "unit_id": "electrochemistry",
+      "topic": "เคมีไฟฟ้า",
+      "blueprint_subtopic_id": "standard-potentials",
+      "subtopic": "ศักย์รีดักชันมาตรฐาน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 2.3,
+      "stem": "เหตุใดไม่ควรกลับเครื่องหมายทั้งสองค่าแล้วบวกโดยไม่กำหนดทิศปฏิกิริยา",
+      "explanation": "วิธีปลอดภัยคือใช้ค่าริดักชันจากตารางและคำนวณ cathode − anode",
+      "misconception": "จำสูตรบวกศักย์ออกซิเดชันโดยไม่ระบุขั้ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เพราะ E° ไม่มีหน่วย",
+        "เพราะเสี่ยงกลับครึ่งปฏิกิริยาผิดและนับเครื่องหมายซ้ำ",
+        "เพราะต้องคูณ E° ก่อน",
+        "เพราะใช้ได้เฉพาะเซลล์เข้มข้น"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

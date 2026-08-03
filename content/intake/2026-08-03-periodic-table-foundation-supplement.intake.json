@@ -1,0 +1,2246 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-periodic-table-foundation-supplement",
+    "title": "ตารางธาตุเสริมเป้าหมาย",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์เสริมแต่งใหม่เพื่อปิด target รายบท",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่จากหลักวิชามาตรฐาน ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "PERS-001",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ Li อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 2 คาบ 2",
+        "หมู่ 1 คาบ 2",
+        "หมู่ 2 คาบ 3",
+        "หมู่ 3 คาบ 3"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ Li คือหมู่ 2 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-002",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Li กับ C ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "C",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Li"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Li ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-003",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Li กับ C ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "C",
+        "Li"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า C สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-004",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Li มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เบส",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์กรด"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ Li ช่วยทำนายว่า ออกไซด์เบส โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-005",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ Be อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 2 คาบ 2",
+        "หมู่ 1 คาบ 2",
+        "หมู่ 2 คาบ 3",
+        "หมู่ 3 คาบ 3"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ Be คือหมู่ 2 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-006",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Be กับ Mg ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "Be",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Mg"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Mg ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-007",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Be กับ Mg ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "Be",
+        "Mg"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า Be สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-008",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Be มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เบส",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์กรด"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ Be ช่วยทำนายว่า ออกไซด์เบส โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-009",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ B อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 13 คาบ 2",
+        "หมู่ 12 คาบ 2",
+        "หมู่ 13 คาบ 3",
+        "หมู่ 14 คาบ 3"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ B คือหมู่ 13 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-010",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ B กับ Cl ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "B",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Cl"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Cl ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-011",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ B กับ Cl ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "B",
+        "Cl"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า B สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-012",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ B มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "สมบัติขึ้นกับชนิด",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์กรด"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ B ช่วยทำนายว่า สมบัติขึ้นกับชนิด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-013",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ C อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 14 คาบ 2",
+        "หมู่ 13 คาบ 2",
+        "หมู่ 14 คาบ 3",
+        "หมู่ 15 คาบ 3"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ C คือหมู่ 14 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-014",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ C กับ B ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "C",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "B"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ B ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-015",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ C กับ B ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "C",
+        "B"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า C สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-016",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ C มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์กรด",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์เบส"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ C ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-017",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ N อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 15 คาบ 2",
+        "หมู่ 14 คาบ 2",
+        "หมู่ 15 คาบ 3",
+        "หมู่ 16 คาบ 3"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ N คือหมู่ 15 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-018",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ N กับ Na ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "N",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Na"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Na ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-019",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ N กับ Na ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "N",
+        "Na"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า N สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-020",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ N มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์กรด",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์เบส"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ N ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-021",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ O อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 16 คาบ 2",
+        "หมู่ 15 คาบ 2",
+        "หมู่ 16 คาบ 3",
+        "หมู่ 17 คาบ 3"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ O คือหมู่ 16 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-022",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ O กับ S ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "O",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "S"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ S ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-023",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ O กับ S ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "O",
+        "S"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า O สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-024",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ O มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์กรด",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์เบส"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ O ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-025",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ F อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 17 คาบ 2",
+        "หมู่ 16 คาบ 2",
+        "หมู่ 17 คาบ 3",
+        "หมู่ 16 คาบ 3"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ F คือหมู่ 17 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-026",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ F กับ Be ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "F",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Be"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Be ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-027",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ F กับ Be ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "F",
+        "Be"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า F สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-028",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ F มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์กรด",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์เบส"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ F ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-029",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ Na อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 1 คาบ 3",
+        "หมู่ 2 คาบ 3",
+        "หมู่ 1 คาบ 2",
+        "หมู่ 2 คาบ 4"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ Na คือหมู่ 1 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-030",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Na กับ F ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "F",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Na"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Na ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-031",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Na กับ F ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "F",
+        "Na"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า F สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-032",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Na มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เบส",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์กรด"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ Na ช่วยทำนายว่า ออกไซด์เบส โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-033",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ Mg อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 2 คาบ 3",
+        "หมู่ 1 คาบ 3",
+        "หมู่ 2 คาบ 2",
+        "หมู่ 3 คาบ 4"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ Mg คือหมู่ 2 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-034",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Mg กับ P ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "P",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Mg"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Mg ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-035",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Mg กับ P ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "P",
+        "Mg"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า P สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-036",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Mg มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เบส",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์กรด"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ Mg ช่วยทำนายว่า ออกไซด์เบส โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-037",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ Al อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 13 คาบ 3",
+        "หมู่ 12 คาบ 3",
+        "หมู่ 13 คาบ 2",
+        "หมู่ 14 คาบ 4"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ Al คือหมู่ 13 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-038",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Al กับ Li ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "Li",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Al"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Al ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-039",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Al กับ Li ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "Li",
+        "Al"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า Li สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-040",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Al มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "amphoteric oxide",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์กรด"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ Al ช่วยทำนายว่า amphoteric oxide โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-041",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ Si อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 14 คาบ 3",
+        "หมู่ 13 คาบ 3",
+        "หมู่ 14 คาบ 2",
+        "หมู่ 15 คาบ 4"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ Si คือหมู่ 14 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-042",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Si กับ O ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "O",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Si"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Si ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-043",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Si กับ O ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "O",
+        "Si"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า O สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-044",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Si มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์กรด",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์เบส"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ Si ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-045",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ P อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 15 คาบ 3",
+        "หมู่ 14 คาบ 3",
+        "หมู่ 15 คาบ 2",
+        "หมู่ 16 คาบ 4"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ P คือหมู่ 15 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-046",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ P กับ Si ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "P",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Si"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Si ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-047",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ P กับ Si ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "P",
+        "Si"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า P สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-048",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ P มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์กรด",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์เบส"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ P ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-049",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ S อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 16 คาบ 3",
+        "หมู่ 15 คาบ 3",
+        "หมู่ 16 คาบ 2",
+        "หมู่ 17 คาบ 4"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ S คือหมู่ 16 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-050",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ S กับ Ca ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "S",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Ca"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Ca ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-051",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ S กับ Ca ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "S",
+        "Ca"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า S สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-052",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ S มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์กรด",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์เบส"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ S ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-053",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ Cl อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 17 คาบ 3",
+        "หมู่ 16 คาบ 3",
+        "หมู่ 17 คาบ 2",
+        "หมู่ 16 คาบ 4"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ Cl คือหมู่ 17 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-054",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Cl กับ N ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "N",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "Cl"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Cl ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-055",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ Cl กับ N ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "N",
+        "Cl"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า N สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-056",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Cl มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์กรด",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์เบส"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ Cl ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    },
+    {
+      "id": "PERS-057",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "group-period-configuration",
+      "subtopic": "group period configuration",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "ธาตุ K อยู่หมู่และคาบใด",
+      "misconception": "สลับความหมายของหมู่กับคาบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "หมู่ 1 คาบ 4",
+        "หมู่ 2 คาบ 4",
+        "หมู่ 1 คาบ 2",
+        "หมู่ 2 คาบ 3"
+      ],
+      "correct_index": 0,
+      "explanation": "ตำแหน่งของ K คือหมู่ 1 คาบ 4 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+    },
+    {
+      "id": "PERS-058",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "atomic-radius-trend",
+      "subtopic": "atomic radius trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ K กับ Al ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "Al",
+        "เท่ากันเสมอ",
+        "สรุปไม่ได้แม้ทราบตำแหน่ง",
+        "K"
+      ],
+      "correct_index": 3,
+      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ K ใหญ่กว่าโดยแนวโน้มหลัก"
+    },
+    {
+      "id": "PERS-059",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "ionization-energy-trend",
+      "subtopic": "ionization energy trend",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เปรียบเทียบ K กับ Al ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เท่ากัน",
+        "ขึ้นกับมวลอะตอมเท่านั้น",
+        "Al",
+        "K"
+      ],
+      "correct_index": 2,
+      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า Al สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+    },
+    {
+      "id": "PERS-060",
+      "unit_id": "periodic-table",
+      "topic": "ตารางธาตุและสมบัติของธาตุ",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "oxide acid base",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ K มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เบส",
+        "เป็นกลางทุกกรณี",
+        "ออกไซด์กรด"
+      ],
+      "correct_index": 1,
+      "explanation": "ตำแหน่งและความเป็นโลหะของ K ช่วยทำนายว่า ออกไซด์เบส โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+    }
+  ]
+}

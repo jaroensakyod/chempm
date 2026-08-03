@@ -1,0 +1,687 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-02-organic-chemistry-b06",
+    "title": "เคมีอินทรีย์ — Batch 06 ข้อ 101–120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-02",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอินทรีย์ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "โครงสร้าง สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเคมีมาตรฐานเป็นแผนทักษะ"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-02",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "ORS-101",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aldehydes-ketones",
+      "subtopic": "แอลดีไฮด์และคีโตน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "ผล 2,4-DNP เป็นบวกแต่ Tollens เป็นลบ บอกหมู่ฟังก์ชันใดได้มากที่สุด",
+      "explanation": "ใช้ผลทดสอบสองชนิดร่วมกันเพื่อจำแนก",
+      "misconception": "สรุปว่าเป็น aldehyde จาก 2,4-DNP เพียงผลเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "สอดคล้องกับ ketone ทั่วไป เพราะมี carbonyl แต่ไม่ถูกออกซิไดส์แบบ aldehyde ใน Tollens test",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-102",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carboxylic-derivatives",
+      "subtopic": "กรดคาร์บอกซิลิกและอนุพันธ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 5.5,
+      "stem": "เหตุใด saponification จึงมักถือว่าไปข้างหน้ามากกว่า acid hydrolysis",
+      "explanation": "สมดุลถูกดึงด้วยขั้นกรด–เบสหลัง hydrolysis",
+      "misconception": "ตอบเพียงว่า NaOH เป็นตัวเร่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "ผลิตภัณฑ์ carboxylic acid ถูกเบสดึงโปรตอนเป็น carboxylate ซึ่งไม่กลับไปสร้าง ester ได้ง่ายในเงื่อนไขนั้น",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-103",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amines",
+      "subtopic": "เอมีนและสมบัติกรด–เบส",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 4.3,
+      "stem": "เหตุใดการเปลี่ยน amine เป็น ammonium salt จึงช่วยการแยกด้วยตัวทำละลาย",
+      "explanation": "การควบคุม protonation เปลี่ยนการกระจายตัวระหว่างชั้น",
+      "misconception": "อธิบายจากความหนาแน่นเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "เกลือ ammonium มีประจุและมักละลายในน้ำมากกว่า free amine ที่เป็นกลาง จึงย้ายชั้นได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-104",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amines",
+      "subtopic": "เอมีนและสมบัติกรด–เบส",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "เปรียบเทียบ lone pair ของ amine กับ amide ในแง่ความเป็นเบส",
+      "explanation": "resonance เป็นตัวแยกสำคัญ",
+      "misconception": "คิดว่า amide เบสกว่าเพราะมี O เพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "lone pair ของ amine อยู่เฉพาะที่และรับ H+ ได้ง่ายกว่า ส่วนของ amide กระจายกับ C=O จึงเป็นเบสอ่อนกว่า",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORS-105",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "analysis-synthesis",
+      "subtopic": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 4.9,
+      "stem": "เหตุใดผลทดสอบ bromine จางสีเพียงอย่างเดียวจึงยังระบุโครงสร้างแน่นอนไม่ได้",
+      "explanation": "ผลบวกหนึ่งรายการมักบอกกลุ่มความเป็นไปได้ ไม่ใช่โครงสร้างเดียว",
+      "misconception": "สรุปว่าเป็น alkene ชนิดใดชนิดหนึ่งทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "สารหลายชนิดและกลไกหลายแบบอาจทำให้ bromine ถูกใช้ จึงต้องใช้สูตร DBE เงื่อนไข และผลทดสอบอื่นร่วมกัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-106",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "bonding-functional-groups",
+      "subtopic": "พันธะ สูตรโครงสร้าง และหมู่ฟังก์ชัน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "แปลงสูตรย่อ $\\mathrm{CH_3CH(OH)CH_2CHO}$ เป็นคำอธิบายโครงสร้าง ระบุหมู่ฟังก์ชันและไฮบริไดเซชันของ C ทุกตำแหน่ง",
+      "explanation": "เริ่มนับจาก aldehyde ซึ่งเป็นหมู่หลัก แล้วพิจารณาเรขาคณิตรอบ C ทีละตำแหน่ง",
+      "misconception": "นับ C ของ CHO แยกออกจากโซ่หรือเรียก OH เป็นหมู่หลัก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "โซ่มี 4 C: C1 ของ CHO เป็น $sp^2$ และเป็น aldehyde; C2 ของ CH2 เป็น $sp^3$; C3 ของ CH(OH) เป็น $sp^3$ และมี alcohol; C4 ของ CH3 เป็น $sp^3$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-107",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "nomenclature",
+      "subtopic": "การเรียกชื่อสารอินทรีย์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "ตั้งชื่อ $\\mathrm{CH_3CH=C(CH_3)CH_2COOH}$ พร้อมอธิบายการเลือกโซ่และทิศนับ",
+      "explanation": "เริ่มจาก C ของ COOH แล้วเลือกโซ่ที่ผ่านพันธะคู่และยาวที่สุด จากนั้นระบุ methyl ที่ C3 และ C=C ที่ C3",
+      "misconception": "ไม่นับคาร์บอนของ COOH เป็นส่วนของโซ่หลัก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "ชื่อคือ 3-methylpent-3-enoic acid โดยโซ่หลักมี 5 C และนับ C ของ COOH เป็น C1",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-108",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "isomerism",
+      "subtopic": "ไอโซเมอร์และสเตอริโอเคมี",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "แจกแจงไอโซเมอร์โครงสร้างของ $\\mathrm{C_4H_{10}O}$ เฉพาะกลุ่ม alcohol และจัดเป็นปฐมภูมิ ทุติยภูมิ หรือตติยภูมิ",
+      "explanation": "เปลี่ยนทั้งโครงคาร์บอนและตำแหน่ง OH แล้วตั้งชื่อเพื่อตัดโครงสร้างซ้ำ",
+      "misconception": "รวม ether เข้ามาทั้งที่โจทย์จำกัดเฉพาะ alcohol",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "มี butan-1-ol และ 2-methylpropan-1-ol เป็นปฐมภูมิ; butan-2-ol เป็นทุติยภูมิ; 2-methylpropan-2-ol เป็นตติยภูมิ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-109",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkanes-cycloalkanes",
+      "subtopic": "แอลเคนและไซโคลแอลเคน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "เขียนกลไกลูกโซ่ของ monochlorination ของ methane โดยแยก initiation, propagation และ termination อย่างละอย่างน้อยหนึ่งสมการ",
+      "explanation": "ตรวจว่าอนุมูลถูกสร้าง ใช้ซ้ำใน propagation และถูกกำจัดใน termination",
+      "misconception": "เขียนสมการรวมอย่างเดียวโดยไม่แสดงการคงอยู่ของลูกโซ่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "Initiation: $\\mathrm{Cl_2\\xrightarrow{h\\nu}2Cl\\cdot}$; propagation: $\\mathrm{Cl\\cdot+CH_4\\rightarrow HCl+CH_3\\cdot}$ และ $\\mathrm{CH_3\\cdot+Cl_2\\rightarrow CH_3Cl+Cl\\cdot}$; termination เช่น $\\mathrm{Cl\\cdot+CH_3\\cdot\\rightarrow CH_3Cl}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-110",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alkenes-alkynes",
+      "subtopic": "แอลคีนและแอลไคน์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "alkene ไม่ทราบชนิดให้ methanal และ propanone หลัง cleavage จงสร้างโครงสร้าง alkene เดิม",
+      "explanation": "ลบ O ของ carbonyl แต่ละชิ้นแล้วเชื่อมคาร์บอนทั้งสองด้วยพันธะคู่",
+      "misconception": "เชื่อมผ่านอะตอม O หรือทำจำนวนคาร์บอนไม่ครบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "นำคาร์บอน carbonyl ของผลิตภัณฑ์มาต่อกันเป็น C=C: ด้าน methanal ให้ $\\mathrm{CH_2=}$ และด้าน propanone ให้ $\\mathrm{=C(CH_3)_2}$ จึงเป็น 2-methylpropene",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-111",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aromatic",
+      "subtopic": "สารอะโรมาติก",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "ทำนายผลิตภัณฑ์หลักของ nitration ของ methyl benzoate และอธิบายทิศนำของหมู่ทั้งสอง",
+      "explanation": "วิเคราะห์ resonance ของวงที่มีหมู่ carbonyl แล้วเลือกตำแหน่งที่หลีกเลี่ยงตัวกลางไม่เสถียร",
+      "misconception": "มองหมู่ O ใน ester แล้วสรุปว่าเป็น ortho/para-director โดยไม่ดูอะตอมที่ต่อวง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "หมู่ $\\mathrm{-COOCH_3}$ ที่ต่อผ่าน carbonyl เป็นหมู่ดึงอิเล็กตรอนและชี้นำ meta จึงได้ methyl 3-nitrobenzoate เป็นหลัก",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-112",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "haloalkanes",
+      "subtopic": "แฮโลแอลเคนและการแข่งขันแทนที่–กำจัด",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "เปรียบเทียบปฏิกิริยาของ 2-bromobutane กับ aqueous KOH และ alcoholic KOH ร้อน พร้อมผลิตภัณฑ์หลัก",
+      "explanation": "แยกบทบาท solvent และอุณหภูมิ แล้วตรวจ beta-H ที่กำจัดได้",
+      "misconception": "เขียนผลิตภัณฑ์เหมือนกันทั้งสองเงื่อนไข",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "aqueous KOH ส่งเสริม substitution ให้ butan-2-ol; alcoholic KOH ร้อนส่งเสริม elimination และให้ but-2-ene เป็นผลิตภัณฑ์หลัก โดยอาจมี but-1-ene",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-113",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "alcohols-ethers",
+      "subtopic": "แอลกอฮอล์และอีเทอร์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "เสนอเส้นทางสองขั้นจาก propene ไป propanone พร้อมชื่อชนิดปฏิกิริยา",
+      "explanation": "สร้าง alcohol ที่ตำแหน่งถูกต้องก่อน แล้วเลือก oxidation ที่ไม่เปลี่ยนโครง C",
+      "misconception": "เติมน้ำให้ propan-1-ol แล้วอ้างว่า oxidation ให้ propanone",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "เติมน้ำแบบกรดให้ propan-2-ol ตาม Markovnikov แล้วออกซิไดส์ secondary alcohol เป็น propanone",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-114",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aldehydes-ketones",
+      "subtopic": "แอลดีไฮด์และคีโตน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "สาร A สูตร $\\mathrm{C_3H_6O}$ ให้ 2,4-DNP บวกและ Tollens ลบ จงเสนอ A และผลิตภัณฑ์เมื่อรีดิวซ์",
+      "explanation": "DBE หนึ่งและผลทดสอบชี้ ketone จากนั้นรักษาโครงคาร์บอนในการ reduction",
+      "misconception": "เลือก propanal แม้ Tollens ลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "A คือ propanone และเมื่อรีดิวซ์ให้ propan-2-ol",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-115",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "aldehydes-ketones",
+      "subtopic": "แอลดีไฮด์และคีโตน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายกลไกทั่วไปของ nucleophilic addition ต่อ carbonyl โดยไม่ระบุรีเอเจนต์เฉพาะ",
+      "explanation": "ติดตามคู่อิเล็กตรอนจาก nucleophile ไป C และจาก C=O ไป O",
+      "misconception": "ให้ nucleophile โจมตี O ซึ่งมีอิเล็กตรอนหนาแน่นอยู่แล้ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "nucleophile โจมตี carbonyl carbon ทำให้พันธะ pi เปิดไปยัง O เกิด alkoxide แล้ว protonation ให้ผลิตภัณฑ์เติม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-116",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carboxylic-derivatives",
+      "subtopic": "กรดคาร์บอกซิลิกและอนุพันธ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "เขียนเส้นทางจาก ethene ไป ethyl ethanoate โดยระบุรีเอเจนต์หลัก",
+      "explanation": "วางแหล่งของส่วน ethyl และ ethanoate แล้วรักษาจำนวน C ในแต่ละขั้น",
+      "misconception": "ออกซิไดส์ ethanol ทั้งหมดแล้วไม่มี ethanol เหลือทำ ester",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "hydrate ethene ให้ ethanol; oxidation ethanol ผ่าน ethanal ไป ethanoic acid; ทำ esterification ระหว่าง ethanoic acid กับ ethanol ภายใต้กรดและความร้อน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-117",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "carboxylic-derivatives",
+      "subtopic": "กรดคาร์บอกซิลิกและอนุพันธ์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "เปรียบเทียบ acid hydrolysis กับ base hydrolysis ของ ethyl ethanoate ทั้งผลิตภัณฑ์และการผันกลับ",
+      "explanation": "ติดตามสถานะ protonation ของส่วน carboxyl ภายใต้ pH ต่างกัน",
+      "misconception": "เขียนผลิตภัณฑ์เหมือนกันทุกสภาวะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "ในกรดได้ ethanoic acid กับ ethanol และผันกลับได้; ในเบสได้ ethanoate กับ ethanol และไปข้างหน้ามากเพราะ carboxylate เสถียร",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-118",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "amines",
+      "subtopic": "เอมีนและสมบัติกรด–เบส",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "ออกแบบการแยกส่วนผสม benzoic acid, aniline และ naphthalene ด้วย acid–base extraction",
+      "explanation": "เปลี่ยนทีละหมู่เป็นเกลือที่ละลายน้ำและกู้คืนด้วยการปรับ pH",
+      "misconception": "เติมกรดและเบสพร้อมกันจนสารทุกชนิดอยู่ชั้นเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "สกัดด้วยกรดเพื่อย้าย aniline เป็น anilinium ไปชั้นน้ำ แล้วทำเบสให้คืน aniline; จากชั้นอินทรีย์สกัดด้วยเบสเพื่อย้าย benzoic acid เป็น benzoate แล้วทำกรดให้ตกกลับ; naphthalene คงในชั้นอินทรีย์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-119",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "analysis-synthesis",
+      "subtopic": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "สาร A สูตร $\\mathrm{C_3H_6O}$ ให้ Tollens บวก เมื่อรีดิวซ์ได้ primary alcohol จงระบุ A และอธิบายข้อมูลทุกชิ้น",
+      "explanation": "ผูกสูตร ผลทดสอบ และผลิตภัณฑ์เข้ากับโครงสร้างเดียว",
+      "misconception": "เลือก propanone เพราะมีสูตรตรงแต่ละเลย Tollens",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "A คือ propanal: สูตรมี DBE 1 จาก carbonyl, Tollens บวกชี้ aldehyde และ reduction ของ aldehyde ให้ propan-1-ol ซึ่งเป็น primary alcohol",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ORW-120",
+      "unit_id": "organic-chemistry",
+      "topic": "เคมีอินทรีย์",
+      "blueprint_subtopic_id": "analysis-synthesis",
+      "subtopic": "การวิเคราะห์ข้อมูลและวางเส้นทางสังเคราะห์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วางเส้นทางจาก 1-bromopropane ไป propanoic acid โดยไม่เปลี่ยนจำนวนคาร์บอน",
+      "explanation": "เลือก substitution เพื่อรักษาโครง C แล้วใช้ oxidation ตามลำดับหมู่ฟังก์ชัน",
+      "misconception": "ใช้ KCN ซึ่งเพิ่มคาร์บอนหนึ่งอะตอมทั้งที่โจทย์ห้าม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-02",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "แทน Br ด้วย OH− ในน้ำให้ propan-1-ol แล้วออกซิไดส์ primary alcohol ผ่าน propanal ไป propanoic acid",
+        "unit": ""
+      }
+    }
+  ]
+}

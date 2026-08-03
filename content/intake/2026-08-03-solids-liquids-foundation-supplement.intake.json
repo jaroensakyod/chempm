@@ -1,0 +1,1464 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-03-solids-liquids-foundation-supplement",
+    "title": "ของแข็ง ของเหลว และวัฏภาคเสริมเป้าหมาย",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-03",
+    "status": "ai_reviewed_pending_owner",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์เสริมแต่งใหม่เพื่อปิด target รายบท",
+      "reference_url": "",
+      "license": "owner_copyright_pending_confirmation",
+      "commercial_use_confirmed": false,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่จากหลักวิชามาตรฐาน ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-03",
+      "final_owner_approval_required": true
+    }
+  },
+  "questions": [
+    {
+      "id": "SLDS-001",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "unit-cell-counting",
+      "subtopic": "unit cell counting",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลึกแบบ simple cubic จำนวน 2 หน่วยเซลล์ มีอะตอมสุทธิรวมกี่อะตอม",
+      "misconception": "นับอะตอมที่เห็นเต็มทุกตำแหน่งโดยไม่แบ่งร่วม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "2 อะตอม",
+        "2.24 อะตอม",
+        "1.76 อะตอม",
+        "2.48 อะตอม"
+      ],
+      "correct_index": 0,
+      "explanation": "หนึ่งหน่วยเซลล์แบบ simple cubic มีสุทธิ 1 อะตอม ดังนั้น 2 เซลล์มี 1×2=2 อะตอม\n\nจึงเลือกคำตอบ 2 อะตอม"
+    },
+    {
+      "id": "SLDS-002",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "crystal-density",
+      "subtopic": "crystal density",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "ผลึกมี 2 formula units ต่อเซลล์ มวลโมลาร์ 60 g mol−1 และด้านยาว 320 pm จงหาความหนาแน่น",
+      "misconception": "ไม่ยกกำลังสามหรือแปลง pm เป็น cm ผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "6.811 g cm^-3",
+        "5.351 g cm^-3",
+        "7.54 g cm^-3",
+        "6.081 g cm^-3"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ $\\rho=ZM/(N_Aa^3)$ และแปลง 320 pm เป็น 320×10−10 cm ได้ $\\rho=6.081 \\mathrm{g,cm^{-3}}$\n\nจึงเลือกคำตอบ 6.081 g cm^-3"
+    },
+    {
+      "id": "SLDS-003",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "bragg-diffraction",
+      "subtopic": "bragg diffraction",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "รังสี X ความยาวคลื่น 0.154 nm ให้พีกอันดับหนึ่งที่ θ=21.0° จงหา d จาก nλ=2d sinθ",
+      "misconception": "ใช้มุม 2θ แทน θ โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.1892 nm",
+        "0.2666 nm",
+        "0.215 nm",
+        "0.2408 nm"
+      ],
+      "correct_index": 2,
+      "explanation": "จัดรูป d=λ/(2 sin 21.0°)=0.215 nm\n\nจึงเลือกคำตอบ 0.215 nm"
+    },
+    {
+      "id": "SLDS-004",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "phase-diagram",
+      "subtopic": "phase diagram",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "บนเส้นสมดุลของแผนภาพวัฏภาคหมายถึงอะไร",
+      "misconception": "คิดว่าเส้นเป็นพื้นที่ของเฟสใหม่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ความดันเปลี่ยนไม่ได้",
+        "สองเฟสอยู่ร่วมกันที่สมดุล",
+        "มีเฟสเดียวเท่านั้น",
+        "อุณหภูมิเป็นศูนย์"
+      ],
+      "correct_index": 1,
+      "explanation": "เส้นแบ่งเฟสคือชุดอุณหภูมิและความดันที่สองเฟสมีศักย์เคมีเท่ากันและอยู่ร่วมกันได้"
+    },
+    {
+      "id": "SLDS-005",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "unit-cell-counting",
+      "subtopic": "unit cell counting",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลึกแบบ body-centered cubic จำนวน 3 หน่วยเซลล์ มีอะตอมสุทธิรวมกี่อะตอม",
+      "misconception": "นับอะตอมที่เห็นเต็มทุกตำแหน่งโดยไม่แบ่งร่วม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "6 อะตอม",
+        "6.72 อะตอม",
+        "5.28 อะตอม",
+        "7.44 อะตอม"
+      ],
+      "correct_index": 0,
+      "explanation": "หนึ่งหน่วยเซลล์แบบ body-centered cubic มีสุทธิ 2 อะตอม ดังนั้น 3 เซลล์มี 2×3=6 อะตอม\n\nจึงเลือกคำตอบ 6 อะตอม"
+    },
+    {
+      "id": "SLDS-006",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "crystal-density",
+      "subtopic": "crystal density",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "ผลึกมี 4 formula units ต่อเซลล์ มวลโมลาร์ 40 g mol−1 และด้านยาว 400 pm จงหาความหนาแน่น",
+      "misconception": "ไม่ยกกำลังสามหรือแปลง pm เป็น cm ผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4.151,
+        "unit": "g cm^-3",
+        "tolerance": 0.024906
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4.151
+      },
+      "explanation": "ใช้ $\\rho=ZM/(N_Aa^3)$ และแปลง 400 pm เป็น 400×10−10 cm ได้ $\\rho=4.151 \\mathrm{g,cm^{-3}}$\n\nคำตอบ 4.151 g cm^-3"
+    },
+    {
+      "id": "SLDS-007",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "bragg-diffraction",
+      "subtopic": "bragg diffraction",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "รังสี X ความยาวคลื่น 0.154 nm ให้พีกอันดับหนึ่งที่ θ=23.0° จงหา d จาก nλ=2d sinθ",
+      "misconception": "ใช้มุม 2θ แทน θ โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.197,
+        "unit": "nm",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.197
+      },
+      "explanation": "จัดรูป d=λ/(2 sin 23.0°)=0.197 nm\n\nคำตอบ 0.197 nm"
+    },
+    {
+      "id": "SLDS-008",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "phase-diagram",
+      "subtopic": "phase diagram",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "จุดวิกฤตหมายถึงอะไร",
+      "misconception": "สับสน critical point กับ triple point",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "จุดเยือกแข็งปกติ",
+        "ปลายเส้นสมดุลของเหลว–ไอที่แยกสองเฟสไม่ได้",
+        "จุดที่ของแข็งละลายหมด",
+        "จุดสามสถานะ"
+      ],
+      "correct_index": 1,
+      "explanation": "เหนือ critical point ของเหลวกับแก๊สต่อเนื่องกันเป็น supercritical fluid ไม่มีเส้นแบ่งเฟสแบบเดิม"
+    },
+    {
+      "id": "SLDS-009",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "unit-cell-counting",
+      "subtopic": "unit cell counting",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลึกแบบ face-centered cubic จำนวน 4 หน่วยเซลล์ มีอะตอมสุทธิรวมกี่อะตอม",
+      "misconception": "นับอะตอมที่เห็นเต็มทุกตำแหน่งโดยไม่แบ่งร่วม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "16 อะตอม",
+        "unit": ""
+      },
+      "explanation": "หนึ่งหน่วยเซลล์แบบ face-centered cubic มีสุทธิ 4 อะตอม ดังนั้น 4 เซลล์มี 4×4=16 อะตอม"
+    },
+    {
+      "id": "SLDS-010",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "crystal-density",
+      "subtopic": "crystal density",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "ผลึกมี 1 formula units ต่อเซลล์ มวลโมลาร์ 120 g mol−1 และด้านยาว 360 pm จงหาความหนาแน่น",
+      "misconception": "ไม่ยกกำลังสามหรือแปลง pm เป็น cm ผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "4.271 g cm^-3",
+        "unit": ""
+      },
+      "explanation": "4.271 g cm^-3\n\nเกณฑ์ตรวจคำตอบ: ใช้ $\\rho=ZM/(N_Aa^3)$ และแปลง 360 pm เป็น 360×10−10 cm ได้ $\\rho=4.271 \\mathrm{g,cm^{-3}}$"
+    },
+    {
+      "id": "SLDS-011",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "bragg-diffraction",
+      "subtopic": "bragg diffraction",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "รังสี X ความยาวคลื่น 0.154 nm ให้พีกอันดับหนึ่งที่ θ=25.0° จงหา d จาก nλ=2d sinθ",
+      "misconception": "ใช้มุม 2θ แทน θ โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.1602 nm",
+        "0.2257 nm",
+        "0.182 nm",
+        "0.2038 nm"
+      ],
+      "correct_index": 2,
+      "explanation": "จัดรูป d=λ/(2 sin 25.0°)=0.182 nm\n\nจึงเลือกคำตอบ 0.182 nm"
+    },
+    {
+      "id": "SLDS-012",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "phase-diagram",
+      "subtopic": "phase diagram",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "จุดสามสถานะบนแผนภาพวัฏภาคคืออะไร",
+      "misconception": "คิดว่าเป็นการผสมสารสามชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "จุดเดือดที่ 1 atm เสมอ",
+        "ของแข็ง ของเหลว และไออยู่ร่วมกันที่สมดุล",
+        "มีของเหลวอย่างเดียว",
+        "สิ้นสุดเส้นของเหลว–ไอ"
+      ],
+      "correct_index": 1,
+      "explanation": "triple point เป็นอุณหภูมิและความดันเฉพาะที่สามเฟสมีสมดุลพร้อมกัน"
+    },
+    {
+      "id": "SLDS-013",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "unit-cell-counting",
+      "subtopic": "unit cell counting",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลึกแบบ simple cubic จำนวน 5 หน่วยเซลล์ มีอะตอมสุทธิรวมกี่อะตอม",
+      "misconception": "นับอะตอมที่เห็นเต็มทุกตำแหน่งโดยไม่แบ่งร่วม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "5 อะตอม",
+        "5.6 อะตอม",
+        "4.4 อะตอม",
+        "6.2 อะตอม"
+      ],
+      "correct_index": 0,
+      "explanation": "หนึ่งหน่วยเซลล์แบบ simple cubic มีสุทธิ 1 อะตอม ดังนั้น 5 เซลล์มี 1×5=5 อะตอม\n\nจึงเลือกคำตอบ 5 อะตอม"
+    },
+    {
+      "id": "SLDS-014",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "crystal-density",
+      "subtopic": "crystal density",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "ผลึกมี 2 formula units ต่อเซลล์ มวลโมลาร์ 100 g mol−1 และด้านยาว 320 pm จงหาความหนาแน่น",
+      "misconception": "ไม่ยกกำลังสามหรือแปลง pm เป็น cm ผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "11.35 g cm^-3",
+        "8.92 g cm^-3",
+        "12.57 g cm^-3",
+        "10.13 g cm^-3"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ $\\rho=ZM/(N_Aa^3)$ และแปลง 320 pm เป็น 320×10−10 cm ได้ $\\rho=10.135 \\mathrm{g,cm^{-3}}$\n\nจึงเลือกคำตอบ 10.135 g cm^-3"
+    },
+    {
+      "id": "SLDS-015",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "bragg-diffraction",
+      "subtopic": "bragg diffraction",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "รังสี X ความยาวคลื่น 0.154 nm ให้พีกอันดับหนึ่งที่ θ=27.0° จงหา d จาก nλ=2d sinθ",
+      "misconception": "ใช้มุม 2θ แทน θ โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.1496 nm",
+        "0.2108 nm",
+        "0.17 nm",
+        "0.1904 nm"
+      ],
+      "correct_index": 2,
+      "explanation": "จัดรูป d=λ/(2 sin 27.0°)=0.17 nm\n\nจึงเลือกคำตอบ 0.17 nm"
+    },
+    {
+      "id": "SLDS-016",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "solid-structure",
+      "subtopic": "solid structure",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ของแข็งผลึกต่างจากของแข็งอสัณฐานอย่างไร",
+      "misconception": "ใช้ความใสเป็นเกณฑ์เดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ผลึกไม่มีแรงยึดเหนี่ยว",
+        "ผลึกมี long-range order ชัดเจน",
+        "ผลึกไม่มีหน่วยซ้ำ",
+        "อสัณฐานมีจุดหลอมเหลวคมกว่าเสมอ"
+      ],
+      "correct_index": 1,
+      "explanation": "ผลึกมีการเรียงตัวเป็นคาบระยะไกล ส่วนอสัณฐานขาด long-range periodic order และมักอ่อนตัวเป็นช่วง"
+    },
+    {
+      "id": "SLDS-017",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "unit-cell-counting",
+      "subtopic": "unit cell counting",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลึกแบบ body-centered cubic จำนวน 6 หน่วยเซลล์ มีอะตอมสุทธิรวมกี่อะตอม",
+      "misconception": "นับอะตอมที่เห็นเต็มทุกตำแหน่งโดยไม่แบ่งร่วม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 12,
+        "unit": "อะตอม",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 12
+      },
+      "explanation": "หนึ่งหน่วยเซลล์แบบ body-centered cubic มีสุทธิ 2 อะตอม ดังนั้น 6 เซลล์มี 2×6=12 อะตอม\n\nคำตอบ 12 อะตอม"
+    },
+    {
+      "id": "SLDS-018",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "crystal-density",
+      "subtopic": "crystal density",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "ผลึกมี 4 formula units ต่อเซลล์ มวลโมลาร์ 80 g mol−1 และด้านยาว 400 pm จงหาความหนาแน่น",
+      "misconception": "ไม่ยกกำลังสามหรือแปลง pm เป็น cm ผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 8.303,
+        "unit": "g cm^-3",
+        "tolerance": 0.04981800000000001
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 8.303
+      },
+      "explanation": "ใช้ $\\rho=ZM/(N_Aa^3)$ และแปลง 400 pm เป็น 400×10−10 cm ได้ $\\rho=8.303 \\mathrm{g,cm^{-3}}$\n\nคำตอบ 8.303 g cm^-3"
+    },
+    {
+      "id": "SLDS-019",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "bragg-diffraction",
+      "subtopic": "bragg diffraction",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "รังสี X ความยาวคลื่น 0.154 nm ให้พีกอันดับหนึ่งที่ θ=29.0° จงหา d จาก nλ=2d sinθ",
+      "misconception": "ใช้มุม 2θ แทน θ โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "0.159 nm",
+        "unit": ""
+      },
+      "explanation": "จัดรูป d=λ/(2 sin 29.0°)=0.159 nm"
+    },
+    {
+      "id": "SLDS-020",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "liquid-vapor-pressure",
+      "subtopic": "liquid vapor pressure",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เมื่อแรงยึดเหนี่ยวระหว่างโมเลกุลเพิ่มขึ้น ความดันไอที่อุณหภูมิเดียวกันมักเป็นอย่างไร",
+      "misconception": "คิดว่าแรงมากผลักโมเลกุลออกจากผิว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "เป็นศูนย์ทุกกรณี",
+        "ลดลง",
+        "เพิ่มขึ้น",
+        "คงที่เสมอ"
+      ],
+      "correct_index": 1,
+      "explanation": "แรงยึดเหนี่ยวมากทำให้โมเลกุลหลุดสู่ไอได้ยากขึ้น จึงมีความดันไอต่ำลงที่อุณหภูมิเดียวกัน"
+    },
+    {
+      "id": "SLDS-021",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "unit-cell-counting",
+      "subtopic": "unit cell counting",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลึกแบบ face-centered cubic จำนวน 7 หน่วยเซลล์ มีอะตอมสุทธิรวมกี่อะตอม",
+      "misconception": "นับอะตอมที่เห็นเต็มทุกตำแหน่งโดยไม่แบ่งร่วม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "28 อะตอม",
+        "31.36 อะตอม",
+        "24.64 อะตอม",
+        "34.72 อะตอม"
+      ],
+      "correct_index": 0,
+      "explanation": "หนึ่งหน่วยเซลล์แบบ face-centered cubic มีสุทธิ 4 อะตอม ดังนั้น 7 เซลล์มี 4×7=28 อะตอม\n\nจึงเลือกคำตอบ 28 อะตอม"
+    },
+    {
+      "id": "SLDS-022",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "crystal-density",
+      "subtopic": "crystal density",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "ผลึกมี 1 formula units ต่อเซลล์ มวลโมลาร์ 60 g mol−1 และด้านยาว 360 pm จงหาความหนาแน่น",
+      "misconception": "ไม่ยกกำลังสามหรือแปลง pm เป็น cm ผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "2.392 g cm^-3",
+        "1.88 g cm^-3",
+        "2.649 g cm^-3",
+        "2.136 g cm^-3"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ $\\rho=ZM/(N_Aa^3)$ และแปลง 360 pm เป็น 360×10−10 cm ได้ $\\rho=2.136 \\mathrm{g,cm^{-3}}$\n\nจึงเลือกคำตอบ 2.136 g cm^-3"
+    },
+    {
+      "id": "SLDS-023",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "bragg-diffraction",
+      "subtopic": "bragg diffraction",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "รังสี X ความยาวคลื่น 0.154 nm ให้พีกอันดับหนึ่งที่ θ=31.0° จงหา d จาก nλ=2d sinθ",
+      "misconception": "ใช้มุม 2θ แทน θ โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.132 nm",
+        "0.186 nm",
+        "0.15 nm",
+        "0.168 nm"
+      ],
+      "correct_index": 2,
+      "explanation": "จัดรูป d=λ/(2 sin 31.0°)=0.15 nm\n\nจึงเลือกคำตอบ 0.15 nm"
+    },
+    {
+      "id": "SLDS-024",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "boiling",
+      "subtopic": "boiling",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 1,
+      "estimated_minutes": 3,
+      "stem": "การเดือดเกิดเมื่อเงื่อนไขใด",
+      "misconception": "จำ 100°C เป็นนิยามของการเดือด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ของเหลวมีมวลเป็นศูนย์",
+        "ความดันไอเท่ากับความดันภายนอก",
+        "อุณหภูมิถึง 100°C ทุกสาร",
+        "แรงยึดเหนี่ยวหายไป"
+      ],
+      "correct_index": 1,
+      "explanation": "ฟองไอคงอยู่ได้เมื่อ vapor pressure สมดุลกับแรงกดภายนอก จุดเดือดจึงเปลี่ยนตามความดัน"
+    },
+    {
+      "id": "SLDS-025",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "unit-cell-counting",
+      "subtopic": "unit cell counting",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลึกแบบ simple cubic จำนวน 8 หน่วยเซลล์ มีอะตอมสุทธิรวมกี่อะตอม",
+      "misconception": "นับอะตอมที่เห็นเต็มทุกตำแหน่งโดยไม่แบ่งร่วม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "8 อะตอม",
+        "8.96 อะตอม",
+        "7.04 อะตอม",
+        "9.92 อะตอม"
+      ],
+      "correct_index": 0,
+      "explanation": "หนึ่งหน่วยเซลล์แบบ simple cubic มีสุทธิ 1 อะตอม ดังนั้น 8 เซลล์มี 1×8=8 อะตอม\n\nจึงเลือกคำตอบ 8 อะตอม"
+    },
+    {
+      "id": "SLDS-026",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "crystal-density",
+      "subtopic": "crystal density",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "ผลึกมี 2 formula units ต่อเซลล์ มวลโมลาร์ 40 g mol−1 และด้านยาว 320 pm จงหาความหนาแน่น",
+      "misconception": "ไม่ยกกำลังสามหรือแปลง pm เป็น cm ผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 4.054,
+        "unit": "g cm^-3",
+        "tolerance": 0.024324000000000002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 4.054
+      },
+      "explanation": "ใช้ $\\rho=ZM/(N_Aa^3)$ และแปลง 320 pm เป็น 320×10−10 cm ได้ $\\rho=4.054 \\mathrm{g,cm^{-3}}$\n\nคำตอบ 4.054 g cm^-3"
+    },
+    {
+      "id": "SLDS-027",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "bragg-diffraction",
+      "subtopic": "bragg diffraction",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "รังสี X ความยาวคลื่น 0.154 nm ให้พีกอันดับหนึ่งที่ θ=33.0° จงหา d จาก nλ=2d sinθ",
+      "misconception": "ใช้มุม 2θ แทน θ โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 0.141,
+        "unit": "nm",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 0.141
+      },
+      "explanation": "จัดรูป d=λ/(2 sin 33.0°)=0.141 nm\n\nคำตอบ 0.141 nm"
+    },
+    {
+      "id": "SLDS-028",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "water-anomaly",
+      "subtopic": "water anomaly",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เหตุใดน้ำแข็งลอยบนน้ำได้",
+      "misconception": "สรุปจากอุณหภูมิต่ำอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "น้ำของเหลวไม่มีพันธะไฮโดรเจน",
+        "โครงข่ายไฮโดรเจนบอนด์ของน้ำแข็งทำให้ความหนาแน่นต่ำกว่า",
+        "น้ำแข็งไม่มีมวล",
+        "น้ำแข็งเป็นแก๊ส"
+      ],
+      "correct_index": 1,
+      "explanation": "โครงสร้างผลึกเปิดของน้ำแข็งมีปริมาตรต่อมวลมากกว่าน้ำของเหลว จึงมีความหนาแน่นต่ำกว่า"
+    },
+    {
+      "id": "SLDS-029",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "unit-cell-counting",
+      "subtopic": "unit cell counting",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลึกแบบ body-centered cubic จำนวน 9 หน่วยเซลล์ มีอะตอมสุทธิรวมกี่อะตอม",
+      "misconception": "นับอะตอมที่เห็นเต็มทุกตำแหน่งโดยไม่แบ่งร่วม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "18 อะตอม",
+        "unit": ""
+      },
+      "explanation": "หนึ่งหน่วยเซลล์แบบ body-centered cubic มีสุทธิ 2 อะตอม ดังนั้น 9 เซลล์มี 2×9=18 อะตอม"
+    },
+    {
+      "id": "SLDS-030",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "crystal-density",
+      "subtopic": "crystal density",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "ผลึกมี 4 formula units ต่อเซลล์ มวลโมลาร์ 120 g mol−1 และด้านยาว 400 pm จงหาความหนาแน่น",
+      "misconception": "ไม่ยกกำลังสามหรือแปลง pm เป็น cm ผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "written_solution",
+      "answer": {
+        "value": "12.454 g cm^-3",
+        "unit": ""
+      },
+      "explanation": "12.454 g cm^-3\n\nเกณฑ์ตรวจคำตอบ: ใช้ $\\rho=ZM/(N_Aa^3)$ และแปลง 400 pm เป็น 400×10−10 cm ได้ $\\rho=12.454 \\mathrm{g,cm^{-3}}$"
+    },
+    {
+      "id": "SLDS-031",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "bragg-diffraction",
+      "subtopic": "bragg diffraction",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "รังสี X ความยาวคลื่น 0.154 nm ให้พีกอันดับหนึ่งที่ θ=35.0° จงหา d จาก nλ=2d sinθ",
+      "misconception": "ใช้มุม 2θ แทน θ โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.1179 nm",
+        "0.1662 nm",
+        "0.134 nm",
+        "0.1501 nm"
+      ],
+      "correct_index": 2,
+      "explanation": "จัดรูป d=λ/(2 sin 35.0°)=0.134 nm\n\nจึงเลือกคำตอบ 0.134 nm"
+    },
+    {
+      "id": "SLDS-032",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "surface-tension",
+      "subtopic": "surface tension",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "surface tension ของของเหลวเกิดจากอะไร",
+      "misconception": "คิดว่าผิวเป็นเยื่อชนิดใหม่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ความดันไอเป็นศูนย์",
+        "แรงดึงสุทธิของโมเลกุลที่ผิวเข้าสู่ของเหลว",
+        "แรงโน้มถ่วงหายไป",
+        "ผิวไม่มีโมเลกุล"
+      ],
+      "correct_index": 1,
+      "explanation": "โมเลกุลผิวมีเพื่อนบ้านไม่สมมาตรจึงมีพลังงานผิวและแนวโน้มลดพื้นที่ผิว"
+    },
+    {
+      "id": "SLDS-033",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "unit-cell-counting",
+      "subtopic": "unit cell counting",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลึกแบบ face-centered cubic จำนวน 10 หน่วยเซลล์ มีอะตอมสุทธิรวมกี่อะตอม",
+      "misconception": "นับอะตอมที่เห็นเต็มทุกตำแหน่งโดยไม่แบ่งร่วม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "40 อะตอม",
+        "44.8 อะตอม",
+        "35.2 อะตอม",
+        "49.6 อะตอม"
+      ],
+      "correct_index": 0,
+      "explanation": "หนึ่งหน่วยเซลล์แบบ face-centered cubic มีสุทธิ 4 อะตอม ดังนั้น 10 เซลล์มี 4×10=40 อะตอม\n\nจึงเลือกคำตอบ 40 อะตอม"
+    },
+    {
+      "id": "SLDS-034",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "crystal-density",
+      "subtopic": "crystal density",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "ผลึกมี 1 formula units ต่อเซลล์ มวลโมลาร์ 100 g mol−1 และด้านยาว 360 pm จงหาความหนาแน่น",
+      "misconception": "ไม่ยกกำลังสามหรือแปลง pm เป็น cm ผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "3.986 g cm^-3",
+        "3.132 g cm^-3",
+        "4.413 g cm^-3",
+        "3.559 g cm^-3"
+      ],
+      "correct_index": 3,
+      "explanation": "ใช้ $\\rho=ZM/(N_Aa^3)$ และแปลง 360 pm เป็น 360×10−10 cm ได้ $\\rho=3.559 \\mathrm{g,cm^{-3}}$\n\nจึงเลือกคำตอบ 3.559 g cm^-3"
+    },
+    {
+      "id": "SLDS-035",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "bragg-diffraction",
+      "subtopic": "bragg diffraction",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "รังสี X ความยาวคลื่น 0.154 nm ให้พีกอันดับหนึ่งที่ θ=37.0° จงหา d จาก nλ=2d sinθ",
+      "misconception": "ใช้มุม 2θ แทน θ โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "0.1126 nm",
+        "0.1587 nm",
+        "0.128 nm",
+        "0.1434 nm"
+      ],
+      "correct_index": 2,
+      "explanation": "จัดรูป d=λ/(2 sin 37.0°)=0.128 nm\n\nจึงเลือกคำตอบ 0.128 nm"
+    },
+    {
+      "id": "SLDS-036",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "capillarity",
+      "subtopic": "capillarity",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "capillary rise เด่นเมื่อใด",
+      "misconception": "อธิบายด้วยแรงดันอากาศอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "ของเหลวไม่เปียกผิว",
+        "adhesion กับผนังมากพอเมื่อเทียบกับ cohesion",
+        "ไม่มีแรงยึดเหนี่ยวใด",
+        "หลอดยิ่งกว้างยิ่งสูงเสมอ"
+      ],
+      "correct_index": 1,
+      "explanation": "การเปียกผิวและแรงตึงผิวทำให้ของเหลวโค้งและยกตัว โดยหลอดแคบให้ความสูงเด่นกว่า"
+    },
+    {
+      "id": "SLDS-037",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "unit-cell-counting",
+      "subtopic": "unit cell counting",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ผลึกแบบ simple cubic จำนวน 11 หน่วยเซลล์ มีอะตอมสุทธิรวมกี่อะตอม",
+      "misconception": "นับอะตอมที่เห็นเต็มทุกตำแหน่งโดยไม่แบ่งร่วม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 11,
+        "unit": "อะตอม",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 11
+      },
+      "explanation": "หนึ่งหน่วยเซลล์แบบ simple cubic มีสุทธิ 1 อะตอม ดังนั้น 11 เซลล์มี 1×11=11 อะตอม\n\nคำตอบ 11 อะตอม"
+    },
+    {
+      "id": "SLDS-038",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "crystal-density",
+      "subtopic": "crystal density",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "ผลึกมี 2 formula units ต่อเซลล์ มวลโมลาร์ 80 g mol−1 และด้านยาว 320 pm จงหาความหนาแน่น",
+      "misconception": "ไม่ยกกำลังสามหรือแปลง pm เป็น cm ผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "numeric",
+      "answer": {
+        "value": 8.108,
+        "unit": "g cm^-3",
+        "tolerance": 0.048648000000000004
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 8.108
+      },
+      "explanation": "ใช้ $\\rho=ZM/(N_Aa^3)$ และแปลง 320 pm เป็น 320×10−10 cm ได้ $\\rho=8.108 \\mathrm{g,cm^{-3}}$\n\nคำตอบ 8.108 g cm^-3"
+    },
+    {
+      "id": "SLDS-039",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "bragg-diffraction",
+      "subtopic": "bragg diffraction",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "รังสี X ความยาวคลื่น 0.154 nm ให้พีกอันดับหนึ่งที่ θ=39.0° จงหา d จาก nλ=2d sinθ",
+      "misconception": "ใช้มุม 2θ แทน θ โดยไม่ตรวจนิยาม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "short_answer",
+      "answer": {
+        "value": "0.122 nm",
+        "unit": ""
+      },
+      "explanation": "จัดรูป d=λ/(2 sin 39.0°)=0.122 nm"
+    },
+    {
+      "id": "SLDS-040",
+      "unit_id": "solids-liquids",
+      "topic": "ของแข็งและของเหลว",
+      "blueprint_subtopic_id": "evaporation-boiling",
+      "subtopic": "evaporation boiling",
+      "tracks": [
+        "core",
+        "posn_selection"
+      ],
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "การระเหยต่างจากการเดือดอย่างไร",
+      "misconception": "ใช้ความเร็วเป็นนิยามเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-03",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "pending",
+        "reviewer": "",
+        "reviewed_at": "",
+        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+      },
+      "response_type": "multiple_choice",
+      "choices": [
+        "สองคำไม่มีความต่าง",
+        "การระเหยเกิดที่ผิวได้ทุกอุณหภูมิ ส่วนการเดือดเกิดทั่วของเหลวเมื่อความดันไอพอ",
+        "การระเหยเกิดเฉพาะ 100°C",
+        "การเดือดเกิดที่ผิวเท่านั้น"
+      ],
+      "correct_index": 1,
+      "explanation": "โมเลกุลพลังงานสูงหลุดจากผิวได้ก่อนจุดเดือด แต่ฟองไอทั่วของเหลวต้องเอาชนะแรงกดภายนอก"
+    }
+  ]
+}
