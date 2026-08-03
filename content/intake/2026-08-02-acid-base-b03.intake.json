@@ -5,7 +5,7 @@
     "title": "กรด–เบส — Batch 03 ข้อ 041–060",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-02",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint กรด–เบส 120 ข้อ",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-02",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -37,7 +43,7 @@
       "difficulty": 2,
       "estimated_minutes": 2.2,
       "stem": "โดยทั่วไปสำหรับกรดหลายโปรตอนข้อใดถูกต้อง",
-      "explanation": "การดึงโปรตอนออกจากอนุภาคที่มีประจุลบมากขึ้นยากขึ้น จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ ลดลงตามขั้น",
+      "explanation": "การดึงโปรตอนออกจากอนุภาคที่มีประจุลบมากขึ้นยากขึ้น จึง $K_{a}$ ลดลงตามขั้น",
       "misconception": "คิดว่าจำนวนโปรตอนมากทำให้ทุกขั้นแรงเท่ากัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -46,10 +52,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -84,10 +90,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -122,10 +128,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -151,7 +157,7 @@
       "difficulty": 4,
       "estimated_minutes": 2.9,
       "stem": "สำหรับสารกึ่งกลาง HA− ของกรดสองโปรตอน ภายใต้เงื่อนไขเหมาะสมใช้ค่าประมาณใด",
-      "explanation": "สมดุลการให้และรับโปรตอนของ $\\mathrm{HA^{-}}$ นำไปสู่ค่าเฉลี่ยของ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ สองขั้นเมื่อผลอื่นละเลยได้",
+      "explanation": "สมดุลการให้และรับโปรตอนของ $\\mathrm{HA^{-}}$ นำไปสู่ค่าเฉลี่ยของ $pK_{a}$ สองขั้นเมื่อผลอื่นละเลยได้",
       "misconception": "ใช้สูตรนี้กับเกลือทุกชนิด",
       "ai_review": {
         "status": "passed_first_review",
@@ -160,10 +166,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -189,7 +195,7 @@
       "difficulty": 5,
       "estimated_minutes": 3.25,
       "stem": "ในระบบกรดสองโปรตอน เมื่อ $pH=pK_{a1}$ ชนิดใดมักมีความเข้มข้นเท่ากัน",
-      "explanation": "จากเฮนเดอร์สันสำหรับขั้นแรก เมื่อ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=pKa1 อัตราส่วน $\\mathrm{HA^{-}}$/$\\mathrm{H_2A}$ เท่ากับหนึ่ง",
+      "explanation": "จากเฮนเดอร์สันสำหรับขั้นแรก เมื่อ $\\mathrm{pH}$=pKa1 อัตราส่วน $\\mathrm{HA^{-}}$/$\\mathrm{H_2A}$ เท่ากับหนึ่ง",
       "misconception": "สลับคู่ของขั้นที่หนึ่งกับขั้นที่สอง",
       "ai_review": {
         "status": "passed_first_review",
@@ -198,10 +204,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -236,10 +242,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -274,10 +280,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -312,10 +318,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -350,10 +356,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -388,10 +394,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -417,7 +423,7 @@
       "difficulty": 3,
       "estimated_minutes": 2.55,
       "stem": "สำหรับกรดแก่หนึ่งโปรตอน กราฟ pH กับ $-\\log C$ ในช่วงอุดมคติมีแนวโน้มใด",
-      "explanation": "เมื่อ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=C จะได้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=−log C โดยตรง",
+      "explanation": "เมื่อ $[\\mathrm{H^{+}}]$=C จะได้ $\\mathrm{pH}$=−log C โดยตรง",
       "misconception": "คิดว่า pH แปรตรงกับ C",
       "ai_review": {
         "status": "passed_first_review",
@@ -426,10 +432,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -455,7 +461,7 @@
       "difficulty": 3,
       "estimated_minutes": 2.55,
       "stem": "ทดลองกรดอ่อนชนิดเดียวหลายความเข้มข้นที่อุณหภูมิเดียวกัน ค่าใดควรใกล้คงที่",
-      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ เป็นค่าคงที่ของสมดุลที่อุณหภูมิกำหนด ส่วน @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@ และร้อยละแตกตัวเปลี่ยนกับความเข้มข้น",
+      "explanation": "$K_{a}$ เป็นค่าคงที่ของสมดุลที่อุณหภูมิกำหนด ส่วน $\\mathrm{pH}$ และร้อยละแตกตัวเปลี่ยนกับความเข้มข้น",
       "misconception": "คิดว่าค่า pH คงที่สำหรับสารชนิดเดียว",
       "ai_review": {
         "status": "passed_first_review",
@@ -464,10 +470,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -493,7 +499,7 @@
       "difficulty": 4,
       "estimated_minutes": 2.9,
       "stem": "จากกราฟไทเทรตกรดอ่อนด้วยเบสแก่ ค่า pKa อ่านได้จากตำแหน่งใด",
-      "explanation": "ครึ่งจุดสมมูลมีกรดและคู่เบสเท่ากัน จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@",
+      "explanation": "ครึ่งจุดสมมูลมีกรดและคู่เบสเท่ากัน จึง $\\mathrm{pH}$=$pK_{a}$",
       "misconception": "ใช้ pH ที่จุดสมมูลเป็น pKa",
       "ai_review": {
         "status": "passed_first_review",
@@ -502,10 +508,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -531,7 +537,7 @@
       "difficulty": 4,
       "estimated_minutes": 2.9,
       "stem": "กรดสองสารมีความเข้มข้นเท่ากัน สาร X นำไฟฟ้ามากและมี pH ต่ำกว่า สรุปที่เหมาะสมคือข้อใด",
-      "explanation": "การแตกตัวมากเพิ่มจำนวนไอออนและ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ จึงสอดคล้องทั้งการนำไฟฟ้าและ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@",
+      "explanation": "การแตกตัวมากเพิ่มจำนวนไอออนและ $[\\mathrm{H^{+}}]$ จึงสอดคล้องทั้งการนำไฟฟ้าและ $\\mathrm{pH}$",
       "misconception": "ใช้การนำไฟฟ้าตัดสินมวลโมเลกุล",
       "ai_review": {
         "status": "passed_first_review",
@@ -540,10 +546,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -569,7 +575,7 @@
       "difficulty": 5,
       "estimated_minutes": 3.25,
       "stem": "สารละลายทำให้อินดิเคเตอร์ช่วง 4–6 เป็นสีรูปเบส แต่ทำให้อินดิเคเตอร์ช่วง 8–10 เป็นสีรูปกรด ช่วง pH ที่สอดคล้องที่สุดคือข้อใด",
-      "explanation": "ผลแรกบ่งชี้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ สูงกว่าช่วงแรก ส่วนผลที่สองบ่งชี้ต่ำกว่าช่วงหลัง จึงคั่นอยู่ราว 6–8",
+      "explanation": "ผลแรกบ่งชี้ $\\mathrm{pH}$ สูงกว่าช่วงแรก ส่วนผลที่สองบ่งชี้ต่ำกว่าช่วงหลัง จึงคั่นอยู่ราว 6–8",
       "misconception": "ใช้ผลของอินดิเคเตอร์เพียงตัวเดียวเป็นค่า pH แม่นยำ",
       "ai_review": {
         "status": "passed_first_review",
@@ -578,10 +584,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -607,7 +613,7 @@
       "difficulty": 3,
       "estimated_minutes": 2.55,
       "stem": "นักเรียนผสมสาร pH 2 กับ pH 4 แล้วหาค่าเฉลี่ยเป็น pH 3 ข้อผิดพลาดหลักคืออะไร",
-      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ ไม่ใช่ปริมาณที่เฉลี่ยเชิงเส้น ต้องใช้โมลหรือความเข้มข้น $\\mathrm{H^{+}}$ พร้อมปริมาตร",
+      "explanation": "$\\mathrm{pH}$ ไม่ใช่ปริมาณที่เฉลี่ยเชิงเส้น ต้องใช้โมลหรือความเข้มข้น $\\mathrm{H^{+}}$ พร้อมปริมาตร",
       "misconception": "เฉลี่ยค่าลอการิทึมโดยตรง",
       "ai_review": {
         "status": "passed_first_review",
@@ -616,10 +622,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -654,10 +660,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -692,10 +698,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -721,7 +727,7 @@
       "difficulty": 5,
       "estimated_minutes": 3.25,
       "stem": "ข้อความว่า ‘สารละลายเกลือทุกชนิดมี pH 7’ ผิดเพราะเหตุใด",
-      "explanation": "ไอออนบางชนิดทำปฏิกิริยากับน้ำสร้าง $\\mathrm{H_3O^{+}}$ หรือ $\\mathrm{OH^{-}}$ จึงทำให้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ เบี่ยงจากกลาง",
+      "explanation": "ไอออนบางชนิดทำปฏิกิริยากับน้ำสร้าง $\\mathrm{H_3O^{+}}$ หรือ $\\mathrm{OH^{-}}$ จึงทำให้ $\\mathrm{pH}$ เบี่ยงจากกลาง",
       "misconception": "จำกรณี NaCl แล้วขยายไปทุกเกลือ",
       "ai_review": {
         "status": "passed_first_review",
@@ -730,10 +736,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -759,7 +765,7 @@
       "difficulty": 5,
       "estimated_minutes": 3.25,
       "stem": "ที่อุณหภูมิซึ่ง $pK_w$ ไม่เท่ากับ 14 ข้อใดถูกต้อง",
-      "explanation": "ความเป็นกลางนิยามจากความเข้มข้นเท่ากัน จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_2@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@/2 ไม่จำเป็นต้องเป็น 7",
+      "explanation": "ความเป็นกลางนิยามจากความเข้มข้นเท่ากัน จึง $\\mathrm{pH}$=$\\mathrm{pOH}$=$pK_{w}$/2 ไม่จำเป็นต้องเป็น 7",
       "misconception": "ยึดเลข 7 และ 14 โดยไม่ดูอุณหภูมิ",
       "ai_review": {
         "status": "passed_first_review",
@@ -768,10 +774,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [

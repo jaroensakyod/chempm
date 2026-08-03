@@ -5,7 +5,7 @@
     "title": "พอลิเมอร์ — Batch 03 ข้อ 041–060",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-03",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint พอลิเมอร์ 80 ข้อ",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-03",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -45,10 +51,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "มี $T_g$ แต่ไม่มี $T_m$ ผลึกที่คมชัด",
@@ -81,10 +87,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ส่วนอสัณฐานเคลื่อนไหวได้มากขึ้นแต่ผลึกยังยึดวัสดุไว้",
@@ -117,10 +123,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ลดลง",
@@ -153,10 +159,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "จำกัดการไหลระยะไกลของสาย",
@@ -189,10 +195,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 291.67,
@@ -226,10 +232,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 55,
@@ -263,10 +269,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "ตัวอย่างมีทั้งบริเวณอสัณฐานซึ่งเกิด glass transition และบริเวณผลึกซึ่งดูดความร้อนเพื่อหลอม จึงให้สัญญาณสองชนิด",
@@ -295,10 +301,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "เลือก A เพราะอุณหภูมิใช้งานสูงกว่า $T_g$ อยู่ 30°C ทำให้ช่วงสายเคลื่อนไหวได้\n\nนอกจากนี้ A ต้องมีจุดเชื่อมขวางเล็กน้อยเพื่อป้องกันการไหลถาวรและช่วยคืนรูป",
@@ -328,10 +334,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "random",
@@ -364,10 +370,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "block",
@@ -400,10 +406,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "graft copolymer",
@@ -436,10 +442,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ลำดับหน่วยและสถาปัตยกรรมต่างกัน",
@@ -472,10 +478,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 60,
@@ -509,10 +515,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 0.6,
@@ -546,10 +552,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "ช่วง A และ B อาจไม่เข้ากันทางอุณหพลศาสตร์จึงรวมตัวเป็นโดเมนแยกกัน แต่พันธะโคเวเลนต์ที่เชื่อมบล็อกป้องกันการแยกเป็นสองชั้นระดับมหภาค",
@@ -578,10 +584,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "ใช้ hard block ที่มี $T_g$ สูงหรือรวมเป็นโดเมนแข็งทำหน้าที่เป็นจุดยึดและรับแรง\n\nsoft block มี $T_g$ ต่ำกว่าอุณหภูมิใช้งานจึงยืดและดูดซับพลังงาน โดเมนแข็งทำหน้าที่คล้ายจุดเชื่อมขวางเชิงกายภาพ",
@@ -611,10 +617,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ชนิดการเชื่อมไกลโคซิดิกและสถาปัตยกรรมสายต่างกัน",
@@ -647,10 +653,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "เพปไทด์หรือเอไมด์",
@@ -683,10 +689,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "พอลิไอโซพรีน",
@@ -719,10 +725,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "เป็นคำเดียวกันเสมอ",

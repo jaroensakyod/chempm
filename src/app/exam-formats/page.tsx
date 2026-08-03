@@ -15,6 +15,8 @@ type Exam = {
 };
 
 const exams = blueprintData.exams as Exam[];
+const archive = blueprintData.archive_years;
+const archiveSummary = blueprintData.archive_summary;
 const validation = validationData as {
   summary: {
     official_rows: number;
@@ -56,6 +58,45 @@ export default function ExamFormatsPage() {
               </article>
             );
           })}
+        </section>
+
+        <section className="mt-12">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <p className="text-xs font-bold tracking-[0.16em] text-[#c86543]">OFFICIAL YEAR ARCHIVE</p>
+              <h2 className="mt-2 text-2xl font-extrabold text-[#203b4d]">ครบทุกปีที่ยืนยันได้: พ.ศ. {archiveSummary.first_buddhist_year}–{archiveSummary.latest_buddhist_year}</h2>
+              <p className="mt-2 max-w-3xl text-sm leading-6 text-[#6d7478]">รวม {archiveSummary.years_found} ปีต่อเนื่อง ตั้งแต่ 7 วิชาสามัญ → 9 วิชาสามัญ → A-Level โดยเก็บเฉพาะข้อมูลโครงสร้างและลิงก์ต้นทางทางการ</p>
+            </div>
+            <div className="grid grid-cols-3 gap-2 text-center text-xs">
+              <div className="bg-[#f8f5ee] px-3 py-2"><b className="block text-xl text-[#203b4d]">{archiveSummary.series.seven_subject}</b>7 วิชา</div>
+              <div className="bg-[#f8f5ee] px-3 py-2"><b className="block text-xl text-[#203b4d]">{archiveSummary.series.nine_subject}</b>9 วิชา</div>
+              <div className="bg-[#f8f5ee] px-3 py-2"><b className="block text-xl text-[#203b4d]">{archiveSummary.series.alevel}</b>A-Level</div>
+            </div>
+          </div>
+
+          <div className="mt-6 overflow-x-auto border border-[#d6d0c5] bg-white">
+            <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+              <thead>
+                <tr className="bg-[#203b4d] text-white">
+                  <th className="px-4 py-3">ปีการศึกษา</th>
+                  <th className="px-4 py-3">ระบบสอบ</th>
+                  <th className="px-4 py-3">รูปแบบเคมี</th>
+                  <th className="px-4 py-3">หลักฐานทางการ</th>
+                </tr>
+              </thead>
+              <tbody>
+                {archive.map((year) => (
+                  <tr key={year.buddhist_year} className="border-b border-[#eee8dd] last:border-0">
+                    <td className="px-4 py-3 font-extrabold text-[#203b4d]">{year.buddhist_year}</td>
+                    <td className="px-4 py-3">{year.series_label}</td>
+                    <td className="px-4 py-3 text-[#6d7478]">{year.chemistry_format}</td>
+                    <td className="px-4 py-3"><a href={year.source.url} target="_blank" rel="noreferrer" className="font-bold text-[#c86543] underline decoration-[#ddb75f] underline-offset-4">{year.source.publisher} ↗</a></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs leading-5 text-[#6d7478]">{archiveSummary.scope_note}</p>
         </section>
 
         <section className="mt-10 grid gap-5 border-y border-[#d6d0c5] py-7 sm:grid-cols-4">

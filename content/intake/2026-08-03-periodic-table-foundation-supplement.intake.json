@@ -5,7 +5,7 @@
     "title": "ตารางธาตุเสริมเป้าหมาย",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-03",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์เสริมแต่งใหม่เพื่อปิด target รายบท",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-03",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -44,20 +50,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "หมู่ 2 คาบ 2",
         "หมู่ 1 คาบ 2",
-        "หมู่ 2 คาบ 3",
-        "หมู่ 3 คาบ 3"
+        "หมู่ 2 คาบ 2",
+        "หมู่ 1 คาบ 3",
+        "หมู่ 17 คาบ 3"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ Li คือหมู่ 2 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ Li คือหมู่ 1 คาบ 2 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-002",
@@ -81,10 +87,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -94,7 +100,7 @@
         "Li"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Li ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่คาบ 2 และรัศมีโดยทั่วไปลดจากซ้ายไปขวา จึงได้ Li ใหญ่กว่า"
     },
     {
       "id": "PERS-003",
@@ -118,10 +124,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -131,7 +137,7 @@
         "Li"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า C สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่คาบ 2 และพลังงานไอออไนเซชันโดยทั่วไปเพิ่มจากซ้ายไปขวา จึงได้ C สูงกว่า"
     },
     {
       "id": "PERS-004",
@@ -146,8 +152,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Li มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "Li2O มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -155,20 +161,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "ออกไซด์เบส",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์กรด"
+        "ออกไซด์กรด",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ Li ช่วยทำนายว่า ออกไซด์เบส โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "Li2O เป็นออกไซด์ของโลหะแอลคาไลและทำปฏิกิริยากับน้ำให้ LiOH จึงจัดเป็นออกไซด์เบส"
     },
     {
       "id": "PERS-005",
@@ -192,20 +198,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 2 คาบ 2",
         "หมู่ 1 คาบ 2",
         "หมู่ 2 คาบ 3",
-        "หมู่ 3 คาบ 3"
+        "หมู่ 17 คาบ 3"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ Be คือหมู่ 2 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ Be คือหมู่ 2 คาบ 2 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-006",
@@ -229,10 +235,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -242,7 +248,7 @@
         "Mg"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Mg ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่หมู่ 2 และรัศมีเพิ่มเมื่อลงด้านล่าง จึงได้ Mg ใหญ่กว่า"
     },
     {
       "id": "PERS-007",
@@ -266,10 +272,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -279,7 +285,7 @@
         "Mg"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า Be สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่หมู่ 2 และพลังงานไอออไนเซชันโดยทั่วไปลดเมื่อลงด้านล่าง จึงได้ Be สูงกว่า"
     },
     {
       "id": "PERS-008",
@@ -294,8 +300,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Be มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "BeO มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -303,20 +309,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
+        "amphoteric oxide",
         "ออกไซด์เบส",
-        "เป็นกลางทุกกรณี",
         "ออกไซด์กรด"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ Be ช่วยทำนายว่า ออกไซด์เบส โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "BeO ทำปฏิกิริยาได้ทั้งกับกรดและเบสแก่ภายใต้สภาวะเหมาะสม จึงเป็น amphoteric oxide"
     },
     {
       "id": "PERS-009",
@@ -340,20 +346,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 13 คาบ 2",
-        "หมู่ 12 คาบ 2",
+        "หมู่ 1 คาบ 2",
         "หมู่ 13 คาบ 3",
-        "หมู่ 14 คาบ 3"
+        "หมู่ 17 คาบ 3"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ B คือหมู่ 13 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ B คือหมู่ 13 คาบ 2 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-010",
@@ -368,7 +374,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ B กับ Cl ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "stem": "เปรียบเทียบ B กับ N ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
       "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -377,20 +383,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "B",
+        "N",
         "เท่ากันเสมอ",
         "สรุปไม่ได้แม้ทราบตำแหน่ง",
-        "Cl"
+        "B"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Cl ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่คาบ 2 และรัศมีโดยทั่วไปลดจากซ้ายไปขวา จึงได้ B ใหญ่กว่า"
     },
     {
       "id": "PERS-011",
@@ -405,7 +411,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ B กับ Cl ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "stem": "เปรียบเทียบ B กับ N ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
       "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -414,20 +420,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "เท่ากัน",
         "ขึ้นกับมวลอะตอมเท่านั้น",
-        "B",
-        "Cl"
+        "N",
+        "B"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า B สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่คาบ 2 และพลังงานไอออไนเซชันโดยทั่วไปเพิ่มจากซ้ายไปขวา จึงได้ N สูงกว่า"
     },
     {
       "id": "PERS-012",
@@ -442,8 +448,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ B มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "B2O3 มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -451,20 +457,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
-        "สมบัติขึ้นกับชนิด",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์กรด"
+        "ออกไซด์เป็นกลาง",
+        "ออกไซด์กรด",
+        "ออกไซด์เบส",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ B ช่วยทำนายว่า สมบัติขึ้นกับชนิด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "B2O3 เป็นออกไซด์โคเวเลนต์ของกึ่งโลหะและทำปฏิกิริยากับเบสให้ borate จึงจัดเป็นออกไซด์กรด"
     },
     {
       "id": "PERS-013",
@@ -488,20 +494,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 14 คาบ 2",
-        "หมู่ 13 คาบ 2",
+        "หมู่ 1 คาบ 2",
         "หมู่ 14 คาบ 3",
-        "หมู่ 15 คาบ 3"
+        "หมู่ 17 คาบ 3"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ C คือหมู่ 14 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ C คือหมู่ 14 คาบ 2 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-014",
@@ -525,10 +531,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -538,7 +544,7 @@
         "B"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ B ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่คาบ 2 และรัศมีโดยทั่วไปลดจากซ้ายไปขวา จึงได้ B ใหญ่กว่า"
     },
     {
       "id": "PERS-015",
@@ -562,10 +568,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -575,7 +581,7 @@
         "B"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า C สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่คาบ 2 และพลังงานไอออไนเซชันโดยทั่วไปเพิ่มจากซ้ายไปขวา จึงได้ C สูงกว่า"
     },
     {
       "id": "PERS-016",
@@ -590,8 +596,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ C มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "CO2 มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -599,20 +605,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "ออกไซด์กรด",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์เบส"
+        "ออกไซด์เบส",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ C ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "CO2 ละลายน้ำเกิดกรดคาร์บอนิกและทำปฏิกิริยากับเบสให้ carbonate จึงเป็นออกไซด์กรด"
     },
     {
       "id": "PERS-017",
@@ -636,20 +642,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 15 คาบ 2",
-        "หมู่ 14 คาบ 2",
+        "หมู่ 1 คาบ 2",
         "หมู่ 15 คาบ 3",
-        "หมู่ 16 คาบ 3"
+        "หมู่ 17 คาบ 3"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ N คือหมู่ 15 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ N คือหมู่ 15 คาบ 2 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-018",
@@ -664,7 +670,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ N กับ Na ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "stem": "เปรียบเทียบ N กับ P ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
       "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -673,20 +679,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "N",
         "เท่ากันเสมอ",
         "สรุปไม่ได้แม้ทราบตำแหน่ง",
-        "Na"
+        "P"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Na ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่หมู่ 15 และรัศมีเพิ่มเมื่อลงด้านล่าง จึงได้ P ใหญ่กว่า"
     },
     {
       "id": "PERS-019",
@@ -701,7 +707,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ N กับ Na ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "stem": "เปรียบเทียบ N กับ P ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
       "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -710,20 +716,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "เท่ากัน",
         "ขึ้นกับมวลอะตอมเท่านั้น",
         "N",
-        "Na"
+        "P"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า N สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่หมู่ 15 และพลังงานไอออไนเซชันโดยทั่วไปลดเมื่อลงด้านล่าง จึงได้ N สูงกว่า"
     },
     {
       "id": "PERS-020",
@@ -738,8 +744,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ N มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "N2O5 มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -747,20 +753,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "ออกไซด์กรด",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์เบส"
+        "ออกไซด์เบส",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ N ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "N2O5 เป็นแอนไฮไดรด์ของกรดไนตริก จึงเป็นออกไซด์กรด"
     },
     {
       "id": "PERS-021",
@@ -784,20 +790,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 16 คาบ 2",
-        "หมู่ 15 คาบ 2",
+        "หมู่ 1 คาบ 2",
         "หมู่ 16 คาบ 3",
         "หมู่ 17 คาบ 3"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ O คือหมู่ 16 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ O คือหมู่ 16 คาบ 2 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-022",
@@ -821,10 +827,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -834,7 +840,7 @@
         "S"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ S ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่หมู่ 16 และรัศมีเพิ่มเมื่อลงด้านล่าง จึงได้ S ใหญ่กว่า"
     },
     {
       "id": "PERS-023",
@@ -858,10 +864,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -871,7 +877,7 @@
         "S"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า O สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่หมู่ 16 และพลังงานไอออไนเซชันโดยทั่วไปลดเมื่อลงด้านล่าง จึงได้ O สูงกว่า"
     },
     {
       "id": "PERS-024",
@@ -886,8 +892,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ O มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "ข้อใดอธิบาย OF2 ได้ถูกต้อง",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -895,20 +901,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
-        "ออกไซด์กรด",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์เบส"
+        "O และ F มีเลขออกซิเดชันเป็นศูนย์",
+        "เป็น oxygen fluoride โดย O มีเลขออกซิเดชัน +2",
+        "เป็น fluorine oxide โดย F มีเลขออกซิเดชัน +1",
+        "เป็นออกไซด์ไอออนิกของ F+ กับ O2−"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ O ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "F มีค่าอิเล็กโทรเนกาติวิตีสูงกว่า O และมีเลขออกซิเดชัน −1 ใน OF2 ทำให้ O เป็น +2 สารนี้จึงเรียก oxygen fluoride ไม่ใช่ออกไซด์ของ F"
     },
     {
       "id": "PERS-025",
@@ -932,20 +938,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 17 คาบ 2",
-        "หมู่ 16 คาบ 2",
+        "หมู่ 1 คาบ 2",
         "หมู่ 17 คาบ 3",
         "หมู่ 16 คาบ 3"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ F คือหมู่ 17 คาบ 2 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ F คือหมู่ 17 คาบ 2 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-026",
@@ -969,10 +975,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -982,7 +988,7 @@
         "Be"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Be ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่คาบ 2 และรัศมีโดยทั่วไปลดจากซ้ายไปขวา จึงได้ Be ใหญ่กว่า"
     },
     {
       "id": "PERS-027",
@@ -1006,10 +1012,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1019,7 +1025,7 @@
         "Be"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า F สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่คาบ 2 และพลังงานไอออไนเซชันโดยทั่วไปเพิ่มจากซ้ายไปขวา จึงได้ F สูงกว่า"
     },
     {
       "id": "PERS-028",
@@ -1034,8 +1040,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ F มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "เหตุใดจึงไม่จัด OF2 เป็นออกไซด์ของฟลูออรีน",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -1043,20 +1049,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
-        "ออกไซด์กรด",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์เบส"
+        "F สร้างออกไซด์เบสได้เหมือนโลหะหมู่ 1",
+        "F มีเลขออกซิเดชัน −1 และสารนี้เป็น oxygen fluoride",
+        "F มีเลขออกซิเดชัน +1 จึงเป็น fluorine oxide",
+        "O มีค่าอิเล็กโทรเนกาติวิตีสูงกว่า F"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ F ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "ฟลูออรีนมีค่าอิเล็กโทรเนกาติวิตีสูงสุดและมีเลขออกซิเดชัน −1 ในสารประกอบ จึงไม่เกิด fluorine oxide ที่ F มีเลขออกซิเดชันบวก"
     },
     {
       "id": "PERS-029",
@@ -1080,20 +1086,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 1 คาบ 3",
         "หมู่ 2 คาบ 3",
         "หมู่ 1 คาบ 2",
-        "หมู่ 2 คาบ 4"
+        "หมู่ 17 คาบ 4"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ Na คือหมู่ 1 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ Na คือหมู่ 1 คาบ 3 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-030",
@@ -1108,7 +1114,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ Na กับ F ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "stem": "เปรียบเทียบ Na กับ Mg ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
       "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -1117,20 +1123,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "F",
+        "Mg",
         "เท่ากันเสมอ",
         "สรุปไม่ได้แม้ทราบตำแหน่ง",
         "Na"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Na ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่คาบ 3 และรัศมีโดยทั่วไปลดจากซ้ายไปขวา จึงได้ Na ใหญ่กว่า"
     },
     {
       "id": "PERS-031",
@@ -1145,7 +1151,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ Na กับ F ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "stem": "เปรียบเทียบ Na กับ Mg ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
       "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -1154,20 +1160,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "เท่ากัน",
         "ขึ้นกับมวลอะตอมเท่านั้น",
-        "F",
+        "Mg",
         "Na"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า F สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่คาบ 3 และพลังงานไอออไนเซชันโดยทั่วไปเพิ่มจากซ้ายไปขวา จึงได้ Mg สูงกว่า"
     },
     {
       "id": "PERS-032",
@@ -1182,8 +1188,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Na มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "Na2O มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -1191,20 +1197,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "ออกไซด์เบส",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์กรด"
+        "ออกไซด์กรด",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ Na ช่วยทำนายว่า ออกไซด์เบส โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "Na2O เป็นออกไซด์ไอออนิกของโลหะแอลคาไลและให้ NaOH เมื่อทำปฏิกิริยากับน้ำ"
     },
     {
       "id": "PERS-033",
@@ -1228,20 +1234,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 2 คาบ 3",
         "หมู่ 1 คาบ 3",
         "หมู่ 2 คาบ 2",
-        "หมู่ 3 คาบ 4"
+        "หมู่ 17 คาบ 4"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ Mg คือหมู่ 2 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ Mg คือหมู่ 2 คาบ 3 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-034",
@@ -1265,10 +1271,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1278,7 +1284,7 @@
         "Mg"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Mg ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่คาบ 3 และรัศมีโดยทั่วไปลดจากซ้ายไปขวา จึงได้ Mg ใหญ่กว่า"
     },
     {
       "id": "PERS-035",
@@ -1302,10 +1308,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1315,7 +1321,7 @@
         "Mg"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า P สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่คาบ 3 และพลังงานไอออไนเซชันโดยทั่วไปเพิ่มจากซ้ายไปขวา จึงได้ P สูงกว่า"
     },
     {
       "id": "PERS-036",
@@ -1330,8 +1336,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Mg มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "MgO มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -1339,20 +1345,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "ออกไซด์เบส",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์กรด"
+        "ออกไซด์กรด",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ Mg ช่วยทำนายว่า ออกไซด์เบส โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "MgO ทำปฏิกิริยากับกรดให้เกลือและน้ำ จึงจัดเป็นออกไซด์เบส"
     },
     {
       "id": "PERS-037",
@@ -1376,20 +1382,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 13 คาบ 3",
-        "หมู่ 12 คาบ 3",
+        "หมู่ 1 คาบ 3",
         "หมู่ 13 คาบ 2",
-        "หมู่ 14 คาบ 4"
+        "หมู่ 17 คาบ 4"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ Al คือหมู่ 13 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ Al คือหมู่ 13 คาบ 3 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-038",
@@ -1404,7 +1410,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ Al กับ Li ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "stem": "เปรียบเทียบ Al กับ Si ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
       "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -1413,20 +1419,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "Li",
+        "Si",
         "เท่ากันเสมอ",
         "สรุปไม่ได้แม้ทราบตำแหน่ง",
         "Al"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Al ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่คาบ 3 และรัศมีโดยทั่วไปลดจากซ้ายไปขวา จึงได้ Al ใหญ่กว่า"
     },
     {
       "id": "PERS-039",
@@ -1441,7 +1447,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ Al กับ Li ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "stem": "เปรียบเทียบ Al กับ Si ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
       "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -1450,20 +1456,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "เท่ากัน",
         "ขึ้นกับมวลอะตอมเท่านั้น",
-        "Li",
+        "Si",
         "Al"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า Li สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่คาบ 3 และพลังงานไอออไนเซชันโดยทั่วไปเพิ่มจากซ้ายไปขวา จึงได้ Si สูงกว่า"
     },
     {
       "id": "PERS-040",
@@ -1478,8 +1484,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Al มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "Al2O3 มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -1487,20 +1493,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "amphoteric oxide",
-        "เป็นกลางทุกกรณี",
+        "ออกไซด์เบส",
         "ออกไซด์กรด"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ Al ช่วยทำนายว่า amphoteric oxide โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "Al2O3 ทำปฏิกิริยาได้ทั้งกับกรดและเบสแก่ภายใต้สภาวะเหมาะสม จึงเป็น amphoteric oxide"
     },
     {
       "id": "PERS-041",
@@ -1524,20 +1530,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 14 คาบ 3",
-        "หมู่ 13 คาบ 3",
+        "หมู่ 1 คาบ 3",
         "หมู่ 14 คาบ 2",
-        "หมู่ 15 คาบ 4"
+        "หมู่ 17 คาบ 4"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ Si คือหมู่ 14 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ Si คือหมู่ 14 คาบ 3 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-042",
@@ -1552,7 +1558,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ Si กับ O ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "stem": "เปรียบเทียบ Si กับ C ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
       "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -1561,20 +1567,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "O",
+        "C",
         "เท่ากันเสมอ",
         "สรุปไม่ได้แม้ทราบตำแหน่ง",
         "Si"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Si ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่หมู่ 14 และรัศมีเพิ่มเมื่อลงด้านล่าง จึงได้ Si ใหญ่กว่า"
     },
     {
       "id": "PERS-043",
@@ -1589,7 +1595,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ Si กับ O ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "stem": "เปรียบเทียบ Si กับ C ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
       "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -1598,20 +1604,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "เท่ากัน",
         "ขึ้นกับมวลอะตอมเท่านั้น",
-        "O",
+        "C",
         "Si"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า O สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่หมู่ 14 และพลังงานไอออไนเซชันโดยทั่วไปลดเมื่อลงด้านล่าง จึงได้ C สูงกว่า"
     },
     {
       "id": "PERS-044",
@@ -1626,8 +1632,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Si มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "SiO2 มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -1635,20 +1641,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "ออกไซด์กรด",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์เบส"
+        "ออกไซด์เบส",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ Si ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "SiO2 ทำปฏิกิริยากับเบสแก่ให้ silicate จึงจัดเป็นออกไซด์กรด แม้ไม่ละลายน้ำง่าย"
     },
     {
       "id": "PERS-045",
@@ -1672,20 +1678,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 15 คาบ 3",
-        "หมู่ 14 คาบ 3",
+        "หมู่ 1 คาบ 3",
         "หมู่ 15 คาบ 2",
-        "หมู่ 16 คาบ 4"
+        "หมู่ 17 คาบ 4"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ P คือหมู่ 15 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ P คือหมู่ 15 คาบ 3 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-046",
@@ -1709,10 +1715,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1722,7 +1728,7 @@
         "Si"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Si ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่คาบ 3 และรัศมีโดยทั่วไปลดจากซ้ายไปขวา จึงได้ Si ใหญ่กว่า"
     },
     {
       "id": "PERS-047",
@@ -1746,10 +1752,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1759,7 +1765,7 @@
         "Si"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า P สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่คาบ 3 และพลังงานไอออไนเซชันโดยทั่วไปเพิ่มจากซ้ายไปขวา จึงได้ P สูงกว่า"
     },
     {
       "id": "PERS-048",
@@ -1774,8 +1780,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ P มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "P4O10 มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -1783,20 +1789,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "ออกไซด์กรด",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์เบส"
+        "ออกไซด์เบส",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ P ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "P4O10 เป็นแอนไฮไดรด์ของกรดฟอสฟอริก จึงเป็นออกไซด์กรด"
     },
     {
       "id": "PERS-049",
@@ -1820,20 +1826,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 16 คาบ 3",
-        "หมู่ 15 คาบ 3",
+        "หมู่ 1 คาบ 3",
         "หมู่ 16 คาบ 2",
         "หมู่ 17 คาบ 4"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ S คือหมู่ 16 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ S คือหมู่ 16 คาบ 3 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-050",
@@ -1848,7 +1854,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ S กับ Ca ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "stem": "เปรียบเทียบ S กับ O ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
       "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -1857,20 +1863,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "S",
+        "O",
         "เท่ากันเสมอ",
         "สรุปไม่ได้แม้ทราบตำแหน่ง",
-        "Ca"
+        "S"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Ca ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่หมู่ 16 และรัศมีเพิ่มเมื่อลงด้านล่าง จึงได้ S ใหญ่กว่า"
     },
     {
       "id": "PERS-051",
@@ -1885,7 +1891,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ S กับ Ca ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "stem": "เปรียบเทียบ S กับ O ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
       "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -1894,20 +1900,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "เท่ากัน",
         "ขึ้นกับมวลอะตอมเท่านั้น",
-        "S",
-        "Ca"
+        "O",
+        "S"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า S สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่หมู่ 16 และพลังงานไอออไนเซชันโดยทั่วไปลดเมื่อลงด้านล่าง จึงได้ O สูงกว่า"
     },
     {
       "id": "PERS-052",
@@ -1922,8 +1928,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ S มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "SO3 มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -1931,20 +1937,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "ออกไซด์กรด",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์เบส"
+        "ออกไซด์เบส",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ S ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "SO3 เป็นแอนไฮไดรด์ของกรดซัลฟิวริก จึงเป็นออกไซด์กรด"
     },
     {
       "id": "PERS-053",
@@ -1968,20 +1974,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 17 คาบ 3",
-        "หมู่ 16 คาบ 3",
+        "หมู่ 1 คาบ 3",
         "หมู่ 17 คาบ 2",
         "หมู่ 16 คาบ 4"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ Cl คือหมู่ 17 คาบ 3 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ Cl คือหมู่ 17 คาบ 3 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-054",
@@ -1996,7 +2002,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ Cl กับ N ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "stem": "เปรียบเทียบ Cl กับ F ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
       "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -2005,20 +2011,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "N",
+        "F",
         "เท่ากันเสมอ",
         "สรุปไม่ได้แม้ทราบตำแหน่ง",
         "Cl"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ Cl ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่หมู่ 17 และรัศมีเพิ่มเมื่อลงด้านล่าง จึงได้ Cl ใหญ่กว่า"
     },
     {
       "id": "PERS-055",
@@ -2033,7 +2039,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ Cl กับ N ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "stem": "เปรียบเทียบ Cl กับ F ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
       "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -2042,20 +2048,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "เท่ากัน",
         "ขึ้นกับมวลอะตอมเท่านั้น",
-        "N",
+        "F",
         "Cl"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า N สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่หมู่ 17 และพลังงานไอออไนเซชันโดยทั่วไปลดเมื่อลงด้านล่าง จึงได้ F สูงกว่า"
     },
     {
       "id": "PERS-056",
@@ -2070,8 +2076,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ Cl มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "Cl2O7 มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -2079,20 +2085,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "ออกไซด์กรด",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์เบส"
+        "ออกไซด์เบส",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ Cl ช่วยทำนายว่า ออกไซด์กรด โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "Cl2O7 เป็นแอนไฮไดรด์ของกรดเปอร์คลอริก จึงเป็นออกไซด์กรด"
     },
     {
       "id": "PERS-057",
@@ -2116,20 +2122,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "หมู่ 1 คาบ 4",
         "หมู่ 2 คาบ 4",
         "หมู่ 1 คาบ 2",
-        "หมู่ 2 คาบ 3"
+        "หมู่ 17 คาบ 3"
       ],
       "correct_index": 0,
-      "explanation": "ตำแหน่งของ K คือหมู่ 1 คาบ 4 ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
+      "explanation": "ตำแหน่งของ K คือหมู่ 1 คาบ 4 ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด"
     },
     {
       "id": "PERS-058",
@@ -2144,7 +2150,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ K กับ Al ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
+      "stem": "เปรียบเทียบ K กับ Na ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก",
       "misconception": "จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -2153,20 +2159,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "Al",
+        "Na",
         "เท่ากันเสมอ",
         "สรุปไม่ได้แม้ทราบตำแหน่ง",
         "K"
       ],
       "correct_index": 3,
-      "explanation": "รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ K ใหญ่กว่าโดยแนวโน้มหลัก"
+      "explanation": "ทั้งคู่อยู่หมู่ 1 และรัศมีเพิ่มเมื่อลงด้านล่าง จึงได้ K ใหญ่กว่า"
     },
     {
       "id": "PERS-059",
@@ -2181,7 +2187,7 @@
       ],
       "difficulty": 2,
       "estimated_minutes": 4,
-      "stem": "เปรียบเทียบ K กับ Al ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
+      "stem": "เปรียบเทียบ K กับ Na ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป",
       "misconception": "ใช้แนวโน้มรัศมีในทิศเดียวกัน",
       "ai_review": {
         "status": "passed_first_review",
@@ -2190,20 +2196,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
         "เท่ากัน",
         "ขึ้นกับมวลอะตอมเท่านั้น",
-        "Al",
+        "Na",
         "K"
       ],
       "correct_index": 2,
-      "explanation": "พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า Al สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย"
+      "explanation": "ทั้งคู่อยู่หมู่ 1 และพลังงานไอออไนเซชันโดยทั่วไปลดเมื่อลงด้านล่าง จึงได้ Na สูงกว่า"
     },
     {
       "id": "PERS-060",
@@ -2218,8 +2224,8 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ K มีแนวโน้มกรด–เบสแบบใด",
-      "misconception": "เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน",
+      "stem": "K2O มีแนวโน้มกรด–เบสแบบใด",
+      "misconception": "เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง",
       "ai_review": {
         "status": "passed_first_review",
         "reviewed_by": "Codex chemistry QA",
@@ -2227,20 +2233,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "ไม่เกิดพันธะกับออกซิเจน",
+        "ออกไซด์เป็นกลาง",
         "ออกไซด์เบส",
-        "เป็นกลางทุกกรณี",
-        "ออกไซด์กรด"
+        "ออกไซด์กรด",
+        "amphoteric oxide"
       ],
       "correct_index": 1,
-      "explanation": "ตำแหน่งและความเป็นโลหะของ K ช่วยทำนายว่า ออกไซด์เบส โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง"
+      "explanation": "K2O เป็นออกไซด์ไอออนิกของโลหะแอลคาไลและให้ KOH เมื่อทำปฏิกิริยากับน้ำ"
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-08-03T15:29:52.148Z",
+  "approval_requested": false,
+  "semantic_sha256": "5055ccf56f18e33faed5adfe59a04b0aacce737ba3c4768b01787846fcf2dd12",
+  "summary": {
+    "files": 62,
+    "questions": 1407,
+    "response_types": {
+      "multiple_choice": 781,
+      "numeric": 306,
+      "short_answer": 137,
+      "written_solution": 183
+    },
+    "units": {
+      "acid-base": 120,
+      "analytical-chemistry": 120,
+      "atomic-structure": 22,
+      "chemical-bonding": 60,
+      "electrochemistry": 120,
+      "equilibrium": 120,
+      "gases": 40,
+      "inorganic-advanced": 150,
+      "kinetics": 100,
+      "lab-basics": 11,
+      "mole-stoichiometry": 56,
+      "organic-chemistry": 150,
+      "periodic-table": 60,
+      "polymers": 80,
+      "solids-liquids": 40,
+      "solutions": 58,
+      "thermochemistry": 100
+    },
+    "required_qa_reports_passed": 10,
+    "issues": 0,
+    "chemistry_approved": 1407,
+    "rights_still_pending": true
+  },
+  "corrections_before_approval": [
+    "repaired acid-base math placeholders before serialization",
+    "restored missing LaTeX escapes in inorganic explanations",
+    "corrected periodic-table chemistry for Li, BeO, B2O3, OF2, ionization energy, and atomic radius comparisons",
+    "replaced impossible neutral hydrocarbon formulas with chemically possible compositions",
+    "corrected decimal rounding in dilution and ideal-gas numeric answers",
+    "removed a cross-bank duplicate by tightening the Tollens-reagent question wording"
+  ],
+  "approval_scope": "chemistry correctness only; source rights and commercial-use clearance are not approved",
+  "issues": []
+}

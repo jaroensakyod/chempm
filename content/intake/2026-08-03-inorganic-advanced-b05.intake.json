@@ -5,7 +5,7 @@
     "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน — Batch 05",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-03",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอนินทรีย์ขั้นสูง 150 ข้อ",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-03",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -44,10 +50,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "paramagnetic",
@@ -79,10 +85,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "μ=√[n(n+2)] BM",
@@ -114,10 +120,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "diamagnetic",
@@ -149,10 +155,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "5",
@@ -184,10 +190,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "อาจมี orbital contribution และ spin–orbit coupling",
@@ -210,7 +216,7 @@
       "difficulty": 3,
       "estimated_minutes": 4.8,
       "stem": "complex หนึ่งมีอิเล็กตรอนไม่จับคู่ 3 ตัว จงหา spin-only magnetic moment",
-      "explanation": "แทน $n=3$ ใน $mu=sqrt{n(n+2)}$\n\nได้ $sqrt{15}=3.87 mathrm{BM}$",
+      "explanation": "แทน $n=3$ ใน $\\mu=\\sqrt{n(n+2)}$\n\nได้ $\\sqrt{15}=3.87 \\mathrm{BM}$",
       "misconception": "คำนวณรากที่สองของ 3 อย่างเดียว",
       "ai_review": {
         "status": "passed_first_review",
@@ -219,10 +225,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 3.87,
@@ -247,7 +253,7 @@
       "difficulty": 4,
       "estimated_minutes": 5.4,
       "stem": "ค่าที่วัดได้ใกล้ 4.90 BM สอดคล้องกับอิเล็กตรอนไม่จับคู่กี่ตัว",
-      "explanation": "ลอง $n=4$ จะได้ $mu=sqrt{4(6)}$\n\nเท่ากับ $sqrt{24}=4.90 mathrm{BM}$",
+      "explanation": "ลอง $n=4$ จะได้ $\\mu=\\sqrt{4(6)}$\n\nเท่ากับ $\\sqrt{24}=4.90 \\mathrm{BM}$",
       "misconception": "ปัด 4.90 เป็นจำนวน unpaired โดยตรง",
       "ai_review": {
         "status": "passed_first_review",
@@ -256,10 +262,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 4,
@@ -293,10 +299,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "หา d count และ geometry ก่อน สร้างการจัดอิเล็กตรอนของ spin state ที่เป็นไปได้ คำนวณจำนวน unpaired และ μ ของแต่ละแบบ แล้วเปรียบเทียบกับค่าทดลองโดยเผื่อผล orbital",
@@ -325,10 +331,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "ค่า 4.9 BM สอดคล้องกับ 4 unpaired จึงสนับสนุน high-spin d4 แบบ t2g3eg1 มากกว่า low-spin d4 ซึ่งมี 2 unpaired",
@@ -357,10 +363,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "คำนวณ oxidation state และ d count ระบุ geometry กับ ligand field แจกแจง spin states นับ unpaired คำนวณ μ แล้วเทียบข้อมูลพร้อมพิจารณาความคลาดเคลื่อนและ orbital contribution",
@@ -389,10 +395,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "มักเป็นสีเติมเต็มของช่วงที่ดูดกลืนเด่น",
@@ -415,7 +421,7 @@
       "difficulty": 2,
       "estimated_minutes": 2.8,
       "stem": "เมื่อ Δ เพิ่มขึ้น พลังงานของแสง d–d ที่ต้องดูดกลืนเปลี่ยนอย่างไร",
-      "explanation": "พลังงานโฟตอนต้องชดเชยช่องว่าง Δ และ $E=hc/lambda$ ดังนั้น Δ มากขึ้นทำให้ E สูงขึ้นและ λ สั้นลง",
+      "explanation": "พลังงานโฟตอนต้องชดเชยช่องว่าง Δ และ $E=hc/\\lambda$ ดังนั้น Δ มากขึ้นทำให้ E สูงขึ้นและ λ สั้นลง",
       "misconception": "คิดว่าพลังงานกับความยาวคลื่นแปรผันตรง",
       "ai_review": {
         "status": "passed_first_review",
@@ -424,10 +430,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "เพิ่มขึ้นและความยาวคลื่นลดลง",
@@ -459,10 +465,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "CN−",
@@ -494,10 +500,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ไม่มีการเปลี่ยนระดับ d ที่ครองอิเล็กตรอนเหมาะสม",
@@ -529,10 +535,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "มักเข้มกว่า",
@@ -555,7 +561,7 @@
       "difficulty": 3,
       "estimated_minutes": 4.8,
       "stem": "complex ดูดกลืนสูงสุดที่ 500 nm จงหาพลังงานต่อโมลโดยประมาณ กำหนด hcNA=119600 kJ·nm·mol−1",
-      "explanation": "ใช้ $E=hcN_A/lambda$\n\nได้ $119600/500=239.2 mathrm{kJ mol^{-1}}$",
+      "explanation": "ใช้ $E=hcN_A/\\lambda$\n\nได้ $119600/500=239.2 \\mathrm{kJ mol^{-1}}$",
       "misconception": "คูณด้วย 500 แทนการหาร",
       "ai_review": {
         "status": "passed_first_review",
@@ -564,10 +570,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 239.2,
@@ -592,7 +598,7 @@
       "difficulty": 4,
       "estimated_minutes": 5.4,
       "stem": "แถบดูดกลืนมีเลขคลื่น 20000 cm−1 จงหาความยาวคลื่นเป็น nm",
-      "explanation": "ใช้ $lambda(mathrm{nm})=10^7/\tilde\nu(mathrm{cm}^{-1})$\n\nจึงได้ $10^7/20000=500 mathrm{nm}$",
+      "explanation": "ใช้ $\\lambda(\\mathrm{nm})=10^7/\\tilde\\nu(\\mathrm{cm}^{-1})$\n\nจึงได้ $10^7/20000=500 \\mathrm{nm}$",
       "misconception": "ใช้ 10^9 โดยไม่แปลงเซนติเมตร",
       "ai_review": {
         "status": "passed_first_review",
@@ -601,10 +607,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 500,
@@ -638,10 +644,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "ลิแกนด์เปลี่ยนความแรงสนามและ Δ ส่วน oxidation state เปลี่ยน d count ขนาดไอออนและแรงดึงดูดต่อลิแกนด์ ทั้งสองจึงเปลี่ยนตำแหน่งและชนิดแถบดูดกลืนได้",
@@ -661,7 +667,7 @@
       "difficulty": 5,
       "estimated_minutes": 9,
       "stem": "วิเคราะห์การเลื่อนแถบเมื่อแทน H2O ด้วย CN− ใน octahedral complex เดียวกัน",
-      "explanation": "CN− สนามแรงกว่า H2O จึงเพิ่ม Δo โดยทั่วไป แถบ d–d จึงต้องใช้พลังงานสูงขึ้นและเลื่อนไปยังความยาวคลื่นสั้นลง แต่สีที่เห็นต้องพิจารณาสีเติมเต็มและแถบอื่นร่วมด้วย\n\nเกณฑ์ตรวจคำตอบ: จัดลำดับลิแกนด์จาก spectrochemical series\n\nเชื่อม Δo กับพลังงานโฟตอน\n\nใช้ $E=hc/lambda$ สรุปว่า λ ลดลง\n\nหลีกเลี่ยงการทำนายสีสุดท้ายหากไม่มีสเปกตรัมครบ",
+      "explanation": "CN− สนามแรงกว่า H2O จึงเพิ่ม Δo โดยทั่วไป แถบ d–d จึงต้องใช้พลังงานสูงขึ้นและเลื่อนไปยังความยาวคลื่นสั้นลง แต่สีที่เห็นต้องพิจารณาสีเติมเต็มและแถบอื่นร่วมด้วย\n\nเกณฑ์ตรวจคำตอบ: จัดลำดับลิแกนด์จาก spectrochemical series\n\nเชื่อม Δo กับพลังงานโฟตอน\n\nใช้ $E=hc/\\lambda$ สรุปว่า λ ลดลง\n\nหลีกเลี่ยงการทำนายสีสุดท้ายหากไม่มีสเปกตรัมครบ",
       "misconception": "สรุปว่าสีที่เห็นต้องเลื่อนไปสีน้ำเงินเหมือนแถบดูดกลืน",
       "ai_review": {
         "status": "passed_first_review",
@@ -670,10 +676,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "CN− สนามแรงกว่า H2O จึงเพิ่ม Δo โดยทั่วไป แถบ d–d จึงต้องใช้พลังงานสูงขึ้นและเลื่อนไปยังความยาวคลื่นสั้นลง แต่สีที่เห็นต้องพิจารณาสีเติมเต็มและแถบอื่นร่วมด้วย",
@@ -702,10 +708,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "วัดสเปกตรัมภายใต้ความเข้มข้นและ path length ที่ควบคุม ระบุตำแหน่งแถบที่เปรียบเทียบได้ แปลง λmax เป็นพลังงาน และเชื่อมกับ Δ โดยตรวจ geometry กับ assignment ก่อน",

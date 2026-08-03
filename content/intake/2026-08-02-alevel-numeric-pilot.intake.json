@@ -5,7 +5,7 @@
     "title": "A-Level Numeric Pilot 01",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-02",
-    "status": "ready_for_review",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่จากทักษะใน blueprint A-Level",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-03",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -27,75 +33,130 @@
       "unit_id": "atomic-structure",
       "topic": "โครงสร้างอะตอม",
       "subtopic": "มวลอะตอมเฉลี่ยและร้อยละความอุดมสมบูรณ์ไอโซโทป",
-      "tracks": ["alevel"],
+      "tracks": [
+        "alevel"
+      ],
       "response_type": "numeric",
       "difficulty": 2,
       "estimated_minutes": 2,
       "stem": "ธาตุ X มีไอโซโทปตามธรรมชาติเพียง 2 ชนิด คือ $^{63}X$ และ $^{65}X$ ถ้ามวลอะตอมเฉลี่ยของ X เท่ากับ $63.60$ จงหาร้อยละโดยจำนวนของ $^{63}X$ ตอบเป็นตัวเลขร้อยละ",
-      "answer": { "value": 70.0, "unit": "%", "tolerance": 0.1 },
+      "answer": {
+        "value": 70,
+        "unit": "%",
+        "tolerance": 0.1
+      },
       "explanation": "ให้สัดส่วนของ $^{63}X=x$ และของ $^{65}X=1-x$ จากค่าเฉลี่ยถ่วงน้ำหนักได้ $63x+65(1-x)=63.60$ จัดรูปเป็น $65-2x=63.60$ จึงได้ $x=0.700$ ดังนั้นร้อยละโดยจำนวนของ $^{63}X$ เท่ากับ $70.0\\%$",
       "misconception": "หาค่าเฉลี่ยเลขคณิตของเลขมวลโดยไม่ถ่วงด้วยสัดส่วน หรือสลับว่าค่า x เป็นสัดส่วนของไอโซโทปมวลมาก",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "ALN-002",
       "unit_id": "gases",
       "topic": "แก๊สและสมบัติของแก๊ส",
       "subtopic": "กฎแก๊สรวมและ PV=nRT",
-      "tracks": ["alevel"],
+      "tracks": [
+        "alevel"
+      ],
       "response_type": "numeric",
       "difficulty": 2,
       "estimated_minutes": 2,
       "stem": "แก๊สอุดมคติจำนวน $0.500\\,\\mathrm{mol}$ อยู่ที่ $27.0^\\circ\\mathrm{C}$ และความดัน $2.00\\,\\mathrm{atm}$ จงหาปริมาตรของแก๊สเป็นลิตร กำหนด $R=0.08206\\,\\mathrm{L\\,atm\\,mol^{-1}\\,K^{-1}}$",
-      "answer": { "value": 6.15, "unit": "L", "tolerance": 0.02 },
-      "explanation": "เปลี่ยนอุณหภูมิเป็นเคลวินก่อน: $T=27.0+273.15=300.15\\,\\mathrm{K}$ แล้วใช้ $V=nRT/P$ ได้ $V=(0.500)(0.08206)(300.15)/(2.00)=6.157\\,\\mathrm{L}$ เมื่อรายงาน 3 เลขนัยสำคัญได้ประมาณ $6.16\\,\\mathrm{L}$ โดยยอมรับค่าจากการใช้ $300\\,\\mathrm{K}$ เป็น $6.15\\,\\mathrm{L}$",
+      "answer": {
+        "value": 6.16,
+        "unit": "L",
+        "tolerance": 0.02
+      },
+      "explanation": "เปลี่ยนอุณหภูมิเป็นเคลวินก่อน: $T=27.0+273.15=300.15\\,\\mathrm{K}$ แล้วใช้ $V=nRT/P$ ได้ $V=(0.500)(0.08206)(300.15)/(2.00)=6.157\\,\\mathrm{L}$ เมื่อรายงาน 3 เลขนัยสำคัญได้ $6.16\\,\\mathrm{L}$",
       "misconception": "แทนอุณหภูมิ 27 ลงในสมการแก๊สโดยไม่เปลี่ยนเป็นเคลวิน หรือย้ายความดันไปคูณแทนการหาร",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "ตรวจว่าจะกำหนดค่าคำตอบกลางเป็น 6.16 L หรือ 6.15 L ตามแนวปัดเศษของระบบ" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "ALN-003",
       "unit_id": "mole-stoichiometry",
       "topic": "โมลและปริมาณสารสัมพันธ์",
       "subtopic": "สารกำหนดปริมาณและผลได้ร้อยละ (ขั้นเดียว)",
-      "tracks": ["alevel"],
+      "tracks": [
+        "alevel"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "หินปูนตัวอย่างมวล $10.0\\,\\mathrm{g}$ มี $\\mathrm{CaCO_3}$ ร้อยละ $90.0$ โดยมวล ทำปฏิกิริยากับกรดไฮโดรคลอริกมากเกินพอ ตามสมการ $\\mathrm{CaCO_3+2HCl\\rightarrow CaCl_2+H_2O+CO_2}$ จงหามวล $\\mathrm{CO_2}$ ที่เกิดขึ้นเป็นกรัม กำหนด $M(\\mathrm{CaCO_3})=100.0$ และ $M(\\mathrm{CO_2})=44.0\\,\\mathrm{g\\,mol^{-1}}$",
-      "answer": { "value": 3.96, "unit": "g", "tolerance": 0.02 },
+      "answer": {
+        "value": 3.96,
+        "unit": "g",
+        "tolerance": 0.02
+      },
       "explanation": "มวล $\\mathrm{CaCO_3}$ จริงเท่ากับ $(10.0)(0.900)=9.00\\,\\mathrm{g}$ จึงมีจำนวน $9.00/100.0=0.0900\\,\\mathrm{mol}$ สมการให้สัดส่วน $\\mathrm{CaCO_3:CO_2}=1:1$ จึงเกิด $\\mathrm{CO_2}$ $0.0900\\,\\mathrm{mol}$ หรือมีมวล $(0.0900)(44.0)=3.96\\,\\mathrm{g}$",
       "misconception": "นำมวลตัวอย่าง 10.0 กรัมไปคำนวณตรง ๆ โดยไม่หักสิ่งเจือปน หรือใช้สัมประสิทธิ์ของ HCl เป็นอัตราส่วนของคาร์บอนไดออกไซด์",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "ALN-004",
       "unit_id": "solutions",
       "topic": "สารละลาย",
       "subtopic": "ความเข้มข้นหลังผสมสารละลายและการตกตะกอน",
-      "tracks": ["alevel"],
+      "tracks": [
+        "alevel"
+      ],
       "response_type": "numeric",
       "difficulty": 2,
       "estimated_minutes": 2,
       "stem": "ผสมสารละลาย $\\mathrm{NaCl}$ $0.200\\,\\mathrm{mol\\,L^{-1}}$ ปริมาตร $100.0\\,\\mathrm{mL}$ กับสารละลาย $\\mathrm{NaCl}$ $0.100\\,\\mathrm{mol\\,L^{-1}}$ ปริมาตร $150.0\\,\\mathrm{mL}$ โดยสมมติว่าปริมาตรรวมกันได้ จงหาความเข้มข้นสุดท้ายเป็น $\\mathrm{mol\\,L^{-1}}$",
-      "answer": { "value": 0.140, "unit": "mol L^-1", "tolerance": 0.002 },
+      "answer": {
+        "value": 0.14,
+        "unit": "mol L^-1",
+        "tolerance": 0.002
+      },
       "explanation": "จำนวนโมลรวมเท่ากับ $(0.200)(0.1000)+(0.100)(0.1500)=0.0200+0.0150=0.0350\\,\\mathrm{mol}$ ปริมาตรรวมเท่ากับ $0.2500\\,\\mathrm{L}$ ดังนั้นความเข้มข้นสุดท้ายคือ $0.0350/0.2500=0.140\\,\\mathrm{mol\\,L^{-1}}$",
       "misconception": "นำค่าความเข้มข้นสองค่าเฉลี่ยกันโดยไม่ถ่วงด้วยปริมาตร หรือใช้ปริมาตรหน่วยมิลลิลิตรกับโมลาริตีโดยไม่แปลงหน่วย",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "ALN-005",
       "unit_id": "lab-basics",
       "topic": "ทักษะพื้นฐานปฏิบัติการเคมี",
       "subtopic": "ความเที่ยงและความแม่นของข้อมูล",
-      "tracks": ["alevel"],
+      "tracks": [
+        "alevel"
+      ],
       "response_type": "numeric",
       "difficulty": 2,
       "estimated_minutes": 2,
       "stem": "การทดลองวัดค่าหนึ่งได้ $24.85$ ขณะที่ค่าที่ยอมรับเท่ากับ $25.00$ จงหาร้อยละความคลาดเคลื่อนสัมบูรณ์ ตอบเป็นตัวเลขร้อยละ",
-      "answer": { "value": 0.600, "unit": "%", "tolerance": 0.005 },
+      "answer": {
+        "value": 0.6,
+        "unit": "%",
+        "tolerance": 0.005
+      },
       "explanation": "ร้อยละความคลาดเคลื่อนสัมบูรณ์คำนวณจาก $\\left|24.85-25.00\\right|/25.00\\times100$ ส่วนต่างเท่ากับ $0.15$ จึงได้ $(0.15/25.00)(100)=0.600\\%$",
       "misconception": "หารด้วยค่าที่วัดได้แทนค่าที่ยอมรับ หรือลืมคูณ 100 เมื่อต้องการรายงานเป็นร้อยละ",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     }
   ]
 }

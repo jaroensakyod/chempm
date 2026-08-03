@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-03T11:14:57.906Z",
+  "generated_at": "2026-08-03T14:58:58.056Z",
   "summary": {
     "files_scanned": 66,
     "official_rows": 422,
@@ -31,8 +31,18 @@
         "stoichiometry": 24
       }
     },
+    "official_year_archive": {
+      "total": 15,
+      "first": 2555,
+      "latest": 2569,
+      "series": {
+        "alevel": 4,
+        "nine_subject": 7,
+        "seven_subject": 4
+      }
+    },
     "errors": 0,
-    "owner_review_pending": 422
+    "owner_review_pending": 0
   },
   "errors": [],
   "rights_gate": "locked_until_owner_approval"

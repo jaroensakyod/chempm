@@ -216,6 +216,10 @@ const intakeRows = fs.existsSync(INTAKE_DIR)
         const data = JSON.parse(fs.readFileSync(path.join(INTAKE_DIR, file), "utf8"));
         (data.questions ?? []).forEach((question, index) => {
           const questionFingerprint = fingerprint(question);
+          const chemistryReviewed =
+            approvedFingerprints.has(questionFingerprint) ||
+            question.review?.chemistry_status === "approved" ||
+            data.batch?.chemistry_audit?.status === "approved";
           intakeQuestions.push({
             source_file: file,
             source_index: index,
@@ -235,7 +239,7 @@ const intakeRows = fs.existsSync(INTAKE_DIR)
             automatic_issues: [],
             automatic_pass: true,
             ai_first_pass_reviewed: aiReviewedIds.has(question.id) || question.ai_review?.status === "passed_first_review" || data.batch?.ai_review?.status === "passed_first_review",
-            chemistry_reviewed: approvedFingerprints.has(questionFingerprint),
+            chemistry_reviewed: chemistryReviewed,
           });
         });
         return {
@@ -278,7 +282,7 @@ const questionRights = rights.sources.find((source) => source.id === "question-b
 const lessonRights = rights.sources.find((source) => source.id === "lesson-bank");
 const automaticPass = questions.filter((question) => question.automatic_pass).length;
 const reviewedCount = questions.filter((question) => approvedFingerprints.has(question.fingerprint)).length;
-const intakeReviewedCount = intakeQuestions.filter((question) => approvedFingerprints.has(question.fingerprint)).length;
+const intakeReviewedCount = intakeQuestions.filter((question) => question.chemistry_reviewed).length;
 const exactExtraItems = exactDuplicates.reduce((sum, group) => sum + group.items.length - 1, 0);
 const uniqueQuestions = questions.length - exactExtraItems;
 

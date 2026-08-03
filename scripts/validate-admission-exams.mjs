@@ -27,6 +27,18 @@ function duplicates(values) {
   return [...new Set(values.filter((value) => seen.has(value) || !seen.add(value)))];
 }
 
+const archive = blueprint.archive_years ?? [];
+const archiveYears = archive.map((row) => row.buddhist_year);
+const expectedArchiveYears = Array.from({ length: 15 }, (_, index) => 2555 + index);
+fail(archive.length === expectedArchiveYears.length, `คลังปีข้อสอบต้องมี 15 ปี พบ ${archive.length}`);
+fail(JSON.stringify(archiveYears) === JSON.stringify(expectedArchiveYears), `ปีข้อสอบต้องต่อเนื่อง 2555–2569 พบ ${archiveYears.join(", ")}`);
+fail(new Set(archive.map((row) => row.source?.url).filter(Boolean)).size === archive.length, "ลิงก์หลักฐานรายปีต้องมีและไม่ซ้ำกัน");
+fail(archive.every((row) => row.official_evidence === "confirmed"), "ทุกปีในคลังต้องมีหลักฐานทางการยืนยัน");
+const archiveSeriesCounts = countsBy(archive, "series");
+fail(archiveSeriesCounts.seven_subject === 4, `7 วิชาสามัญต้องมี 4 ปี พบ ${archiveSeriesCounts.seven_subject ?? 0}`);
+fail(archiveSeriesCounts.nine_subject === 7, `9 วิชาสามัญต้องมี 7 ปี พบ ${archiveSeriesCounts.nine_subject ?? 0}`);
+fail(archiveSeriesCounts.alevel === 4, `A-Level ต้องมี 4 ปี พบ ${archiveSeriesCounts.alevel ?? 0}`);
+
 const ids = rows.map((row) => row.id);
 const duplicateIds = duplicates(ids);
 fail(duplicateIds.length === 0, `รหัสโจทย์ซ้ำ ${duplicateIds.slice(0, 8).join(", ")}`);
@@ -49,6 +61,7 @@ fail(alevelMc.length === 156, `คลัง A-Level ปรนัยต้อง�
 fail(alevelNumeric.length === 26, `คลัง A-Level ระบายตัวเลขต้องมี 26 ข้อ พบ ${alevelNumeric.length}`);
 for (const row of alevelMc) {
   fail(row.choices?.length === 5, `${row.id}: A-Level ปรนัยต้องมี 5 ตัวเลือก`);
+  fail(new Set(row.choices ?? []).size === 5, `${row.id}: A-Level มีตัวเลือกซ้ำ`);
   fail(Number.isInteger(row.correct_index) && row.correct_index >= 0 && row.correct_index < 5, `${row.id}: correct_index ไม่ถูกต้อง`);
 }
 for (const row of alevelNumeric) {
@@ -77,6 +90,7 @@ fail(nineRows.length >= 384, `คลัง 9 วิชาสามัญต้�
 for (const row of nineRows) {
   fail(row.response_type === "multiple_choice", `${row.id}: 9 วิชาสามัญต้องเป็นปรนัย`);
   fail(row.choices?.length === 5, `${row.id}: 9 วิชาสามัญต้องมี 5 ตัวเลือก`);
+  fail(new Set(row.choices ?? []).size === 5, `${row.id}: 9 วิชาสามัญมีตัวเลือกซ้ำ`);
   fail(Boolean(row.exam_category), `${row.id}: 9 วิชาสามัญไม่มี exam_category`);
 }
 const nineBlueprint = blueprint.exams.find((exam) => exam.id === "nine_subject_chem");
@@ -98,6 +112,7 @@ const report = {
     official_rows: officialRows.length,
     alevel_new_bank: { total: alevelFile.length, multiple_choice: alevelMc.length, numeric: alevelNumeric.length, section_pools: alevelSectionPools },
     nine_subject_bank: { total: nineRows.length, category_pools: nineCategoryPools },
+    official_year_archive: { total: archive.length, first: archiveYears[0], latest: archiveYears.at(-1), series: archiveSeriesCounts },
     errors: errors.length,
     owner_review_pending: warnings.length
   },

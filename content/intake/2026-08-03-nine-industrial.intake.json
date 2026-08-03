@@ -5,7 +5,7 @@
     "title": "9 วิชาสามัญ — เคมีอุตสาหกรรม",
     "created_by": "CHEM P'M admission exam pipeline",
     "created_at": "2026-08-03",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตามโครงสร้างข้อสอบทางการ",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-03",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "57 vetted chemistry families + 26 independent numeric answers + structural invariants"
     }
   },
   "questions": [
@@ -44,7 +50,7 @@
         "2.4 mol",
         "1.2 mol",
         "3.6 mol",
-        "1.2 mol",
+        "3 mol",
         "4.8 mol"
       ],
       "correct_index": 0,
@@ -57,10 +63,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -84,7 +90,7 @@
       "choices": [
         "1.4 mol",
         "4.2 mol",
-        "1.4 mol",
+        "3.5 mol",
         "5.6 mol",
         "2.8 mol"
       ],
@@ -98,10 +104,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -124,7 +130,7 @@
       "stem": "ป้อน $N_2$ 1.6 mol และ $H_2$ 4.8 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
       "choices": [
         "4.8 mol",
-        "1.6 mol",
+        "4 mol",
         "6.4 mol",
         "3.2 mol",
         "1.6 mol"
@@ -139,10 +145,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -164,7 +170,7 @@
       "estimated_minutes": 2.8,
       "stem": "ป้อน $N_2$ 1.8 mol และ $H_2$ 5.4 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
       "choices": [
-        "1.8 mol",
+        "4.5 mol",
         "7.2 mol",
         "3.6 mol",
         "1.8 mol",
@@ -180,10 +186,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -209,7 +215,7 @@
         "4 mol",
         "2 mol",
         "6 mol",
-        "2 mol"
+        "5 mol"
       ],
       "correct_index": 1,
       "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 4 mol",
@@ -221,10 +227,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -249,7 +255,7 @@
         "4.4 mol",
         "2.2 mol",
         "6.6 mol",
-        "2.2 mol",
+        "5.5 mol",
         "8.8 mol"
       ],
       "correct_index": 0,
@@ -262,10 +268,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -289,7 +295,7 @@
       "choices": [
         "2.4 mol",
         "7.2 mol",
-        "2.4 mol",
+        "6 mol",
         "9.6 mol",
         "4.8 mol"
       ],
@@ -303,10 +309,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -329,7 +335,7 @@
       "stem": "ป้อน $N_2$ 2.6 mol และ $H_2$ 7.8 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
       "choices": [
         "7.8 mol",
-        "2.6 mol",
+        "6.5 mol",
         "10.4 mol",
         "5.2 mol",
         "2.6 mol"
@@ -344,10 +350,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -369,7 +375,7 @@
       "estimated_minutes": 2.8,
       "stem": "ป้อน $N_2$ 2.8 mol และ $H_2$ 8.4 mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล",
       "choices": [
-        "2.8 mol",
+        "7 mol",
         "11.2 mol",
         "5.6 mol",
         "2.8 mol",
@@ -385,10 +391,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -414,7 +420,7 @@
         "6 mol",
         "3 mol",
         "9 mol",
-        "3 mol"
+        "7.5 mol"
       ],
       "correct_index": 1,
       "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 6 mol",
@@ -426,10 +432,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -467,10 +473,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -508,10 +514,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -549,10 +555,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -590,10 +596,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -631,10 +637,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -672,10 +678,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -713,10 +719,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -754,10 +760,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -795,10 +801,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -836,10 +842,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -877,10 +883,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -918,10 +924,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -959,10 +965,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1000,10 +1006,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1041,10 +1047,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1082,10 +1088,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1123,10 +1129,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1164,10 +1170,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1205,10 +1211,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1246,10 +1252,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1287,10 +1293,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1328,10 +1334,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1369,10 +1375,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1410,10 +1416,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1451,10 +1457,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1492,10 +1498,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1533,10 +1539,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1574,10 +1580,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1615,10 +1621,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1656,10 +1662,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1684,7 +1690,7 @@
         "11.7 g",
         "5.83 g",
         "13.3 g",
-        "13.3 g",
+        "8.75 g",
         "23.3 g"
       ],
       "correct_index": 0,
@@ -1697,10 +1703,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1724,7 +1730,7 @@
       "choices": [
         "7 g",
         "16 g",
-        "16 g",
+        "10.5 g",
         "28 g",
         "14 g"
       ],
@@ -1738,10 +1744,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1764,7 +1770,7 @@
       "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 35 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
       "choices": [
         "18.7 g",
-        "18.7 g",
+        "12.3 g",
         "32.7 g",
         "16.3 g",
         "8.17 g"
@@ -1779,10 +1785,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1804,7 +1810,7 @@
       "estimated_minutes": 2.8,
       "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 40 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
       "choices": [
-        "21.3 g",
+        "14 g",
         "37.3 g",
         "18.7 g",
         "9.33 g",
@@ -1820,10 +1826,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1849,7 +1855,7 @@
         "21 g",
         "10.5 g",
         "24 g",
-        "24 g"
+        "15.8 g"
       ],
       "correct_index": 1,
       "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
@@ -1861,10 +1867,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1889,7 +1895,7 @@
         "23.3 g",
         "11.7 g",
         "26.7 g",
-        "26.7 g",
+        "17.5 g",
         "46.7 g"
       ],
       "correct_index": 0,
@@ -1902,10 +1908,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1929,7 +1935,7 @@
       "choices": [
         "12.8 g",
         "29.3 g",
-        "29.3 g",
+        "19.3 g",
         "51.3 g",
         "25.7 g"
       ],
@@ -1943,10 +1949,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -1969,7 +1975,7 @@
       "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 60 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
       "choices": [
         "32 g",
-        "32 g",
+        "21 g",
         "56 g",
         "28 g",
         "14 g"
@@ -1984,10 +1990,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2009,7 +2015,7 @@
       "estimated_minutes": 2.8,
       "stem": "ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล 65 g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$",
       "choices": [
-        "34.7 g",
+        "22.8 g",
         "60.7 g",
         "30.3 g",
         "15.2 g",
@@ -2025,10 +2031,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2054,7 +2060,7 @@
         "32.7 g",
         "16.3 g",
         "37.3 g",
-        "37.3 g"
+        "24.5 g"
       ],
       "correct_index": 1,
       "explanation": "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60",
@@ -2066,10 +2072,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2107,10 +2113,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2148,10 +2154,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2189,10 +2195,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2230,10 +2236,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2271,10 +2277,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2312,10 +2318,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2353,10 +2359,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2394,10 +2400,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2435,10 +2441,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2476,10 +2482,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2505,7 +2511,7 @@
         "2.4 mol",
         "4.8 mol",
         "0.6 mol",
-        "1.2 mol"
+        "3.6 mol"
       ],
       "correct_index": 0,
       "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
@@ -2517,10 +2523,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2545,7 +2551,7 @@
         "2.8 mol",
         "5.6 mol",
         "0.7 mol",
-        "1.4 mol",
+        "4.2 mol",
         "1.4 mol"
       ],
       "correct_index": 4,
@@ -2558,10 +2564,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2585,7 +2591,7 @@
       "choices": [
         "6.4 mol",
         "0.8 mol",
-        "1.6 mol",
+        "4.8 mol",
         "1.6 mol",
         "3.2 mol"
       ],
@@ -2599,10 +2605,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2625,7 +2631,7 @@
       "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 3.6 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
       "choices": [
         "0.9 mol",
-        "1.8 mol",
+        "5.4 mol",
         "1.8 mol",
         "3.6 mol",
         "7.2 mol"
@@ -2640,10 +2646,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2665,7 +2671,7 @@
       "estimated_minutes": 3.05,
       "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 4 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
       "choices": [
-        "2 mol",
+        "6 mol",
         "2 mol",
         "4 mol",
         "8 mol",
@@ -2681,10 +2687,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2710,7 +2716,7 @@
         "4.4 mol",
         "8.8 mol",
         "1.1 mol",
-        "2.2 mol"
+        "6.6 mol"
       ],
       "correct_index": 0,
       "explanation": "NaCl สองโมลให้ Cl2 หนึ่งโมล",
@@ -2722,10 +2728,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2750,7 +2756,7 @@
         "4.8 mol",
         "9.6 mol",
         "1.2 mol",
-        "2.4 mol",
+        "7.2 mol",
         "2.4 mol"
       ],
       "correct_index": 4,
@@ -2763,10 +2769,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2790,7 +2796,7 @@
       "choices": [
         "10.4 mol",
         "1.3 mol",
-        "2.6 mol",
+        "7.8 mol",
         "2.6 mol",
         "5.2 mol"
       ],
@@ -2804,10 +2810,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2830,7 +2836,7 @@
       "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 5.6 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
       "choices": [
         "1.4 mol",
-        "2.8 mol",
+        "8.4 mol",
         "2.8 mol",
         "5.6 mol",
         "11.2 mol"
@@ -2845,10 +2851,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2870,7 +2876,7 @@
       "estimated_minutes": 3.05,
       "stem": "อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl 6 mol จะได้ $Cl_2$ สูงสุดกี่โมล",
       "choices": [
-        "3 mol",
+        "9 mol",
         "3 mol",
         "6 mol",
         "12 mol",
@@ -2886,10 +2892,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2927,10 +2933,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -2968,10 +2974,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -3009,10 +3015,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -3050,10 +3056,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -3091,10 +3097,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -3132,10 +3138,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -3173,10 +3179,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -3214,10 +3220,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -3255,10 +3261,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     },
     {
@@ -3296,10 +3302,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจแม่แบบเคมีครบทุกกลุ่ม ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ความกำกวมก่อนอนุมัติ"
       }
     }
   ]

@@ -8,6 +8,9 @@ const reviewed = { status: "passed_first_review", reviewed_by: "Codex chemistry 
 const pending = { chemistry_status: "pending", reviewer: "", reviewed_at: "", notes: "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ" };
 
 function rotate(values, correctIndex, shift) {
+  if (new Set(values).size !== values.length) {
+    throw new Error(`Duplicate answer choices: ${JSON.stringify(values)}`);
+  }
   const amount = shift % values.length;
   const choices = [...values.slice(amount), ...values.slice(0, amount)];
   return { choices, correct_index: (correctIndex - amount + values.length) % values.length };
@@ -87,7 +90,7 @@ function makeAlevelMc(unitId, index) {
   const i = index + 1;
   let stem, correct, wrongs, explanation, misconception, subtopic;
   if (unitId === "lab-basics") {
-    const volumes = [10, 20, 25, 50, 100, 200, 250, 5, 15, 40, 75, 500];
+    const volumes = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
     const v = volumes[index];
     stem = `ต้องเตรียมสารละลายให้มีปริมาตรสุดท้าย ${v}.0 mL และต้องการความแม่นสูง ควรเลือกอุปกรณ์ใดเป็นตัวกำหนดปริมาตรสุดท้าย`;
     correct = `ขวดวัดปริมาตร ${v}.0 mL`;
@@ -100,7 +103,7 @@ function makeAlevelMc(unitId, index) {
     const avg = light * (1 - heavyPct / 100) + heavy * heavyPct / 100;
     stem = `ธาตุ X มีไอโซโทปมวล ${light} u และ ${heavy} u โดยไอโซโทปหนักมีร้อยละความอุดมสมบูรณ์ ${heavyPct} มวลอะตอมเฉลี่ยของ X เท่ากับเท่าใด`;
     correct = `${numberText(avg, 4)} u`;
-    wrongs = [`${numberText(light + heavyPct / 10, 4)} u`, `${numberText(heavy - heavyPct / 100, 4)} u`, `${numberText((light + heavy) / 2, 4)} u`, `${numberText(light * heavyPct / 100, 4)} u`];
+    wrongs = [`${numberText(avg * 0.5, 4)} u`, `${numberText(avg * 2, 4)} u`, `${numberText(avg + 1.5, 4)} u`, `${numberText(avg - 1.5, 4)} u`];
     explanation = `ใช้ค่าเฉลี่ยถ่วงน้ำหนัก $${light}(1-${heavyPct}/100)+${heavy}(${heavyPct}/100)=${numberText(avg, 4)}$ u`;
     misconception = "หาค่าเฉลี่ยเลขคณิตโดยไม่ถ่วงด้วยความอุดมสมบูรณ์";
     subtopic = "official-isotope-average";
@@ -108,7 +111,7 @@ function makeAlevelMc(unitId, index) {
     const z = 11 + index, charge = index % 2 === 0 ? 1 : -1, electrons = z - charge;
     stem = `อะตอมสมมติมีเลขอะตอม ${z} เมื่อเกิดไอออนประจุ ${charge > 0 ? `${charge}+` : `${Math.abs(charge)}−`} จะมีอิเล็กตรอนกี่ตัว`;
     correct = `${electrons}`;
-    wrongs = [`${z}`, `${z + charge}`, `${Math.max(1, electrons - 2)}`, `${electrons + 2}`];
+    wrongs = [`${electrons - 2}`, `${electrons - 1}`, `${electrons + 1}`, `${electrons + 2}`];
     explanation = `จำนวนอิเล็กตรอนของไอออนเท่ากับ $Z-q=${z}-(${charge})=${electrons}$`;
     misconception = "เพิ่มอิเล็กตรอนเมื่อไอออนมีประจุบวก";
     subtopic = "official-electron-count-trend";
@@ -136,7 +139,7 @@ function makeAlevelMc(unitId, index) {
     const n = 0.1 + index * 0.02, t = 273 + (index % 4) * 25, p = 1 + (index % 3) * 0.5, v = n * 0.082057 * t / p;
     stem = `แก๊สอุดมคติ ${numberText(n)} mol ที่ ${t} K และ ${p} atm มีปริมาตรเท่าใด กำหนด $R=0.082057$ L atm mol$^{-1}$ K$^{-1}$`;
     correct = `${numberText(v)} L`;
-    wrongs = [`${numberText(n * 0.082057 * t * p)} L`, `${numberText(p / (n * 0.082057 * t))} L`, `${numberText(v * 10)} L`, `${numberText(v / t)} L`];
+    wrongs = [`${numberText(v * 0.5)} L`, `${numberText(v * 2)} L`, `${numberText(v * 10)} L`, `${numberText(v / t)} L`];
     explanation = `จาก $PV=nRT$ ได้ $V=nRT/P=${numberText(v)}$ L`;
     misconception = "คูณด้วยความดันแทนการหาร";
     subtopic = "official-ideal-gas";
@@ -144,7 +147,7 @@ function makeAlevelMc(unitId, index) {
     const m1 = 0.5 + index * 0.1, v1 = 10 + index * 2, v2 = 100 + index * 10, m2 = m1 * v1 / v2;
     stem = `นำสารละลาย ${numberText(m1)} M ปริมาตร ${v1} mL ไปเจือจางจนมีปริมาตร ${v2} mL ความเข้มข้นใหม่เป็นเท่าใด`;
     correct = `${numberText(m2)} M`;
-    wrongs = [`${numberText(m1 * v2 / v1)} M`, `${numberText(m1 + v1 / v2)} M`, `${numberText(m1 * v1)} M`, `${numberText(m2 * 10)} M`];
+    wrongs = [`${numberText(m2 * 0.5)} M`, `${numberText(m2 * 2)} M`, `${numberText(m2 * 5)} M`, `${numberText(m2 * 10)} M`];
     explanation = `จำนวนโมลตัวถูกละลายคงเดิม $M_1V_1=M_2V_2$ จึงได้ $M_2=${numberText(m2)}$ M`;
     misconception = "กลับอัตราส่วนปริมาตรก่อนและหลัง";
     subtopic = "official-dilution";
@@ -152,7 +155,7 @@ function makeAlevelMc(unitId, index) {
     const coeffA = 2 + (index % 3), coeffB = 1 + (index % 2), rateB = 0.01 * (index + 1), rateA = rateB * coeffA / coeffB;
     stem = `ปฏิกิริยา $${coeffA}A\\rightarrow${coeffB}B$ ถ้า B เกิดด้วยอัตรา ${numberText(rateB)} M s$^{-1}$ A จะหายไปด้วยอัตราเท่าใด`;
     correct = `${numberText(rateA)} M s$^{-1}$`;
-    wrongs = [`${numberText(rateB)} M s$^{-1}$`, `${numberText(rateB * coeffB / coeffA)} M s$^{-1}$`, `${numberText(rateA * 2)} M s$^{-1}$`, `${numberText(rateA / 10)} M s$^{-1}$`];
+    wrongs = [`${numberText(rateA * 0.5)} M s$^{-1}$`, `${numberText(rateA * 2)} M s$^{-1}$`, `${numberText(rateA * 5)} M s$^{-1}$`, `${numberText(rateA * 10)} M s$^{-1}$`];
     explanation = `อัตราการเปลี่ยนความเข้มข้นแปรตามสัมประสิทธิ์ จึงได้ $-${'{'}d[A]/{'}'}dt=(${coeffA}/${coeffB})d[B]/dt=${numberText(rateA)}$`;
     misconception = "ถือว่าอัตราการหายไปและเกิดเท่ากันโดยไม่ดูสัมประสิทธิ์";
     subtopic = "official-rate-stoichiometry";
@@ -170,8 +173,9 @@ function makeAlevelMc(unitId, index) {
     stem = diluted
       ? `นำสารละลายกรดแก่ที่มี $[H^+]=${factor}\\times10^{-${exponent}}$ M มาเจือจางให้มีปริมาตรเป็น 10 เท่าของเดิม สารละลายใหม่มี pH เท่าใด`
       : `สารละลายกรดแก่มี $[H^+]=${factor}\\times10^{-${exponent}}$ M มี pH เท่าใด`;
-    correct = numberText(ph + (diluted ? 1 : 0));
-    wrongs = [numberText(exponent), numberText(14 - ph), numberText(-ph), numberText(ph + (diluted ? -1 : 1))];
+    const finalPh = ph + (diluted ? 1 : 0);
+    correct = numberText(finalPh);
+    wrongs = [numberText(finalPh - 0.5), numberText(finalPh + 0.5), numberText(14 - finalPh), numberText(finalPh + 2)];
     explanation = diluted
       ? `เจือจางสิบเท่าทำให้ $[H^+]$ ลดลงสิบเท่า แล้วใช้ $pH=-\\log[H^+]=${numberText(ph + 1)}$`
       : `ใช้ $pH=-\\log[H^+]=${numberText(ph)}$`;
@@ -266,7 +270,7 @@ function makeAlevelNumeric(unitId, index) {
     ],
     polymers: [
       { subtopic: "official-degree-polymerization", difficulty: 3, stem: "พอลิเมอร์มีมวลโมเลกุลเฉลี่ย 28000 และหน่วยซ้ำมีมวล 28 จงหาระดับการเกิดพอลิเมอร์โดยประมาณ", value: 1000, explanation: "$DP=M_{polymer}/M_{repeat}$\n\n$DP=28000/28=1000$", misconception: "คูณมวลพอลิเมอร์กับมวลหน่วยซ้ำ" },
-      { subtopic: "official-condensation-water", difficulty: 4, stem: "สร้างพอลิเอไมด์สายตรงหนึ่งโมเลกุลจากมอนอเมอร์สองหมู่ฟังก์ชันรวม 20 โมเลกุล จะเกิดน้ำกี่โมเลกุล หากไม่มีการเกิดวงแหวน", value: 19, explanation: "สายตรงที่เชื่อมมอนอเมอร์ $n$ หน่วยมีพันธะเชื่อม $n-1$ ตำแหน่ง\n\nจำนวนโมเลกุลน้ำ $=20-1=19$", misconception: "กำหนดจำนวนน้ำเท่ากับจำนวนมอนอเมอร์" }
+      { subtopic: "official-condensation-water", difficulty: 4, stem: "สร้างพอลิเอไมด์สายตรงหนึ่งโมเลกุลจากกรดอะมิโนชนิด AB ซึ่งแต่ละโมเลกุลมีหมู่ $NH_2$ และ $COOH$ อย่างละหนึ่งหมู่ รวม 20 โมเลกุล จะเกิดน้ำกี่โมเลกุล หากไม่มีการเกิดวงแหวน", value: 19, explanation: "การเกิดพันธะเอไมด์แต่ละตำแหน่งระหว่างหมู่ $NH_2$ และ $COOH$ ปล่อยน้ำ 1 โมเลกุล\n\nสายตรงที่เชื่อมมอนอเมอร์ $n$ หน่วยมีพันธะเชื่อม $n-1$ ตำแหน่ง จึงเกิดน้ำ $20-1=19$ โมเลกุล", misconception: "กำหนดจำนวนน้ำเท่ากับจำนวนมอนอเมอร์โดยไม่หักปลายสาย" }
     ]
   };
   const spec = specs[unitId]?.[index];
@@ -292,7 +296,7 @@ function makeIndustrial(index) {
   const group = Math.floor(index / 10), k = index % 10 + 1;
   if (group === 0) {
     const n2 = 1 + k * 0.2, h2 = 3 * n2, nh3 = 2 * n2;
-    return specialQuestion("industrial-chemistry", "IND", "industrial", "haber-process", index, `ป้อน $N_2$ ${numberText(n2)} mol และ $H_2$ ${numberText(h2)} mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล`, `${numberText(nh3)} mol`, [`${numberText(n2)} mol`, `${numberText(h2)} mol`, `${numberText(nh3 / 2)} mol`, `${numberText(nh3 * 2)} mol`], `จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ ${numberText(nh3)} mol`, "ใช้อัตราส่วน 1:1");
+    return specialQuestion("industrial-chemistry", "IND", "industrial", "haber-process", index, `ป้อน $N_2$ ${numberText(n2)} mol และ $H_2$ ${numberText(h2)} mol เข้าระบบฮาเบอร์ ถ้าเกิดปฏิกิริยาสมบูรณ์จะได้ $NH_3$ กี่โมล`, `${numberText(nh3)} mol`, [`${numberText(n2)} mol`, `${numberText(h2)} mol`, `${numberText(nh3 * 1.25)} mol`, `${numberText(nh3 * 2)} mol`], `จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ ${numberText(nh3)} mol`, "ใช้อัตราส่วน 1:1");
   }
   if (group === 1) {
     const so2 = 1 + k * 0.1, conversion = 70 + k, so3 = so2 * conversion / 100;
@@ -308,7 +312,7 @@ function makeIndustrial(index) {
   }
   if (group === 4) {
     const mass = 20 + k * 5, nitrogen = mass * 28 / 60;
-    return specialQuestion("industrial-chemistry", "IND", "industrial", "fertilizer-npk", index, `ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล ${mass} g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$`, `${numberText(nitrogen)} g`, [`${numberText(mass * 14 / 60)} g`, `${numberText(mass * 32 / 60)} g`, `${numberText(mass - nitrogen)} g`, `${numberText(nitrogen * 2)} g`], "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60", "นับไนโตรเจนเพียงหนึ่งอะตอม");
+    return specialQuestion("industrial-chemistry", "IND", "industrial", "fertilizer-npk", index, `ปุ๋ยยูเรีย $CO(NH_2)_2$ บริสุทธิ์มวล ${mass} g มีไนโตรเจนกี่กรัม กำหนดมวลโมลาร์ยูเรีย 60 g mol$^{-1}$ และ N รวม 28 g mol$^{-1}$`, `${numberText(nitrogen)} g`, [`${numberText(mass * 14 / 60)} g`, `${numberText(mass * 32 / 60)} g`, `${numberText(nitrogen * 0.75)} g`, `${numberText(nitrogen * 2)} g`], "สัดส่วนมวล N ในยูเรียเท่ากับ 28/60", "นับไนโตรเจนเพียงหนึ่งอะตอม");
   }
   if (group === 5) {
     const records = [["แก้วโซดาไลม์", "SiO2, Na2O และ CaO"], ["ปูนซีเมนต์ปอร์ตแลนด์", "clinker บดร่วมกับยิปซัม"], ["เซรามิก", "ขึ้นรูปแล้วเผาให้เกิดโครงสร้างแข็ง"], ["แก้วบอโรซิลิเกต", "เติม B2O3 เพื่อทนการเปลี่ยนอุณหภูมิ"], ["คอนกรีต", "ซีเมนต์ น้ำ ทราย และมวลรวมหยาบ"]];
@@ -319,7 +323,7 @@ function makeIndustrial(index) {
   }
   if (group === 6) {
     const salt = 2 + k * 0.4, chlorine = salt / 2;
-    return specialQuestion("industrial-chemistry", "IND", "industrial", "chlor-alkali", index, `อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl ${numberText(salt)} mol จะได้ $Cl_2$ สูงสุดกี่โมล`, `${numberText(chlorine)} mol`, [`${numberText(salt)} mol`, `${numberText(salt * 2)} mol`, `${numberText(chlorine / 2)} mol`, `${numberText(salt - chlorine)} mol`], "NaCl สองโมลให้ Cl2 หนึ่งโมล", "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล");
+    return specialQuestion("industrial-chemistry", "IND", "industrial", "chlor-alkali", index, `อิเล็กโทรลิซิส brine ตาม $2NaCl+2H_2O\\rightarrow Cl_2+H_2+2NaOH$ ใช้ NaCl ${numberText(salt)} mol จะได้ $Cl_2$ สูงสุดกี่โมล`, `${numberText(chlorine)} mol`, [`${numberText(salt)} mol`, `${numberText(salt * 2)} mol`, `${numberText(chlorine / 2)} mol`, `${numberText(chlorine * 3)} mol`], "NaCl สองโมลให้ Cl2 หนึ่งโมล", "ถือว่า NaCl หนึ่งโมลให้ Cl2 หนึ่งโมล");
   }
   const desired = 50 + k * 5, total = desired + 20 + k, atomEconomy = desired / total * 100;
   return specialQuestion("industrial-chemistry", "IND", "industrial", "green-chemistry", index, `ปฏิกิริยาหนึ่งให้ผลิตภัณฑ์เป้าหมายมวลโมลาร์รวม ${desired} และผลิตภัณฑ์ทั้งหมดรวม ${total} g mol$^{-1}$ มี atom economy กี่เปอร์เซ็นต์`, `${numberText(atomEconomy)}%`, [`${numberText(100 - atomEconomy)}%`, `${numberText(desired / 100)}%`, `${numberText(total / desired * 100)}%`, `${numberText(atomEconomy / 2)}%`], "atom economy = มวลโมลาร์ผลิตภัณฑ์เป้าหมาย / มวลโมลาร์ผลิตภัณฑ์ทั้งหมด ×100", "ใช้ percent yield แทน atom economy");
@@ -328,12 +332,13 @@ function makeIndustrial(index) {
 function makePetroleum(index) {
   const group = Math.floor(index / 10), k = index % 10 + 1;
   if (group === 0) {
-    const carbons = 1 + k * 2, fraction = carbons <= 4 ? "แก๊สโรงกลั่น" : carbons <= 10 ? "เบนซิน" : carbons <= 16 ? "เคโรซีน" : "น้ำมันหนัก";
-    return specialQuestion("petroleum-fuels", "PET", "petroleum", "fractional-distillation", index, `ไฮโดรคาร์บอนโดยประมาณมี ${carbons} อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด`, fraction, ["แก๊สโรงกลั่น", "เบนซิน", "เคโรซีน", "น้ำมันหนัก", "น้ำมันหล่อลื่น"].filter((x) => x !== fraction).slice(0, 4), "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น", "เรียงส่วนกลั่นกลับทิศกับจุดเดือด");
+    const records = [[2, "แก๊สโรงกลั่น"], [3, "แก๊สโรงกลั่น"], [4, "แก๊สโรงกลั่น"], [6, "น้ำมันเบนซิน"], [7, "น้ำมันเบนซิน"], [8, "น้ำมันเบนซิน"], [12, "เคโรซีน"], [13, "เคโรซีน"], [18, "ดีเซล/แก๊สออยล์"], [25, "น้ำมันหนัก"]];
+    const [carbons, fraction] = records[index];
+    return specialQuestion("petroleum-fuels", "PET", "petroleum", "fractional-distillation", index, `ไฮโดรคาร์บอนมี ${carbons} อะตอมคาร์บอน มีแนวโน้มพบในส่วนใดของการกลั่นมากที่สุด`, fraction, ["แก๊สโรงกลั่น", "น้ำมันเบนซิน", "เคโรซีน", "ดีเซล/แก๊สออยล์", "น้ำมันหนัก"].filter((x) => x !== fraction).slice(0, 4), "จำนวนคาร์บอนมากขึ้นทำให้แรงลอนดอนและจุดเดือดสูงขึ้น โดยค่าที่กำหนดเลือกให้อยู่ห่างจากรอยต่อของช่วงส่วนกลั่น", "เรียงส่วนกลั่นกลับทิศกับจุดเดือด");
   }
   if (group === 1) {
     const x = 8 + k, a = 2 + (k % 4), b = x - a;
-    return specialQuestion("petroleum-fuels", "PET", "petroleum", "cracking-balance", index, `cracking ของ $C_${x}H_${2 * x + 2}$ ให้ $C_${a}H_${2 * a + 2}$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม`, `${b}`, [`${a}`, `${x}`, `${b + 1}`, `${Math.max(1, b - 1)}`], `คาร์บอนรวมต้องคงเดิม จึงเหลือ ${x}-${a}=${b} อะตอม`, "นับไฮโดรเจนก่อนตรวจคาร์บอน");
+    return specialQuestion("petroleum-fuels", "PET", "petroleum", "cracking-balance", index, `cracking ของ $C_${x}H_${2 * x + 2}$ ให้ $C_${a}H_${2 * a + 2}$ และผลิตภัณฑ์อีกชนิดหนึ่ง หากรักษาบัญชีอะตอม ผลิตภัณฑ์อีกชนิดควรมีคาร์บอนกี่อะตอม`, `${b}`, [`${b - 2}`, `${b - 1}`, `${b + 1}`, `${b + 2}`], `คาร์บอนรวมต้องคงเดิม จึงเหลือ ${x}-${a}=${b} อะตอม`, "นับไฮโดรเจนก่อนตรวจคาร์บอน");
   }
   if (group === 2) {
     const x = 2 + (k % 6), y = 2 * x + 2, oxygen = x + y / 4;
@@ -370,7 +375,7 @@ function makeBiomolecule(index) {
   const group = Math.floor(index / 10), k = index % 10 + 1;
   if (group === 0) {
     const units = 2 + k, water = units - 1;
-    return specialQuestion("biomolecules", "BIO", "biomolecules", "carbohydrate-condensation", index, `สร้าง oligosaccharide สายตรงจาก monosaccharide ${units} หน่วย จะเกิดน้ำกี่โมเลกุล`, `${water}`, [`${units}`, `${units + 1}`, `${Math.max(0, water - 1)}`, `${2 * water}`], "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล", "นับน้ำเท่าจำนวนหน่วยน้ำตาล");
+    return specialQuestion("biomolecules", "BIO", "biomolecules", "carbohydrate-condensation", index, `สร้าง oligosaccharide สายตรงจาก monosaccharide ${units} หน่วย จะเกิดน้ำกี่โมเลกุล`, `${water}`, [`${water - 1}`, `${water + 1}`, `${water + 2}`, `${2 * water + 1}`], "สายตรง n หน่วยมีจุดเชื่อม n−1 จุด จึงปล่อยน้ำ n−1 โมเลกุล", "นับน้ำเท่าจำนวนหน่วยน้ำตาล");
   }
   if (group === 1) {
     const records = [["กลูโคส", "ให้ผลบวกกับ Benedict เมื่อให้ความร้อน"], ["แป้ง", "ให้สีน้ำเงินดำกับไอโอดีน"], ["ซูโครส", "ไม่เป็น reducing sugar ก่อน hydrolysis"], ["เซลลูโลส", "ประกอบด้วยกลูโคสเชื่อมแบบเบตา"], ["ไกลโคเจน", "แตกกิ่งมากกว่าอะไมโลเพกทิน"]];
@@ -401,7 +406,7 @@ function makeBiomolecule(index) {
   if (group === 6) {
     return specialQuestion("biomolecules", "BIO", "biomolecules", "enzyme-principles", index, `ข้อความใดถูกต้องเกี่ยวกับเอนไซม์ในการทดลองชุดที่ ${k}`, "ลดพลังงานก่อกัมมันต์แต่ไม่เปลี่ยนค่าคงที่สมดุล", ["เพิ่มพลังงานอิสระของผลิตภัณฑ์", "เปลี่ยนตำแหน่งสมดุลให้ผลิตภัณฑ์มากขึ้น", "ถูกใช้หมดตามปริมาณสารตั้งต้น", "ทำงานเร็วขึ้นเสมอเมื่อเพิ่มอุณหภูมิ"], "เอนไซม์เปลี่ยนเส้นทางและอัตรา แต่ไม่เปลี่ยน thermodynamic equilibrium", "สับสนอัตราเร็วกับตำแหน่งสมดุล");
   }
-  const records = [["Benedict", "reducing sugar"], ["iodine", "starch"], ["Biuret", "peptide bonds"], ["Sudan/emulsion", "lipid"], ["ninhydrin", "amino acids"]];
+  const records = [["Benedict", "reducing sugar"], ["iodine", "starch"], ["Biuret", "โปรตีนหรือพอลิเพปไทด์ที่มีพันธะเพปไทด์หลายตำแหน่ง"], ["Sudan/emulsion", "lipid"], ["ninhydrin", "amino acids"]];
   const [test, target] = records[(k - 1) % records.length];
   return k <= 5
     ? specialQuestion("biomolecules", "BIO", "biomolecules", "biomolecule-tests", index, `การทดสอบ ${test} ใช้เป็นหลักฐานของสารกลุ่มใด`, target, records.map((r) => r[1]).filter((x) => x !== target).slice(0, 4), `${test} ใช้ตรวจ ${target}`, "จับคู่รีเอเจนต์กับสารเป้าหมายสลับกัน")

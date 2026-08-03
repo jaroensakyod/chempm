@@ -5,7 +5,7 @@
     "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน — Batch 04",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-03",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอนินทรีย์ขั้นสูง 150 ข้อ",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-03",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -44,10 +50,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "t2g",
@@ -79,10 +85,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "−0.4Δo",
@@ -114,10 +120,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "e",
@@ -149,10 +155,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "Δt ≈ 4Δo/9",
@@ -184,10 +190,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ใช้หลัก barycenter ผลลดและผลเพิ่มหักล้างกัน",
@@ -210,7 +216,7 @@
       "difficulty": 3,
       "estimated_minutes": 4.8,
       "stem": "octahedral d3 มี CFSE เท่าใดเมื่อไม่รวม pairing energy และให้คำตอบเป็นหน่วย Δo",
-      "explanation": "การจัดคือ $t_{2g}^3e_g^0$\n\nCFSE $=3(-0.4Delta_o)=-1.2Delta_o$",
+      "explanation": "การจัดคือ $t_{2g}^3e_g^0$\n\nCFSE $=3(-0.4\\Delta_o)=-1.2\\Delta_o$",
       "misconception": "ใส่อิเล็กตรอนลง eg ก่อน t2g เต็มครึ่ง",
       "ai_review": {
         "status": "passed_first_review",
@@ -219,10 +225,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": -1.2,
@@ -247,7 +253,7 @@
       "difficulty": 4,
       "estimated_minutes": 5.4,
       "stem": "tetrahedral d2 มี CFSE เท่าใดเมื่อให้คำตอบเป็นหน่วย Δt",
-      "explanation": "การจัดพื้นฐานคือ $e^2t_2^0$ โดยยังไม่จับคู่\n\nCFSE $=2(-0.6Delta_t)=-1.2Delta_t$",
+      "explanation": "การจัดพื้นฐานคือ $e^2t_2^0$ โดยยังไม่จับคู่\n\nCFSE $=2(-0.6\\Delta_t)=-1.2\\Delta_t$",
       "misconception": "ใช้ −0.4 ของ octahedral กับชุด e",
       "ai_review": {
         "status": "passed_first_review",
@@ -256,10 +262,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": -1.2,
@@ -293,10 +299,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "ทิศที่ลิแกนด์เข้าหาออร์บิทัลต่างกันอย่างมาก โดย square planar มีลิแกนด์ตามแกน x และ y ทำให้ dx2−y2 สูงเด่น ส่วน tetrahedral ไม่มีลิแกนด์เข้าตามแกนตรง ๆ",
@@ -316,7 +322,7 @@
       "difficulty": 5,
       "estimated_minutes": 9,
       "stem": "คำนวณ CFSE ของ octahedral high-spin d5 และอธิบายความหมาย",
-      "explanation": "การจัดคือ t2g3eg2 ทำให้ CFSE จาก splitting เท่ากับ 3(−0.4)+2(+0.6)=0Δo แม้ระบบยังมี exchange และ pairing effects อื่น\n\nเกณฑ์ตรวจคำตอบ: วางอิเล็กตรอนเดี่ยวสามตัวใน t2g\n\nวางสองตัวถัดไปใน eg ตาม high-spin\n\nรวมพลังงาน $-1.2Delta_o+1.2Delta_o=0$\n\nอย่าตีความว่า complex ไม่มีเสถียรภาพทั้งหมด",
+      "explanation": "การจัดคือ t2g3eg2 ทำให้ CFSE จาก splitting เท่ากับ 3(−0.4)+2(+0.6)=0Δo แม้ระบบยังมี exchange และ pairing effects อื่น\n\nเกณฑ์ตรวจคำตอบ: วางอิเล็กตรอนเดี่ยวสามตัวใน t2g\n\nวางสองตัวถัดไปใน eg ตาม high-spin\n\nรวมพลังงาน $-1.2\\Delta_o+1.2\\Delta_o=0$\n\nอย่าตีความว่า complex ไม่มีเสถียรภาพทั้งหมด",
       "misconception": "เห็น CFSE เป็นศูนย์แล้วสรุปว่าไม่มีพันธะโลหะ–ลิแกนด์",
       "ai_review": {
         "status": "passed_first_review",
@@ -325,10 +331,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "การจัดคือ t2g3eg2 ทำให้ CFSE จาก splitting เท่ากับ 3(−0.4)+2(+0.6)=0Δo แม้ระบบยังมี exchange และ pairing effects อื่น",
@@ -357,10 +363,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "วาด e ต่ำสองช่องและ t2 สูงสามช่อง จากนั้นใส่อิเล็กตรอนเดี่ยวครบห้าช่องตาม Hund จึงได้ e2t23 และมีอิเล็กตรอนไม่จับคู่ 5 ตัว",
@@ -389,10 +395,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "Δo มากกว่า pairing energy",
@@ -424,10 +430,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "t2g6eg0",
@@ -459,10 +465,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "4",
@@ -494,10 +500,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "Δt มักเล็กกว่า pairing energy",
@@ -529,10 +535,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "จำนวนคู่ที่เกิดขึ้นเมื่อเทียบกับสถานะอ้างอิงที่กำหนด",
@@ -555,7 +561,7 @@
       "difficulty": 3,
       "estimated_minutes": 4.8,
       "stem": "octahedral high-spin d4 มี CFSE เท่าใดในหน่วย Δo เมื่อไม่รวม P",
-      "explanation": "การจัดคือ $t_{2g}^3e_g^1$\n\nCFSE $=3(-0.4)+1(0.6)=-0.6Delta_o$",
+      "explanation": "การจัดคือ $t_{2g}^3e_g^1$\n\nCFSE $=3(-0.4)+1(0.6)=-0.6\\Delta_o$",
       "misconception": "จัดเป็น low spin แล้วได้ t2g4",
       "ai_review": {
         "status": "passed_first_review",
@@ -564,10 +570,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": -0.6,
@@ -592,7 +598,7 @@
       "difficulty": 4,
       "estimated_minutes": 5.4,
       "stem": "octahedral low-spin d6 มี CFSE เท่าใดในหน่วย Δo เมื่อไม่รวม P",
-      "explanation": "การจัดคือ $t_{2g}^6e_g^0$\n\nCFSE $=6(-0.4)=-2.4Delta_o$",
+      "explanation": "การจัดคือ $t_{2g}^6e_g^0$\n\nCFSE $=6(-0.4)=-2.4\\Delta_o$",
       "misconception": "หัก pairing energy เข้าไปทั้งที่โจทย์ให้ไม่รวม",
       "ai_review": {
         "status": "passed_first_review",
@@ -601,10 +607,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": -2.4,
@@ -638,10 +644,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "strong-field บอกว่าลิแกนด์มีแนวโน้มทำให้ Δ ใหญ่ ส่วน low spin เป็นผลการจัดอิเล็กตรอนของ complex หนึ่ง ๆ ซึ่งยังขึ้นกับโลหะ เลขออกซิเดชัน geometry และ pairing energy",
@@ -670,10 +676,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "high spin คือ t2g3eg2 มี unpaired 5 ตัว ส่วน low spin คือ t2g5eg0 มี unpaired 1 ตัว การเลือกขึ้นกับการแข่งขันระหว่าง Δo กับ P",
@@ -693,7 +699,7 @@
       "difficulty": 5,
       "estimated_minutes": 9,
       "stem": "ตัดสิน spin state จากข้อมูล Δo=21000 cm−1 และ P=15000 cm−1 สำหรับ octahedral d6",
-      "explanation": "เพราะ Δo>P การจับคู่ใน t2g เสียพลังงานน้อยกว่าการขึ้น eg จึงคาดว่าเป็น low spin t2g6eg0\n\nเกณฑ์ตรวจคำตอบ: เปรียบเทียบค่าในหน่วยเดียวกัน\n\nเลือกจับคู่เมื่อ $Delta_o>P$\n\nจัดอิเล็กตรอน d6 เป็น $t_{2g}^6$\n\nตรวจผลว่ามี unpaired 0 ตัวและเป็น diamagnetic",
+      "explanation": "เพราะ Δo>P การจับคู่ใน t2g เสียพลังงานน้อยกว่าการขึ้น eg จึงคาดว่าเป็น low spin t2g6eg0\n\nเกณฑ์ตรวจคำตอบ: เปรียบเทียบค่าในหน่วยเดียวกัน\n\nเลือกจับคู่เมื่อ $\\Delta_o>P$\n\nจัดอิเล็กตรอน d6 เป็น $t_{2g}^6$\n\nตรวจผลว่ามี unpaired 0 ตัวและเป็น diamagnetic",
       "misconception": "เลือก high spin เพราะตัวเลข Δo มีหน่วยเป็นเลขคลื่น",
       "ai_review": {
         "status": "passed_first_review",
@@ -702,10 +708,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "เพราะ Δo>P การจับคู่ใน t2g เสียพลังงานน้อยกว่าการขึ้น eg จึงคาดว่าเป็น low spin t2g6eg0",

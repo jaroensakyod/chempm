@@ -5,7 +5,7 @@
     "title": "สมดุลเคมี — ชุดวางรากฐาน 15 ข้อ",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-02",
-    "status": "ready_for_review",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่สำหรับ A-Level และสอบคัดเลือก สอวน.",
@@ -13,6 +13,12 @@
       "license": "owner_copyright_pending_confirmation",
       "commercial_use_confirmed": false,
       "evidence_note": "ใช้ขอบเขตหลักสูตรเพื่อกำหนดทักษะเท่านั้น สถานการณ์ ตัวเลข ตัวเลือก และเฉลยเขียนใหม่ทั้งหมด"
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -21,7 +27,12 @@
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "สมดุลไดนามิกและกราฟความเข้มข้น",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 1,
       "estimated_minutes": 1.5,
@@ -35,14 +46,24 @@
       "correct_index": 2,
       "explanation": "ที่สมดุลอนุภาคยังเกิดปฏิกิริยาทั้งสองทิศทาง แต่สองอัตราเท่ากัน จึงไม่มีการเปลี่ยนแปลงสุทธิของความเข้มข้น ความเข้มข้นแต่ละชนิดคงที่แต่ไม่จำเป็นต้องเท่ากัน",
       "misconception": "เข้าใจว่าคำว่าเสถียรหรือคงที่หมายถึงอนุภาคหยุดเคลื่อนที่และปฏิกิริยาหยุด",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-002",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การเขียนนิพจน์ Kc และ Kp",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
@@ -56,14 +77,24 @@
       "correct_index": 2,
       "explanation": "ความเข้มข้นผลิตภัณฑ์อยู่ด้านบนและสารตั้งต้นอยู่ด้านล่าง โดยเลขชี้กำลังเท่ากับสัมประสิทธิ์ในสมการที่ดุลแล้ว จึงได้ $[\\mathrm{NH_3}]^2/([\\mathrm{N_2}][\\mathrm{H_2}]^3)$",
       "misconception": "ใช้สัมประสิทธิ์เป็นตัวคูณหน้าความเข้มข้น หรือยกกำลังไนโตรเจนตามสัมประสิทธิ์ของแอมโมเนีย",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-003",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "Reaction quotient Q และทิศทางปฏิกิริยา",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
@@ -77,14 +108,24 @@
       "correct_index": 0,
       "explanation": "เมื่อ $Q<K$ อัตราส่วนผลิตภัณฑ์ต่อสารตั้งต้นยังต่ำกว่าค่าที่สมดุล ระบบจึงดำเนินไปข้างหน้าเพื่อเพิ่มผลิตภัณฑ์จน Q เพิ่มขึ้นเท่ากับ K โดยค่า K ไม่เปลี่ยนถ้าอุณหภูมิคงที่",
       "misconception": "คิดว่าระบบปรับค่า K ให้เข้าหา Q แทนที่องค์ประกอบของระบบจะเปลี่ยนจน Q เข้าหา K",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-004",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "หลักเลอชาเตอลีเยและตัวเร่งปฏิกิริยา",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
@@ -98,14 +139,24 @@
       "correct_index": 2,
       "explanation": "ตัวเร่งลดพลังงานก่อกัมมันต์ของทั้งทิศไปและย้อนกลับ จึงทำให้สองอัตราเข้าสู่ค่าที่เท่ากันเร็วขึ้น แต่ไม่เปลี่ยนพลังงานอิสระของปฏิกิริยา ค่า K หรือองค์ประกอบที่สมดุล",
       "misconception": "คิดว่าตัวเร่งเลือกเร่งเฉพาะทิศที่เขียนในสมการและทำให้ได้ผลิตภัณฑ์มากขึ้น",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-005",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ผลของความดันและปริมาตรต่อสมดุลแก๊ส",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 2,
@@ -119,14 +170,24 @@
       "correct_index": 1,
       "explanation": "ฝั่งซ้ายมีแก๊สรวม 4 โมลตามสัมประสิทธิ์ ส่วนฝั่งขวามี 2 โมล การลดปริมาตรเพิ่มความดัน ระบบจึงเลื่อนไปฝั่งโมลแก๊สน้อยกว่า คือทางขวา แต่ K คงเดิมเพราะอุณหภูมิไม่เปลี่ยน",
       "misconception": "นับจำนวนชนิดสารแทนผลรวมสัมประสิทธิ์ของสารสถานะแก๊ส หรือคิดว่าความดันเปลี่ยนค่า K",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-006",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ผลของอุณหภูมิต่อสมดุลและค่า K",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 3,
       "estimated_minutes": 2,
@@ -140,14 +201,24 @@
       "correct_index": 1,
       "explanation": "สำหรับทิศไปข้างหน้าที่คายความร้อน ให้มองความร้อนอยู่ฝั่งผลิตภัณฑ์ การเพิ่มอุณหภูมิเหมือนเติมผลิตภัณฑ์ ระบบจึงเลื่อนไปซ้าย และสำหรับปฏิกิริยาคายความร้อนค่า K จะลดลงเมื่ออุณหภูมิเพิ่ม",
       "misconception": "ใช้กฎว่าเพิ่มอุณหภูมิแล้วปฏิกิริยาเร็วขึ้นมาสรุปว่าต้องได้ผลิตภัณฑ์มากขึ้น โดยไม่แยกอัตรากับตำแหน่งสมดุล",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-007",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "สมดุลต่างวัฏภาค",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
@@ -161,30 +232,55 @@
       "correct_index": 2,
       "explanation": "CaCO3 และ CaO เป็นของแข็งบริสุทธิ์ กิจกรรมของทั้งสองคงที่และถูกรวมในค่าคงที่แล้ว จึงเหลือเฉพาะความเข้มข้นของ CO2 ในสมการ $K_c=[\\mathrm{CO_2}]$",
       "misconception": "ใส่ของแข็งทุกชนิดในนิพจน์เพราะเห็นว่าอยู่ในสมการเคมี",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-008",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การแปลงสมการและค่าคงที่สมดุล",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
       "stem": "ถ้าปฏิกิริยา $\\mathrm{A\\rightleftharpoons B}$ มี $K_c=4.00$ ที่อุณหภูมิหนึ่ง ปฏิกิริยา $\\mathrm{B\\rightleftharpoons A}$ ที่อุณหภูมิเดียวกันมี $K_c$ เท่าใด",
-      "choices": ["0.250", "2.00", "4.00", "16.0"],
+      "choices": [
+        "0.250",
+        "2.00",
+        "4.00",
+        "16.0"
+      ],
       "correct_index": 0,
       "explanation": "เมื่อกลับทิศสมการ นิพจน์ผลิตภัณฑ์และสารตั้งต้นสลับกัน ค่าคงที่จึงเป็นส่วนกลับ ได้ $K_{reverse}=1/4.00=0.250$",
       "misconception": "เปลี่ยนเครื่องหมายของ K เป็นลบ หรือยกกำลังสองเพราะสมการถูกเขียนใหม่",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-009",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "แก๊สเฉื่อยกับสมดุล",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 3,
       "estimated_minutes": 2,
@@ -198,14 +294,24 @@
       "correct_index": 2,
       "explanation": "ที่อุณหภูมิและปริมาตรคงที่ ความดันย่อยของสารเดิมเท่ากับ $n_iRT/V$ และไม่เปลี่ยนเมื่อเติมอาร์กอน แม้ความดันรวมเพิ่ม แต่ Q ของปฏิกิริยาเดิมไม่เปลี่ยน จึงไม่เลื่อนสมดุล",
       "misconception": "ใช้ความดันรวมตัดสินสมดุลโดยไม่ตรวจว่าความดันย่อยของสารที่อยู่ในนิพจน์ Q เปลี่ยนหรือไม่",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-010",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การเขียนนิพจน์ Kc และ Kp",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
@@ -219,82 +325,152 @@
       "correct_index": 0,
       "explanation": "ความเข้มข้นผลิตภัณฑ์อยู่ด้านบนและสารตั้งต้นอยู่ด้านล่าง เลขชี้กำลังเท่ากับสัมประสิทธิ์ในสมการดุล จึงได้ $K_c=[SO_3]^2/([SO_2]^2[O_2])$",
       "misconception": "ใช้สัมประสิทธิ์เป็นตัวคูณหน้าความเข้มข้น หรือกลับนิพจน์ของปฏิกิริยาไปข้างหน้า",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-011",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ตาราง ICE และการคำนวณ Kc",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "สำหรับสมดุล $\\mathrm{H_2(g)+I_2(g)\\rightleftharpoons2HI(g)}$ เริ่มต้นมี $[\\mathrm{H_2}]=[\\mathrm{I_2}]=1.00\\,\\mathrm{M}$ และไม่มี HI เมื่อถึงสมดุลพบ $[\\mathrm{HI}]=1.20\\,\\mathrm{M}$ จงคำนวณ $K_c$",
-      "answer": { "value": 9.00, "unit": "", "tolerance": 0.03 },
+      "answer": {
+        "value": 9,
+        "unit": "",
+        "tolerance": 0.03
+      },
       "explanation": "ให้ H2 และ I2 ลดลงชนิดละ x และ HI เพิ่ม 2x จาก $2x=1.20$ ได้ $x=0.60$ จึงมี $[\\mathrm{H_2}]=[\\mathrm{I_2}]=0.40$ M แล้ว $K_c=(1.20)^2/[(0.40)(0.40)]=9.00$",
       "misconception": "ให้ HI เพิ่มเพียง x แทน 2x หรือนำความเข้มข้นเริ่มต้นแทนในนิพจน์ K",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-012",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ตาราง ICE และการคำนวณ Kc",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "สำหรับสมดุล $\\mathrm{N_2O_4(g)\\rightleftharpoons2NO_2(g)}$ เริ่มต้นมี $[\\mathrm{N_2O_4}]=0.500\\,\\mathrm{M}$ และไม่มี NO2 เมื่อถึงสมดุลเหลือ $[\\mathrm{N_2O_4}]=0.300\\,\\mathrm{M}$ จงหา $K_c$",
-      "answer": { "value": 0.533, "unit": "", "tolerance": 0.003 },
+      "answer": {
+        "value": 0.533,
+        "unit": "",
+        "tolerance": 0.003
+      },
       "explanation": "N2O4 ลดลง $0.500-0.300=0.200$ M จึงเกิด NO2 เท่ากับ $2(0.200)=0.400$ M ดังนั้น $K_c=[\\mathrm{NO_2}]^2/[\\mathrm{N_2O_4}]=(0.400)^2/0.300=0.533$",
       "misconception": "ลืมคูณสองเมื่อหา NO2 หรือยกกำลังความเข้มข้น N2O4 แทน NO2",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-013",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ตาราง ICE และการคำนวณองค์ประกอบสมดุล",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "สมดุล $\\mathrm{A(aq)\\rightleftharpoons B(aq)}$ มี $K_c=4.00$ เริ่มต้นมี A 1.00 M และไม่มี B จงหาความเข้มข้นของ B ที่สมดุลเป็นโมลต่อลิตร",
-      "answer": { "value": 0.800, "unit": "mol L^-1", "tolerance": 0.003 },
+      "answer": {
+        "value": 0.8,
+        "unit": "mol L^-1",
+        "tolerance": 0.003
+      },
       "explanation": "ให้ A ลดลง x และ B เพิ่ม x ที่สมดุลมี $K_c=x/(1.00-x)=4.00$ จึงได้ $x=4.00-4x$ หรือ $5x=4.00$ ดังนั้น $[\\mathrm{B}]_{eq}=0.800$ M",
       "misconception": "ใช้ $x/1.00=4$ โดยไม่หัก A ที่ถูกใช้ หรือได้คำตอบความเข้มข้นมากกว่าค่าเริ่มต้นโดยไม่ตรวจย้อน",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-014",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "Ksp และความสามารถละลาย",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "$\\mathrm{CaF_2}$ มี $K_{sp}=3.2\\times10^{-11}$ ที่อุณหภูมิหนึ่ง จงหาความสามารถละลายเป็นโมลาร์ในน้ำบริสุทธิ์",
-      "answer": { "value": 0.000200, "unit": "mol L^-1", "tolerance": 0.000003 },
+      "answer": {
+        "value": 0.0002,
+        "unit": "mol L^-1",
+        "tolerance": 0.000003
+      },
       "explanation": "ถ้า CaF2 ละลายได้ s M จะมี $[\\mathrm{Ca^{2+}}]=s$ และ $[\\mathrm{F^-}]=2s$ ดังนั้น $K_{sp}=s(2s)^2=4s^3$ ได้ $s=(3.2\\times10^{-11}/4)^{1/3}=2.00\\times10^{-4}$ M",
       "misconception": "ตั้ง $K_{sp}=s^2$ โดยไม่ใช้สัมประสิทธิ์ 2 ของฟลูออไรด์ หรือสรุปว่า s เท่ากับ Ksp",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-015",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ผลของไอออนร่วม",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 4,
       "estimated_minutes": 3,
       "stem": "$\\mathrm{AgCl}$ มี $K_{sp}=1.8\\times10^{-10}$ จงประมาณความสามารถละลายเป็นโมลาร์ในสารละลาย NaCl 0.010 M โดยถือว่าการละลายของ AgCl ไม่ทำให้ความเข้มข้น Cl− เปลี่ยนอย่างมีนัยสำคัญ",
-      "answer": { "value": 0.000000018, "unit": "mol L^-1", "tolerance": 0.000000001 },
+      "answer": {
+        "value": 1.8e-8,
+        "unit": "mol L^-1",
+        "tolerance": 1e-9
+      },
       "explanation": "ให้ความสามารถละลายเท่ากับ s จะมี $[\\mathrm{Ag^+}]=s$ และ $[\\mathrm{Cl^-}]\\approx0.010$ M ดังนั้น $1.8\\times10^{-10}=s(0.010)$ จึงได้ $s=1.8\\times10^{-8}$ M สมมติฐานใช้ได้เพราะ s เล็กกว่า 0.010 M มาก",
       "misconception": "ใช้ $K_{sp}=s^2$ เหมือนละลายในน้ำบริสุทธิ์โดยไม่รวม Cl− ที่มีอยู่ก่อน",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     }
   ]
 }

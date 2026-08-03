@@ -6,6 +6,31 @@ const LEVELS=[1,2,2,3,3,3,4,4,5,5];
 const m=(stem,choices,correct,explanation,misconception)=>({stem,choices,correct,explanation,misconception});
 const n=(stem,value,unit,explanation,misconception,tolerance=.02)=>({stem,value,unit,tolerance,explanation,misconception});
 const s=(stem,answer,explanation,misconception)=>({stem,answer,explanation,misconception}), w=s;
+
+// Ordinary JavaScript strings consume sequences such as \t, \r and \n before
+// KaTeX sees them. Restore those control-character sequences and common bare
+// commands inside math spans before writing the intake JSON.
+function repairMathSegment(segment){
+  return segment
+    .replace(/(?<!\\)Delta(?=_)/g,"\\Delta")
+    .replace(/(?<!\\)alpha(?=_)/g,"\\alpha")
+    .replace(/\x09imes/g,"\\times")
+    .replace(/\x09ilde/g,"\\tilde")
+    .replace(/\x0Dightleftharpoons/g,"\\rightleftharpoons")
+    .replace(/\x0Dightarrow/g,"\\rightarrow")
+    .replace(/\x0Au(?=\s*[{(_]|\b)/g,"\\nu")
+    .replace(/\x0Crac/g,"\\frac")
+    .replace(/\x08eta/g,"\\beta")
+    .replace(/(?<!\\)\b(mathrm|mathbf|mathit|text|frac|dfrac|sqrt|sum|Delta|lambda|rho|theta|beta|alpha|mu|nu|tilde|cdot|times|approx|left|right|quad|ln|log|circ)(?=\s*[{(_]|\b)/g,"\\$1")
+    .replace(/(?<!\\)%/g,"\\%")
+    .replace(/\\mathrm\{([^}]*)\}/g,(_,inner)=>`\\mathrm{${inner.replaceAll(",","\\,")}}`);
+}
+function repairLatex(value){
+  if(typeof value==="string")return value.split("$").map((part,index)=>index%2?repairMathSegment(part):part).join("$");
+  if(Array.isArray(value))return value.map(repairLatex);
+  if(value&&typeof value==="object")return Object.fromEntries(Object.entries(value).map(([key,item])=>[key,repairLatex(item)]));
+  return value;
+}
 const sets=[
  {id:"periodic-inorganic-trends",label:"แนวโน้มอนินทรีย์และสมบัติกรด–เบสของออกไซด์",items:[
   m("เมื่อเคลื่อนจากซ้ายไปขวาในคาบเดียวกัน ออกไซด์โดยทั่วไปเปลี่ยนแนวโน้มอย่างไร",["เบส → amphoteric → กรด","กรด → เบส","เป็นกลางทั้งหมด","เบสแรงขึ้นตลอด"],0,"ความเป็นโลหะลดลงและพันธะกับออกซิเจนมีลักษณะโคเวเลนต์มากขึ้น ออกไซด์จึงเปลี่ยนจากเบสผ่าน amphoteric ไปเป็นกรด","ใช้ชนิดธาตุเพียงตัวเดียวสรุปทุกคาบโดยไม่ดูข้อยกเว้น"),
@@ -190,7 +215,7 @@ const sets=[
  // __MORE_SETS__
 ];
 const questions=[];
-for(const set of sets)set.items.forEach((item,i)=>{const response_type=TYPES[i],difficulty=LEVELS[i];const q={id:"INO-"+String(questions.length+1).padStart(3,"0"),unit_id:"inorganic-advanced",topic:"สารประกอบเชิงซ้อน",blueprint_subtopic_id:set.id,subtopic:set.label,tracks:["posn_camp"],response_type,difficulty,estimated_minutes:response_type==="multiple_choice"?2+difficulty*.4:response_type==="numeric"?3+difficulty*.6:response_type==="short_answer"?5:9,stem:item.stem,explanation:response_type==="written_solution"?item.answer+"\n\nเกณฑ์ตรวจคำตอบ: "+item.explanation:item.explanation,misconception:item.misconception,ai_review:{status:"passed_first_review",reviewed_by:"Codex chemistry QA",reviewed_at:"2026-08-03",final_owner_approval_required:true},review:{chemistry_status:"pending",reviewer:"",reviewed_at:"",notes:"Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"}};if(response_type==="multiple_choice"){q.choices=item.choices;q.correct_index=item.correct;}else if(response_type==="numeric"){q.answer={value:item.value,unit:item.unit,tolerance:item.tolerance};q.verification={kind:"literal",value:item.value};}else q.answer={value:item.answer,unit:""};questions.push(q);});
+for(const set of sets)set.items.forEach((item,i)=>{const response_type=TYPES[i],difficulty=LEVELS[i];const q={id:"INO-"+String(questions.length+1).padStart(3,"0"),unit_id:"inorganic-advanced",topic:"สารประกอบเชิงซ้อน",blueprint_subtopic_id:set.id,subtopic:set.label,tracks:["posn_camp"],response_type,difficulty,estimated_minutes:response_type==="multiple_choice"?2+difficulty*.4:response_type==="numeric"?3+difficulty*.6:response_type==="short_answer"?5:9,stem:item.stem,explanation:response_type==="written_solution"?item.answer+"\n\nเกณฑ์ตรวจคำตอบ: "+item.explanation:item.explanation,misconception:item.misconception,ai_review:{status:"passed_first_review",reviewed_by:"Codex chemistry QA",reviewed_at:"2026-08-03",final_owner_approval_required:true},review:{chemistry_status:"pending",reviewer:"",reviewed_at:"",notes:"Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"}};if(response_type==="multiple_choice"){q.choices=item.choices;q.correct_index=item.correct;}else if(response_type==="numeric"){q.answer={value:item.value,unit:item.unit,tolerance:item.tolerance};q.verification={kind:"literal",value:item.value};}else q.answer={value:item.answer,unit:""};questions.push(repairLatex(q));});
 if(questions.length!==150)throw new Error("expected 150 questions, got "+questions.length);
 for(let batch=0;batch<8;batch+=1){const id="2026-08-03-inorganic-advanced-b"+String(batch+1).padStart(2,"0"),start=batch*20,end=Math.min(start+20,questions.length);const payload={schema_version:1,batch:{id,title:"เคมีอนินทรีย์และสารประกอบเชิงซ้อน — Batch "+String(batch+1).padStart(2,"0"),created_by:"CHEM P'M content pipeline",created_at:"2026-08-03",status:"ai_reviewed_pending_owner",source:{kind:"original",label:"โจทย์แต่งใหม่ตาม Blueprint เคมีอนินทรีย์ขั้นสูง 150 ข้อ",reference_url:"",license:"owner_copyright_pending_confirmation",commercial_use_confirmed:false,evidence_note:"สถานการณ์ สูตรสาร ตัวเลข ตัวเลือก และเฉลยเขียนใหม่ ใช้หลักเคมีอนินทรีย์มาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"},ai_review:{status:"passed_first_review",reviewed_by:"Codex chemistry QA",reviewed_at:"2026-08-03",final_owner_approval_required:true}},questions:questions.slice(start,end)};fs.writeFileSync(path.join(OUT,id+".intake.json"),JSON.stringify(payload,null,2)+"\n","utf8");}
 console.log("created 8 inorganic batches with "+questions.length+" original questions");
