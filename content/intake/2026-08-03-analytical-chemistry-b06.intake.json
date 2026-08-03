@@ -5,7 +5,7 @@
     "title": "เคมีวิเคราะห์เชิงปริมาณ — Batch 06",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-03",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีวิเคราะห์ 120 ข้อ",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-03",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -44,10 +50,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ความต่างศักย์ที่กระแสแทบเป็นศูนย์",
@@ -79,10 +85,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ศักย์คงที่และไม่ขึ้นกับ analyte ภายใต้การใช้งาน",
@@ -114,10 +120,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ลอการิทึมของ activity หรือ reaction quotient",
@@ -149,10 +155,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ทำให้ ionic strength และสภาวะ matrix ของมาตรฐานกับตัวอย่างใกล้กัน",
@@ -184,10 +190,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "membrane เสื่อม สกปรก สภาวะไม่คงที่ หรือ calibration ผิด",
@@ -219,10 +225,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 377.6,
@@ -256,10 +262,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 0.01,
@@ -293,10 +299,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "concentration คือปริมาณต่อปริมาตร ส่วน activity คือความเข้มข้นเชิงประสิทธิผลที่รวม interaction ของไอออนผ่าน activity coefficient",
@@ -325,10 +331,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "เตรียมมาตรฐานครอบคลุมช่วง เติม TISAB เท่ากัน สอบเทียบ E กับ log concentration ตรวจ slope แล้ววัดตัวอย่างและ QC",
@@ -357,10 +363,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "ตรวจเวลาเข้าสมดุล อุณหภูมิ การกวน junction อุดตัน membrane สกปรก ionic strength และ carryover",
@@ -389,10 +395,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "certified reference material หรือ spike recovery ที่เหมาะสม",
@@ -424,10 +430,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ทำซ้ำภายใต้เงื่อนไขที่กำหนดและรายงาน SD หรือ RSD",
@@ -459,10 +465,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "LOD เน้นตรวจพบ ส่วน LOQ ต้องหาปริมาณได้ด้วยคุณภาพที่ยอมรับ",
@@ -494,10 +500,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "หยุดประเมินผลตัวอย่าง ตรวจสาเหตุและแก้ก่อนปล่อยผล",
@@ -529,10 +535,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ผลจากการเปลี่ยนพารามิเตอร์เล็กน้อยอย่างตั้งใจ",
@@ -564,10 +570,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 90,
@@ -601,10 +607,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 2.5,
@@ -638,10 +644,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "validation พิสูจน์ว่าวิธีเหมาะกับวัตถุประสงค์ก่อนใช้งาน ส่วน routine QC เฝ้าระวังว่าวิธียังอยู่ในการควบคุมระหว่างงานประจำ",
@@ -670,10 +676,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "กำหนด intended use และเกณฑ์ล่วงหน้า แล้วประเมิน selectivity linearity range accuracy precision LOD/LOQ robustness และ measurement uncertainty",
@@ -702,10 +708,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "ถือเป็นสัญญาณเตือนของ drift ควรใช้กฎแนวโน้ม ตรวจ calibration reagent และเครื่องมือก่อนเกิด out-of-control",

@@ -5,7 +5,7 @@
     "title": "กรด–เบส — Batch 04 ข้อ 061–080",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-02",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint กรด–เบส 120 ข้อ",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-02",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -46,10 +52,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -86,10 +92,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -126,10 +132,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -165,10 +171,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -205,10 +211,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -235,7 +241,7 @@
       "difficulty": 3,
       "estimated_minutes": 3.95,
       "stem": "กรด A มี pKa=2.0 และกรด B มี pKa=5.0 ค่า Ka ของ A มากกว่าของ B กี่เท่า",
-      "explanation": "ผลต่าง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ เท่ากับ 3 จึงมีอัตราส่วน @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@ เท่ากับ $10^3=1000$",
+      "explanation": "ผลต่าง $pK_{a}$ เท่ากับ 3 จึงมีอัตราส่วน $K_{a}$ เท่ากับ $10^3=1000$",
       "misconception": "ตอบว่าต่างกันสามเท่าเพราะสเกลลอการิทึม",
       "ai_review": {
         "status": "passed_first_review",
@@ -244,10 +250,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -284,10 +290,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -315,7 +321,7 @@
       "difficulty": 3,
       "estimated_minutes": 3.95,
       "stem": "สารละลาย $\\mathrm{Ca(OH)_2}$ 0.0150 M ที่ 25 °C มี pH เท่าใด โดยถือว่าแตกตัวสมบูรณ์",
-      "explanation": "$[OH^-]=0.0300$ M, @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=1.523 และ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=12.477",
+      "explanation": "$[OH^-]=0.0300$ M, $\\mathrm{pOH}$=1.523 และ $\\mathrm{pH}$=12.477",
       "misconception": "ลืมคูณ OH− สองตัว",
       "ai_review": {
         "status": "passed_first_review",
@@ -324,10 +330,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -356,7 +362,7 @@
       "difficulty": 3,
       "estimated_minutes": 3.95,
       "stem": "นำ HNO3 0.100 M ปริมาตร 10.0 mL เติมน้ำจนมีปริมาตร 250.0 mL จงหา pH",
-      "explanation": "ความเข้มข้นใหม่ $=0.100(10.0/250.0)=0.00400$ M จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=2.398",
+      "explanation": "ความเข้มข้นใหม่ $=0.100(10.0/250.0)=0.00400$ M จึง $\\mathrm{pH}$=2.398",
       "misconception": "ใช้ความเข้มข้นเดิมหลังเจือจาง",
       "ai_review": {
         "status": "passed_first_review",
@@ -365,10 +371,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -406,10 +412,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -437,7 +443,7 @@
       "difficulty": 3,
       "estimated_minutes": 3.95,
       "stem": "NH3 0.200 M มี $K_b=1.80\\times10^{-5}$ ที่ 25 °C จงหา pH โดยใช้สมการกำลังสอง",
-      "explanation": "แก้หา $[OH^-]=1.888\\times10^{-3}$ M ได้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=2.724 และ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=11.276",
+      "explanation": "แก้หา $[OH^-]=1.888\\times10^{-3}$ M ได้ $\\mathrm{pOH}$=2.724 และ $\\mathrm{pH}$=11.276",
       "misconception": "นำ [OH−] ไปหา pH โดยตรง",
       "ai_review": {
         "status": "passed_first_review",
@@ -446,10 +452,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -487,10 +493,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -527,10 +533,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -558,7 +564,7 @@
       "difficulty": 3,
       "estimated_minutes": 3.95,
       "stem": "กรดสองโปรตอน $\\mathrm{H_2A}$ 0.100 M มี $K_{a1}=1.00\\times10^{-3}$ และ $K_{a2}$ เล็กมาก จงประมาณ pH จากขั้นแรกโดยแก้สมการเต็ม",
-      "explanation": "ขั้นแรกให้ $[H^+]=9.51\\times10^{-3}$ M จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=2.021",
+      "explanation": "ขั้นแรกให้ $[H^+]=9.51\\times10^{-3}$ M จึง $\\mathrm{pH}$=2.021",
       "misconception": "สมมติแตกตัวสมบูรณ์เพราะมีสองโปรตอน",
       "ai_review": {
         "status": "passed_first_review",
@@ -567,10 +573,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -607,10 +613,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -646,10 +652,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -678,7 +684,7 @@
       "difficulty": 3,
       "estimated_minutes": 3.95,
       "stem": "บัฟเฟอร์มี HA 0.100 mol และ A− 0.100 mol เติม HCl 0.0100 mol โดยปริมาตรเปลี่ยนเล็กน้อย ถ้า pKa=4.76 จงหา pH",
-      "explanation": "หลังปฏิกิริยา $\\mathrm{A^{-}}$=0.0900 mol และ $\\mathrm{HA}$=0.110 mol จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=4.76+log(0.0900/0.110)=4.673",
+      "explanation": "หลังปฏิกิริยา $\\mathrm{A^{-}}$=0.0900 mol และ $\\mathrm{HA}$=0.110 mol จึง $\\mathrm{pH}$=4.76+log(0.0900/0.110)=4.673",
       "misconception": "ใส่จำนวนโมลก่อน HCl ทำปฏิกิริยา",
       "ai_review": {
         "status": "passed_first_review",
@@ -687,10 +693,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -729,10 +735,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -762,7 +768,7 @@
       "difficulty": 4,
       "estimated_minutes": 4.6,
       "stem": "กรดอ่อนมี pKa=4.76 ถูกไทเทรตด้วยเบสแก่ จงหา pH ที่ครึ่งจุดสมมูล",
-      "explanation": "ครึ่งจุดสมมูลมี $\\mathrm{HA}$ และ $\\mathrm{A^{-}}$ เท่ากันจึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@",
+      "explanation": "ครึ่งจุดสมมูลมี $\\mathrm{HA}$ และ $\\mathrm{A^{-}}$ เท่ากันจึง $\\mathrm{pH}$=$pK_{a}$",
       "misconception": "ตอบ pH 7",
       "ai_review": {
         "status": "passed_first_review",
@@ -771,10 +777,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -801,7 +807,7 @@
       "difficulty": 3,
       "estimated_minutes": 3.95,
       "stem": "อินดิเคเตอร์มี pKa=5.20 จงประมาณขอบล่างของช่วงเปลี่ยนสี",
-      "explanation": "ช่วงเปลี่ยนสีประมาณ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@±1 ขอบล่างจึง 4.20",
+      "explanation": "ช่วงเปลี่ยนสีประมาณ $pK_{a}$±1 ขอบล่างจึง 4.20",
       "misconception": "ใช้ pKa เป็นขอบล่าง",
       "ai_review": {
         "status": "passed_first_review",
@@ -810,10 +816,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {

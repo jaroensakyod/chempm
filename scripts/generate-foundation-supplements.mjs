@@ -13,7 +13,7 @@ const meta={
   "solids-liquids":{topic:"ของแข็งและของเหลว",prefix:"SLDS",count:40,title:"ของแข็ง ของเหลว และวัฏภาคเสริมเป้าหมาย"},
   "organic-chemistry":{topic:"เคมีอินทรีย์",prefix:"ORGS",count:30,title:"เคมีอินทรีย์เสริมเป้าหมาย"}
 };
-const round=(x,n=3)=>Number(x.toFixed(n));
+const round=(x,n=3)=>{const factor=10**n;return Math.round((x+Number.EPSILON)*factor)/factor;};
 const rotate=(items,index)=>{const shift=index%4;return [...items.slice(shift),...items.slice(0,shift)];};
 const mc=(stem,correct,distractors,explanation,misconception,subtopic,difficulty=2)=>({kind:"mc",stem,correct,distractors,explanation,misconception,subtopic,difficulty});
 const calc=(stem,value,unit,work,misconception,subtopic,difficulty=3,tolerance)=>({kind:"calc",stem,value,unit,work,misconception,subtopic,difficulty,tolerance:tolerance??Math.max(Math.abs(value)*.006,.002)});
@@ -24,14 +24,15 @@ const calc=(stem,value,unit,work,misconception,subtopic,difficulty=3,tolerance)=
 // backslashes (for example "\\times", not a tab followed by "imes").
 function repairMathSegment(segment){
   return segment
-    .replace(/\times/g,"\\times")
-    .replace(/\text/g,"\\text")
-    .replace(/\theta/g,"\\theta")
-    .replace(/\to(?=\s|[A-Za-z0-9])/g,"\\to")
-    .replace(/\rho/g,"\\rho")
-    .replace(/\frac/g,"\\frac")
+    .replace(/\x09imes/g,"\\times")
+    .replace(/\x09ext/g,"\\text")
+    .replace(/\x09heta/g,"\\theta")
+    .replace(/\x09o(?=\s|[A-Za-z0-9])/g,"\\to")
+    .replace(/\x0Dho/g,"\\rho")
+    .replace(/\x0Crac/g,"\\frac")
     .replace(/\x08eta/g,"\\beta")
-    .replace(/(?<!\\)\b(mathrm|mathbf|mathit|text|frac|dfrac|sqrt|sum|Delta|lambda|rho|theta|cdot|times|approx|left|right|quad)(?=\s*[{(]|\b)/g,"\\$1");
+    .replace(/(?<!\\)\b(mathrm|mathbf|mathit|text|frac|dfrac|sqrt|sum|Delta|lambda|rho|theta|beta|alpha|mu|nu|cdot|times|approx|left|right|quad|ln|log)(?=\s*[{(_]|\b)/g,"\\$1")
+    .replace(/\\mathrm\{([^}]*)\}/g,(_,inner)=>`\\mathrm{${inner.replaceAll(",","\\,")}}`);
 }
 function repairLatex(value){
   if(typeof value==="string")return value.split("$").map((part,index)=>index%2?repairMathSegment(part):part).join("$");
@@ -44,6 +45,7 @@ function materialize(unit,spec,index){
   const m=meta[unit], base={id:`${m.prefix}-${String(index+1).padStart(3,"0")}`,unit_id:unit,topic:m.topic,blueprint_subtopic_id:spec.subtopic.toLowerCase().replace(/[^a-z0-9ก-๙]+/g,"-").replace(/(^-|-$)/g,""),subtopic:spec.subtopic,tracks:unit==="solids-liquids"?["core","posn_selection"]:unit==="organic-chemistry"?["core","alevel","posn_camp"]:["core","alevel","posn_selection"],difficulty:spec.difficulty,estimated_minutes:2+spec.difficulty,stem:spec.stem,misconception:spec.misconception,ai_review:{status:"passed_first_review",reviewed_by:"Codex chemistry QA",reviewed_at:"2026-08-03",final_owner_approval_required:true},review:{chemistry_status:"pending",reviewer:"",reviewed_at:"",notes:"Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"}};
   if(spec.kind==="mc"){
     const original=[spec.correct,...spec.distractors], choices=rotate(original,index), correct_index=choices.indexOf(spec.correct);
+    if(new Set(choices.map((choice)=>String(choice).normalize("NFKC").replace(/\s+/g,""))).size!==choices.length)throw new Error(`${base.id}: duplicate choices`);
     return {...base,response_type:"multiple_choice",choices,correct_index,explanation:spec.explanation};
   }
   const mode=index%10<5?"multiple_choice":index%10<8?"numeric":index%10===8?"short_answer":"written_solution";
@@ -80,15 +82,30 @@ function atomic(count){const out=[];for(let i=0;i<count;i++){
 }return out;}
 
 const elements=[
- ["Li",2,2,"โลหะแอลคาไล"],["Be",2,2,"โลหะแอลคาไลน์เอิร์ท"],["B",13,2,"กึ่งโลหะ"],["C",14,2,"อโลหะ"],["N",15,2,"อโลหะ"],["O",16,2,"อโลหะ"],["F",17,2,"แฮโลเจน"],["Na",1,3,"โลหะแอลคาไล"],["Mg",2,3,"โลหะแอลคาไลน์เอิร์ท"],["Al",13,3,"โลหะ"],["Si",14,3,"กึ่งโลหะ"],["P",15,3,"อโลหะ"],["S",16,3,"อโลหะ"],["Cl",17,3,"แฮโลเจน"],["K",1,4,"โลหะแอลคาไล"],["Ca",2,4,"โลหะแอลคาไลน์เอิร์ท"]
+ {symbol:"Li",group:1,period:2,partner:"C",oxide:{stem:"Li2O มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์เบส",explanation:"Li2O เป็นออกไซด์ของโลหะแอลคาไลและทำปฏิกิริยากับน้ำให้ LiOH จึงจัดเป็นออกไซด์เบส"}},
+ {symbol:"Be",group:2,period:2,partner:"Mg",oxide:{stem:"BeO มีแนวโน้มกรด–เบสแบบใด",answer:"amphoteric oxide",explanation:"BeO ทำปฏิกิริยาได้ทั้งกับกรดและเบสแก่ภายใต้สภาวะเหมาะสม จึงเป็น amphoteric oxide"}},
+ {symbol:"B",group:13,period:2,partner:"N",oxide:{stem:"B2O3 มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์กรด",explanation:"B2O3 เป็นออกไซด์โคเวเลนต์ของกึ่งโลหะและทำปฏิกิริยากับเบสให้ borate จึงจัดเป็นออกไซด์กรด"}},
+ {symbol:"C",group:14,period:2,partner:"B",oxide:{stem:"CO2 มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์กรด",explanation:"CO2 ละลายน้ำเกิดกรดคาร์บอนิกและทำปฏิกิริยากับเบสให้ carbonate จึงเป็นออกไซด์กรด"}},
+ {symbol:"N",group:15,period:2,partner:"P",oxide:{stem:"N2O5 มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์กรด",explanation:"N2O5 เป็นแอนไฮไดรด์ของกรดไนตริก จึงเป็นออกไซด์กรด"}},
+ {symbol:"O",group:16,period:2,partner:"S",oxide:{stem:"ข้อใดอธิบาย OF2 ได้ถูกต้อง",answer:"เป็น oxygen fluoride โดย O มีเลขออกซิเดชัน +2",distractors:["เป็น fluorine oxide โดย F มีเลขออกซิเดชัน +1","เป็นออกไซด์ไอออนิกของ F+ กับ O2−","O และ F มีเลขออกซิเดชันเป็นศูนย์"],explanation:"F มีค่าอิเล็กโทรเนกาติวิตีสูงกว่า O และมีเลขออกซิเดชัน −1 ใน OF2 ทำให้ O เป็น +2 สารนี้จึงเรียก oxygen fluoride ไม่ใช่ออกไซด์ของ F"}},
+ {symbol:"F",group:17,period:2,partner:"Be",oxide:{stem:"เหตุใดจึงไม่จัด OF2 เป็นออกไซด์ของฟลูออรีน",answer:"F มีเลขออกซิเดชัน −1 และสารนี้เป็น oxygen fluoride",distractors:["F มีเลขออกซิเดชัน +1 จึงเป็น fluorine oxide","O มีค่าอิเล็กโทรเนกาติวิตีสูงกว่า F","F สร้างออกไซด์เบสได้เหมือนโลหะหมู่ 1"],explanation:"ฟลูออรีนมีค่าอิเล็กโทรเนกาติวิตีสูงสุดและมีเลขออกซิเดชัน −1 ในสารประกอบ จึงไม่เกิด fluorine oxide ที่ F มีเลขออกซิเดชันบวก"}},
+ {symbol:"Na",group:1,period:3,partner:"Mg",oxide:{stem:"Na2O มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์เบส",explanation:"Na2O เป็นออกไซด์ไอออนิกของโลหะแอลคาไลและให้ NaOH เมื่อทำปฏิกิริยากับน้ำ"}},
+ {symbol:"Mg",group:2,period:3,partner:"P",oxide:{stem:"MgO มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์เบส",explanation:"MgO ทำปฏิกิริยากับกรดให้เกลือและน้ำ จึงจัดเป็นออกไซด์เบส"}},
+ {symbol:"Al",group:13,period:3,partner:"Si",oxide:{stem:"Al2O3 มีแนวโน้มกรด–เบสแบบใด",answer:"amphoteric oxide",explanation:"Al2O3 ทำปฏิกิริยาได้ทั้งกับกรดและเบสแก่ภายใต้สภาวะเหมาะสม จึงเป็น amphoteric oxide"}},
+ {symbol:"Si",group:14,period:3,partner:"C",oxide:{stem:"SiO2 มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์กรด",explanation:"SiO2 ทำปฏิกิริยากับเบสแก่ให้ silicate จึงจัดเป็นออกไซด์กรด แม้ไม่ละลายน้ำง่าย"}},
+ {symbol:"P",group:15,period:3,partner:"Si",oxide:{stem:"P4O10 มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์กรด",explanation:"P4O10 เป็นแอนไฮไดรด์ของกรดฟอสฟอริก จึงเป็นออกไซด์กรด"}},
+ {symbol:"S",group:16,period:3,partner:"O",oxide:{stem:"SO3 มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์กรด",explanation:"SO3 เป็นแอนไฮไดรด์ของกรดซัลฟิวริก จึงเป็นออกไซด์กรด"}},
+ {symbol:"Cl",group:17,period:3,partner:"F",oxide:{stem:"Cl2O7 มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์กรด",explanation:"Cl2O7 เป็นแอนไฮไดรด์ของกรดเปอร์คลอริก จึงเป็นออกไซด์กรด"}},
+ {symbol:"K",group:1,period:4,partner:"Na",oxide:{stem:"K2O มีแนวโน้มกรด–เบสแบบใด",answer:"ออกไซด์เบส",explanation:"K2O เป็นออกไซด์ไอออนิกของโลหะแอลคาไลและให้ KOH เมื่อทำปฏิกิริยากับน้ำ"}},
 ];
+const elementBySymbol=new Map(elements.map((element)=>[element.symbol,element]));
 function periodic(count){const out=[];for(let i=0;i<count;i++){
- const pair=Math.floor(i/4),a=elements[pair%elements.length],b=elements[(pair*5+3)%elements.length];
- if(i%4===0){const g=a[1],p=a[2],gLow=g===1?2:g-1,gHigh=g===17?16:g+1,pAlt=p===2?3:2,pAlt2=p===4?3:p+1;out.push(mc(`ธาตุ ${a[0]} อยู่หมู่และคาบใด`, `หมู่ ${g} คาบ ${p}`,[`หมู่ ${gLow} คาบ ${p}`,`หมู่ ${g} คาบ ${pAlt}`,`หมู่ ${gHigh} คาบ ${pAlt2}`],`ตำแหน่งของ ${a[0]} คือหมู่ ${g} คาบ ${p} ตามเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด`,`สลับความหมายของหมู่กับคาบ`,"group period configuration",1));}
- else if(i%4===1){const same=a[2]===b[2],correct=same?(a[1]<b[1]?a:b):(a[2]>b[2]?a:b);out.push(mc(`เปรียบเทียบ ${a[0]} กับ ${b[0]} ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก`,correct[0],[correct===a?b[0]:a[0],"เท่ากันเสมอ","สรุปไม่ได้แม้ทราบตำแหน่ง"],`รัศมีเพิ่มเมื่อลงหมู่และลดจากซ้ายไปขวาในคาบ การเทียบตำแหน่งจึงให้ ${correct[0]} ใหญ่กว่าโดยแนวโน้มหลัก`,`จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน`,"atomic radius trend",2));}
- else if(i%4===2){const correct=a[2]===b[2]?(a[1]>b[1]?a:b):(a[2]<b[2]?a:b);out.push(mc(`เปรียบเทียบ ${a[0]} กับ ${b[0]} ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป`,correct[0],[correct===a?b[0]:a[0],"เท่ากัน","ขึ้นกับมวลอะตอมเท่านั้น"],`พลังงานไอออไนเซชันโดยทั่วไปเพิ่มไปทางขวาและขึ้นด้านบนของตาราง จึงคาดว่า ${correct[0]} สูงกว่า ก่อนพิจารณาข้อยกเว้นย่อย`,`ใช้แนวโน้มรัศมีในทิศเดียวกัน`,"ionization energy trend",2));}
- else {const ox=a[1]===1?"ออกไซด์เบส":a[1]===2?"ออกไซด์เบส":a[0]==="Al"?"amphoteric oxide":a[1]>=14?"ออกไซด์กรด":"สมบัติขึ้นกับชนิด";out.push(mc(`ออกไซด์เลขออกซิเดชันสูงที่พบบ่อยของ ${a[0]} มีแนวโน้มกรด–เบสแบบใด`,ox,["เป็นกลางทุกกรณี",ox==="ออกไซด์กรด"?"ออกไซด์เบส":"ออกไซด์กรด","ไม่เกิดพันธะกับออกซิเจน"],`ตำแหน่งและความเป็นโลหะของ ${a[0]} ช่วยทำนายว่า ${ox} โดยต้องตรวจสูตรและเลขออกซิเดชันของสารจริง`,`เหมารวมออกไซด์ทุกเลขออกซิเดชันให้เหมือนกัน`,"oxide acid base",3));}
-}return out;}
+ const a=elements[Math.floor(i/4)],b=elementBySymbol.get(a.partner),mode=i%4;
+ if(mode===0){const alternatives=[1,2,13,14,15,16,17].filter((group)=>group!==a.group);out.push(mc(`ธาตุ ${a.symbol} อยู่หมู่และคาบใด`,`หมู่ ${a.group} คาบ ${a.period}`,[`หมู่ ${alternatives[0]} คาบ ${a.period}`,`หมู่ ${a.group} คาบ ${a.period===2?3:2}`,`หมู่ ${alternatives.at(-1)} คาบ ${a.period===4?3:a.period+1}`],`ตำแหน่งของ ${a.symbol} คือหมู่ ${a.group} คาบ ${a.period} ตามจำนวนเวเลนซ์อิเล็กตรอนและระดับพลังงานหลักสูงสุด`,`สลับความหมายของหมู่กับคาบ`,"group period configuration",1));}
+ else if(mode===1){const samePeriod=a.period===b.period,correct=samePeriod?(a.group<b.group?a:b):(a.period>b.period?a:b);out.push(mc(`เปรียบเทียบ ${a.symbol} กับ ${b.symbol} ธาตุใดมีรัศมีอะตอมใหญ่กว่าตามแนวโน้มหลัก`,correct.symbol,[correct===a?b.symbol:a.symbol,"เท่ากันเสมอ","สรุปไม่ได้แม้ทราบตำแหน่ง"],samePeriod?`ทั้งคู่อยู่คาบ ${a.period} และรัศมีโดยทั่วไปลดจากซ้ายไปขวา จึงได้ ${correct.symbol} ใหญ่กว่า`:`ทั้งคู่อยู่หมู่ ${a.group} และรัศมีเพิ่มเมื่อลงด้านล่าง จึงได้ ${correct.symbol} ใหญ่กว่า`,`จำทิศของรัศมีกลับกับพลังงานไอออไนเซชัน`,"atomic radius trend",2));}
+ else if(mode===2){const samePeriod=a.period===b.period,correct=samePeriod?(a.group>b.group?a:b):(a.period<b.period?a:b);out.push(mc(`เปรียบเทียบ ${a.symbol} กับ ${b.symbol} ธาตุใดมีพลังงานไอออไนเซชันลำดับแรกสูงกว่าโดยแนวโน้มทั่วไป`,correct.symbol,[correct===a?b.symbol:a.symbol,"เท่ากัน","ขึ้นกับมวลอะตอมเท่านั้น"],samePeriod?`ทั้งคู่อยู่คาบ ${a.period} และพลังงานไอออไนเซชันโดยทั่วไปเพิ่มจากซ้ายไปขวา จึงได้ ${correct.symbol} สูงกว่า`:`ทั้งคู่อยู่หมู่ ${a.group} และพลังงานไอออไนเซชันโดยทั่วไปลดเมื่อลงด้านล่าง จึงได้ ${correct.symbol} สูงกว่า`,`ใช้แนวโน้มรัศมีในทิศเดียวกัน`,"ionization energy trend",2));}
+ else {const distractors=a.oxide.distractors??["ออกไซด์เบส","ออกไซด์กรด","amphoteric oxide","ออกไซด์เป็นกลาง"].filter((choice)=>choice!==a.oxide.answer).slice(0,3);out.push(mc(a.oxide.stem,a.oxide.answer,distractors,a.oxide.explanation,"เหมารวมชนิดออกไซด์จากตำแหน่งธาตุโดยไม่ตรวจสูตรและเลขออกซิเดชันจริง","oxide acid base",3));}
+ }return out;}
 
 const species=[
  ["CO2","linear","ไม่มีขั้ว",2,0],["BF3","trigonal planar","ไม่มีขั้ว",3,0],["CH4","tetrahedral","ไม่มีขั้ว",4,0],["NH3","trigonal pyramidal","มีขั้ว",3,1],["H2O","bent","มีขั้ว",2,2],["PCl5","trigonal bipyramidal","ไม่มีขั้ว",5,0],["SF6","octahedral","ไม่มีขั้ว",6,0],["SO2","bent","มีขั้ว",2,1],["ClF3","T-shaped","มีขั้ว",3,2],["XeF4","square planar","ไม่มีขั้ว",4,2],["SF4","seesaw","มีขั้ว",4,1],["BeCl2","linear","ไม่มีขั้ว",2,0]
@@ -107,7 +124,7 @@ function mole(count){const out=[];for(let i=0;i<count;i++){
  if(k===0){const mass=round(5+i/10,1),molar=40+(i%6)*10,n=round(mass/molar,4);out.push(calc(`สารบริสุทธิ์มวล ${mass.toFixed(1)} g มีมวลโมลาร์ ${molar}.0 g mol−1 จงหาจำนวนโมล`,n,"mol",`ใช้ $n=m/M=${mass}/${molar}=${n}\ \mathrm{mol}$`,`คูณมวลกับมวลโมลาร์`,"mass mole conversion",1));}
  else if(k===1){const n=0.10+(i%7)*.025,ratio=2+(i%3),prod=round(n*ratio,3);out.push(calc(`สาร A ${n.toFixed(3)} mol ทำปฏิกิริยาให้ผลิตภัณฑ์ P ในอัตราส่วน A:P = 1:${ratio} เมื่อ A หมด จงหาโมล P`,prod,"mol",`คูณด้วยอัตราส่วนสัมประสิทธิ์ $${n.toFixed(3)}\times${ratio}=${prod}\ \mathrm{mol}$`,`ใช้อัตราส่วนกลับ`,"stoichiometric ratio",2));}
  else if(k===2){const theo=round(8+i*.2,1),yieldp=72+(Math.floor(i/4)%6)*4,actual=round(theo*yieldp/100,2);out.push(calc(`ผลได้ทฤษฎี ${theo.toFixed(1)} g และ percent yield ${yieldp}% จงหามวลผลิตภัณฑ์จริง`,actual,"g",`มวลจริง $=${yieldp}/100\times${theo}=${actual}\ \mathrm{g}$`,`หารด้วย percent yield แทนคูณ`,"percent yield",2));}
- else {const c=round(55+i*.5,1),h=round(100-c,1),ratioC=round(c/12,3),ratioH=h;const er=round(ratioH/ratioC,2);out.push(calc(`สารประกอบมี C ${c.toFixed(1)}% และ H ${h.toFixed(1)}% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C`,er,"",`mol C $=${c}/12=${ratioC}$ และ mol H $=${h}/1=${h}$ ดังนั้น H:C $=${h}/${ratioC}=${er}$`,`ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที`,"empirical formula",3));}
+ else {const formulas=[[1,4],[2,6],[3,8],[4,10],[5,12],[6,14],[2,4],[3,4],[4,6],[5,8],[6,10],[7,12],[6,6]],atoms=formulas[Math.floor(i/4)],formula=`C${atoms[0]===1?"":atoms[0]}H${atoms[1]}`,molar=12*atoms[0]+atoms[1],c=100*12*atoms[0]/molar,h=100*atoms[1]/molar,ratio=atoms[1]/atoms[0],ratioC=c/12;out.push(calc(`ไฮโดรคาร์บอนตัวอย่างมี C ${c.toFixed(2)}% และ H ${h.toFixed(2)}% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C`,round(ratio,2),"",`mol C $=${c.toFixed(2)}/12=${round(ratioC,4)}$ และ mol H $=${h.toFixed(2)}/1=${h.toFixed(2)}$ ดังนั้น H:C $=${ratio.toFixed(2)}$ ซึ่งสอดคล้องกับอัตราส่วนใน ${formula}`,`ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที`,"empirical formula",3));}
 }return out;}
 
 function gases(count){const out=[];for(let i=0;i<count;i++){
@@ -149,7 +166,7 @@ function solids(count){const out=[];for(let i=0;i<count;i++){
 const orgFacts=[
  ["การเติม HBr กับ propene โดยไม่มี peroxide ให้ผลิตภัณฑ์หลักใด","2-bromopropane",["1-bromopropane","propanol","propane"],"การเติมแบบ electrophilic ตาม Markovnikov ผ่านคาร์โบแคตไอออนที่เสถียรกว่า จึงให้ 2-bromopropane","ใช้ anti-Markovnikov โดยไม่เห็นเงื่อนไข radical","alkene addition"],
  ["oxidation ของ primary alcohol แบบควบคุมอาจให้สารใดก่อน","aldehyde",["ketone เท่านั้น","alkane","amide"],"primary alcohol สูญเสียไฮโดรเจนให้ aldehyde และอาจถูกออกซิไดซ์ต่อเป็น carboxylic acid","คิดว่า alcohol ทุกชนิดให้ ketone","alcohol oxidation"],
- ["สารใดให้ผลบวกกับ Tollens reagent โดยทั่วไป","aldehyde",["alkane","ether","tertiary alcohol"],"aldehyde ถูกออกซิไดซ์ได้ง่ายและรีดิวซ์ silver complex เป็นโลหะเงินภายใต้สภาวะทดสอบ","ใช้สีของสารแทนหมู่ฟังก์ชัน","carbonyl tests"],
+ ["หมู่ฟังก์ชันใดโดยทั่วไปให้ผลบวกกับ Tollens reagent","aldehyde",["alkane","ether","tertiary alcohol"],"aldehyde ถูกออกซิไดซ์ได้ง่ายและรีดิวซ์ silver complex เป็นโลหะเงินภายใต้สภาวะทดสอบ","ใช้สีของสารแทนหมู่ฟังก์ชัน","carbonyl tests"],
  ["ปฏิกิริยาระหว่าง carboxylic acid กับ alcohol ภายใต้กรดให้ผลิตภัณฑ์หลักใด","ester และน้ำ",["amide และ H2","alkene เท่านั้น","alkane และ CO2"],"Fischer esterification เป็นสมดุล nucleophilic acyl substitution ให้ ester กับน้ำ","ลืมว่าปฏิกิริยาเป็นสมดุลและต้องกำจัดน้ำเพื่อดันผลได้","esterification"],
  ["benzene ทำปฏิกิริยา electrophilic substitution มากกว่าการเติมเพราะเหตุใด","รักษา aromatic stabilization",["ไม่มีอิเล็กตรอน π","คาร์บอนเป็น sp3 ทั้งหมด","benzene ไม่มีพันธะ"],"การแทนที่คืน aromaticity หลังเสียชั่วคราว ส่วนการเติมทำลายระบบ π aromatic ที่มีเสถียรภาพ","คิดว่า benzene เฉื่อยเพราะไม่มี electron density","aromatic substitution"],
  ["SN2 reaction เร็วขึ้นโดยทั่วไปเมื่อใช้ substrate แบบใด","methyl หรือ primary ที่กีดขวางต่ำ",["tertiary ที่กีดขวางสูง","aryl carbon ทุกชนิด","quaternary carbon"],"SN2 เป็น backside attack ขั้นเดียว จึงไวต่อ steric hindrance และเหมาะกับศูนย์ปฏิกิริยาที่เข้าถึงง่าย","เลือก tertiary เพราะ carbocation เสถียรซึ่งเป็นเหตุผลของ SN1","substitution mechanism"],

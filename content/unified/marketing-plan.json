@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "brand": "CHEM P'M",
+  "planning_horizon_days": 90,
+  "strategy": {
+    "positioning": "แพลตฟอร์มฝึกเคมีที่ไม่ได้บอกแค่ว่าผิด แต่บอกว่าพลาดตรงไหนและควรซ่อมบทใดต่อ",
+    "north_star": "ผู้เรียนที่ทำ Diagnostic จบและได้รับแผนซ่อมอย่างน้อย 1 ครั้งต่อสัปดาห์",
+    "primary_audience": "นักเรียน ม.5–ม.6 ที่เตรียม A-Level เคมีและต้องการรู้จุดอ่อนของตัวเอง",
+    "secondary_audiences": ["นักเรียนเตรียมสอบคัดเลือก สอวน. เคมี", "ครูและติวเตอร์ที่ต้องการชุดฝึกพร้อมเฉลย", "ผู้ปกครองที่ต้องการเห็นพัฒนาการอย่างเป็นระบบ"],
+    "promise": "วัดจุดอ่อนใน 20 นาที แล้วรู้ทันทีว่าควรอ่านและฝึกอะไรต่อ",
+    "sales_gate": "เก็บรายชื่อและทดสอบตลาดได้ แต่ห้ามรับเงินจนกว่าสิทธิ์เชิงพาณิชย์และการตรวจเคมีขั้นสุดท้ายผ่าน"
+  },
+  "scenarios": {
+    "conservative": { "label": "ระมัดระวัง", "reach": 10000, "visit_rate": 0.09, "lead_rate": 0.22, "activation_rate": 0.24, "waitlist_rate": 0.22, "paid_rate": 0.22 },
+    "base": { "label": "เป้าหมายหลัก", "reach": 20000, "visit_rate": 0.12, "lead_rate": 0.30, "activation_rate": 0.30, "waitlist_rate": 0.30, "paid_rate": 0.31 },
+    "stretch": { "label": "เติบโตเร็ว", "reach": 40000, "visit_rate": 0.15, "lead_rate": 0.36, "activation_rate": 0.36, "waitlist_rate": 0.34, "paid_rate": 0.36 }
+  },
+  "kpis": [
+    { "id": "leads", "label": "รายชื่อใหม่", "target": 720, "unit": "คน", "note": "ดาวน์โหลดชุดวัดระดับฟรี" },
+    { "id": "activation", "label": "ทำ Diagnostic จบ", "target": 30, "unit": "%", "note": "เป้าหมายจากรายชื่อทั้งหมด" },
+    { "id": "cpl", "label": "ต้นทุนต่อรายชื่อ", "target": 15, "unit": "บาทหรือต่ำกว่า", "note": "ยิงโฆษณาหลัง organic พิสูจน์ข้อความ" },
+    { "id": "waitlist", "label": "Lead → Waitlist", "target": 9, "unit": "%", "note": "ขอทดลอง Pro เมื่อเปิด" },
+    { "id": "paid", "label": "สมาชิกก่อตั้ง", "target": 20, "unit": "คน", "note": "เริ่มนับหลัง sales gate ผ่าน" },
+    { "id": "retention", "label": "กลับมาใช้สัปดาห์ถัดไป", "target": 35, "unit": "%", "note": "วัดจากผู้ที่ทำ Diagnostic จบ" }
+  ],
+  "channels": [
+    { "name": "TikTok / Reels", "share": 35, "cadence": "4 คลิป/สัปดาห์", "job": "สร้างการรับรู้ด้วยโจทย์ 30–45 วินาที" },
+    { "name": "Facebook / IG", "share": 20, "cadence": "3 โพสต์/สัปดาห์", "job": "คารูเซลจุดพลาดและหลักคิด" },
+    { "name": "LINE OA", "share": 20, "cadence": "2 ข้อความ/สัปดาห์", "job": "ส่งโจทย์ประจำวันและพากลับมาฝึก" },
+    { "name": "SEO / บทความ", "share": 15, "cadence": "1 บทความ/สัปดาห์", "job": "เก็บคำค้นโจทย์เคมีรายบทระยะยาว" },
+    { "name": "ครู / ชุมชน", "share": 10, "cadence": "2 ความร่วมมือ/เดือน", "job": "สร้างความน่าเชื่อถือและเข้าถึงห้องเรียน" }
+  ],
+  "content_pillars": [
+    { "name": "ข้อเดียวรู้เรื่อง", "ratio": 40, "examples": ["โจทย์ A-Level 1 ข้อ", "จับเวลาทำ 90 วินาที", "เฉลยจุดที่มักพลาด"] },
+    { "name": "รู้จุดอ่อน", "ratio": 25, "examples": ["แบบทดสอบสั้น 5 ข้อ", "แผนซ่อม 7 วัน", "ก่อน–หลังฝึก"] },
+    { "name": "ครูช่วยคิด", "ratio": 20, "examples": ["อธิบาย misconception", "สูตรที่ไม่ควรท่อง", "วิธีตรวจคำตอบ"] },
+    { "name": "หลักฐานคุณภาพ", "ratio": 15, "examples": ["เบื้องหลังการตรวจโจทย์", "โครงข้อสอบ 15 ปี", "ตัวอย่างเฉลยละเอียด"] }
+  ],
+  "roadmap": [
+    { "phase": "01", "weeks": "สัปดาห์ 1–2", "title": "วางฐานและเก็บสัญญาณ", "goal": "หา message ที่คนหยุดดูและยอมให้รายชื่อ", "actions": ["ทำ Landing ของ Diagnostic ฟรี", "ปล่อยคอนเทนต์ 8 ชิ้นจาก 4 เสาหลัก", "ติด UTM และ event: visit, lead, diagnostic_start, diagnostic_complete", "เปิด LINE OA และ waitlist โดยไม่รับเงิน"] },
+    { "phase": "02", "weeks": "สัปดาห์ 3–6", "title": "สร้าง Content Engine", "goal": "ทำซ้ำรูปแบบที่สร้าง lead ได้", "actions": ["ผลิต short video 4 ชิ้นต่อสัปดาห์", "ส่งโจทย์รายวัน 5 วันต่อสัปดาห์", "ทำ nurture 5 ข้อความหลังดาวน์โหลด", "สัมภาษณ์ผู้เรียน 10 คนเรื่องจุดติดขัด"] },
+    { "phase": "03", "weeks": "สัปดาห์ 7–10", "title": "Beta และความน่าเชื่อถือ", "goal": "พิสูจน์ว่าผู้เรียนกลับมาใช้และคะแนนดีขึ้น", "actions": ["รับ beta 30 คนโดยไม่เก็บเงิน", "วัด completion และ week-2 retention", "ขอ testimonial แบบระบุผลลัพธ์จริง", "ให้ครูตรวจชุดขายและปิด publication gate"] },
+    { "phase": "04", "weeks": "สัปดาห์ 11–13", "title": "Founding Launch", "goal": "เปลี่ยน waitlist เป็นลูกค้ากลุ่มแรกเมื่อ gate ผ่าน", "actions": ["เปิด Pro 199 บาท/เดือนให้กลุ่มก่อตั้ง", "ใช้ live class 1 ครั้งเป็น launch event", "เสนอ guarantee แบบยกเลิกได้ภายใน 7 วัน", "ทบทวน funnel และเพิ่มงบเฉพาะช่องทางที่ CPL ผ่านเกณฑ์"] }
+  ],
+  "weekly_sprint": [
+    { "id": "landing", "label": "เขียนหน้า Diagnostic ฟรีให้จบในข้อความเดียว", "owner": "Founder", "priority": "P0" },
+    { "id": "tracking", "label": "กำหนด UTM และ 4 conversion events", "owner": "Growth", "priority": "P0" },
+    { "id": "shorts", "label": "อัดคลิปโจทย์สั้น 4 คลิป", "owner": "Content", "priority": "P0" },
+    { "id": "line", "label": "ตั้ง welcome sequence ใน LINE OA 5 ข้อความ", "owner": "CRM", "priority": "P1" },
+    { "id": "interviews", "label": "นัดสัมภาษณ์นักเรียน 5 คน", "owner": "Founder", "priority": "P1" },
+    { "id": "teacher-review", "label": "จัดคิวครูตรวจโจทย์ชุดแรก", "owner": "Academic", "priority": "P0" }
+  ]
+}

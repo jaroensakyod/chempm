@@ -41,5 +41,139 @@
         { "id": "biomolecules", "label": "สารชีวโมเลกุล", "mock_quota": 3, "units": ["biomolecules"] }
       ]
     }
+  ],
+  "archive_summary": {
+    "first_buddhist_year": 2555,
+    "latest_buddhist_year": 2569,
+    "years_found": 15,
+    "coverage": "continuous",
+    "series": {
+      "seven_subject": 4,
+      "nine_subject": 7,
+      "alevel": 4
+    },
+    "scope_note": "รายการนี้ยืนยันการมีอยู่และรูปแบบข้อสอบจากแหล่งทางการ ไม่จัดเก็บโจทย์จริง ตัวเลือก ภาพสแกน หรือหน้า PDF ของข้อสอบเก่า"
+  },
+  "archive_years": [
+    {
+      "buddhist_year": 2555,
+      "series": "seven_subject",
+      "series_label": "วิชาสามัญ 7 วิชา",
+      "chemistry_format": "ปรนัย 5 ตัวเลือก",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "สทศ.", "url": "https://www.niets.or.th/upload-files/uploadfile/7/2805193dae81e9219ccb21bf7911b25e.pdf", "document": "ข้อมูลการทดสอบวิชาสามัญ 7 วิชา ปีการศึกษา 2555" }
+    },
+    {
+      "buddhist_year": 2556,
+      "series": "seven_subject",
+      "series_label": "วิชาสามัญ 7 วิชา",
+      "chemistry_format": "ปรนัย 5 ตัวเลือก",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "สทศ.", "url": "https://www.niets.or.th/th/content/view/1272", "document": "ข้อมูลจัดสอบย้อนหลัง ปีการศึกษา 2556" }
+    },
+    {
+      "buddhist_year": 2557,
+      "series": "seven_subject",
+      "series_label": "วิชาสามัญ 7 วิชา",
+      "chemistry_format": "ปรนัย 5 ตัวเลือก",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "สทศ.", "url": "https://www.niets.or.th/th/content/view/696", "document": "กำหนดการวิชาสามัญ 7 วิชา ปีการศึกษา 2557" }
+    },
+    {
+      "buddhist_year": 2558,
+      "series": "seven_subject",
+      "series_label": "วิชาสามัญ 7 วิชา",
+      "chemistry_format": "ปรนัย 5 ตัวเลือก",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "สทศ.", "url": "https://www.niets.or.th/th/content/view/1084", "document": "การจัดสอบวิชาสามัญ 7 วิชา ปีการศึกษา 2558" }
+    },
+    {
+      "buddhist_year": 2559,
+      "series": "nine_subject",
+      "series_label": "วิชาสามัญ 9 วิชา",
+      "chemistry_format": "ปรนัย 5 ตัวเลือก",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "สทศ.", "url": "https://www.niets.or.th/th/content/view/1630", "document": "วิชาสามัญ 9 วิชา ปีการศึกษา 2559" }
+    },
+    {
+      "buddhist_year": 2560,
+      "series": "nine_subject",
+      "series_label": "วิชาสามัญ 9 วิชา",
+      "chemistry_format": "ปรนัย 5 ตัวเลือก",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "สทศ.", "url": "https://www.niets.or.th/th/content/view/3269", "document": "วิชาสามัญ 9 วิชา ปีการศึกษา 2560" }
+    },
+    {
+      "buddhist_year": 2561,
+      "series": "nine_subject",
+      "series_label": "วิชาสามัญ 9 วิชา",
+      "chemistry_format": "ปรนัย 5 ตัวเลือก",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "สทศ.", "url": "https://www.niets.or.th/th/content/view/4675", "document": "วิชาสามัญ 9 วิชา ปีการศึกษา 2561" }
+    },
+    {
+      "buddhist_year": 2562,
+      "series": "nine_subject",
+      "series_label": "วิชาสามัญ 9 วิชา",
+      "chemistry_format": "ปรนัย 50 ข้อ 5 ตัวเลือก 90 นาที",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "สทศ.", "url": "https://www.niets.or.th/th/content/view/9745", "document": "วิชาสามัญ 9 วิชา ปีการศึกษา 2562" }
+    },
+    {
+      "buddhist_year": 2563,
+      "series": "nine_subject",
+      "series_label": "วิชาสามัญ 9 วิชา",
+      "chemistry_format": "ปรนัย 5 ตัวเลือก 90 นาที",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "สทศ.", "url": "https://www.niets.or.th/th/content/view/13837", "document": "วิชาสามัญ 9 วิชา ปีการศึกษา 2563" }
+    },
+    {
+      "buddhist_year": 2564,
+      "series": "nine_subject",
+      "series_label": "วิชาสามัญ",
+      "chemistry_format": "ปรนัย 5 ตัวเลือก 90 นาที",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "สทศ.", "url": "https://www.niets.or.th/th/content/view/18805", "document": "วิชาสามัญ ปีการศึกษา 2564" }
+    },
+    {
+      "buddhist_year": 2565,
+      "series": "nine_subject",
+      "series_label": "วิชาสามัญ 9 วิชา",
+      "chemistry_format": "ปรนัย 45 ข้อ 5 ตัวเลือก 90 นาที",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "ทปอ. / MyTCAS", "url": "https://assets.mytcas.com/d/TCAS65-manual-v6-6dec64.pdf", "document": "คู่มือ TCAS65 และกำหนดสอบ 9 วิชาสามัญ" }
+    },
+    {
+      "buddhist_year": 2566,
+      "series": "alevel",
+      "series_label": "A-Level 65 Chem",
+      "chemistry_format": "35 ข้อ: ปรนัย 30 + ระบายตัวเลข 5 ข้อ 90 นาที",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "ทปอ. / MyTCAS", "url": "https://assets.mytcas.com/d/TCAS66-intro-17apr65.pdf", "document": "กำหนดการสอบ A-Level TCAS66" }
+    },
+    {
+      "buddhist_year": 2567,
+      "series": "alevel",
+      "series_label": "A-Level 65 Chem",
+      "chemistry_format": "35 ข้อ: ปรนัย 30 + ระบายตัวเลข 5 ข้อ 90 นาที",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "ทปอ. / MyTCAS", "url": "https://www.mytcas.com/news/43/", "document": "คำชี้แจงผลสอบ A-Level ปี 2567" }
+    },
+    {
+      "buddhist_year": 2568,
+      "series": "alevel",
+      "series_label": "A-Level 65 Chem",
+      "chemistry_format": "35 ข้อ: ปรนัย 30 + ระบายตัวเลข 5 ข้อ 90 นาที",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "ทปอ. / MyTCAS", "url": "https://mytcas.com/news/64/", "document": "เฉลยข้อสอบ A-Level ประจำปี 2568" }
+    },
+    {
+      "buddhist_year": 2569,
+      "series": "alevel",
+      "series_label": "A-Level 65 Chem",
+      "chemistry_format": "35 ข้อ: ปรนัย 30 + ระบายตัวเลข 5 ข้อ 90 นาที",
+      "official_evidence": "confirmed",
+      "source": { "publisher": "ทปอ. / MyTCAS", "url": "https://mytcas.com/news/94/", "document": "เฉลยข้อสอบ A-Level ประจำปี 2569" }
+    }
   ]
 }

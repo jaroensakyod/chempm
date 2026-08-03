@@ -60,6 +60,10 @@
     "build:product-pack": "node scripts/build-product-pack.mjs",
     "qa:product-matrix": "node scripts/qa-product-matrix.mjs",
     "validate:admission-exams": "node scripts/validate-admission-exams.mjs",
+    "review:admission-chemistry": "node scripts/review-admission-chemistry.mjs",
+    "review:pending-chemistry": "node scripts/review-pending-chemistry.mjs",
+    "approve:pending-chemistry": "node scripts/review-pending-chemistry.mjs --approve",
+    "approve:admission-chemistry": "node scripts/review-admission-chemistry.mjs --approve",
     "qa:project": "npm run validate:intake && npm run validate:admission-exams && npm run build:reports && npm run validate:unified && npm run qa:product-matrix && npm run build",
     "qa:book": "python scripts/validate-book.py"
   },

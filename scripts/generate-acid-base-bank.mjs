@@ -36,7 +36,9 @@ function chemistrySpeciesToTex(token) {
 function mathifyPlainChemistry(segment) {
   const tokens = [];
   const stash = (tex) => {
-    const marker = `@@CHEM_MATH_${tokens.length}@@`;
+    // Keep the placeholder lowercase so the plain-chemistry matcher cannot
+    // reinterpret CHEM/MATH inside the marker as element symbols.
+    const marker = `@@chem_math_${tokens.length}@@`;
     tokens.push(tex);
     return marker;
   };
@@ -50,7 +52,7 @@ function mathifyPlainChemistry(segment) {
       return stash(chemistrySpeciesToTex(species));
     });
 
-  value = value.replace(/@@CHEM_MATH_(\d+)@@/g, (_, index) => `$${tokens[Number(index)]}$`);
+  value = value.replace(/@@chem_math_(\d+)@@/g, (_, index) => `$${tokens[Number(index)]}$`);
   return value;
 }
 

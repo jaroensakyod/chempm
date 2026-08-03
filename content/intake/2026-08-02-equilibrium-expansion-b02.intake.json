@@ -5,7 +5,7 @@
     "title": "สมดุลเคมี — Batch 02 ขยายความครอบคลุม 25 ข้อ",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-02",
-    "status": "ready_for_review",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint สมดุลเคมี 120 ข้อ",
@@ -13,6 +13,12 @@
       "license": "owner_copyright_pending_confirmation",
       "commercial_use_confirmed": false,
       "evidence_note": "สร้างสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ โดยใช้เฉพาะหลักเคมีมาตรฐานเป็นข้อเท็จจริง"
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -21,39 +27,73 @@
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การแปลงสมการและค่าคงที่สมดุล",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
       "stem": "ปฏิกิริยา $\\mathrm{2A(g)\\rightleftharpoons B(g)}$ มี $K_c=16.0$ ที่อุณหภูมิหนึ่ง ปฏิกิริยา $\\mathrm{A(g)\\rightleftharpoons\\tfrac12B(g)}$ มี $K_c$ เท่าใด",
-      "choices": ["2.00", "4.00", "8.00", "256"],
+      "choices": [
+        "2.00",
+        "4.00",
+        "8.00",
+        "256"
+      ],
       "correct_index": 1,
       "explanation": "สมการใหม่ได้จากการหารสัมประสิทธิ์เดิมทุกตัวด้วย 2 ค่าคงที่ใหม่จึงเท่ากับรากที่สองของค่าเดิม: $K_{new}=K_{old}^{1/2}=\\sqrt{16.0}=4.00$",
       "misconception": "หารค่า K ด้วย 2 ตามสัมประสิทธิ์ แทนการยกกำลังตามตัวคูณของสมการ",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-017",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การแปลงสมการและค่าคงที่สมดุล",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 3,
       "estimated_minutes": 2,
       "stem": "กำหนด $\\mathrm{A\\rightleftharpoons B}$ มี $K_1=2.0$ และ $\\mathrm{B\\rightleftharpoons C}$ มี $K_2=5.0$ ค่าคงที่ของ $\\mathrm{A\\rightleftharpoons C}$ คือข้อใด",
-      "choices": ["0.40", "2.5", "7.0", "10.0"],
+      "choices": [
+        "0.40",
+        "2.5",
+        "7.0",
+        "10.0"
+      ],
       "correct_index": 3,
       "explanation": "เมื่อบวกสมการสองขั้น B ถูกตัดออกและได้สมการรวม A ⇌ C ค่าคงที่ของสมการที่บวกกันต้องคูณกัน จึงได้ $K=K_1K_2=(2.0)(5.0)=10.0$",
       "misconception": "บวกค่า K ตามการบวกสมการเคมี แทนที่จะคูณค่าคงที่",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-018",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "Reaction quotient Q และทิศทางปฏิกิริยา",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 3,
       "estimated_minutes": 2,
@@ -67,14 +107,24 @@
       "correct_index": 0,
       "explanation": "$Q_c=[C]/([A][B])=0.010/[(0.20)(0.10)]=0.50$ ซึ่งน้อยกว่า $K_c=2.0$ ระบบจึงต้องสร้าง C เพิ่มและเคลื่อนไปทางขวา",
       "misconception": "กลับเศษส่วนของ Q หรือเทียบ Q กับศูนย์แทนการเทียบกับ K",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-019",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ผลของความเข้มข้นต่อสมดุล",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
@@ -88,14 +138,24 @@
       "correct_index": 1,
       "explanation": "การเติม A เพิ่มตัวส่วนของ $Q=[C]/([A][B])$ ทำให้ Q ลดลงต่ำกว่า K ระบบจึงเลื่อนไปขวาเพื่อสร้าง C ส่วน K คงเดิมเพราะอุณหภูมิไม่เปลี่ยน",
       "misconception": "คิดว่าการเติมสารตั้งต้นทำให้ K เพิ่ม หรือไม่แยกผลทันทีต่อ Q ออกจากการปรับสมดุล",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-020",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ผลของความเข้มข้นต่อสมดุล",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
@@ -109,14 +169,24 @@
       "correct_index": 0,
       "explanation": "การดึงผลิตภัณฑ์ออกทำให้ Q ลดลงต่ำกว่า K ระบบจึงใช้ NO2 และสร้าง N2O4 เพิ่มเพื่อกลับสู่สมดุล ค่า K ไม่เปลี่ยนเมื่ออุณหภูมิคงที่",
       "misconception": "คิดว่าดึงสารออกแล้วระบบต้องเลื่อนไปฝั่งตรงข้ามกับสารนั้นโดยไม่พิจารณาการชดเชย",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-021",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ผลของความดันและปริมาตรต่อสมดุลแก๊ส",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
@@ -130,14 +200,23 @@
       "correct_index": 2,
       "explanation": "ฝั่งซ้ายมีโมลแก๊สรวม 2 และฝั่งขวามี 2 เช่นกัน การเปลี่ยนปริมาตรทำให้ Q ไม่เปลี่ยนสำหรับสมการนี้ จึงไม่เลื่อนสมดุลและ K คงเดิม",
       "misconception": "นับจำนวนชนิดสารแทนผลรวมสัมประสิทธิ์แก๊ส",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-022",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "แก๊สเฉื่อยกับสมดุล",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 4,
       "estimated_minutes": 2.5,
@@ -151,14 +230,23 @@
       "correct_index": 1,
       "explanation": "ที่ความดันรวมคงที่ การเติมแก๊สเฉื่อยทำให้ภาชนะต้องขยาย ปริมาตรเพิ่มและความดันย่อยของสารเดิมลด ผลเทียบเท่าการเพิ่มปริมาตร จึงอาจเลื่อนไปฝั่งที่มีโมลแก๊สมากกว่า",
       "misconception": "นำข้อสรุปกรณีปริมาตรคงที่มาใช้กับกรณีความดันคงที่โดยไม่ดูว่าปริมาตรเปลี่ยน",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-023",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ความสัมพันธ์ระหว่าง Kp และ Kc",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 2,
       "estimated_minutes": 1.5,
@@ -172,14 +260,23 @@
       "correct_index": 2,
       "explanation": "จาก $K_p=K_c(RT)^{\\Delta n_g}$ จะมี $K_p=K_c$ เมื่อ $\\Delta n_g=0$ สมการ H2 + I2 ⇌ 2HI มีโมลแก๊สรวม 2 ทั้งสองฝั่ง",
       "misconception": "คิดว่า Kp เท่ากับ Kc ทุกสมการ หรือไม่นับสัมประสิทธิ์แก๊ส",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-024",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "Ksp และความสามารถละลาย",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 3,
       "estimated_minutes": 2,
@@ -193,14 +290,24 @@
       "correct_index": 2,
       "explanation": "AgCl แตกตัวแบบ 1:1 จึงมี $K_{sp}=s^2$ ส่วน CaF2 แตกตัวแบบ 1:2 จึงมี $K_{sp}=4s^3$ ต้องคำนวณ s ของแต่ละเกลือก่อนเปรียบเทียบ",
       "misconception": "ถือว่า Ksp เท่ากับความสามารถละลายสำหรับเกลือทุกสูตร",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-025",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ไอออนร่วมและการเกิดตะกอน",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 3,
       "estimated_minutes": 2,
@@ -214,232 +321,430 @@
       "correct_index": 2,
       "explanation": "เมื่อ $Q_{sp}>K_{sp}$ ผลคูณความเข้มข้นไอออนสูงเกินค่าที่สมดุล ระบบจึงเกิดตะกอนและดึงไอออนออกจากสารละลายจน Qsp ลดลงเท่ากับ Ksp",
       "misconception": "คิดว่าค่าคงที่ปรับตัวตามความเข้มข้น หรือสลับเงื่อนไขการเกิดตะกอน",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-026",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การแปลงสมการและค่าคงที่สมดุล",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 2,
       "estimated_minutes": 2,
       "stem": "ปฏิกิริยา $\\mathrm{2A(g)\\rightleftharpoons B(g)}$ มี $K_c=16.0$ จงหาค่า $K_c$ ของ $\\mathrm{A(g)\\rightleftharpoons\\tfrac12B(g)}$ ที่อุณหภูมิเดียวกัน",
-      "answer": { "value": 4.00, "unit": "", "tolerance": 0.02 },
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0.02
+      },
       "explanation": "สมการใหม่เท่ากับครึ่งหนึ่งของสมการเดิม จึงยกค่า K เดิมด้วยกำลังหนึ่งส่วนสอง: $K_c=(16.0)^{1/2}=4.00$",
       "misconception": "หาร K ด้วย 2 แทนการถอดราก",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-027",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การแปลงสมการและค่าคงที่สมดุล",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 2,
       "estimated_minutes": 2,
       "stem": "กำหนด $\\mathrm{A\\rightleftharpoons B}$ มี $K_1=2.00$ และ $\\mathrm{B\\rightleftharpoons C}$ มี $K_2=5.00$ จงหาค่า K ของ $\\mathrm{A\\rightleftharpoons C}$",
-      "answer": { "value": 10.0, "unit": "", "tolerance": 0.05 },
+      "answer": {
+        "value": 10,
+        "unit": "",
+        "tolerance": 0.05
+      },
       "explanation": "เมื่อบวกสมการ B ถูกตัดออก ค่าคงที่ของสมการรวมเท่ากับผลคูณ $K_1K_2=(2.00)(5.00)=10.0$",
       "misconception": "บวก K1 กับ K2 ได้ 7.00",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-028",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "Reaction quotient Q และทิศทางปฏิกิริยา",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 2,
       "estimated_minutes": 2,
       "stem": "สำหรับ $\\mathrm{A+B\\rightleftharpoons C}$ ขณะหนึ่งมี $[A]=0.20$ M, $[B]=0.10$ M และ $[C]=0.010$ M จงคำนวณ $Q_c$",
-      "answer": { "value": 0.500, "unit": "", "tolerance": 0.003 },
+      "answer": {
+        "value": 0.5,
+        "unit": "",
+        "tolerance": 0.003
+      },
       "explanation": "$Q_c=[C]/([A][B])=0.010/[(0.20)(0.10)]=0.500$",
       "misconception": "ใช้ผลบวกความเข้มข้นในตัวส่วน หรือกลับเศษส่วน",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-029",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ตาราง ICE และการคำนวณองค์ประกอบสมดุล",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "สมดุล $\\mathrm{A(aq)\\rightleftharpoons B(aq)}$ มี $K_c=3.00$ เริ่มต้นมี A 2.00 M และไม่มี B จงหาความเข้มข้น B ที่สมดุล",
-      "answer": { "value": 1.50, "unit": "mol L^-1", "tolerance": 0.01 },
+      "answer": {
+        "value": 1.5,
+        "unit": "mol L^-1",
+        "tolerance": 0.01
+      },
       "explanation": "ให้ B ที่เกิดเท่ากับ x จะเหลือ A เท่ากับ $2.00-x$ จาก $K_c=x/(2.00-x)=3.00$ ได้ $x=6.00-3x$ จึงมี $4x=6.00$ และ $x=1.50$ M",
       "misconception": "ไม่หัก A ที่ถูกใช้ หรือแก้สมการแล้วได้ x มากกว่า 2.00 M โดยไม่ตรวจความเป็นไปได้",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-030",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ความสัมพันธ์ระหว่าง Kp และ Kc",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "สำหรับ $\\mathrm{N_2O_4(g)\\rightleftharpoons2NO_2(g)}$ ที่ 298 K มี $K_c=0.200$ จงหา $K_p$ กำหนด $R=0.08206\\,\\mathrm{L\\,atm\\,mol^{-1}\\,K^{-1}}$",
-      "answer": { "value": 4.89, "unit": "", "tolerance": 0.03 },
+      "answer": {
+        "value": 4.89,
+        "unit": "",
+        "tolerance": 0.03
+      },
       "explanation": "สมการนี้มี $\\Delta n_g=2-1=1$ จึงได้ $K_p=K_c(RT)=(0.200)(0.08206)(298)=4.89$",
       "misconception": "ใช้เลขชี้กำลัง −1 หรือรวมสัมประสิทธิ์โดยไม่หาผลต่างผลิตภัณฑ์ลบสารตั้งต้น",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-031",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การคำนวณองค์ประกอบสมดุลจากค่า K",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 2,
       "estimated_minutes": 2,
       "stem": "สำหรับ $\\mathrm{H_2+I_2\\rightleftharpoons2HI}$ มี $K_c=9.00$ ที่สมดุลพบ $[H_2]=[I_2]=0.200$ M จงหา $[HI]$",
-      "answer": { "value": 0.600, "unit": "mol L^-1", "tolerance": 0.003 },
+      "answer": {
+        "value": 0.6,
+        "unit": "mol L^-1",
+        "tolerance": 0.003
+      },
       "explanation": "$K_c=[HI]^2/([H_2][I_2])$ ดังนั้น $[HI]^2=(9.00)(0.200)(0.200)=0.360$ และ $[HI]=0.600$ M เลือกรากบวกเพราะความเข้มข้นต้องไม่ติดลบ",
       "misconception": "ลืมยกกำลังสองของ HI หรือเลือกค่ารากลบ",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-032",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "Ksp และความสามารถละลาย",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "$\\mathrm{Ag_2CrO_4}$ มี $K_{sp}=1.1\\times10^{-12}$ จงหาความสามารถละลายเป็นโมลาร์ในน้ำบริสุทธิ์",
-      "answer": { "value": 0.0000650, "unit": "mol L^-1", "tolerance": 0.000001 },
+      "answer": {
+        "value": 0.000065,
+        "unit": "mol L^-1",
+        "tolerance": 0.000001
+      },
       "explanation": "$\\mathrm{Ag_2CrO_4\\rightleftharpoons2Ag^++CrO_4^{2-}}$ ถ้าละลายได้ s M จะมี $K_{sp}=(2s)^2(s)=4s^3$ ดังนั้น $s=(1.1\\times10^{-12}/4)^{1/3}=6.50\\times10^{-5}$ M",
       "misconception": "ใช้ Ksp เท่ากับ s² หรือไม่คูณความเข้มข้น Ag+ ด้วย 2",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-033",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ไอออนร่วมและการเกิดตะกอน",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 2.5,
       "stem": "$K_{sp}$ ของ AgCl เท่ากับ $1.8\\times10^{-10}$ ถ้าสารละลายมี $[Cl^-]=0.020$ M ความเข้มข้นต่ำสุดของ $Ag^+$ ที่เริ่มทำให้เกิดตะกอนเป็นเท่าใด",
-      "answer": { "value": 0.0000000090, "unit": "mol L^-1", "tolerance": 0.0000000002 },
+      "answer": {
+        "value": 9e-9,
+        "unit": "mol L^-1",
+        "tolerance": 2e-10
+      },
       "explanation": "ที่จุดเริ่มเกิดตะกอน $Q_{sp}=K_{sp}$ จึงมี $[Ag^+]=K_{sp}/[Cl^-]=(1.8\\times10^{-10})/0.020=9.0\\times10^{-9}$ M",
       "misconception": "นำ Ksp คูณความเข้มข้นคลอไรด์ หรือใช้ความเข้มข้นรวมหลังเกิดตะกอนมากแล้ว",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-034",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ผลของความเข้มข้นต่อสมดุล",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 4,
       "estimated_minutes": 3,
       "stem": "สำหรับ $\\mathrm{2A(aq)\\rightleftharpoons B(aq)}$ มี $K_c=2.00$ หลังการเจือจางทันทีวัดได้ $[A]=0.400$ M และ $[B]=0.200$ M จงหา $[B]$ เมื่อระบบเข้าสู่สมดุลใหม่",
-      "answer": { "value": 0.2557, "unit": "M", "tolerance": 0.001 },
+      "answer": {
+        "value": 0.2557,
+        "unit": "M",
+        "tolerance": 0.001
+      },
       "explanation": "เริ่มด้วย $Q_c=0.200/(0.400)^2=1.25<K_c$ จึงเลื่อนไปขวา ให้ B เพิ่ม x และ A ลด 2x: $(0.200+x)/(0.400-2x)^2=2.00$ ได้ $8x^2-2.60x+0.120=0$ รากที่ใช้ได้คือ $x=0.0557$ M ดังนั้น $[B]_{eq}=0.2557$ M",
       "misconception": "สรุปว่าการเจือจางลดทุกความเข้มข้นเท่ากันจึงไม่เปลี่ยน Q หรือเลือกรากที่ทำให้ A ติดลบ",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-035",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ตาราง ICE และร้อยละการแตกตัว",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "สำหรับ $\\mathrm{N_2O_4(g)\\rightleftharpoons2NO_2(g)}$ เริ่มต้นมี N2O4 0.100 M และไม่มี NO2 เมื่อถึงสมดุลพบ NO2 0.080 M จงหาร้อยละการแตกตัวของ N2O4",
-      "answer": { "value": 40.0, "unit": "%", "tolerance": 0.2 },
+      "answer": {
+        "value": 40,
+        "unit": "%",
+        "tolerance": 0.2
+      },
       "explanation": "ถ้า N2O4 แตกตัว x M จะเกิด NO2 เท่ากับ 2x จาก $2x=0.080$ ได้ $x=0.040$ M ร้อยละการแตกตัวเท่ากับ $(0.040/0.100)(100)=40.0\\%$",
       "misconception": "ใช้ 0.080 M เป็นปริมาณ N2O4 ที่แตกตัวโดยไม่หารด้วยสัมประสิทธิ์ 2",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-036",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ตัวเร่งปฏิกิริยาและสมดุล",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "short_answer",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "อธิบายสั้น ๆ ว่าเหตุใดตัวเร่งปฏิกิริยาจึงทำให้ระบบเข้าสู่สมดุลเร็วขึ้น แต่ไม่ทำให้ได้ผลิตภัณฑ์ที่สมดุลมากขึ้น",
-      "answer": { "value": "ตัวเร่งลดพลังงานก่อกัมมันต์ของทั้งทิศไปและย้อนกลับ จึงเพิ่มอัตราทั้งสองทิศ แต่ไม่เปลี่ยนค่า K หรือองค์ประกอบที่สมดุล", "unit": "" },
+      "answer": {
+        "value": "ตัวเร่งลดพลังงานก่อกัมมันต์ของทั้งทิศไปและย้อนกลับ จึงเพิ่มอัตราทั้งสองทิศ แต่ไม่เปลี่ยนค่า K หรือองค์ประกอบที่สมดุล",
+        "unit": ""
+      },
       "explanation": "คำตอบต้องกล่าวครบสองส่วน: ตัวเร่งสร้างเส้นทางที่มีพลังงานก่อกัมมันต์ต่ำลงให้ทั้งสองทิศ และไม่ได้เปลี่ยนความแตกต่างพลังงานอิสระระหว่างสารตั้งต้นกับผลิตภัณฑ์ ดังนั้นเวลาที่ใช้ลดลงแต่ตำแหน่งสมดุลเดิม",
       "misconception": "อธิบายเพียงว่าตัวเร่งทำให้ปฏิกิริยาเร็ว โดยไม่ระบุว่าทั้งสองทิศเร็วขึ้นและ K ไม่เปลี่ยน",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-037",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "Reaction quotient Q และค่าคงที่ K",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "short_answer",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "เขียนความแตกต่างสำคัญระหว่าง Q และ K สองข้อ พร้อมบอกวิธีใช้สองค่านี้ตัดสินทิศทางปฏิกิริยา",
-      "answer": { "value": "Q ใช้องค์ประกอบขณะใดก็ได้ ส่วน K ใช้องค์ประกอบที่สมดุลและขึ้นกับอุณหภูมิ เปรียบเทียบ Q<K ไปขวา, Q>K ไปซ้าย, Q=K อยู่สมดุล", "unit": "" },
+      "answer": {
+        "value": "Q ใช้องค์ประกอบขณะใดก็ได้ ส่วน K ใช้องค์ประกอบที่สมดุลและขึ้นกับอุณหภูมิ เปรียบเทียบ Q<K ไปขวา, Q>K ไปซ้าย, Q=K อยู่สมดุล",
+        "unit": ""
+      },
       "explanation": "นิพจน์ของ Q และ K มีรูปเดียวกัน แต่ Q เป็นภาพถ่ายของระบบขณะนั้น ส่วน K เป็นค่าคงที่ของสมการที่อุณหภูมิหนึ่ง ระบบเปลี่ยนองค์ประกอบจน Q เข้าหา K ไม่ใช่เปลี่ยน K ให้เข้าหา Q",
       "misconception": "บอกว่า Q เป็นค่าคงที่อีกชนิดหนึ่ง หรือสลับทิศเมื่อ Q ต่ำกว่า K",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-038",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ตาราง ICE และการตั้งตัวแปร",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "written_solution",
       "difficulty": 3,
       "estimated_minutes": 4,
       "stem": "สำหรับ $\\mathrm{N_2(g)+3H_2(g)\\rightleftharpoons2NH_3(g)}$ เริ่มต้นมี N2 1.00 M, H2 2.00 M และไม่มี NH3 ให้เขียนแถว Change และ Equilibrium ของตาราง ICE โดยกำหนดให้ N2 ทำปฏิกิริยาไป x M",
-      "answer": { "value": "Change: N2 −x, H2 −3x, NH3 +2x; Equilibrium: N2 1.00−x, H2 2.00−3x, NH3 2x", "unit": "" },
+      "answer": {
+        "value": "Change: N2 −x, H2 −3x, NH3 +2x; Equilibrium: N2 1.00−x, H2 2.00−3x, NH3 2x",
+        "unit": ""
+      },
       "explanation": "การเปลี่ยนแปลงทุกชนิดต้องผูกด้วยสัมประสิทธิ์เดียวกัน ถ้า N2 ลด x ตามสัมประสิทธิ์ 1 แล้ว H2 ต้องลด 3x และ NH3 เพิ่ม 2x ค่าที่สมดุลคือค่าเริ่มต้นบวกการเปลี่ยนแปลง",
       "misconception": "ใช้ −x กับสารตั้งต้นทุกชนิดและ +x กับผลิตภัณฑ์โดยไม่ใช้สัมประสิทธิ์",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-039",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ผลของอุณหภูมิต่อสมดุลและค่า K",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "written_solution",
       "difficulty": 4,
       "estimated_minutes": 4,
       "stem": "ปฏิกิริยาไปข้างหน้าเป็นปฏิกิริยาดูดความร้อน อธิบายผลของการเพิ่มอุณหภูมิต่อทิศการเลื่อนสมดุล ปริมาณผลิตภัณฑ์ และค่า K",
-      "answer": { "value": "เพิ่มอุณหภูมิทำให้สมดุลเลื่อนไปทิศดูดความร้อนคือทางขวา ผลิตภัณฑ์เพิ่ม และ K เพิ่ม", "unit": "" },
+      "answer": {
+        "value": "เพิ่มอุณหภูมิทำให้สมดุลเลื่อนไปทิศดูดความร้อนคือทางขวา ผลิตภัณฑ์เพิ่ม และ K เพิ่ม",
+        "unit": ""
+      },
       "explanation": "มองความร้อนเป็นสารตั้งต้นของทิศไปข้างหน้าที่ดูดความร้อน การเพิ่มอุณหภูมิจึงเหมือนเติมสารตั้งต้น ระบบตอบสนองโดยใช้ความร้อนและสร้างผลิตภัณฑ์เพิ่ม สำหรับปฏิกิริยาดูดความร้อน K เพิ่มเมื่ออุณหภูมิเพิ่ม",
       "misconception": "ตอบเพียงว่าอัตราปฏิกิริยาเพิ่ม โดยไม่ระบุการเปลี่ยนองค์ประกอบและค่า K",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-040",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "วิเคราะห์ข้อผิดพลาด Ksp",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "written_solution",
       "difficulty": 4,
       "estimated_minutes": 5,
       "stem": "นักเรียนเขียนว่า สำหรับ $\\mathrm{CaF_2(s)\\rightleftharpoons Ca^{2+}+2F^-}$ ถ้าความสามารถละลายเป็น s แล้ว $K_{sp}=s^2$ จงระบุข้อผิดพลาดและเขียนวิธีตั้งที่ถูกต้อง",
-      "answer": { "value": "ข้อผิดพลาดคือลืมสัดส่วนไอออน F− สองเท่า ที่ถูกต้อง [Ca2+]=s, [F−]=2s และ Ksp=s(2s)^2=4s^3", "unit": "" },
+      "answer": {
+        "value": "ข้อผิดพลาดคือลืมสัดส่วนไอออน F− สองเท่า ที่ถูกต้อง [Ca2+]=s, [F−]=2s และ Ksp=s(2s)^2=4s^3",
+        "unit": ""
+      },
       "explanation": "สูตรเอมพิริคัลของเกลือกำหนดจำนวนไอออนที่เกิดจากการละลายหนึ่งโมล $\\mathrm{CaF_2}$ ให้ $\\mathrm{Ca^{2+}}$ หนึ่งโมลและ $\\mathrm{F^-}$ สองโมล จึงต้องแทนความเข้มข้นเป็น $s$ และ $2s$ ก่อนยกกำลังตามนิพจน์ $K_{sp}$",
       "misconception": "จำรูป $K_{sp}=s^2$ จากเกลือ 1:1 แล้วนำมาใช้กับทุกสัดส่วนการแตกตัว",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     }
   ]
 }

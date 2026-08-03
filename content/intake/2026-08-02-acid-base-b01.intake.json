@@ -5,7 +5,7 @@
     "title": "กรด–เบส — Batch 01 ข้อ 001–020",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-02",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint กรด–เบส 120 ข้อ",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-02",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -46,10 +52,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -84,10 +90,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -122,10 +128,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -160,10 +166,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -198,10 +204,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -227,7 +233,7 @@
       "difficulty": 1,
       "estimated_minutes": 1.85,
       "stem": "กรดชนิดใดแรงกว่าที่อุณหภูมิเดียวกัน",
-      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ มากบ่งชี้การแตกตัวไปทางผลิตภัณฑ์มากกว่าและกรดแรงกว่า",
+      "explanation": "$K_{a}$ มากบ่งชี้การแตกตัวไปทางผลิตภัณฑ์มากกว่าและกรดแรงกว่า",
       "misconception": "สับสนความแรงกับความเข้มข้น",
       "ai_review": {
         "status": "passed_first_review",
@@ -236,10 +242,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -265,7 +271,7 @@
       "difficulty": 1,
       "estimated_minutes": 1.85,
       "stem": "กรด A มี pKa=2.0 และกรด B มี pKa=5.0 ข้อใดถูกต้อง",
-      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ ต่ำหมายถึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@ สูงและกรดแรงกว่า",
+      "explanation": "$pK_{a}$ ต่ำหมายถึง $K_{a}$ สูงและกรดแรงกว่า",
       "misconception": "คิดว่า pKa มากหมายถึงกรดแรง",
       "ai_review": {
         "status": "passed_first_review",
@@ -274,10 +280,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -303,7 +309,7 @@
       "difficulty": 2,
       "estimated_minutes": 2.2,
       "stem": "สำหรับคู่ $\\mathrm{HA/A^-}$ ที่ 25 °C ความสัมพันธ์ใดถูกต้อง",
-      "explanation": "ค่าคงที่ของคู่กรด–เบสสัมพันธุ์มีผลคูณเท่ากับ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@",
+      "explanation": "ค่าคงที่ของคู่กรด–เบสสัมพันธุ์มีผลคูณเท่ากับ $K_{w}$",
       "misconception": "บวกค่าคงที่แทนคูณ",
       "ai_review": {
         "status": "passed_first_review",
@@ -312,10 +318,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -350,10 +356,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -379,7 +385,7 @@
       "difficulty": 3,
       "estimated_minutes": 2.55,
       "stem": "เมื่อเจือจางกรดอ่อนโดยอุณหภูมิคงที่ โดยทั่วไปเกิดอะไรขึ้น",
-      "explanation": "การเจือจางเอื้อการแตกตัวและเพิ่มร้อยละการแตกตัว แต่ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ คงเดิม",
+      "explanation": "การเจือจางเอื้อการแตกตัวและเพิ่มร้อยละการแตกตัว แต่ $K_{a}$ คงเดิม",
       "misconception": "คิดว่าเปอร์เซ็นต์เพิ่มต้องมาจาก Ka เพิ่ม",
       "ai_review": {
         "status": "passed_first_review",
@@ -388,10 +394,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -417,7 +423,7 @@
       "difficulty": 1,
       "estimated_minutes": 1.85,
       "stem": "HCl $1.0\\times10^{-3}$ M มี pH โดยประมาณเท่าใด",
-      "explanation": "กรดแก่ให้ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=10^-3 M จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=3",
+      "explanation": "กรดแก่ให้ $[\\mathrm{H_3O^{+}}]$=10^-3 M จึง $\\mathrm{pH}$=3",
       "misconception": "สลับ pH กับ pOH",
       "ai_review": {
         "status": "passed_first_review",
@@ -426,10 +432,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -455,7 +461,7 @@
       "difficulty": 1,
       "estimated_minutes": 1.85,
       "stem": "NaOH 0.010 M ที่ 25 °C มี pH เท่าใด",
-      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=2 และ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@=14−2=12",
+      "explanation": "$\\mathrm{pOH}$=2 และ $\\mathrm{pH}$=14−2=12",
       "misconception": "ตอบ pOH เป็น pH",
       "ai_review": {
         "status": "passed_first_review",
@@ -464,10 +470,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -493,7 +499,7 @@
       "difficulty": 2,
       "estimated_minutes": 2.2,
       "stem": "Ba(OH)2 0.0050 M ให้ $[OH^-]$ เท่าใดเมื่อแตกตัวสมบูรณ์",
-      "explanation": "หนึ่งสูตรให้ $\\mathrm{OH^{-}}$ สองตัว จึง @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@=2(0.0050)=0.0100 M",
+      "explanation": "หนึ่งสูตรให้ $\\mathrm{OH^{-}}$ สองตัว จึง $[\\mathrm{OH^{-}}]$=2(0.0050)=0.0100 M",
       "misconception": "ลืมสัมประสิทธิ์ของ OH−",
       "ai_review": {
         "status": "passed_first_review",
@@ -502,10 +508,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -531,7 +537,7 @@
       "difficulty": 2,
       "estimated_minutes": 2.2,
       "stem": "เจือจาง HNO3 ให้ความเข้มข้นลดลงสิบเท่า pH เปลี่ยนอย่างไรในช่วงที่ละเลยการแตกตัวของน้ำได้",
-      "explanation": "@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ ลดสิบเท่าทำให้ −log@@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_1@@ เพิ่มหนึ่งหน่วย",
+      "explanation": "$[\\mathrm{H^{+}}]$ ลดสิบเท่าทำให้ −log$[\\mathrm{H^{+}}]$ เพิ่มหนึ่งหน่วย",
       "misconception": "คิดว่าสเกล pH เป็นเชิงเส้น",
       "ai_review": {
         "status": "passed_first_review",
@@ -540,10 +546,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -578,10 +584,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -616,10 +622,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -645,7 +651,7 @@
       "difficulty": 2,
       "estimated_minutes": 2.2,
       "stem": "ร้อยละการแตกตัวของกรดอ่อนคำนวณจากข้อใด",
-      "explanation": "ส่วนที่แตกตัวเท่ากับ x หรือ @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ จากกรด เทียบกับความเข้มข้นเริ่มต้น",
+      "explanation": "ส่วนที่แตกตัวเท่ากับ x หรือ $[\\mathrm{H^{+}}]$ จากกรด เทียบกับความเข้มข้นเริ่มต้น",
       "misconception": "ใช้ Ka แทนปริมาณที่แตกตัวโดยตรง",
       "ai_review": {
         "status": "passed_first_review",
@@ -654,10 +660,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -692,10 +698,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -721,7 +727,7 @@
       "difficulty": 3,
       "estimated_minutes": 2.55,
       "stem": "เติม NaA ลงในสารละลาย HA โดยอุณหภูมิคงที่ ผลใดเกิดขึ้น",
-      "explanation": "$\\mathrm{A^{-}}$ เป็นผลิตภัณฑ์ร่วม ทำให้สมดุลเลื่อนไปทาง $\\mathrm{HA}$ และลดการแตกตัว โดย @@$\\mathrm{CHEM}$_$\\mathrm{MATH}$_0@@ คงเดิม",
+      "explanation": "$\\mathrm{A^{-}}$ เป็นผลิตภัณฑ์ร่วม ทำให้สมดุลเลื่อนไปทาง $\\mathrm{HA}$ และลดการแตกตัว โดย $K_{a}$ คงเดิม",
       "misconception": "คิดว่าเติมเกลือเปลี่ยน Ka",
       "ai_review": {
         "status": "passed_first_review",
@@ -730,10 +736,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -768,10 +774,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [

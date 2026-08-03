@@ -14,6 +14,7 @@ const links = [
   ["สร้างแพ็ก", "/product-builder"],
   ["คลังแพ็ก", "/package-library"],
   ["Free / Pro", "/plans"],
+  ["Marketing", "/marketing"],
   ["สตูดิโอผลิตชีท", "/studio"],
 ] as const;
 

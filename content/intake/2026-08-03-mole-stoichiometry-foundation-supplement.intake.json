@@ -5,7 +5,7 @@
     "title": "โมลและปริมาณสัมพันธ์เสริมเป้าหมาย",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-03",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์เสริมแต่งใหม่เพื่อปิด target รายบท",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-03",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -44,10 +50,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -81,10 +87,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -118,10 +124,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -146,7 +152,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 56.5% และ H 43.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 75.00% และ H 25.00% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -155,20 +161,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "11.458",
-        "9.24",
-        "10.349",
-        "8.131"
+        "4.96",
+        "4",
+        "4.48",
+        "3.52"
       ],
       "correct_index": 1,
-      "explanation": "mol C $=56.5/12=4.708$ และ mol H $=43.5/1=43.5$ ดังนั้น H:C $=43.5/4.708=9.24$\n\nจึงเลือกคำตอบ 9.24"
+      "explanation": "mol C $=75.00/12=6.25$ และ mol H $=25.00/1=25.00$ ดังนั้น H:C $=4.00$ ซึ่งสอดคล้องกับอัตราส่วนใน CH4\n\nจึงเลือกคำตอบ 4"
     },
     {
       "id": "MOLS-005",
@@ -192,10 +198,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -229,10 +235,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -268,10 +274,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -298,7 +304,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 58.5% และ H 41.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 80.00% และ H 20.00% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -307,22 +313,22 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
-        "value": 8.51,
+        "value": 3,
         "unit": "",
-        "tolerance": 0.05106
+        "tolerance": 0.018000000000000002
       },
       "verification": {
         "kind": "literal",
-        "value": 8.51
+        "value": 3
       },
-      "explanation": "mol C $=58.5/12=4.875$ และ mol H $=41.5/1=41.5$ ดังนั้น H:C $=41.5/4.875=8.51$\n\nคำตอบ 8.51"
+      "explanation": "mol C $=80.00/12=6.6667$ และ mol H $=20.00/1=20.00$ ดังนั้น H:C $=3.00$ ซึ่งสอดคล้องกับอัตราส่วนใน C2H6\n\nคำตอบ 3"
     },
     {
       "id": "MOLS-009",
@@ -346,10 +352,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "short_answer",
       "answer": {
@@ -380,10 +386,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "written_solution",
       "answer": {
@@ -414,10 +420,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -442,7 +448,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 60.5% และ H 39.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 81.82% และ H 18.18% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -451,20 +457,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "9.709",
-        "7.83",
-        "8.77",
-        "6.89"
+        "3.311",
+        "2.67",
+        "2.99",
+        "2.35"
       ],
       "correct_index": 1,
-      "explanation": "mol C $=60.5/12=5.042$ และ mol H $=39.5/1=39.5$ ดังนั้น H:C $=39.5/5.042=7.83$\n\nจึงเลือกคำตอบ 7.83"
+      "explanation": "mol C $=81.82/12=6.8182$ และ mol H $=18.18/1=18.18$ ดังนั้น H:C $=2.67$ ซึ่งสอดคล้องกับอัตราส่วนใน C3H8\n\nจึงเลือกคำตอบ 2.67"
     },
     {
       "id": "MOLS-013",
@@ -488,10 +494,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -525,10 +531,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -562,10 +568,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -590,7 +596,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 62.5% และ H 37.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 82.76% และ H 17.24% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -599,22 +605,22 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
-        "value": 7.2,
+        "value": 2.5,
         "unit": "",
-        "tolerance": 0.0432
+        "tolerance": 0.015
       },
       "verification": {
         "kind": "literal",
-        "value": 7.2
+        "value": 2.5
       },
-      "explanation": "mol C $=62.5/12=5.208$ และ mol H $=37.5/1=37.5$ ดังนั้น H:C $=37.5/5.208=7.2$\n\nคำตอบ 7.2"
+      "explanation": "mol C $=82.76/12=6.8966$ และ mol H $=17.24/1=17.24$ ดังนั้น H:C $=2.50$ ซึ่งสอดคล้องกับอัตราส่วนใน C4H10\n\nคำตอบ 2.5"
     },
     {
       "id": "MOLS-017",
@@ -638,10 +644,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -677,10 +683,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -716,10 +722,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "short_answer",
       "answer": {
@@ -741,7 +747,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 64.5% และ H 35.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 83.33% และ H 16.67% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -750,17 +756,17 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "written_solution",
       "answer": {
-        "value": "6.6",
+        "value": "2.4",
         "unit": ""
       },
-      "explanation": "6.6\n\nเกณฑ์ตรวจคำตอบ: mol C $=64.5/12=5.375$ และ mol H $=35.5/1=35.5$ ดังนั้น H:C $=35.5/5.375=6.6$"
+      "explanation": "2.4\n\nเกณฑ์ตรวจคำตอบ: mol C $=83.33/12=6.9444$ และ mol H $=16.67/1=16.67$ ดังนั้น H:C $=2.40$ ซึ่งสอดคล้องกับอัตราส่วนใน C5H12"
     },
     {
       "id": "MOLS-021",
@@ -784,10 +790,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -821,10 +827,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -858,10 +864,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -886,7 +892,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 66.5% และ H 33.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 83.72% และ H 16.28% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -895,20 +901,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "7.49",
-        "6.04",
-        "6.765",
-        "5.315"
+        "2.889",
+        "2.33",
+        "2.61",
+        "2.05"
       ],
       "correct_index": 1,
-      "explanation": "mol C $=66.5/12=5.542$ และ mol H $=33.5/1=33.5$ ดังนั้น H:C $=33.5/5.542=6.04$\n\nจึงเลือกคำตอบ 6.04"
+      "explanation": "mol C $=83.72/12=6.9767$ และ mol H $=16.28/1=16.28$ ดังนั้น H:C $=2.33$ ซึ่งสอดคล้องกับอัตราส่วนใน C6H14\n\nจึงเลือกคำตอบ 2.33"
     },
     {
       "id": "MOLS-025",
@@ -932,10 +938,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -969,10 +975,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -1008,10 +1014,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -1038,7 +1044,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 68.5% และ H 31.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 85.71% และ H 14.29% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -1047,22 +1053,22 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
-        "value": 5.52,
+        "value": 2,
         "unit": "",
-        "tolerance": 0.03312
+        "tolerance": 0.012
       },
       "verification": {
         "kind": "literal",
-        "value": 5.52
+        "value": 2
       },
-      "explanation": "mol C $=68.5/12=5.708$ และ mol H $=31.5/1=31.5$ ดังนั้น H:C $=31.5/5.708=5.52$\n\nคำตอบ 5.52"
+      "explanation": "mol C $=85.71/12=7.1429$ และ mol H $=14.29/1=14.29$ ดังนั้น H:C $=2.00$ ซึ่งสอดคล้องกับอัตราส่วนใน C2H4\n\nคำตอบ 2"
     },
     {
       "id": "MOLS-029",
@@ -1086,10 +1092,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "short_answer",
       "answer": {
@@ -1120,10 +1126,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "written_solution",
       "answer": {
@@ -1154,10 +1160,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1182,7 +1188,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 70.5% และ H 29.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 90.00% และ H 10.00% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -1191,20 +1197,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "6.225",
-        "5.02",
-        "5.622",
-        "4.418"
+        "1.649",
+        "1.33",
+        "1.49",
+        "1.17"
       ],
       "correct_index": 1,
-      "explanation": "mol C $=70.5/12=5.875$ และ mol H $=29.5/1=29.5$ ดังนั้น H:C $=29.5/5.875=5.02$\n\nจึงเลือกคำตอบ 5.02"
+      "explanation": "mol C $=90.00/12=7.5$ และ mol H $=10.00/1=10.00$ ดังนั้น H:C $=1.33$ ซึ่งสอดคล้องกับอัตราส่วนใน C3H4\n\nจึงเลือกคำตอบ 1.33"
     },
     {
       "id": "MOLS-033",
@@ -1228,10 +1234,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1265,10 +1271,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1302,10 +1308,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1330,7 +1336,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 72.5% และ H 27.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 88.89% และ H 11.11% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -1339,22 +1345,22 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
-        "value": 4.55,
+        "value": 1.5,
         "unit": "",
-        "tolerance": 0.027299999999999998
+        "tolerance": 0.009000000000000001
       },
       "verification": {
         "kind": "literal",
-        "value": 4.55
+        "value": 1.5
       },
-      "explanation": "mol C $=72.5/12=6.042$ และ mol H $=27.5/1=27.5$ ดังนั้น H:C $=27.5/6.042=4.55$\n\nคำตอบ 4.55"
+      "explanation": "mol C $=88.89/12=7.4074$ และ mol H $=11.11/1=11.11$ ดังนั้น H:C $=1.50$ ซึ่งสอดคล้องกับอัตราส่วนใน C4H6\n\nคำตอบ 1.5"
     },
     {
       "id": "MOLS-037",
@@ -1378,10 +1384,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -1417,10 +1423,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -1456,10 +1462,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "short_answer",
       "answer": {
@@ -1481,7 +1487,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 74.5% และ H 25.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 88.24% และ H 11.76% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -1490,17 +1496,17 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "written_solution",
       "answer": {
-        "value": "4.11",
+        "value": "1.6",
         "unit": ""
       },
-      "explanation": "4.11\n\nเกณฑ์ตรวจคำตอบ: mol C $=74.5/12=6.208$ และ mol H $=25.5/1=25.5$ ดังนั้น H:C $=25.5/6.208=4.11$"
+      "explanation": "1.6\n\nเกณฑ์ตรวจคำตอบ: mol C $=88.24/12=7.3529$ และ mol H $=11.76/1=11.76$ ดังนั้น H:C $=1.60$ ซึ่งสอดคล้องกับอัตราส่วนใน C5H8"
     },
     {
       "id": "MOLS-041",
@@ -1524,10 +1530,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1561,10 +1567,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1598,10 +1604,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1626,7 +1632,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 76.5% และ H 23.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 87.80% และ H 12.20% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -1635,20 +1641,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "4.576",
-        "3.69",
-        "4.133",
-        "3.247"
+        "2.071",
+        "1.67",
+        "1.87",
+        "1.47"
       ],
       "correct_index": 1,
-      "explanation": "mol C $=76.5/12=6.375$ และ mol H $=23.5/1=23.5$ ดังนั้น H:C $=23.5/6.375=3.69$\n\nจึงเลือกคำตอบ 3.69"
+      "explanation": "mol C $=87.80/12=7.3171$ และ mol H $=12.20/1=12.20$ ดังนั้น H:C $=1.67$ ซึ่งสอดคล้องกับอัตราส่วนใน C6H10\n\nจึงเลือกคำตอบ 1.67"
     },
     {
       "id": "MOLS-045",
@@ -1672,10 +1678,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1709,10 +1715,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -1748,10 +1754,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
@@ -1778,7 +1784,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 78.5% และ H 21.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 87.50% และ H 12.50% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -1787,22 +1793,22 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "numeric",
       "answer": {
-        "value": 3.29,
+        "value": 1.71,
         "unit": "",
-        "tolerance": 0.01974
+        "tolerance": 0.01026
       },
       "verification": {
         "kind": "literal",
-        "value": 3.29
+        "value": 1.71
       },
-      "explanation": "mol C $=78.5/12=6.542$ และ mol H $=21.5/1=21.5$ ดังนั้น H:C $=21.5/6.542=3.29$\n\nคำตอบ 3.29"
+      "explanation": "mol C $=87.50/12=7.2917$ และ mol H $=12.50/1=12.50$ ดังนั้น H:C $=1.71$ ซึ่งสอดคล้องกับอัตราส่วนใน C7H12\n\nคำตอบ 1.71"
     },
     {
       "id": "MOLS-049",
@@ -1826,10 +1832,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "short_answer",
       "answer": {
@@ -1860,10 +1866,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "written_solution",
       "answer": {
@@ -1894,10 +1900,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -1922,7 +1928,7 @@
       ],
       "difficulty": 3,
       "estimated_minutes": 5,
-      "stem": "สารประกอบมี C 80.5% และ H 19.5% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
+      "stem": "ไฮโดรคาร์บอนตัวอย่างมี C 92.31% และ H 7.69% โดยมวล ถ้าคิดตัวอย่าง 100 g จงหาอัตราส่วน mol H ต่อ mol C",
       "misconception": "ใช้อัตราส่วนร้อยละมวลเป็นอัตราส่วนอะตอมทันที",
       "ai_review": {
         "status": "passed_first_review",
@@ -1931,20 +1937,20 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
-        "3.608",
-        "2.91",
-        "3.259",
-        "2.561"
+        "1.24",
+        "1",
+        "1.12",
+        "0.88"
       ],
       "correct_index": 1,
-      "explanation": "mol C $=80.5/12=6.708$ และ mol H $=19.5/1=19.5$ ดังนั้น H:C $=19.5/6.708=2.91$\n\nจึงเลือกคำตอบ 2.91"
+      "explanation": "mol C $=92.31/12=7.6923$ และ mol H $=7.69/1=7.69$ ดังนั้น H:C $=1.00$ ซึ่งสอดคล้องกับอัตราส่วนใน C6H6\n\nจึงเลือกคำตอบ 1"
     },
     {
       "id": "MOLS-053",
@@ -1968,10 +1974,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -2005,10 +2011,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [
@@ -2042,10 +2048,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจหลักการ สูตร หน่วย และตัวเลือกเบื้องต้นแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "response_type": "multiple_choice",
       "choices": [

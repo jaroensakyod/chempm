@@ -5,7 +5,7 @@
     "title": "สมดุลเคมี — Batch 03 ตาราง ICE และสมดุลหลายขั้น 20 ข้อ",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-02",
-    "status": "ready_for_review",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint สมดุลเคมี 120 ข้อ",
@@ -13,6 +13,12 @@
       "license": "owner_copyright_pending_confirmation",
       "commercial_use_confirmed": false,
       "evidence_note": "สร้างสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด เน้น ICE หลายขั้น สมดุลต่อเนื่อง และการตรวจเหตุผลเชิงเคมี"
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -21,305 +27,564 @@
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "Reaction quotient และทิศทางก่อนตั้ง ICE",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 3,
       "estimated_minutes": 2,
       "stem": "สำหรับ $\\mathrm{A(g)+B(g)\\rightleftharpoons C(g)}$ มี $K_c=10.0$ ขณะหนึ่งวัดได้ $[A]=0.200$ M, $[B]=0.200$ M และ $[C]=0.800$ M ก่อนสร้างตาราง ICE ระบบจะเปลี่ยนไปทางใด",
-      "choices": ["ไปทางขวา เพราะมีสารตั้งต้นสองชนิด", "ไปทางซ้าย เพราะ $Q_c>K_c$", "ไม่เปลี่ยน เพราะความเข้มข้นทุกชนิดคงที่ในขณะวัด", "บอกไม่ได้จนกว่าจะทราบอัตราปฏิกิริยา"],
+      "choices": [
+        "ไปทางขวา เพราะมีสารตั้งต้นสองชนิด",
+        "ไปทางซ้าย เพราะ $Q_c>K_c$",
+        "ไม่เปลี่ยน เพราะความเข้มข้นทุกชนิดคงที่ในขณะวัด",
+        "บอกไม่ได้จนกว่าจะทราบอัตราปฏิกิริยา"
+      ],
       "correct_index": 1,
       "explanation": "$Q_c=[C]/([A][B])=0.800/(0.200\\times0.200)=20.0$ ซึ่งมากกว่า $K_c=10.0$ ระบบจึงมีผลิตภัณฑ์มากเกินกว่าสมดุลและเลื่อนไปทางซ้าย ในตาราง ICE ต้องให้ C ลด ส่วน A และ B เพิ่ม",
       "misconception": "เลือกทิศจากจำนวนชนิดหรือมองตำแหน่งซ้าย–ขวาโดยไม่คำนวณ Q ก่อนกำหนดเครื่องหมายใน ICE",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-042",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "แก๊สเฉื่อยที่ปริมาตรคงที่",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 3,
       "estimated_minutes": 2,
       "stem": "ระบบ $\\mathrm{N_2O_4(g)\\rightleftharpoons2NO_2(g)}$ อยู่ที่สมดุลในภาชนะแข็งที่อุณหภูมิคงที่ เมื่อเติมแก๊ส Ar ลงไป ข้อใดถูกต้อง",
-      "choices": ["สมดุลเลื่อนไปขวาเพราะความดันรวมเพิ่ม", "สมดุลเลื่อนไปซ้ายเพราะระบบลดจำนวนโมลแก๊ส", "ความดันย่อยของสารในสมดุลไม่เปลี่ยน ตำแหน่งสมดุลและ K จึงไม่เปลี่ยน", "K เพิ่มขึ้นตามความดันรวม"],
+      "choices": [
+        "สมดุลเลื่อนไปขวาเพราะความดันรวมเพิ่ม",
+        "สมดุลเลื่อนไปซ้ายเพราะระบบลดจำนวนโมลแก๊ส",
+        "ความดันย่อยของสารในสมดุลไม่เปลี่ยน ตำแหน่งสมดุลและ K จึงไม่เปลี่ยน",
+        "K เพิ่มขึ้นตามความดันรวม"
+      ],
       "correct_index": 2,
       "explanation": "ภาชนะแข็งทำให้ปริมาตรคงที่ และอุณหภูมิคงที่ การเติม Ar ไม่เปลี่ยนจำนวนโมลหรือความดันย่อยของ N2O4 และ NO2 ดังนั้น Q ไม่เปลี่ยนและยังเท่ากับ K แม้ความดันรวมจะเพิ่มขึ้น",
       "misconception": "ใช้ความดันรวมแทนความดันย่อยใน Q และสรุปว่าความดันรวมเพิ่มต้องทำให้สมดุลเลื่อนเสมอ",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-043",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การรบกวนหลายปัจจัยและสิ่งที่สรุปได้แน่นอน",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 4,
       "estimated_minutes": 2.5,
       "stem": "ปฏิกิริยา $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons2SO_3(g)}$ เป็นปฏิกิริยาคายความร้อน ระบบที่สมดุลถูกอัดให้ปริมาตรลดลงพร้อมกับเพิ่มอุณหภูมิ ข้อใดสรุปได้แน่นอนโดยไม่ต้องมีข้อมูลเชิงปริมาณเพิ่ม",
-      "choices": ["ปริมาณ SO3 ต้องเพิ่ม", "ปริมาณ SO3 ต้องลด", "ค่า $K$ ลดลง", "ค่า $K$ เพิ่มขึ้นเพราะความดันเพิ่ม"],
+      "choices": [
+        "ปริมาณ SO3 ต้องเพิ่ม",
+        "ปริมาณ SO3 ต้องลด",
+        "ค่า $K$ ลดลง",
+        "ค่า $K$ เพิ่มขึ้นเพราะความดันเพิ่ม"
+      ],
       "correct_index": 2,
       "explanation": "ลดปริมาตรเอื้อทิศขวาที่มีโมลแก๊สน้อยกว่า แต่เพิ่มอุณหภูมิเอื้อทิศย้อนกลับของปฏิกิริยาคายความร้อน จึงสรุปปริมาณ SO3 สุทธิไม่ได้หากไม่ทราบขนาดของสองผล อย่างไรก็ตาม K ขึ้นกับอุณหภูมิเท่านั้น และสำหรับปฏิกิริยาคายความร้อน K จะลดเมื่ออุณหภูมิเพิ่ม",
       "misconception": "รวมผลรบกวนสองอย่างด้วยคำว่าแรงกว่าโดยไม่มีข้อมูล หรือคิดว่าความดันเปลี่ยนค่า K",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-044",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การตรวจสมมติฐาน small-x",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 5,
       "estimated_minutes": 3,
       "stem": "สำหรับ $\\mathrm{A(g)\\rightleftharpoons B(g)+C(g)}$ มี $K_c=4.00\\times10^{-4}$ เริ่มต้นมี A 0.0100 M และไม่มี B, C นักเรียนประมาณว่า $0.0100-x\\approx0.0100$ แล้วได้ $x=2.00\\times10^{-3}$ M ข้อใดประเมินวิธีนี้ได้ถูกต้องที่สุด",
-      "choices": ["ใช้ได้ เพราะ K มีค่าน้อยกว่า 1", "ใช้ได้ เพราะ x มีเลขชี้กำลังสอง", "ใช้ไม่ได้ เพราะ x เท่ากับ 20% ของความเข้มข้นเริ่มต้น และคำตอบสมการเต็มประมาณ $1.81\\times10^{-3}$ M", "ใช้ไม่ได้ และคำตอบสมการเต็มต้องมากกว่า $2.00\\times10^{-3}$ M"],
+      "choices": [
+        "ใช้ได้ เพราะ K มีค่าน้อยกว่า 1",
+        "ใช้ได้ เพราะ x มีเลขชี้กำลังสอง",
+        "ใช้ไม่ได้ เพราะ x เท่ากับ 20% ของความเข้มข้นเริ่มต้น และคำตอบสมการเต็มประมาณ $1.81\\times10^{-3}$ M",
+        "ใช้ไม่ได้ และคำตอบสมการเต็มต้องมากกว่า $2.00\\times10^{-3}$ M"
+      ],
       "correct_index": 2,
       "explanation": "ค่าประมาณให้ $x/0.0100=0.200$ หรือ 20% สูงกว่าเกณฑ์ 5% มาก ต้องแก้ $x^2/(0.0100-x)=4.00\\times10^{-4}$ ได้รากที่เป็นไปได้ $x=1.81\\times10^{-3}$ M การละเลย x ในตัวส่วนทำให้ตัวส่วนที่ใช้มากเกินจริง จึงทำให้ x ที่ประมาณได้สูงเกินจริง",
       "misconception": "ตัด x ทุกครั้งที่ K เล็ก โดยไม่ตรวจร้อยละของ x เทียบกับค่าเริ่มต้นหลังคำนวณ",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQM-045",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "สมดุลต่างวัฏภาคและปริมาณของแข็ง",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "multiple_choice",
       "difficulty": 3,
       "estimated_minutes": 1.5,
       "stem": "ในภาชนะปิดที่อุณหภูมิคงที่ มีสมดุล $\\mathrm{CaCO_3(s)\\rightleftharpoons CaO(s)+CO_2(g)}$ และมีของแข็งทั้งสองชนิดเหลืออยู่ หากเติม CaCO3(s) เพิ่ม ข้อใดถูกต้อง",
-      "choices": ["ความดัน CO2 เพิ่ม เพราะมีสารตั้งต้นมากขึ้น", "ความดัน CO2 ลด เพราะปริมาตรสำหรับแก๊สลดลงเสมอ", "ความดัน CO2 ที่สมดุลไม่เปลี่ยน หากปริมาตรแก๊สเปลี่ยนเล็กน้อยจนละเลยได้", "ค่า $K_p$ เพิ่มตามมวล CaCO3"],
+      "choices": [
+        "ความดัน CO2 เพิ่ม เพราะมีสารตั้งต้นมากขึ้น",
+        "ความดัน CO2 ลด เพราะปริมาตรสำหรับแก๊สลดลงเสมอ",
+        "ความดัน CO2 ที่สมดุลไม่เปลี่ยน หากปริมาตรแก๊สเปลี่ยนเล็กน้อยจนละเลยได้",
+        "ค่า $K_p$ เพิ่มตามมวล CaCO3"
+      ],
       "correct_index": 2,
       "explanation": "กิจกรรมของของแข็งบริสุทธิ์ไม่ปรากฏในนิพจน์ ดังนั้น $K_p=P_{CO_2}$ ที่อุณหภูมินั้น การเพิ่มมวล CaCO3 ไม่เปลี่ยน K หรือความดันสมดุล ตราบใดที่ของแข็งทั้งสองวัฏภาคยังมีอยู่และผลต่อปริมาตรแก๊สละเลยได้",
       "misconception": "นำมวลหรือความเข้มข้นของของแข็งบริสุทธิ์ใส่ในนิพจน์ K และใช้หลักเลอชาเตอลิเยร์โดยไม่ดูนิพจน์",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-046",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ICE อัตราส่วนหนึ่งต่อหนึ่ง",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 3,
       "estimated_minutes": 2.5,
       "stem": "สำหรับ $\\mathrm{A(g)\\rightleftharpoons B(g)}$ มี $K_c=4.00$ เริ่มต้นมี A 1.00 M และไม่มี B จงหาความเข้มข้น B ที่สมดุล",
-      "answer": { "value": 0.8, "unit": "M", "tolerance": 0.005 },
+      "answer": {
+        "value": 0.8,
+        "unit": "M",
+        "tolerance": 0.005
+      },
       "explanation": "ให้ A ลด x และ B เพิ่ม x จะได้ $K_c=x/(1.00-x)=4.00$ ดังนั้น $x=4.00-4.00x$, $5.00x=4.00$ และ $[B]_{eq}=x=0.800$ M",
       "misconception": "แทนความเข้มข้นเริ่มต้นลงใน K โดยไม่หักส่วนที่เปลี่ยนไป หรือสลับตัวเศษกับตัวส่วน",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-047",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ICE สมการกำลังสอง",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 4,
       "estimated_minutes": 4,
       "stem": "สำหรับ $\\mathrm{A(g)+B(g)\\rightleftharpoons C(g)}$ มี $K_c=4.00$ เริ่มต้นมี A และ B ชนิดละ 1.00 M และไม่มี C จงหาความเข้มข้น C ที่สมดุล",
-      "answer": { "value": 0.6096, "unit": "M", "tolerance": 0.002 },
+      "answer": {
+        "value": 0.6096,
+        "unit": "M",
+        "tolerance": 0.002
+      },
       "explanation": "ให้ C เพิ่ม x จะได้ $K_c=x/(1.00-x)^2=4.00$ หรือ $4x^2-9x+4=0$ รากคือ $(9\\pm\\sqrt{17})/8$ ต้องเลือกรากที่ไม่เกิน 1.00 จึงได้ $x=(9-\\sqrt{17})/8=0.6096$ M",
       "misconception": "รับรากของสมการกำลังสองทั้งสองค่าโดยไม่ตรวจว่าทำให้ความเข้มข้นสารตั้งต้นติดลบหรือไม่",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-048",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ICE กับสัมประสิทธิ์สองต่อหนึ่ง",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 4,
       "estimated_minutes": 3.5,
       "stem": "สำหรับ $\\mathrm{2A(g)\\rightleftharpoons B(g)}$ มี $K_c=1.00$ เริ่มต้นมี A 1.00 M และไม่มี B จงหาความเข้มข้น A ที่สมดุล",
-      "answer": { "value": 0.5, "unit": "M", "tolerance": 0.005 },
+      "answer": {
+        "value": 0.5,
+        "unit": "M",
+        "tolerance": 0.005
+      },
       "explanation": "ให้ B เพิ่ม x แล้ว A ลด 2x: $K_c=x/(1.00-2x)^2=1.00$ ได้ $4x^2-5x+1=0$ ราก x=0.250 หรือ 1.00 แต่ x ต้องไม่เกิน 0.500 จึงเลือก 0.250 และ $[A]_{eq}=1.00-2(0.250)=0.500$ M",
       "misconception": "ให้ A ลดเพียง x หรือเลือกราก x=1.00 ซึ่งทำให้ความเข้มข้น A ติดลบ",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-049",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "สมดุลต่อเนื่องและสมดุลมวล",
-      "tracks": ["posn_selection", "posn_camp"],
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 5,
       "estimated_minutes": 4,
       "stem": "สาร A, B และ C อยู่ในภาชนะเดียวกันและมีสมดุล $\\mathrm{A\\rightleftharpoons B}$ ซึ่ง $K_1=2.00$ กับ $\\mathrm{B\\rightleftharpoons C}$ ซึ่ง $K_2=3.00$ หากความเข้มข้นรวม $[A]+[B]+[C]=1.20$ M จงหา $[C]$ ที่สมดุล",
-      "answer": { "value": 0.8, "unit": "M", "tolerance": 0.005 },
+      "answer": {
+        "value": 0.8,
+        "unit": "M",
+        "tolerance": 0.005
+      },
       "explanation": "$K_1=[B]/[A]=2.00$ จึงมี $[B]=2[A]$ และ $K_2=[C]/[B]=3.00$ จึงมี $[C]=6[A]$ ใช้สมดุลมวลได้ $[A]+2[A]+6[A]=1.20$ ดังนั้น $[A]=1.20/9$ และ $[C]=6(1.20/9)=0.800$ M",
       "misconception": "คูณ K แล้วใช้เป็นอัตราส่วน C ต่อความเข้มข้นรวมโดยตรง แทนที่จะเขียนทั้งสองอัตราส่วนร่วมกับสมดุลมวล",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-050",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ระดับการแตกตัวและ Kc",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 4,
       "estimated_minutes": 3,
       "stem": "บรรจุ $\\mathrm{PCl_5(g)}$ 1.00 mol ในภาชนะ 2.00 L แล้วเกิดสมดุล $\\mathrm{PCl_5(g)\\rightleftharpoons PCl_3(g)+Cl_2(g)}$ หาก PCl5 แตกตัวร้อยละ 40.0 จงหา $K_c$",
-      "answer": { "value": 0.1333, "unit": "", "tolerance": 0.002 },
+      "answer": {
+        "value": 0.1333,
+        "unit": "",
+        "tolerance": 0.002
+      },
       "explanation": "PCl5 เริ่ม 0.500 M และแตกตัว 40.0% จึงลด $0.500(0.400)=0.200$ M ที่สมดุล $[PCl_5]=0.300$ M และ $[PCl_3]=[Cl_2]=0.200$ M ดังนั้น $K_c=(0.200)(0.200)/0.300=0.133$",
       "misconception": "ใช้ 40 เป็นค่าการแตกตัวแทน 0.400 หรือคำนวณด้วยจำนวนโมลโดยไม่หารปริมาตรก่อนแทน Kc",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-051",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ระดับการแตกตัวและความดันย่อย",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 4,
       "estimated_minutes": 4,
       "stem": "เริ่มต้นด้วยแก๊ส A บริสุทธิ์และเกิดสมดุล $\\mathrm{A(g)\\rightleftharpoons2B(g)}$ ที่สมดุล A แตกตัวเป็นสัดส่วน 0.200 และความดันรวมเท่ากับ 1.50 atm จงหา $K_p$",
-      "answer": { "value": 0.25, "unit": "", "tolerance": 0.005 },
+      "answer": {
+        "value": 0.25,
+        "unit": "",
+        "tolerance": 0.005
+      },
       "explanation": "สมมติ A เริ่ม 1 mol ที่สมดุลมี A 0.800 mol และ B 0.400 mol รวม 1.200 mol ดังนั้น $y_A=2/3$, $y_B=1/3$, $P_A=1.00$ atm และ $P_B=0.500$ atm จึงได้ $K_p=P_B^2/P_A=(0.500)^2/1.00=0.250$",
       "misconception": "ใช้สัดส่วนการแตกตัวเป็นเศษส่วนโมลโดยตรง หรือคิดว่า B มี 0.200 mol โดยลืมสัมประสิทธิ์ 2",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQN-052",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "Ksp กับไอออนร่วมและการตรวจสมมติฐาน",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "numeric",
       "difficulty": 5,
       "estimated_minutes": 4,
       "stem": "$\\mathrm{CaF_2(s)}$ มี $K_{sp}=4.00\\times10^{-11}$ จงประมาณสภาพละลายได้เชิงโมลในสารละลาย $\\mathrm{Ca(NO_3)_2}$ 0.0100 M และตอบเป็นหน่วย M",
-      "answer": { "value": 0.00003162, "unit": "M", "tolerance": 0.0000003 },
+      "answer": {
+        "value": 0.00003162,
+        "unit": "M",
+        "tolerance": 3e-7
+      },
       "explanation": "ให้สภาพละลายได้เป็น s จะมี $[Ca^{2+}]=0.0100+s$ และ $[F^-]=2s$ ดังนั้น $K_{sp}=(0.0100+s)(2s)^2$ เมื่อสมมติ $s\\ll0.0100$ ได้ $4.00\\times10^{-11}=0.0100(4s^2)$ จึงมี $s=\\sqrt{10^{-9}}=3.162\\times10^{-5}$ M ค่านี้เป็น 0.316% ของ 0.0100 M จึงสอดคล้องกับสมมติฐาน",
       "misconception": "ใช้ $K_{sp}=s^2$ แบบเกลือ 1:1 หรือละเลยไอออนร่วม Ca2+ ที่มีอยู่ก่อน",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-053",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การกำหนดเครื่องหมายในตาราง ICE",
-      "tracks": ["core", "alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "short_answer",
       "difficulty": 3,
       "estimated_minutes": 3,
       "stem": "อธิบายว่าเหตุใดจึงไม่ควรกำหนดให้สารตั้งต้นเป็น $-x$ และผลิตภัณฑ์เป็น $+x$ ในตาราง ICE โดยอัตโนมัติเมื่อโจทย์ให้ความเข้มข้นเริ่มต้นของทุกชนิด",
-      "answer": { "value": "ต้องคำนวณ Q จากสภาวะเริ่มต้นแล้วเปรียบเทียบกับ K ก่อน หาก Q<K ระบบไปขวา แต่ถ้า Q>K ระบบไปซ้าย เครื่องหมายของแถว Change จึงขึ้นกับทิศที่ระบบต้องปรับเข้าสู่สมดุล", "unit": "" },
+      "answer": {
+        "value": "ต้องคำนวณ Q จากสภาวะเริ่มต้นแล้วเปรียบเทียบกับ K ก่อน หาก Q<K ระบบไปขวา แต่ถ้า Q>K ระบบไปซ้าย เครื่องหมายของแถว Change จึงขึ้นกับทิศที่ระบบต้องปรับเข้าสู่สมดุล",
+        "unit": ""
+      },
       "explanation": "คำว่า reactant และ product เป็นเพียงด้านของสมการที่เขียน ไม่ได้บอกว่าสภาวะเริ่มต้นจะเคลื่อนไปทางใด เมื่อมีสารทุกชนิด Q อาจมากหรือน้อยกว่า K จึงต้องตัดสินทิศก่อนใส่เครื่องหมายและใช้สัมประสิทธิ์กำกับขนาดการเปลี่ยนแปลง",
       "misconception": "จำรูปแบบ ICE จากกรณีเริ่มด้วยสารตั้งต้นอย่างเดียวแล้วนำไปใช้กับทุกสถานการณ์",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-054",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "กฎ 5 เปอร์เซ็นต์และการแก้สมการเต็ม",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "short_answer",
       "difficulty": 4,
       "estimated_minutes": 3,
       "stem": "หลังใช้สมมติฐาน $C_0-x\\approx C_0$ ในโจทย์สมดุล ควรตรวจคำตอบอย่างไร และถ้าไม่ผ่านควรทำอะไรต่อ",
-      "answer": { "value": "คำนวณร้อยละ $x/C_0\\times100$ สำหรับพจน์ที่ละเลย หากไม่เกินประมาณ 5% จึงยอมรับได้ ถ้าเกินต้องย้อนกลับไปใช้ $C_0-x$ เต็มรูปและแก้สมการ เช่น สมการกำลังสอง แล้วตรวจรากและแทนกลับ", "unit": "" },
+      "answer": {
+        "value": "คำนวณร้อยละ $x/C_0\\times100$ สำหรับพจน์ที่ละเลย หากไม่เกินประมาณ 5% จึงยอมรับได้ ถ้าเกินต้องย้อนกลับไปใช้ $C_0-x$ เต็มรูปและแก้สมการ เช่น สมการกำลังสอง แล้วตรวจรากและแทนกลับ",
+        "unit": ""
+      },
       "explanation": "K เล็กไม่ใช่หลักฐานเพียงพอ เพราะความสำคัญของ x ขึ้นกับทั้ง K และความเข้มข้นเริ่มต้น การตรวจหลังคำนวณทำให้สมมติฐานพิสูจน์ตัวเอง หากไม่ผ่านต้องแก้สมการเต็มและตัดรากที่ทำให้ความเข้มข้นเป็นลบ",
       "misconception": "ถือว่าสมมติฐานถูกทันทีเมื่อ K เล็ก หรือแก้โดยปัด x ให้เล็กลงเองแทนการแก้สมการเต็ม",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-055",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ค่าคงที่ของสมการรวมหลายขั้น",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "short_answer",
       "difficulty": 4,
       "estimated_minutes": 3,
       "stem": "เมื่อบวกสมการสมดุลหลายขั้นเพื่อกำจัดสารตัวกลาง เหตุใดค่าคงที่สมดุลของสมการรวมจึงเป็นผลคูณของค่า K แต่ละขั้น ไม่ใช่ผลบวก",
-      "answer": { "value": "นิพจน์ K ของแต่ละขั้นเป็นอัตราส่วนกิจกรรม เมื่อคูณนิพจน์กัน พจน์ของสารตัวกลางที่อยู่คนละด้านจะตัดกันและเหลือนิพจน์ของสมการรวม จึงได้ $K_{รวม}=K_1K_2\\cdots$", "unit": "" },
+      "answer": {
+        "value": "นิพจน์ K ของแต่ละขั้นเป็นอัตราส่วนกิจกรรม เมื่อคูณนิพจน์กัน พจน์ของสารตัวกลางที่อยู่คนละด้านจะตัดกันและเหลือนิพจน์ของสมการรวม จึงได้ $K_{รวม}=K_1K_2\\cdots$",
+        "unit": ""
+      },
       "explanation": "การคูณเกิดจากพีชคณิตของนิพจน์สมดุลโดยตรง และสอดคล้องกับ $\\Delta G^\\circ=-RT\\ln K$ เพราะเมื่อบวกสมการ ค่า $\\Delta G^\\circ$ บวกกัน จึงทำให้ $\\ln K$ บวกกันหรือ K คูณกัน",
       "misconception": "คิดว่าการบวกสมการเคมีต้องบวกทุกปริมาณที่เกี่ยวข้อง รวมถึง K โดยไม่ตรวจนิพจน์",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-056",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ICE หลังเติมผลิตภัณฑ์ลงในระบบที่สมดุล",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "written_solution",
       "difficulty": 4,
       "estimated_minutes": 5,
       "stem": "ระบบ $\\mathrm{A(g)\\rightleftharpoons B(g)}$ มี $K_c=3.00$ และเดิมอยู่ที่สมดุลโดย $[A]=0.250$ M, $[B]=0.750$ M จากนั้นเติม B ให้ความเข้มข้นเพิ่มขึ้นทันที 0.250 M โดยปริมาตรคงที่ จงสร้าง ICE สำหรับการเข้าสู่สมดุลครั้งใหม่และหาความเข้มข้นสุดท้าย",
-      "answer": { "value": "หลังเติม: A=0.250, B=1.000 M; Change: A +x, B -x; x=0.0625 M; สมดุลใหม่ A=0.3125 M และ B=0.9375 M", "unit": "" },
+      "answer": {
+        "value": "หลังเติม: A=0.250, B=1.000 M; Change: A +x, B -x; x=0.0625 M; สมดุลใหม่ A=0.3125 M และ B=0.9375 M",
+        "unit": ""
+      },
       "explanation": "หลังเติมทันที $Q=1.000/0.250=4.00>K$ จึงเลื่อนไปซ้าย ให้ A เพิ่ม x และ B ลด x แล้วตั้ง $(1.000-x)/(0.250+x)=3.00$ ได้ $1.000-x=0.750+3x$ จึง $x=0.0625$ M และได้ค่าท้าย 0.3125 กับ 0.9375 M ซึ่งมีอัตราส่วนเท่ากับ 3.00",
       "misconception": "ใช้ค่าก่อนเติมเป็นแถว Initial ของ ICE รอบใหม่ หรือให้ระบบเลื่อนไปขวาเพราะ B อยู่ด้านผลิตภัณฑ์",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-057",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "สมดุลต่อเนื่องสามชนิด",
-      "tracks": ["posn_selection", "posn_camp"],
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "written_solution",
       "difficulty": 5,
       "estimated_minutes": 5,
       "stem": "ในสารละลายมีสมดุล $\\mathrm{A\\rightleftharpoons B}$ โดย $K_1=4.00$ และ $\\mathrm{B\\rightleftharpoons C}$ โดย $K_2=0.500$ หาก $[A]+[B]+[C]=1.40$ M จงหาความเข้มข้นของทั้งสามชนิด พร้อมตรวจว่าสอดคล้องกับ K ทั้งสองค่า",
-      "answer": { "value": "[A]=0.200 M, [B]=0.800 M, [C]=0.400 M", "unit": "" },
+      "answer": {
+        "value": "[A]=0.200 M, [B]=0.800 M, [C]=0.400 M",
+        "unit": ""
+      },
       "explanation": "$[B]/[A]=4.00$ จึงให้ $[B]=4[A]$ และ $[C]/[B]=0.500$ จึงมี $[C]=2[A]$ จากสมดุลมวล $[A]+4[A]+2[A]=1.40$ ได้ $[A]=0.200$ M, $[B]=0.800$ M, $[C]=0.400$ M ตรวจได้ $0.800/0.200=4.00$ และ $0.400/0.800=0.500$",
       "misconception": "ใช้ K รวม $K_1K_2=2$ เพียงค่าเดียว ซึ่งให้แค่อัตราส่วน C/A แต่ยังไม่พอแยก B โดยไม่ใช้สมดุลอีกขั้น",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-058",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การตกตะกอนแบบเลือกชนิด",
-      "tracks": ["posn_selection", "posn_camp"],
+      "tracks": [
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "written_solution",
       "difficulty": 5,
       "estimated_minutes": 7,
       "stem": "สารละลายหนึ่งมี $[Cl^-]=0.0100$ M และ $[CrO_4^{2-}]=0.00100$ M เติม $Ag^+$ อย่างช้า ๆ กำหนด $K_{sp}(AgCl)=1.80\\times10^{-10}$ และ $K_{sp}(Ag_2CrO_4)=1.20\\times10^{-12}$ จงหาว่าตะกอนใดเริ่มเกิดก่อน และเมื่ออีกตะกอนเริ่มเกิดจะเหลือคลอไรด์คิดเป็นกี่เปอร์เซ็นต์ของค่าเริ่มต้น โดยละเลยการเปลี่ยนปริมาตร",
-      "answer": { "value": "AgCl เกิดก่อน; เมื่อ Ag2CrO4 เริ่มเกิด [Cl−]=5.20×10^-6 M หรือเหลือประมาณ 0.0520%", "unit": "" },
+      "answer": {
+        "value": "AgCl เกิดก่อน; เมื่อ Ag2CrO4 เริ่มเกิด [Cl−]=5.20×10^-6 M หรือเหลือประมาณ 0.0520%",
+        "unit": ""
+      },
       "explanation": "AgCl เริ่มเมื่อ $[Ag^+]=K_{sp}/[Cl^-]=1.80\\times10^{-8}$ M ส่วน Ag2CrO4 เริ่มเมื่อ $[Ag^+]=\\sqrt{K_{sp}/[CrO_4^{2-}]}=\\sqrt{1.20\\times10^{-9}}=3.46\\times10^{-5}$ M จึงมี AgCl ก่อน เมื่อโครเมตเริ่มตก $[Cl^-]=1.80\\times10^{-10}/(3.46\\times10^{-5})=5.20\\times10^{-6}$ M คิดเป็น $(5.20\\times10^{-6}/0.0100)100=0.0520\\%$",
       "misconception": "ตัดสินจาก Ksp ที่เล็กกว่าอย่างเดียวโดยไม่คำนึงถึงเลขชี้กำลังและความเข้มข้นไอออนเริ่มต้น",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-059",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "ICE หลังอัดปริมาตรของสมดุลแก๊ส",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "written_solution",
       "difficulty": 4,
       "estimated_minutes": 6,
       "stem": "สมดุล $\\mathrm{A(g)\\rightleftharpoons2B(g)}$ มี $K_c=0.500$ ในภาชนะ 1.00 L โดยเดิม $[A]=[B]=0.500$ M อัดภาชนะทันทีให้เหลือ 0.500 L ที่อุณหภูมิเดิม จงคำนวณความเข้มข้น A และ B เมื่อเกิดสมดุลใหม่",
-      "answer": { "value": "หลังอัดทันที A=1.00 M, B=1.00 M; สมดุลใหม่ A=1.125 M และ B=0.750 M", "unit": "" },
+      "answer": {
+        "value": "หลังอัดทันที A=1.00 M, B=1.00 M; สมดุลใหม่ A=1.125 M และ B=0.750 M",
+        "unit": ""
+      },
       "explanation": "หลังอัดความเข้มข้นทั้งคู่เพิ่มเป็น 1.00 M และ $Q_c=1.00^2/1.00=1.00>K_c$ จึงเลื่อนไปซ้าย ให้ A เพิ่ม x และ B ลด 2x ตั้ง $(1.00-2x)^2/(1.00+x)=0.500$ ได้ $4x^2-4.50x+0.500=0$ รากที่เป็นไปได้คือ x=0.125 M จึงได้ A=1.125 M และ B=0.750 M ตรวจแล้ว $0.750^2/1.125=0.500$",
       "misconception": "เริ่ม ICE ด้วยความเข้มข้นเดิมก่อนอัด หรือปรับเฉพาะสารด้านที่มีโมลแก๊สมากกว่าแทนการเพิ่มความเข้มข้นทุกชนิดทันที",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     },
     {
       "id": "EQS-060",
       "unit_id": "equilibrium",
       "topic": "สมดุลเคมี",
       "subtopic": "การตกตะกอนหลังผสมและสมดุลคงเหลือ",
-      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "tracks": [
+        "alevel",
+        "posn_selection",
+        "posn_camp"
+      ],
       "response_type": "written_solution",
       "difficulty": 5,
       "estimated_minutes": 7,
       "stem": "ผสม $AgNO_3$ 50.0 mL ความเข้มข้น $2.00\\times10^{-4}$ M กับ $NaCl$ 50.0 mL ความเข้มข้น $2.00\\times10^{-4}$ M กำหนด $K_{sp}(AgCl)=1.80\\times10^{-10}$ จงตรวจว่าจะเกิดตะกอนหรือไม่ และหาจำนวนโมล AgCl ที่ตกตะกอนเมื่อถึงสมดุล โดยถือว่าปริมาตรรวมกันได้",
-      "answer": { "value": "เกิดตะกอน AgCl และมีตะกอนประมาณ 8.66×10^-6 mol", "unit": "" },
+      "answer": {
+        "value": "เกิดตะกอน AgCl และมีตะกอนประมาณ 8.66×10^-6 mol",
+        "unit": ""
+      },
       "explanation": "หลังผสม ปริมาตรรวม 0.100 L และความเข้มข้นเริ่มหลังเจือจางของไอออนทั้งคู่เท่ากับ $1.00\\times10^{-4}$ M จึงมี $Q=(10^{-4})^2=1.00\\times10^{-8}>K_{sp}$ และเกิดตะกอน เพราะมีไอออนตั้งต้นเท่ากัน ที่สมดุลให้ความเข้มข้นคงเหลือเท่ากับ s: $s^2=1.80\\times10^{-10}$ ได้ $s=1.342\\times10^{-5}$ M ความเข้มข้นที่ตกตะกอนคือ $1.00\\times10^{-4}-1.342\\times10^{-5}=8.658\\times10^{-5}$ M คูณ 0.100 L ได้ $8.66\\times10^{-6}$ mol",
       "misconception": "ใช้ความเข้มข้นก่อนผสมคำนวณ Q หรือสมมติว่าไอออนตกหมดจนความเข้มข้นสุดท้ายเป็นศูนย์",
-      "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "" }
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
+      }
     }
   ]
 }

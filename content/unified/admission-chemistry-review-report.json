@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-08-03T14:58:11.640Z",
+  "approval_requested": true,
+  "summary": {
+    "questions": 422,
+    "multiple_choice": 396,
+    "numeric": 26,
+    "vetted_chemistry_families": 57,
+    "issues": 0,
+    "chemistry_approved": 422,
+    "rights_still_pending": true
+  },
+  "corrections_before_approval": [
+    "removed duplicate answer choices, including cases with more than one correct position",
+    "replaced ambiguous petroleum-fraction boundary values with representative carbon counts",
+    "specified AB amino-acid condensation before counting water molecules",
+    "tightened the Biuret-test scope to proteins or polypeptides with multiple peptide bonds"
+  ],
+  "issues": []
+}

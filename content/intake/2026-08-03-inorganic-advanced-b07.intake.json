@@ -5,7 +5,7 @@
     "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน — Batch 07",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-03",
-    "status": "ai_reviewed_pending_owner",
+    "status": "chemistry_approved_rights_pending",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint เคมีอนินทรีย์ขั้นสูง 150 ข้อ",
@@ -19,6 +19,12 @@
       "reviewed_by": "Codex chemistry QA",
       "reviewed_at": "2026-08-03",
       "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-03",
+      "method": "manual family review + 10 unit QA reports + 120 independent numeric recomputations + frozen semantic SHA-256"
     }
   },
   "questions": [
@@ -44,10 +50,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "พันธะโดยตรงระหว่างโลหะกับคาร์บอน",
@@ -79,10 +85,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ผู้ให้อิเล็กตรอน 2 ตัว",
@@ -114,10 +120,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "โลหะส่ง electron density จาก d orbital ไปยัง π* ของ CO",
@@ -149,10 +155,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "แนวโน้มเสถียรภาพที่มีข้อยกเว้น ไม่ใช่กฎบังคับทุก complex",
@@ -175,7 +181,7 @@
       "difficulty": 3,
       "estimated_minutes": 3.2,
       "stem": "oxidative addition โดยทั่วไปเปลี่ยน oxidation state และ electron count ของโลหะอย่างไร",
-      "explanation": "ในการเตพันธะ X–Y เข้าสู่โลหะแบบสองอิเล็กตรอน โลหะสร้างพันธะใหม่สองพันธะ จึงมักมี oxidation state และ electron count เพิ่มขึ้นสอง",
+      "explanation": "ในการเติมพันธะ X–Y เข้าสู่โลหะแบบสองอิเล็กตรอน โลหะสร้างพันธะใหม่สองพันธะ จึงมักมี oxidation state และ electron count เพิ่มขึ้นสอง",
       "misconception": "สับสน oxidative addition กับ reductive elimination",
       "ai_review": {
         "status": "passed_first_review",
@@ -184,10 +190,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "oxidation state เพิ่ม 2 และ electron count เพิ่ม 2",
@@ -210,7 +216,7 @@
       "difficulty": 3,
       "estimated_minutes": 4.8,
       "stem": "Cr(CO)6 มี valence electron count เท่าใดโดย neutral method",
-      "explanation": "Cr หมู่ 6 ให้ 6 e− และ CO หกตัวให้ $6\times2=12$ e−\n\nรวมเป็น $6+12=18$ e−",
+      "explanation": "Cr หมู่ 6 ให้ 6 e− และ CO หกตัวให้ $6\\times2=12$ e−\n\nรวมเป็น $6+12=18$ e−",
       "misconception": "คูณ CO ด้วยหนึ่งอิเล็กตรอน",
       "ai_review": {
         "status": "passed_first_review",
@@ -219,10 +225,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 18,
@@ -256,10 +262,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 18,
@@ -293,10 +299,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "back-donation เติมอิเล็กตรอนใน π* ของ CO ทำให้พันธะ C–O อ่อนลง จึงมักทำให้ stretching frequency ต่ำกว่า CO อิสระ ขณะพันธะ M–C แข็งขึ้น",
@@ -316,7 +322,7 @@
       "difficulty": 5,
       "estimated_minutes": 9,
       "stem": "นับอิเล็กตรอนของ [Mn(CO)5]− ด้วย neutral method",
-      "explanation": "Mn ให้ 7 e−, CO ห้าตัวให้ 10 e− และประจุลบเพิ่ม 1 e− รวมเป็น 18 e−\n\nเกณฑ์ตรวจคำตอบ: เริ่มจากเลขหมู่ Mn เท่ากับ 7\n\nเพิ่ม $5\times2=10$ จาก CO\n\nเพิ่มหนึ่งอิเล็กตรอนจากประจุ −1\n\nรวม $7+10+1=18$ e−",
+      "explanation": "Mn ให้ 7 e−, CO ห้าตัวให้ 10 e− และประจุลบเพิ่ม 1 e− รวมเป็น 18 e−\n\nเกณฑ์ตรวจคำตอบ: เริ่มจากเลขหมู่ Mn เท่ากับ 7\n\nเพิ่ม $5\\times2=10$ จาก CO\n\nเพิ่มหนึ่งอิเล็กตรอนจากประจุ −1\n\nรวม $7+10+1=18$ e−",
       "misconception": "ลบอิเล็กตรอนเมื่อเห็นประจุลบ",
       "ai_review": {
         "status": "passed_first_review",
@@ -325,10 +331,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "Mn ให้ 7 e−, CO ห้าตัวให้ 10 e− และประจุลบเพิ่ม 1 e− รวมเป็น 18 e−",
@@ -357,10 +363,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "สารตั้งต้นรับชิ้นส่วน X และ Y เป็นลิแกนด์ใหม่สองตัว ทำให้ coordination number เพิ่ม 2, oxidation state เพิ่ม 2 และ electron count โดยทั่วไปเพิ่มจาก 16e เป็น 18e",
@@ -389,10 +395,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "ตะกอน AgCl สีขาว",
@@ -424,10 +430,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "pH กำหนด [OH−]/protonation และ selectivity ของการตกตะกอน",
@@ -459,10 +465,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "เกิด soluble ammine complex ของ Ag+",
@@ -494,10 +500,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "amphoterism และการเกิด hydroxo complex",
@@ -529,10 +535,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "choices": [
         "เลือกจำเพาะ มี positive/negative controls และลด interference",
@@ -555,7 +561,7 @@
       "difficulty": 3,
       "estimated_minutes": 4.8,
       "stem": "ผสม Ag+ 0.010 mol กับ Cl− 0.015 mol หากตกตะกอนสมบูรณ์ AgCl เกิดกี่ mol",
-      "explanation": "สมการ $Ag^++Cl^-\rightarrow AgCl(s)$ เป็นอัตราส่วน 1:1 และ Ag+ เป็นสารจำกัด\n\nจึงเกิด AgCl 0.010 mol",
+      "explanation": "สมการ $Ag^++Cl^-\\rightarrow AgCl(s)$ เป็นอัตราส่วน 1:1 และ Ag+ เป็นสารจำกัด\n\nจึงเกิด AgCl 0.010 mol",
       "misconception": "เลือก Cl− ที่มีจำนวนโมลมากกว่าเป็นผลิตภัณฑ์",
       "ai_review": {
         "status": "passed_first_review",
@@ -564,10 +570,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 0.01,
@@ -601,10 +607,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": 0.02,
@@ -638,10 +644,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "รีเอเจนต์หนึ่งอาจตกตะกอน mask หรือ complex ไอออนหลายชนิด การแยกกลุ่มก่อนแล้วจึงยืนยันช่วยลด interference และรักษาสปีชีส์เป้าหมายให้อยู่ในรูปตรวจได้",
@@ -670,10 +676,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "เติม Cl− ปริมาณควบคุมให้ AgCl ตกขณะที่ Cu2+ ยังอยู่สารละลาย กรองและล้าง จากนั้นยืนยัน AgCl ด้วยการละลายใน NH3 ส่วน filtrate ตรวจ Cu2+ ด้วย ammine complex สีน้ำเงินเข้มพร้อม control",
@@ -702,10 +708,10 @@
         "final_owner_approval_required": true
       },
       "review": {
-        "chemistry_status": "pending",
-        "reviewer": "",
-        "reviewed_at": "",
-        "notes": "Codex ตรวจรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-03",
+        "notes": "ตรวจหลักเคมีครบทุกแม่แบบ ตรวจคำตอบเชิงจำนวนย้อนกลับ ตรวจความเป็นเอกฐานของตัวเลือก และแก้ข้อผิดก่อนอนุมัติ"
       },
       "answer": {
         "value": "ระบุสมการและสภาวะ pH ใช้ blank positive control และ interference control ตรวจรีเอเจนต์ ล้างตะกอน ทำ confirmatory test และบันทึก observation แบบแยกจากข้อสรุป",
