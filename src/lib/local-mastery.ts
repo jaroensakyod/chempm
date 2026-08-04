@@ -1,6 +1,6 @@
 export type MasteryAttempt = {
   at: string;
-  source: "diagnostic" | "practice";
+  source: "diagnostic" | "practice" | "mock" | "review";
   unitId: string;
   questionId: string;
   subtopic: string;

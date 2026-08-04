@@ -1,78 +1,84 @@
+import Image from "next/image";
 import Link from "next/link";
 import UnifiedNav from "@/components/UnifiedNav";
-import { hasSupabaseEnv } from "@/lib/env";
-import { catalog } from "@/lib/unified-content";
+import coverageData from "../../content/unified/coverage-report.json";
+import examData from "../../content/unified/admission-exam-blueprints.json";
 
 const paths = [
   {
-    eyebrow: "LEARN & PRACTISE",
-    title: "เรียนและฝึก สอวน. ค่าย 1",
-    description: "บทเรียน 8 บทและคลังโจทย์ต้นฉบับ พร้อมเฉลยละเอียดและระบบเก็บสถิติ",
-    metric: `${catalog.counts.original_questions} ข้อ`,
-    href: hasSupabaseEnv ? "/topics" : "/studio",
-    action: hasSupabaseEnv ? "เข้าเรียนและฝึก" : "ดูวิธีเชื่อมระบบ",
-    color: "border-indigo-200 bg-indigo-50/60 text-indigo-950",
+    number: "01",
+    eyebrow: "DIAGNOSE",
+    title: "วัดพื้นฐาน 20 บท",
+    description: "ใช้โจทย์กระจายทุกบทเพื่อหาเรื่องที่ควรเริ่ม ไม่ต้องเดาจุดอ่อนเอง",
+    href: "/diagnostic",
+    action: "เริ่มวัดระดับ",
   },
   {
-    eyebrow: "PAST-EXAM BLUEPRINT",
-    title: "วิเคราะห์ข้อสอบย้อนหลัง",
-    description: "ดูสัดส่วนหัวข้อจาก 8 ปี เพื่อวางบท ชุดฝึก และข้อสอบจำลองโดยไม่คัดลอกโจทย์จริง",
-    metric: `${catalog.counts.historical_objective_questions_analyzed} ข้อที่วิเคราะห์`,
-    href: "/exam-analysis",
-    action: "เปิดแผนที่แนวข้อสอบ",
-    color: "border-amber-200 bg-amber-50/60 text-amber-950",
+    number: "02",
+    eyebrow: "LEARN & REPAIR",
+    title: "เรียนสั้น แล้วฝึกซ่อม",
+    description: "ระบบแนะนำบทถัดไปจากผลจริง พร้อมโจทย์ไล่ระดับและเฉลยเป็นขั้น",
+    href: "/learning-path",
+    action: "เปิดแผนเรียน",
   },
   {
-    eyebrow: "PRINT PRODUCTION",
-    title: "สตูดิโอผลิตชีท CHEM P'M",
-    description: "สร้างฉบับนักเรียนและติวเตอร์จาก source เดียว ตรวจเนื้อหา สิทธิ์ และ PDF ก่อนแพ็กขาย",
-    metric: "3 publication gates",
-    href: "/studio",
-    action: "ดูสายการผลิต",
-    color: "border-orange-200 bg-orange-50/60 text-orange-950",
+    number: "03",
+    eyebrow: "EXAM SIMULATOR",
+    title: "ซ้อม 90 นาทีเหมือนจริง",
+    description: "จัดชุดตาม blueprint ของ A-Level และ 9 วิชาสามัญ ตรวจคะแนนพร้อมแยกจุดพลาด",
+    href: "/mock-exam",
+    action: "เข้าสนามสอบ",
   },
 ] as const;
 
 export default function Home() {
+  const pipelineQuestions = coverageData.summary.pipeline_questions;
+  const totalUnits = coverageData.summary.total_units;
+  const archiveYears = examData.archive_summary.years_found;
   return (
-    <main className="min-h-screen bg-[#fffefa] text-slate-900">
+    <main className="min-h-screen bg-[#fffefa] text-[#202b33]">
       <UnifiedNav />
-      <section className="mx-auto max-w-6xl px-4 pb-12 pt-14 sm:pt-20">
-        <div className="max-w-3xl">
-          <p className="text-xs font-bold tracking-[0.22em] text-[#c86543]">UNIFIED CHEMISTRY SYSTEM</p>
-          <h1 className="mt-4 text-4xl font-extrabold leading-tight tracking-tight text-[#203b4d] sm:text-6xl">
-            ความรู้สองโปรเจกต์<br />อยู่ในระบบเดียวแล้ว
+      <section className="mx-auto grid max-w-6xl gap-10 px-4 pb-14 pt-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:pt-20">
+        <div>
+          <p className="text-xs font-bold tracking-[0.22em] text-[#c86543]">CHEMISTRY MASTERY SYSTEM</p>
+          <h1 className="mt-5 text-5xl font-extrabold leading-[1.08] tracking-tight text-[#203b4d] sm:text-7xl">
+            เข้าใจภาพ<br />ทำโจทย์เป็น<br /><span className="text-[#c86543]">ซ้อมเหมือนจริง</span>
           </h1>
-          <p className="mt-6 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">
-            จากบทเรียนและโจทย์ต้นฉบับ ไปสู่การวิเคราะห์แนวข้อสอบ สร้างชุดฝึก หนังสือ และไฟล์พร้อมขาย โดยมีจุดตรวจคนก่อนเผยแพร่ทุกครั้ง
+          <p className="mt-6 max-w-2xl text-base leading-8 text-[#5f6a70] sm:text-lg">
+            ระบบเรียนเคมีที่เชื่อมบทเรียน ภาพอธิบาย คลังโจทย์ต้นฉบับ การวัดจุดอ่อน และสนามสอบจำลองไว้ในเส้นทางเดียว สำหรับ A-Level, 9 วิชาสามัญ และ สอวน.
           </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="/diagnostic" className="bg-[#203b4d] px-6 py-3.5 font-bold text-white transition hover:bg-[#2d5268]">วัดระดับฟรี →</Link>
+            <Link href="/mock-exam" className="border border-[#203b4d] px-6 py-3.5 font-bold text-[#203b4d] transition hover:bg-[#f3eee5]">ลองสนามสอบ 90 นาที</Link>
+          </div>
         </div>
+        <div className="relative border border-[#d6d0c5] bg-[#f8f5ee] p-4 sm:p-6">
+          <div className="absolute -right-3 -top-3 bg-[#ddb75f] px-4 py-2 text-xs font-extrabold tracking-[0.12em] text-[#203b4d]">VISUAL FIRST</div>
+          <div className="border border-[#d6d0c5] bg-white p-3">
+            <Image src="/images/ch04/vsepr-shapes-reference-chart.svg" alt="แผนภาพเปรียบเทียบรูปร่างโมเลกุลตามทฤษฎี VSEPR" width={900} height={640} priority className="h-auto w-full" />
+          </div>
+          <div className="mt-4 flex items-start justify-between gap-6"><div><p className="text-xs font-bold tracking-[0.14em] text-[#c86543]">ภาพที่ช่วยคิด</p><p className="mt-1 text-sm leading-6 text-[#5f6a70]">ใช้ภาพเมื่อโครงสร้าง ทิศทาง กราฟ หรือขั้นตอนสำคัญกว่าการท่องจำ</p></div><span className="text-4xl font-extrabold text-[#203b4d]">+120</span></div>
+        </div>
+      </section>
 
-        <dl className="mt-10 grid gap-4 border-y border-slate-200 py-6 sm:grid-cols-4">
-          <div><dt className="text-xs text-slate-500">บทเรียนหลัก</dt><dd className="mt-1 text-2xl font-bold text-[#203b4d]">{catalog.counts.lessons}</dd></div>
-          <div><dt className="text-xs text-slate-500">โจทย์ต้นฉบับ</dt><dd className="mt-1 text-2xl font-bold text-[#203b4d]">{catalog.counts.original_questions}</dd></div>
-          <div><dt className="text-xs text-slate-500">ปีที่วิเคราะห์</dt><dd className="mt-1 text-2xl font-bold text-[#203b4d]">{catalog.counts.historical_years}</dd></div>
-          <div><dt className="text-xs text-slate-500">ข้อมูลอัตนัย</dt><dd className="mt-1 text-2xl font-bold text-[#203b4d]">{catalog.counts.historical_subjective_rows_analyzed}</dd></div>
+      <section className="border-y border-[#203b4d] bg-[#203b4d] text-white">
+        <dl className="mx-auto grid max-w-6xl grid-cols-2 px-4 sm:grid-cols-4">
+          <div className="border-b border-slate-600 py-6 sm:border-b-0 sm:border-r sm:px-5"><dt className="text-xs text-slate-300">บทเรียนครอบคลุม</dt><dd className="mt-1 text-3xl font-extrabold">{totalUnits} บท</dd></div>
+          <div className="border-b border-slate-600 py-6 sm:border-b-0 sm:border-r sm:px-5"><dt className="text-xs text-slate-300">โจทย์ในระบบ</dt><dd className="mt-1 text-3xl font-extrabold">{pipelineQuestions.toLocaleString()}</dd></div>
+          <div className="border-r border-slate-600 py-6 sm:px-5"><dt className="text-xs text-slate-300">ระดับความยาก</dt><dd className="mt-1 text-3xl font-extrabold">1–5</dd></div>
+          <div className="py-6 pl-5"><dt className="text-xs text-slate-300">ปีสนามสอบที่ตรวจสอบ</dt><dd className="mt-1 text-3xl font-extrabold">{archiveYears} ปี</dd></div>
         </dl>
+      </section>
 
-        <section className="mt-10 grid gap-5 lg:grid-cols-3" aria-label="เส้นทางใช้งาน">
-          {paths.map((path) => (
-            <article key={path.href} className={`flex min-h-72 flex-col border p-6 ${path.color}`}>
-              <p className="text-[11px] font-bold tracking-[0.18em] opacity-70">{path.eyebrow}</p>
-              <h2 className="mt-4 text-2xl font-bold leading-snug">{path.title}</h2>
-              <p className="mt-3 text-sm leading-7 text-slate-600">{path.description}</p>
-              <p className="mt-5 text-sm font-bold">{path.metric}</p>
-              <Link href={path.href} className="mt-auto pt-8 text-sm font-bold underline decoration-2 underline-offset-4">
-                {path.action} →
-              </Link>
-            </article>
-          ))}
-        </section>
+      <section className="mx-auto max-w-6xl px-4 py-14 sm:py-20">
+        <div className="grid gap-6 md:grid-cols-[0.7fr_1.3fr]"><div><p className="text-xs font-bold tracking-[0.2em] text-[#c86543]">ONE CONNECTED LOOP</p><h2 className="mt-3 text-3xl font-extrabold leading-tight text-[#203b4d] sm:text-4xl">ไม่ใช่แค่คลังข้อสอบ<br />แต่เป็นวงจรพัฒนาคะแนน</h2></div><p className="max-w-2xl text-base leading-8 text-[#5f6a70]">แต่ละคำตอบถูกบันทึกเพื่อบอกบทที่ยังไม่แม่น ระบบจึงพากลับไปอ่านเฉพาะแกนที่พลาด ฝึกซ่อม แล้วค่อยกลับเข้าสนามสอบอีกครั้ง</p></div>
+        <div className="mt-10 grid border-t border-[#203b4d] md:grid-cols-3">
+          {paths.map((path) => <article key={path.href} className="flex min-h-72 flex-col border-b border-[#d6d0c5] py-7 md:border-r md:px-6 md:first:pl-0 md:last:border-r-0"><div className="flex items-baseline justify-between"><p className="text-[11px] font-bold tracking-[0.18em] text-[#c86543]">{path.eyebrow}</p><span className="text-3xl font-extrabold text-[#ded9cf]">{path.number}</span></div><h3 className="mt-5 text-2xl font-bold text-[#203b4d]">{path.title}</h3><p className="mt-3 text-sm leading-7 text-[#5f6a70]">{path.description}</p><Link href={path.href} className="mt-auto pt-8 text-sm font-bold text-[#203b4d] underline decoration-[#c86543] decoration-2 underline-offset-4">{path.action} →</Link></article>)}
+        </div>
+      </section>
 
-        <Link href="/general-chemistry" className="mt-6 flex items-center justify-between border border-teal-200 bg-teal-50 px-6 py-5 text-teal-950 transition hover:bg-teal-100">
-          <span><b>ชีทเคมีทั่วไป ม.4–ม.6</b><span className="ml-3 text-sm text-teal-800">ดาวน์โหลดและตรวจทีละบท</span></span>
-          <span aria-hidden>→</span>
-        </Link>
+      <section className="bg-[#f3eee5]">
+        <div className="mx-auto grid max-w-6xl gap-6 px-4 py-10 md:grid-cols-[1fr_auto] md:items-center"><div><p className="text-xs font-bold tracking-[0.18em] text-[#c86543]">CONTENT TRANSPARENCY</p><h2 className="mt-2 text-2xl font-extrabold text-[#203b4d]">ดูความครบของทุกบทได้ ไม่ใช้คำว่า “ครบ” แบบลอย ๆ</h2><p className="mt-2 text-sm leading-7 text-[#5f6a70]">ตรวจจำนวนข้อ หัวข้อย่อย ระดับความยาก ฟีเจอร์ผู้เรียน และสถานะก่อนเปิดขายได้จาก dashboard เดียว</p></div><Link href="/system-readiness" className="border border-[#203b4d] px-5 py-3 text-center font-bold text-[#203b4d]">เปิดความพร้อมระบบ →</Link></div>
       </section>
     </main>
   );
