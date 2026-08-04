@@ -13,14 +13,18 @@ type CoverageUnit = {
   lesson_sections: number;
   question_count: number;
   intake_question_count: number;
+  intake_approved_question_count: number;
+  intake_pending_question_count: number;
   pipeline_question_count: number;
   target_question_count: number;
   milestone: Milestone;
   pipeline_milestone: Milestone;
   subtopic_count: number;
   intake_subtopic_count: number;
+  intake_pending_subtopic_count: number;
   difficulty_levels: number[];
   intake_difficulty_levels: number[];
+  intake_pending_difficulty_levels: number[];
   readiness_score: number;
   status: "strong" | "foundation" | "partial" | "missing";
   gaps: string[];
@@ -36,6 +40,8 @@ type CoverageReport = {
     missing_units: number;
     total_original_questions: number;
     intake_questions: number;
+    intake_approved_questions: number;
+    intake_pending_questions: number;
     pipeline_questions: number;
     target_questions: number;
     mapped_questions: number;
@@ -65,7 +71,7 @@ export default function CoveragePage() {
         <dl className="mt-10 grid gap-4 border-y border-[#d6d0c5] py-6 sm:grid-cols-5">
           <div><dt className="text-xs text-[#6d7478]">เป้าหมายทั้งคลัง</dt><dd className="mt-1 text-3xl font-bold text-[#203b4d]">{report.summary.target_questions.toLocaleString()}</dd></div>
           <div><dt className="text-xs text-[#6d7478]">ผ่านตรวจในคลังหลัก</dt><dd className="mt-1 text-3xl font-bold text-[#203b4d]">{report.summary.total_original_questions}</dd></div>
-          <div><dt className="text-xs text-[#6d7478]">รอครูตรวจ</dt><dd className="mt-1 text-3xl font-bold text-[#c86543]">{report.summary.intake_questions}</dd></div>
+          <div><dt className="text-xs text-[#6d7478]">ผ่านตรวจเคมี (intake)</dt><dd className="mt-1 text-3xl font-bold text-[#276653]">{report.summary.intake_approved_questions.toLocaleString()}</dd><p className="mt-1 text-xs font-bold text-[#276653]">รอครูตรวจ {report.summary.intake_pending_questions.toLocaleString()} ข้อ</p></div>
           <div><dt className="text-xs text-[#6d7478]">มีบทเรียนแล้ว</dt><dd className="mt-1 text-3xl font-bold text-[#203b4d]">{report.summary.units_with_lessons}/{report.summary.total_units}</dd></div>
           <div><dt className="text-xs text-[#6d7478]">พร้อมสินค้ารายบท</dt><dd className="mt-1 text-3xl font-bold text-[#276653]">{report.summary.strong_units}</dd></div>
         </dl>
@@ -92,9 +98,9 @@ export default function CoveragePage() {
                   <tr key={unit.id} className="border-b border-[#ded9cf] align-top">
                     <td className="px-3 py-4"><b className="text-[#203b4d]">{unit.title}</b><p className="mt-1 text-xs text-[#6d7478]">{unit.group} · P{unit.priority}</p></td>
                     <td className="px-3 py-4">{unit.lesson_present ? `${unit.lesson_sections} หัวข้อ` : unit.intake_lesson_present ? <span className="text-[#c86543]">รอตรวจ</span> : "—"}</td>
-                    <td className="px-3 py-4"><b>{unit.question_count}/{unit.target_question_count}</b>{unit.intake_question_count > 0 && <p className="mt-1 text-xs font-bold text-[#c86543]">+{unit.intake_question_count} รอตรวจ</p>}<p className="mt-1 text-xs text-[#6d7478]">รวมสายการผลิต {unit.pipeline_question_count}</p></td>
-                    <td className="px-3 py-4">{unit.subtopic_count}{unit.intake_subtopic_count > 0 && <p className="mt-1 text-xs text-[#c86543]">รอตรวจ {unit.intake_subtopic_count}</p>}</td>
-                    <td className="px-3 py-4">{unit.difficulty_levels.length ? unit.difficulty_levels.join(", ") : "—"}{unit.intake_difficulty_levels.length > 0 && <p className="mt-1 text-xs text-[#c86543]">รอตรวจ {unit.intake_difficulty_levels.join(", ")}</p>}</td>
+                    <td className="px-3 py-4"><b>{unit.question_count}/{unit.target_question_count}</b>{unit.intake_pending_question_count > 0 ? <p className="mt-1 text-xs font-bold text-[#c86543]">+{unit.intake_pending_question_count} รอตรวจ</p> : unit.intake_approved_question_count > 0 && <p className="mt-1 text-xs font-bold text-[#276653]">+{unit.intake_approved_question_count} ผ่านตรวจเคมีแล้ว</p>}<p className="mt-1 text-xs text-[#6d7478]">รวมสายการผลิต {unit.pipeline_question_count}</p></td>
+                    <td className="px-3 py-4">{unit.subtopic_count}{unit.intake_pending_subtopic_count > 0 && <p className="mt-1 text-xs text-[#c86543]">รอตรวจ {unit.intake_pending_subtopic_count}</p>}</td>
+                    <td className="px-3 py-4">{unit.difficulty_levels.length ? unit.difficulty_levels.join(", ") : "—"}{unit.intake_pending_difficulty_levels.length > 0 && <p className="mt-1 text-xs text-[#c86543]">รอตรวจ {unit.intake_pending_difficulty_levels.join(", ")}</p>}</td>
                     <td className={`px-3 py-4 font-bold ${statusClass[unit.status]}`}>{unit.readiness_score}%<p className="mt-1 text-xs font-normal">{statusLabel[unit.status]}</p></td>
                     <td className="px-3 py-4 text-xs leading-5 text-[#6d7478]">{unit.gaps.length ? unit.gaps.join(" · ") : "พร้อมตรวจคุณภาพเชิงลึก"}</td>
                   </tr>

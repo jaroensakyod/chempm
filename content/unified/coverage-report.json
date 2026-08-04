@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-08-04T04:18:35.197Z",
+  "generated_at": "2026-08-04T04:54:56.093Z",
   "scoring": {
     "lesson": 35,
     "question_volume": 40,
@@ -32,7 +32,7 @@
         "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       }
     ],
-    "note": "20 ข้อเป็นเพียงชุดเริ่มต้น ไม่ใช่เกณฑ์ว่าสินค้ารายบทครบ readiness_score นับ pipeline ทั้งคลังหลักและ intake ที่ผ่าน AI review; verified_readiness_score แยกเฉพาะคลังหลัก ส่วนการเผยแพร่ยังต้องผ่านสิทธิ์และเจ้าของตรวจเคมี"
+    "note": "20 ข้อเป็นเพียงชุดเริ่มต้น ไม่ใช่เกณฑ์ว่าสินค้ารายบทครบ readiness_score นับ pipeline ทั้งคลังหลักและ intake ที่ผ่านตรวจเคมีแล้ว; verified_readiness_score แยกเฉพาะคลังหลัก ส่วนการเผยแพร่ยังต้องผ่านสิทธิ์เชิงพาณิชย์และ render QA"
   },
   "summary": {
     "total_units": 20,
@@ -44,6 +44,8 @@
     "missing_units": 0,
     "total_original_questions": 533,
     "intake_questions": 1829,
+    "intake_approved_questions": 1829,
+    "intake_pending_questions": 0,
     "pipeline_questions": 2362,
     "target_questions": 2160,
     "mapped_questions": 533,
@@ -118,6 +120,8 @@
       "pipeline_lesson_sections": 16,
       "question_count": 64,
       "intake_question_count": 70,
+      "intake_approved_question_count": 70,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 134,
       "target_question_count": 120,
       "milestone": {
@@ -134,6 +138,7 @@
       },
       "subtopic_count": 9,
       "intake_subtopic_count": 7,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 15,
       "difficulty_levels": [
         1,
@@ -149,6 +154,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -162,7 +168,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "verified_main",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -195,6 +201,8 @@
       "pipeline_lesson_sections": 13,
       "question_count": 0,
       "intake_question_count": 164,
+      "intake_approved_question_count": 164,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 164,
       "target_question_count": 150,
       "milestone": {
@@ -211,6 +219,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 37,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 37,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -220,6 +229,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -233,7 +243,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -265,6 +275,8 @@
       "pipeline_lesson_sections": 13,
       "question_count": 0,
       "intake_question_count": 94,
+      "intake_approved_question_count": 94,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 94,
       "target_question_count": 80,
       "milestone": {
@@ -281,6 +293,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 12,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 12,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -290,6 +303,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -303,7 +317,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -339,6 +353,8 @@
       "pipeline_lesson_sections": 13,
       "question_count": 60,
       "intake_question_count": 74,
+      "intake_approved_question_count": 74,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 134,
       "target_question_count": 120,
       "milestone": {
@@ -355,6 +371,7 @@
       },
       "subtopic_count": 6,
       "intake_subtopic_count": 8,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 14,
       "difficulty_levels": [
         1,
@@ -370,6 +387,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -383,7 +401,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "verified_main",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -417,6 +435,8 @@
       "pipeline_lesson_sections": 13,
       "question_count": 0,
       "intake_question_count": 134,
+      "intake_approved_question_count": 134,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 134,
       "target_question_count": 120,
       "milestone": {
@@ -433,6 +453,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 14,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 14,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -442,6 +463,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -455,7 +477,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -488,6 +510,8 @@
       "pipeline_lesson_sections": 13,
       "question_count": 0,
       "intake_question_count": 134,
+      "intake_approved_question_count": 134,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 134,
       "target_question_count": 100,
       "milestone": {
@@ -504,6 +528,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 14,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 14,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -513,6 +538,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -526,7 +552,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -560,6 +586,8 @@
       "pipeline_lesson_sections": 13,
       "question_count": 0,
       "intake_question_count": 134,
+      "intake_approved_question_count": 134,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 134,
       "target_question_count": 120,
       "milestone": {
@@ -576,6 +604,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 63,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 63,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -585,6 +614,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -598,7 +628,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -631,6 +661,8 @@
       "pipeline_lesson_sections": 13,
       "question_count": 0,
       "intake_question_count": 114,
+      "intake_approved_question_count": 114,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 114,
       "target_question_count": 100,
       "milestone": {
@@ -647,6 +679,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 13,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 13,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -656,6 +689,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -669,7 +703,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -704,6 +738,8 @@
       "pipeline_lesson_sections": 9,
       "question_count": 69,
       "intake_question_count": 25,
+      "intake_approved_question_count": 25,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 94,
       "target_question_count": 80,
       "milestone": {
@@ -720,6 +756,7 @@
       },
       "subtopic_count": 6,
       "intake_subtopic_count": 14,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 19,
       "difficulty_levels": [
         1,
@@ -735,6 +772,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -748,7 +786,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "verified_main",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -784,6 +822,8 @@
       "pipeline_lesson_sections": 14,
       "question_count": 60,
       "intake_question_count": 54,
+      "intake_approved_question_count": 54,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 114,
       "target_question_count": 100,
       "milestone": {
@@ -800,6 +840,7 @@
       },
       "subtopic_count": 7,
       "intake_subtopic_count": 7,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 13,
       "difficulty_levels": [
         1,
@@ -815,6 +856,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -828,7 +870,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "verified_main",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -864,6 +906,8 @@
       "pipeline_lesson_sections": 11,
       "question_count": 62,
       "intake_question_count": 72,
+      "intake_approved_question_count": 72,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 134,
       "target_question_count": 120,
       "milestone": {
@@ -880,6 +924,7 @@
       },
       "subtopic_count": 7,
       "intake_subtopic_count": 8,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 14,
       "difficulty_levels": [
         1,
@@ -895,6 +940,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -908,7 +954,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "verified_main",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -944,6 +990,8 @@
       "pipeline_lesson_sections": 10,
       "question_count": 98,
       "intake_question_count": 36,
+      "intake_approved_question_count": 36,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 134,
       "target_question_count": 120,
       "milestone": {
@@ -960,6 +1008,7 @@
       },
       "subtopic_count": 12,
       "intake_subtopic_count": 9,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 20,
       "difficulty_levels": [
         1,
@@ -975,6 +1024,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -988,7 +1038,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "verified_main",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -1024,6 +1074,8 @@
       "pipeline_lesson_sections": 15,
       "question_count": 60,
       "intake_question_count": 74,
+      "intake_approved_question_count": 74,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 134,
       "target_question_count": 120,
       "milestone": {
@@ -1040,6 +1092,7 @@
       },
       "subtopic_count": 8,
       "intake_subtopic_count": 7,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 15,
       "difficulty_levels": [
         1,
@@ -1055,6 +1108,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -1068,7 +1122,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "verified_main",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -1098,6 +1152,8 @@
       "pipeline_lesson_sections": 10,
       "question_count": 0,
       "intake_question_count": 80,
+      "intake_approved_question_count": 80,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 80,
       "target_question_count": 80,
       "milestone": {
@@ -1114,6 +1170,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 8,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 8,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -1123,6 +1180,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -1136,7 +1194,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -1166,6 +1224,8 @@
       "pipeline_lesson_sections": 10,
       "question_count": 0,
       "intake_question_count": 80,
+      "intake_approved_question_count": 80,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 80,
       "target_question_count": 80,
       "milestone": {
@@ -1182,6 +1242,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 8,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 8,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -1191,6 +1252,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -1204,7 +1266,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -1234,6 +1296,8 @@
       "pipeline_lesson_sections": 10,
       "question_count": 0,
       "intake_question_count": 80,
+      "intake_approved_question_count": 80,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 80,
       "target_question_count": 80,
       "milestone": {
@@ -1250,6 +1314,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 8,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 8,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -1259,6 +1324,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -1272,7 +1338,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -1307,6 +1373,8 @@
       "pipeline_lesson_sections": 12,
       "question_count": 60,
       "intake_question_count": 40,
+      "intake_approved_question_count": 40,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 100,
       "target_question_count": 100,
       "milestone": {
@@ -1323,6 +1391,7 @@
       },
       "subtopic_count": 5,
       "intake_subtopic_count": 11,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 16,
       "difficulty_levels": [
         1,
@@ -1337,6 +1406,7 @@
         3,
         4
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -1350,7 +1420,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "verified_main",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -1382,6 +1452,8 @@
       "pipeline_lesson_sections": 13,
       "question_count": 0,
       "intake_question_count": 100,
+      "intake_approved_question_count": 100,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 100,
       "target_question_count": 100,
       "milestone": {
@@ -1398,6 +1470,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 10,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -1407,6 +1480,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -1420,7 +1494,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -1450,6 +1524,8 @@
       "pipeline_lesson_sections": 13,
       "question_count": 0,
       "intake_question_count": 120,
+      "intake_approved_question_count": 120,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
@@ -1466,6 +1542,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 12,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 12,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -1475,6 +1552,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -1488,7 +1566,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,
@@ -1519,6 +1597,8 @@
       "pipeline_lesson_sections": 13,
       "question_count": 0,
       "intake_question_count": 150,
+      "intake_approved_question_count": 150,
+      "intake_pending_question_count": 0,
       "pipeline_question_count": 150,
       "target_question_count": 150,
       "milestone": {
@@ -1535,6 +1615,7 @@
       },
       "subtopic_count": 0,
       "intake_subtopic_count": 15,
+      "intake_pending_subtopic_count": 0,
       "pipeline_subtopic_count": 15,
       "difficulty_levels": [],
       "intake_difficulty_levels": [
@@ -1544,6 +1625,7 @@
         4,
         5
       ],
+      "intake_pending_difficulty_levels": [],
       "pipeline_difficulty_levels": [
         1,
         2,
@@ -1557,7 +1639,7 @@
       "readiness_score": 100,
       "status": "strong",
       "gaps": [],
-      "content_stage": "ai_reviewed_pending_owner",
+      "content_stage": "owner_chemistry_approved",
       "product_readiness": {
         "daily_free": true,
         "summary_sheet": true,

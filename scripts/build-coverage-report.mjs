@@ -71,6 +71,9 @@ const intakeQuestions = uniqueRows(intakeRows, (row) => String(row.id ?? row.ste
   blueprint_subtopic_id: String(row.blueprint_subtopic_id ?? ""),
   difficulty: Number(row.difficulty ?? 1),
   response_type: String(row.response_type ?? "multiple_choice"),
+  // chemistry review status lives on the intake row itself (set by the
+  // second-pass QA / --approve pipeline); mirror the quality-gate rule.
+  reviewed: row.review?.chemistry_status === "approved" || row.review?.status === "approved",
 }));
 
 const milestones = [...standard.milestones].sort((a, b) => a.minimum_questions - b.minimum_questions);
@@ -124,6 +127,10 @@ const units = master.units.map((unit) => {
   const pipelineSubtopics = new Set([...unitQuestions.map((question) => question.subtopic), ...unitIntake.map((question) => question.blueprint_subtopic_id || question.subtopic)]);
   const pipelineDifficulties = new Set([...unitQuestions.map((question) => question.difficulty), ...unitIntake.map((question) => question.difficulty)]);
   const target = Number(standard.unit_targets[unit.id] ?? 120);
+  const intakeApproved = unitIntake.filter((question) => question.reviewed);
+  const intakePending = unitIntake.filter((question) => !question.reviewed);
+  const intakePendingSubtopics = new Set(intakePending.map((question) => question.blueprint_subtopic_id || question.subtopic));
+  const intakePendingDifficulties = new Set(intakePending.map((question) => question.difficulty));
   const verifiedReady = readiness({
     lessonPresent,
     questionCount: unitQuestions.length,
@@ -148,15 +155,19 @@ const units = master.units.map((unit) => {
     pipeline_lesson_sections: Math.max(sectionCount, intakeSectionCount),
     question_count: unitQuestions.length,
     intake_question_count: unitIntake.length,
+    intake_approved_question_count: intakeApproved.length,
+    intake_pending_question_count: intakePending.length,
     pipeline_question_count: unitQuestions.length + unitIntake.length,
     target_question_count: target,
     milestone: milestoneFor(unitQuestions.length),
     pipeline_milestone: milestoneFor(unitQuestions.length + unitIntake.length),
     subtopic_count: subtopics.size,
     intake_subtopic_count: new Set(unitIntake.map((question) => question.blueprint_subtopic_id || question.subtopic)).size,
+    intake_pending_subtopic_count: intakePendingSubtopics.size,
     pipeline_subtopic_count: pipelineSubtopics.size,
     difficulty_levels: [...difficulties].sort((a, b) => a - b),
     intake_difficulty_levels: [...new Set(unitIntake.map((question) => question.difficulty))].sort((a, b) => a - b),
+    intake_pending_difficulty_levels: [...intakePendingDifficulties].sort((a, b) => a - b),
     pipeline_difficulty_levels: [...pipelineDifficulties].sort((a, b) => a - b),
     intake_numeric_count: unitIntake.filter((question) => question.response_type === "numeric").length,
     verified_readiness_score: verifiedReady.score,
@@ -164,7 +175,7 @@ const units = master.units.map((unit) => {
     readiness_score: pipelineReady.score,
     status: pipelineReady.status,
     gaps: pipelineReady.gaps,
-    content_stage: lessonPresent && unitIntake.length === 0 ? "verified_main" : "ai_reviewed_pending_owner",
+    content_stage: lessonPresent && intakePending.length === 0 ? "verified_main" : intakePending.length === 0 ? "owner_chemistry_approved" : "ai_reviewed_pending_owner",
     product_readiness: {
       daily_free: unitQuestions.length + unitIntake.length >= 3,
       summary_sheet: effectiveLessonPresent && unitQuestions.length + unitIntake.length >= 10,
@@ -197,7 +208,7 @@ const report = {
     subtopic_breadth: 15,
     difficulty_ladder: 10,
     milestones,
-    note: "20 ข้อเป็นเพียงชุดเริ่มต้น ไม่ใช่เกณฑ์ว่าสินค้ารายบทครบ readiness_score นับ pipeline ทั้งคลังหลักและ intake ที่ผ่าน AI review; verified_readiness_score แยกเฉพาะคลังหลัก ส่วนการเผยแพร่ยังต้องผ่านสิทธิ์และเจ้าของตรวจเคมี",
+    note: "20 ข้อเป็นเพียงชุดเริ่มต้น ไม่ใช่เกณฑ์ว่าสินค้ารายบทครบ readiness_score นับ pipeline ทั้งคลังหลักและ intake ที่ผ่านตรวจเคมีแล้ว; verified_readiness_score แยกเฉพาะคลังหลัก ส่วนการเผยแพร่ยังต้องผ่านสิทธิ์เชิงพาณิชย์และ render QA",
   },
   summary: {
     total_units: units.length,
@@ -209,6 +220,8 @@ const report = {
     missing_units: units.filter((unit) => unit.status === "missing").length,
     total_original_questions: questions.length,
     intake_questions: intakeQuestions.length,
+    intake_approved_questions: intakeQuestions.filter((question) => question.reviewed).length,
+    intake_pending_questions: intakeQuestions.filter((question) => !question.reviewed).length,
     pipeline_questions: questions.length + intakeQuestions.length,
     target_questions: units.reduce((sum, unit) => sum + unit.target_question_count, 0),
     mapped_questions: mappedQuestionCount,
