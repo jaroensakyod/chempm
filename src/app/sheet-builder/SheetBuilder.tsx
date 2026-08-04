@@ -81,6 +81,9 @@ export default function SheetBuilder({ questions }: { questions: BuilderQuestion
   const [edition, setEdition] = useState<"student" | "tutor">("student");
   const [writingSpace, setWritingSpace] = useState<keyof typeof spaceClass>("standard");
   const [seed, setSeed] = useState(0);
+  const [watermark, setWatermark] = useState("");
+  const [customWatermark, setCustomWatermark] = useState("");
+  const watermarkText = watermark === "custom" ? customWatermark.trim() : watermark;
 
   const topicQuestions = useMemo(() => questions.filter((q) => q.topic === topic), [questions, topic]);
   const subtopics = useMemo(
@@ -119,6 +122,57 @@ export default function SheetBuilder({ questions }: { questions: BuilderQuestion
   function printPdf() {
     document.title = `CHEM-PM-${topic || "worksheet"}`;
     window.print();
+  }
+
+  async function exportDocx() {
+    if (!selected.length) return;
+    let response: Response;
+    try {
+      response = await fetch("/api/sheet-export", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          title: topic,
+          edition,
+          writing_space: writingSpace,
+          watermark: watermarkText,
+          questions: selected.map((question) => ({
+            stem: question.stem,
+            subtopic: question.subtopic,
+            difficulty: question.difficulty,
+            response_type: question.responseType,
+            choices: question.choices,
+            correct_index: question.correctIndex,
+            explanation: question.explanation,
+            answer: question.answer ?? null,
+          })),
+        }),
+      });
+    } catch {
+      alert("เชื่อมต่อระบบสร้าง DOCX ไม่ได้ ลองอีกครั้ง");
+      return;
+    }
+    if (!response.ok) {
+      let message = "สร้าง DOCX ไม่สำเร็จ";
+      try {
+        const data = (await response.json()) as { error?: string };
+        if (data.error) message = data.error;
+      } catch { /* keep default message */ }
+      alert(message);
+      return;
+    }
+    const blob = await response.blob();
+    const disposition = response.headers.get("Content-Disposition") ?? "";
+    const match = disposition.match(/filename\*=UTF-8''([^;]+)/);
+    const fileName = match ? decodeURIComponent(match[1]) : `CHEM-PM-${topic}-${edition}.docx`;
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = fileName;
+    document.body.appendChild(anchor);
+    anchor.click();
+    anchor.remove();
+    URL.revokeObjectURL(url);
   }
 
   function changeTopic(nextTopic: string) {
@@ -269,6 +323,32 @@ export default function SheetBuilder({ questions }: { questions: BuilderQuestion
                 </label>
               </div>
             </fieldset>
+
+            <fieldset>
+              <legend className="text-sm font-semibold">7. ลายน้ำ (PDF และ DOCX)</legend>
+              <div className="mt-2 grid grid-cols-3 gap-2">
+                {[
+                  ["", "ไม่มี"],
+                  ["CHEM P'M", "CHEM P'M"],
+                  ["custom", "กำหนดเอง"],
+                ].map(([value, label]) => (
+                  <label key={value} className={`cursor-pointer border px-2 py-2 text-center text-xs ${watermark === value ? "border-[#c86543] bg-[#f8f5ee] font-bold text-[#203b4d]" : "border-[#cfc8bb]"}`}>
+                    <input type="radio" className="sr-only" checked={watermark === value} onChange={() => setWatermark(value)} />
+                    {label}
+                  </label>
+                ))}
+              </div>
+              {watermark === "custom" && (
+                <input
+                  type="text"
+                  value={customWatermark}
+                  onChange={(event) => setCustomWatermark(event.target.value)}
+                  placeholder="เช่น ตัวอย่าง / เฉพาะครู"
+                  maxLength={40}
+                  className="mt-2 w-full border border-[#cfc8bb] px-3 py-2 font-normal"
+                />
+              )}
+            </fieldset>
           </div>
 
           <div className="mt-6 grid gap-2">
@@ -278,6 +358,9 @@ export default function SheetBuilder({ questions }: { questions: BuilderQuestion
             <button type="button" onClick={printPdf} disabled={!selected.length} className="bg-[#203b4d] px-4 py-3 text-sm font-bold text-white disabled:bg-[#cfc8bb]">
               สร้าง / บันทึก PDF
             </button>
+            <button type="button" onClick={exportDocx} disabled={!selected.length} className="border border-[#203b4d] px-4 py-3 text-sm font-bold text-[#203b4d] disabled:border-[#cfc8bb] disabled:text-[#cfc8bb]">
+              ดาวน์โหลด DOCX
+            </button>
           </div>
         </aside>
 
@@ -285,62 +368,65 @@ export default function SheetBuilder({ questions }: { questions: BuilderQuestion
           <div className="mb-3 flex items-center justify-between">
             <div>
               <h2 className="font-bold">ตัวอย่างก่อนพิมพ์</h2>
-              <p className="text-sm text-[#6d7478]">โจทย์ {selected.length} ข้อ · {edition === "student" ? "ฉบับนักเรียน" : "ฉบับครู"}</p>
+              <p className="text-sm text-[#6d7478]">โจทย์ {selected.length} ข้อ · {edition === "student" ? "ฉบับนักเรียน" : "ฉบับครู"}{watermarkText ? ` · ลายน้ำ "${watermarkText}"` : ""}</p>
             </div>
-            <span className="text-xs text-[#6d7478]">กดปุ่มสร้าง PDF แล้วเลือก “บันทึกเป็น PDF”</span>
+            <span className="text-xs text-[#6d7478]">PDF: กด “สร้าง / บันทึก PDF” แล้วเลือก “บันทึกเป็น PDF” · DOCX: กด “ดาวน์โหลด DOCX”</span>
           </div>
 
-          <article className="print-document mx-auto min-h-[297mm] max-w-[210mm] bg-[#fffefa] px-[15mm] py-[13mm] shadow-lg">
-            <header className="flex items-baseline justify-between border-b-2 border-[#203b4d] pb-3">
-              <div className="flex items-baseline gap-4">
-                <b className="text-lg text-[#203b4d]">CHEM P&apos;M</b>
-                <h1 className="text-xl font-bold text-[#203b4d]">{topic}</h1>
+          <article className="print-document sheet-print-document mx-auto min-h-[297mm] max-w-[210mm] bg-[#fffefa] px-[15mm] py-[13mm] shadow-lg">
+            <header className="sheet-head">
+              <div className="sheet-head-left">
+                <b className="sheet-brand">CHEM P&apos;M</b>
+                <h1 className="sheet-title">{topic}</h1>
               </div>
-              <span className="text-xs text-[#6d7478]">{edition === "student" ? "ฉบับนักเรียน" : "ฉบับครู"}</span>
+              <span className="sheet-edition">{edition === "student" ? "ฉบับนักเรียน" : "ฉบับครู + เฉลยละเอียด"}</span>
             </header>
-            <div className="mt-3 flex justify-between text-sm">
+            <div className="sheet-meta">
               <span>ชื่อ __________________________________</span>
               <span>วันที่ __________________</span>
             </div>
 
             {selected.length ? (
-              <div className="mt-6 space-y-7">
+              <div className="sheet-questions">
                 {selected.map((question, index) => (
-                  <section key={question.id} className="worksheet-question break-inside-avoid">
-                    <div className="flex items-baseline gap-3 pt-2">
-                      <b className="text-lg text-[#c86543]">ข้อ {index + 1}</b>
-                      <span className="text-xs text-[#6d7478]">{question.subtopic} · ระดับ {question.difficulty}</span>
+                  <section key={question.id} className="worksheet-question">
+                    <div className="sheet-q-head">
+                      <span className="sheet-q-no">ข้อ {index + 1}</span>
+                      <span className="sheet-q-tag">{question.subtopic} · ระดับ {question.difficulty}</span>
                     </div>
-                    <MathMarkdown className="mt-2 text-[13px] leading-6">{question.stem}</MathMarkdown>
-                    <ol className="mt-2 grid list-none grid-cols-2 gap-x-8 gap-y-1 p-0 text-[13px]">
+                    <MathMarkdown className="sheet-stem">{question.stem}</MathMarkdown>
+                    <ol className="sheet-choices">
                       {question.choices.map((choice, choiceIndex) => (
-                        <li key={choiceIndex} className="flex gap-2">
-                          <b className="text-[#c86543]">{choiceLabels[choiceIndex]}</b>
+                        <li key={choiceIndex} className="sheet-choice">
+                          <b className="sheet-choice-label">{choiceLabels[choiceIndex]}</b>
                           <MathMarkdown>{choice}</MathMarkdown>
                         </li>
                       ))}
                     </ol>
 
                     {edition === "student" ? (
-                      <div className={`mt-3 border-t border-[#8c8c86] px-1 py-3 ${spaceClass[writingSpace]}`}>
-                        <b className="text-xs text-[#6d7478]">พื้นที่ทำโจทย์</b>
-                        <div className="mt-4 grid gap-7">
-                          <i className="border-b border-[#c7c3ba]" />
-                          <i className="border-b border-[#c7c3ba]" />
-                          {writingSpace === "generous" && <i className="border-b border-[#c7c3ba]" />}
+                      <div className={`sheet-work ${spaceClass[writingSpace]}`}>
+                        <b className="sheet-work-label">พื้นที่ทำโจทย์</b>
+                        <div className="sheet-work-lines">
+                          <i />
+                          <i />
+                          {writingSpace === "generous" && <i />}
                         </div>
                       </div>
                     ) : (
-                      <div className="mt-3 border-l-4 border-[#c86543] bg-[#f8f5ee] p-4">
-                        <div className="font-bold text-[#c86543]">
-                          <span>{question.responseType === "short_answer" || question.responseType === "written_solution" ? "แนวคำตอบ" : "คำตอบ"}</span>
-                          {question.responseType === "multiple_choice" ? (
-                            ` ${choiceLabels[question.correctIndex] ?? "—"}`
-                          ) : question.answer && shouldShowAnswerValue(question) ? (
-                            <MathMarkdown className="mt-1 font-normal text-[#202b33]">{`${question.answer.value}${question.answer.unit ? ` ${question.answer.unit}` : ""}`}</MathMarkdown>
-                          ) : null}
+                      <div className="sheet-answer">
+                        <div className="sheet-answer-head">
+                          <span className="sheet-answer-badge">เฉลย</span>
+                          <span className="sheet-answer-key">
+                            {question.responseType === "short_answer" || question.responseType === "written_solution" ? "แนวคำตอบ" : "คำตอบ"}
+                            {question.responseType === "multiple_choice" ? (
+                              `: ข้อ ${choiceLabels[question.correctIndex] ?? "—"}`
+                            ) : question.answer && shouldShowAnswerValue(question) ? (
+                              <>: {question.answer.value}{question.answer.unit ? ` ${question.answer.unit}` : ""}</>
+                            ) : null}
+                          </span>
                         </div>
-                        <MathMarkdown className="mt-2 text-[12px] leading-6">{question.explanation || "ใช้หลักการตามหัวข้อและตรวจหน่วยก่อนสรุปคำตอบ"}</MathMarkdown>
+                        <MathMarkdown className="sheet-answer-expl">{question.explanation || "ใช้หลักการตามหัวข้อและตรวจหน่วยก่อนสรุปคำตอบ"}</MathMarkdown>
                       </div>
                     )}
                   </section>
@@ -348,6 +434,14 @@ export default function SheetBuilder({ questions }: { questions: BuilderQuestion
               </div>
             ) : (
               <p className="mt-16 text-center text-[#6d7478]">ไม่มีโจทย์ตรงกับตัวเลือกนี้ ลองเปลี่ยนระดับหรือหัวข้อย่อย</p>
+            )}
+
+            <div className="sheet-footer">CHEM P&apos;M · {topic} · {edition === "student" ? "ฉบับนักเรียน" : "ฉบับครู"}</div>
+
+            {watermarkText && (
+              <div className="sheet-watermark" aria-hidden="true">
+                <span>{watermarkText}</span>
+              </div>
             )}
           </article>
         </section>

@@ -214,6 +214,214 @@ body {
   margin: 0;
 }
 
+/* ชีทโจทย์: ให้ขอบกระดาษจริงทุกหน้า (รวมหน้าที่ตัดหน้าใหม่) เพื่อไม่ให้เนื้อหาชิดขอบบน */
+@page sheet {
+  size: A4;
+  margin: 13mm 14mm;
+}
+
+.print-document {
+  position: relative;
+}
+
+/* เฉพาะชีทโจทย์ (/sheet-builder): ขอบกระดาษจริงทุกหน้า (รวมหน้าที่ตัดหน้าใหม่)
+   เพื่อไม่ให้เนื้อหาชิดขอบบน — content-builder ใช้ .print-document เพียว ๆ ไม่โดน */
+.sheet-print-document {
+  page: sheet;
+}
+
+.sheet-watermark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 20;
+  overflow: hidden;
+}
+
+.sheet-watermark > span {
+  transform: rotate(-30deg);
+  font-size: 88px;
+  font-weight: 800;
+  color: rgba(32, 59, 77, 0.09);
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+@media print {
+  .sheet-watermark {
+    position: fixed;
+  }
+}
+
+/* ============ ดีไซน์ชีทโจทย์แบบหนังสือ (อ้างอิง สรุปเคมี สอวน) ============ */
+.sheet-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 2px solid #203b4d;
+  padding-bottom: 8px;
+}
+.sheet-head-left {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.sheet-brand {
+  font-size: 17px;
+  font-weight: 800;
+  color: #203b4d;
+  letter-spacing: 0.02em;
+}
+.sheet-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #203b4d;
+}
+.sheet-edition {
+  font-size: 12px;
+  color: #6d7478;
+}
+.sheet-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.sheet-questions {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.worksheet-question {
+  border: 1px solid #ded9cf;
+  border-radius: 8px;
+  padding: 12px 14px 10px;
+  background: #fff;
+  break-inside: avoid;
+}
+.sheet-q-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.sheet-q-no {
+  background: #203b4d;
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  line-height: 1;
+  padding: 5px 11px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.sheet-q-tag {
+  font-size: 11px;
+  color: #6d7478;
+}
+.sheet-stem {
+  font-size: 13px;
+  line-height: 1.7;
+}
+.sheet-choices {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 24px;
+  font-size: 13px;
+}
+.sheet-choice {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+}
+.sheet-choice-label {
+  color: #203b4d;
+  font-weight: 700;
+  min-width: 1.2em;
+}
+.sheet-work {
+  margin-top: 12px;
+  border-top: 1px solid #8c8c86;
+  padding: 8px 4px 4px;
+}
+.sheet-work-label {
+  font-size: 11px;
+  color: #6d7478;
+}
+.sheet-work-lines {
+  margin-top: 10px;
+  display: grid;
+  gap: 22px;
+}
+.sheet-work-lines i {
+  border-bottom: 1px solid #c7c3ba;
+  height: 0;
+}
+/* กล่องเฉลยแบบ callout สีฟ้าตามหนังสืออ้างอิง */
+.sheet-answer {
+  margin-top: 12px;
+  border: 1px solid #2d5b8f;
+  border-radius: 6px;
+  background: #eaf2fa;
+  padding: 10px 12px;
+  break-inside: avoid;
+}
+.sheet-answer-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.sheet-answer-badge {
+  background: #2d5b8f;
+  color: #fff;
+  font-weight: 800;
+  font-size: 12px;
+  line-height: 1;
+  padding: 4px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.sheet-answer-key {
+  font-size: 13px;
+  font-weight: 700;
+  color: #203b4d;
+}
+.sheet-answer-expl {
+  font-size: 12px;
+  line-height: 1.75;
+  color: #203b4d;
+}
+.sheet-answer-expl .katex-display {
+  margin: 0.45rem 0;
+}
+/* footer ซ้ำทุกหน้า (ตำแหน่ง fixed จะปริ้นซ้ำทุกหน้าใน Chrome) */
+.sheet-footer {
+  display: none;
+}
+@media print {
+  .sheet-footer {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 4mm;
+    text-align: center;
+    font-size: 9px;
+    color: #9aa0a3;
+  }
+}
+
 @media print {
   body {
     background: white !important;
@@ -243,6 +451,12 @@ body {
     min-height: 297mm !important;
     margin: 0 !important;
     box-shadow: none !important;
+  }
+
+  .sheet-print-document {
+    width: auto !important;
+    min-height: 0 !important;
+    padding: 0 !important;
   }
 
   .worksheet-question {
