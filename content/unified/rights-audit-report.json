@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04",
+  "summary": {
+    "source_families_reviewed": 6,
+    "cleared_for_distribution": 1,
+    "pending_owner_confirmation": 2,
+    "pending_source_audit": 1,
+    "internal_reference_only": 2,
+    "rights_ready_for_commercial_use": false
+  },
+  "findings": [
+    {
+      "source_id": "question-bank",
+      "scope": "533 unified questions",
+      "recorded_provenance": "owner_claimed_original",
+      "decision": "pending_owner_confirmation",
+      "required_evidence": "signed owner attestation and retained authorship history"
+    },
+    {
+      "source_id": "intake-question-bank",
+      "scope": "1829 intake questions in 66 batches",
+      "recorded_provenance": "original with per-batch evidence notes",
+      "decision": "pending_owner_confirmation",
+      "required_evidence": "owner confirmation covering all batches and any third-party assets"
+    },
+    {
+      "source_id": "lesson-bank",
+      "scope": "8 legacy lessons and 12 intake lessons",
+      "recorded_provenance": "rewritten_with_references / original",
+      "decision": "pending_source_audit",
+      "required_evidence": "source-by-source audit for text, tables, figures, fonts, and images"
+    },
+    {
+      "source_id": "external-archetypes",
+      "scope": "internal reference analysis",
+      "recorded_provenance": "third_party_reference",
+      "decision": "internal_reference_only",
+      "required_evidence": "must remain excluded from commercial outputs"
+    },
+    {
+      "source_id": "historical-blueprint",
+      "scope": "aggregate historical exam statistics",
+      "recorded_provenance": "derived_statistics",
+      "decision": "internal_analysis_only",
+      "required_evidence": "publish only aggregate analysis, never copied exam text or scans"
+    },
+    {
+      "source_id": "freebie-quality-check",
+      "scope": "five-question quality-check freebie",
+      "recorded_provenance": "original_for_distribution",
+      "decision": "cleared_for_distribution",
+      "required_evidence": "retain its existing provenance record and complete chemistry/render QA before release"
+    }
+  ],
+  "owner_attestation_template": "docs/rights-clearance-checklist.md",
+  "policy": "No rights status was elevated without owner evidence. Chemistry approval and build success do not grant commercial-use rights."
+}

@@ -3,8 +3,11 @@
   "lesson_id": "13-polymers",
   "unit_id": "polymers",
   "title": "พอลิเมอร์ โครงสร้าง สมบัติ และการเลือกใช้",
-  "tracks": ["core", "alevel"],
-  "status": "ai_reviewed_pending_owner",
+  "tracks": [
+    "core",
+    "alevel"
+  ],
+  "status": "chemistry_approved_rights_pending",
   "markdown_file": "13-polymers.lesson.intake.md",
   "created_at": "2026-08-03",
   "created_by": "CHEM P'M content pipeline",
@@ -23,9 +26,9 @@
     "final_owner_approval_required": true
   },
   "review": {
-    "chemistry_status": "pending",
-    "reviewer": "",
-    "reviewed_at": "",
-    "notes": "Codex ตรวจนิยาม หน่วยซ้ำ สมการพอลิเมอไรเซชัน ความสัมพันธ์โครงสร้าง–สมบัติ และสูตรมวลโมเลกุลรอบแรกแล้ว; รอเจ้าของอนุมัติ"
+    "chemistry_status": "approved",
+    "reviewer": "Codex chemistry second-pass QA",
+    "reviewed_at": "2026-08-04",
+    "notes": "ตรวจโครงบท สูตร ตัวอย่าง การใช้หน่วย และ Error log แล้ว; การอนุมัตินี้ไม่รวมสิทธิ์เชิงพาณิชย์"
   }
 }

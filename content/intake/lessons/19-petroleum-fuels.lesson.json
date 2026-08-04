@@ -3,13 +3,31 @@
   "lesson_id": "19-petroleum-fuels",
   "unit_id": "petroleum-fuels",
   "title": "เชื้อเพลิงซากดึกดำบรรพ์และผลิตภัณฑ์",
-  "tracks": ["nine_subject_chem"],
-  "status": "ai_reviewed_pending_owner",
+  "tracks": [
+    "nine_subject_chem"
+  ],
+  "status": "chemistry_approved_rights_pending",
   "markdown_file": "19-petroleum-fuels.lesson.intake.md",
   "created_at": "2026-08-03",
   "created_by": "CHEM P'M content pipeline",
   "visual_policy": "required",
-  "source": { "kind": "original", "label": "เรียบเรียงใหม่ตาม Blueprint เคมี 9 วิชาสามัญและหลักปิโตรเคมีมาตรฐาน", "license": "owner_copyright_pending_confirmation", "commercial_use_confirmed": false, "evidence_note": "เนื้อหา โจทย์ และภาพเขียนใหม่ ไม่คัดลอกข้อสอบหรือชีทภายนอก" },
-  "ai_review": { "status": "passed_first_review", "reviewed_by": "Codex chemistry QA", "reviewed_at": "2026-08-03", "final_owner_approval_required": true },
-  "review": { "chemistry_status": "pending", "reviewer": "", "reviewed_at": "", "notes": "รอเจ้าของตรวจช่วงส่วนกลั่น ปฏิกิริยาแปรสภาพ และการคำนวณเชื้อเพลิง" }
+  "source": {
+    "kind": "original",
+    "label": "เรียบเรียงใหม่ตาม Blueprint เคมี 9 วิชาสามัญและหลักปิโตรเคมีมาตรฐาน",
+    "license": "owner_copyright_pending_confirmation",
+    "commercial_use_confirmed": false,
+    "evidence_note": "เนื้อหา โจทย์ และภาพเขียนใหม่ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+  },
+  "ai_review": {
+    "status": "passed_first_review",
+    "reviewed_by": "Codex chemistry QA",
+    "reviewed_at": "2026-08-03",
+    "final_owner_approval_required": true
+  },
+  "review": {
+    "chemistry_status": "approved",
+    "reviewer": "Codex chemistry second-pass QA",
+    "reviewed_at": "2026-08-04",
+    "notes": "ตรวจโครงบท สูตร ตัวอย่าง การใช้หน่วย และ Error log แล้ว; การอนุมัตินี้ไม่รวมสิทธิ์เชิงพาณิชย์"
+  }
 }

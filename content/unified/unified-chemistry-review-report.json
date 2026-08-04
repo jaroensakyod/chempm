@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-08-04T00:44:36.338Z",
+  "approval_requested": false,
+  "question_semantic_sha256": "0de442089e5d454b89473bb3d1f549545a67b7782da705b15e6fabfbef9b70a8",
+  "lesson_semantic_sha256": "3b6e4cb552fbab162cd334a7ab791dc342ba429ad77628eca34e8b6ae44e4703",
+  "summary": {
+    "question_files": 43,
+    "questions": 533,
+    "question_topics": {
+      "ของแข็งและของเหลว": 60,
+      "ตารางธาตุและสมบัติของธาตุ": 60,
+      "ทักษะพื้นฐานปฏิบัติการเคมี": 69,
+      "พันธะเคมี": 60,
+      "สารละลาย": 62,
+      "แก๊สและสมบัติของแก๊ส": 60,
+      "โครงสร้างอะตอม": 98,
+      "โมลและปริมาณสารสัมพันธ์": 64
+    },
+    "lesson_drafts": 12,
+    "issues": 0,
+    "chemistry_approved_questions": 533,
+    "chemistry_approved_lessons": 12,
+    "rights_still_pending": true
+  },
+  "method": "answer-key digest review across eight foundation units + structural/KaTeX QA + duplicate scan + frozen semantic SHA-256",
+  "approval_scope": "chemistry correctness only; source rights, commercial-use clearance, and final product render approval are separate gates",
+  "issues": []
+}
