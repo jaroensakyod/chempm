@@ -1,0 +1,760 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-thermodynamics-ii-b03",
+    "title": "Thermodynamics II — Batch 03 ข้อ 041–060",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Thermodynamics II 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M; ใช้หลักอุณหพลศาสตร์มาตรฐานเป็นแผนทักษะและไม่คัดลอกข้อสอบหรือ PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent verification of all 40 numeric questions + distribution and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "TD2-041",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "กระบวนการหนึ่งมี $q_{sys}=-12\\ \\mathrm{kJ}$ ที่ reservoir 298 K และ $\\Delta S_{sys}=15\\ \\mathrm{J\\,K^{-1}}$ จงหา $\\Delta S_{univ}$",
+      "explanation": "สิ่งแวดล้อมรับความร้อนตรงข้ามระบบ\n\n$$\\Delta S_{surr}=-q_{sys}/T=-(-12\\times1000)/298=40.3\\ \\mathrm{J\\,K^{-1}}$$\n$$\\Delta S_{univ}=\\Delta S_{sys}+\\Delta S_{surr}=55.3\\ \\mathrm{J\\,K^{-1}}$$\n\nค่าเป็นบวกจึงเกิดได้เองตามทิศที่เขียน",
+      "misconception": "ใช้ q ของระบบเป็น q ของสิ่งแวดล้อมโดยไม่กลับเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 55.3,
+        "unit": "J K^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "entropy_universe",
+        "q_system_kj": -12,
+        "reservoir_temperature_k": 298,
+        "delta_s_system_j_k": 15
+      }
+    },
+    {
+      "id": "TD2-042",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "กระบวนการหนึ่งมี $q_{sys}=-8\\ \\mathrm{kJ}$ ที่ reservoir 320 K และ $\\Delta S_{sys}=18\\ \\mathrm{J\\,K^{-1}}$ จงหา $\\Delta S_{univ}$",
+      "explanation": "สิ่งแวดล้อมรับความร้อนตรงข้ามระบบ\n\n$$\\Delta S_{surr}=-q_{sys}/T=-(-8\\times1000)/320=25\\ \\mathrm{J\\,K^{-1}}$$\n$$\\Delta S_{univ}=\\Delta S_{sys}+\\Delta S_{surr}=43\\ \\mathrm{J\\,K^{-1}}$$\n\nค่าเป็นบวกจึงเกิดได้เองตามทิศที่เขียน",
+      "misconception": "ใช้ q ของระบบเป็น q ของสิ่งแวดล้อมโดยไม่กลับเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 43,
+        "unit": "J K^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "entropy_universe",
+        "q_system_kj": -8,
+        "reservoir_temperature_k": 320,
+        "delta_s_system_j_k": 18
+      }
+    },
+    {
+      "id": "TD2-043",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "กระบวนการหนึ่งมี $q_{sys}=5\\ \\mathrm{kJ}$ ที่ reservoir 300 K และ $\\Delta S_{sys}=-10\\ \\mathrm{J\\,K^{-1}}$ จงหา $\\Delta S_{univ}$",
+      "explanation": "สิ่งแวดล้อมรับความร้อนตรงข้ามระบบ\n\n$$\\Delta S_{surr}=-q_{sys}/T=-(5\\times1000)/300=-16.7\\ \\mathrm{J\\,K^{-1}}$$\n$$\\Delta S_{univ}=\\Delta S_{sys}+\\Delta S_{surr}=-26.7\\ \\mathrm{J\\,K^{-1}}$$\n\nค่าเป็นลบจึงไม่เกิดได้เองตามทิศที่เขียนภายใต้เงื่อนไขนี้",
+      "misconception": "ใช้ q ของระบบเป็น q ของสิ่งแวดล้อมโดยไม่กลับเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -26.7,
+        "unit": "J K^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "entropy_universe",
+        "q_system_kj": 5,
+        "reservoir_temperature_k": 300,
+        "delta_s_system_j_k": -10
+      }
+    },
+    {
+      "id": "TD2-044",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "กระบวนการหนึ่งมี $q_{sys}=-20\\ \\mathrm{kJ}$ ที่ reservoir 400 K และ $\\Delta S_{sys}=35\\ \\mathrm{J\\,K^{-1}}$ จงหา $\\Delta S_{univ}$",
+      "explanation": "สิ่งแวดล้อมรับความร้อนตรงข้ามระบบ\n\n$$\\Delta S_{surr}=-q_{sys}/T=-(-20\\times1000)/400=50\\ \\mathrm{J\\,K^{-1}}$$\n$$\\Delta S_{univ}=\\Delta S_{sys}+\\Delta S_{surr}=85\\ \\mathrm{J\\,K^{-1}}$$\n\nค่าเป็นบวกจึงเกิดได้เองตามทิศที่เขียน",
+      "misconception": "ใช้ q ของระบบเป็น q ของสิ่งแวดล้อมโดยไม่กลับเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 85,
+        "unit": "J K^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "entropy_universe",
+        "q_system_kj": -20,
+        "reservoir_temperature_k": 400,
+        "delta_s_system_j_k": 35
+      }
+    },
+    {
+      "id": "TD2-045",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แยกความหมายของคำว่า spontaneous ออกจาก fast",
+      "explanation": "ต้องกล่าวถึง thermodynamics เทียบ kinetics",
+      "misconception": "ใช้คำว่าเกิดเองแปลว่าเกิดทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "spontaneous หมายถึงทิศทางที่ลด G หรือเพิ่ม entropy ของเอกภพภายใต้เงื่อนไข ไม่ได้บอกอัตรา ปฏิกิริยาอาจเกิดได้เองแต่ช้ามากเพราะ barrier สูง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-046",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "ถ้า $\\Delta S_{sys}<0$ กระบวนการยังเกิดได้เองได้หรือไม่",
+      "explanation": "ต้องใช้ผลรวมเอกภพเป็นเกณฑ์",
+      "misconception": "บังคับว่า entropy ระบบต้องเพิ่มทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "ได้ หาก $\\Delta S_{surr}$ เป็นบวกมากพอจน $\\Delta S_{univ}=\\Delta S_{sys}+\\Delta S_{surr}>0$ เช่นกระบวนการคายความร้อนบางชนิด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-047",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "พิสูจน์ความเชื่อมโยงระหว่าง $\\Delta S_{univ}>0$ กับ $\\Delta G<0$ ที่ T,P คงที่",
+      "explanation": "สำหรับ reservoir ที่ T คงที่ $\\Delta S_{surr}=-\\Delta H_{sys}/T$ ดังนั้น $\\Delta S_{univ}=\\Delta S_{sys}-\\Delta H/T=-(\\Delta H-T\\Delta S)/T=-\\Delta G/T$ เมื่อ T>0 จึงมี $\\Delta S_{univ}>0$ เทียบเท่า $\\Delta G<0$\n\nเกณฑ์ตรวจคำตอบ: ต้องแสดงการแทน ΔSsurr และจัดรูปเครื่องหมาย",
+      "misconception": "เขียนความสัมพันธ์โดยไม่ระบุเงื่อนไข T,P คงที่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "สำหรับ reservoir ที่ T คงที่ $\\Delta S_{surr}=-\\Delta H_{sys}/T$ ดังนั้น $\\Delta S_{univ}=\\Delta S_{sys}-\\Delta H/T=-(\\Delta H-T\\Delta S)/T=-\\Delta G/T$ เมื่อ T>0 จึงมี $\\Delta S_{univ}>0$ เทียบเท่า $\\Delta G<0$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-048",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายการหลอมของน้ำแข็งที่อุณหภูมิต่ำและสูงกว่าจุดหลอมด้วย entropy ของเอกภพ",
+      "explanation": "ที่จุดหลอม $\\Delta S_{univ}=0$ สำหรับสมดุล ต่ำกว่าจุดหลอม entropy ที่สิ่งแวดล้อมเสียจากการให้ความร้อนมากกว่าที่ระบบได้ จึงหลอมไม่เกิดเอง สูงกว่าจุดหลอมผลสุทธิเป็นบวกจึงหลอมเกิดเอง\n\nเกณฑ์ตรวจคำตอบ: ต้องเปรียบเทียบทิศของผลรวม entropy รอบ Tm",
+      "misconception": "ใช้ความร้อนแฝงอย่างเดียวโดยไม่รวมสิ่งแวดล้อม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "ที่จุดหลอม $\\Delta S_{univ}=0$ สำหรับสมดุล ต่ำกว่าจุดหลอม entropy ที่สิ่งแวดล้อมเสียจากการให้ความร้อนมากกว่าที่ระบบได้ จึงหลอมไม่เกิดเอง สูงกว่าจุดหลอมผลสุทธิเป็นบวกจึงหลอมเกิดเอง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-049",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ที่ T และ P คงที่ เกณฑ์เกิดได้เองตามทิศที่เขียนคือข้อใด",
+      "explanation": "ระบบเดินทางไปทิศที่ลด Gibbs energy; เมื่อ $\\Delta G<0$ ทิศไปข้างหน้าเกิดได้เอง",
+      "misconception": "สลับเกณฑ์กับทิศย้อนกลับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "$\\Delta G<0$",
+        "$\\Delta G>0$",
+        "$\\Delta G=\\Delta H$ เสมอ",
+        "$E_a<0$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-050",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ที่สมดุล $\\Delta G$ ของการเลื่อนองค์ประกอบเล็กน้อยเป็นอย่างไร",
+      "explanation": "ที่สมดุลไม่มีแรงขับสุทธิและ reaction Gibbs energy เป็นศูนย์",
+      "misconception": "คิดว่าสมดุลไม่มีปฏิกิริยาเลย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ศูนย์",
+        "ลบไม่สิ้นสุด",
+        "บวกเสมอ",
+        "เท่ากับพลังงานก่อกัมมันต์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-051",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ตัวเร่งปฏิกิริยาเปลี่ยน $\\Delta G^\\circ$ หรือไม่",
+      "explanation": "Gibbs energy เป็น state function ตัวเร่งลด barrier ทั้งสองทิศแต่ไม่เปลี่ยน ΔG° หรือ K",
+      "misconception": "สับสนพลังงานก่อกัมมันต์กับพลังงานอิสระ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ไม่ เปลี่ยนเส้นทางและอัตราแต่ไม่เปลี่ยนสถานะต้นปลาย",
+        "เปลี่ยนให้ติดลบเสมอ",
+        "เพิ่ม K",
+        "ลด entropy ผลิตภัณฑ์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-052",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "ใน $\\Delta G=\\Delta H-T\\Delta S$ หน่วยของ $T\\Delta S$ ต้องตรงกับอะไร",
+      "explanation": "ต้องแปลง $T\\Delta S$ ให้เป็นพลังงานต่อโมลหน่วยเดียวกับ ΔH ก่อนลบ",
+      "misconception": "ผสม J กับ kJ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "หน่วยของ ΔH",
+        "kelvin อย่างเดียว",
+        "mol อย่างเดียว",
+        "ไม่มีหน่วย"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-053",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "ปฏิกิริยามี $\\Delta H^\\circ=-85\\ \\mathrm{kJ\\,mol^{-1}}$ และ $\\Delta S^\\circ=-120\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$ ที่ 298 K จงหา $\\Delta G^\\circ$ โดยถือว่าค่าคงที่ในช่วงนี้",
+      "explanation": "แปลง $T\\Delta S$ เป็น kJ mol$^{-1}$ ก่อนลบ\n\n$$\\Delta G^\\circ=\\Delta H^\\circ-T\\Delta S^\\circ=-85-298(-120/1000)=-49.2\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nเครื่องหมายลบบอกว่าทิศไปข้างหน้าเกิดได้เองภายใต้ภาวะมาตรฐาน",
+      "misconception": "ใช้ค่าเอนโทรปีหน่วย J ร่วมกับเอนทัลปีหน่วย kJ โดยไม่แปลงหน่วย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -49.2,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "gibbs_h_ts",
+        "delta_h_kj_mol": -85,
+        "delta_s_j_mol_k": -120,
+        "temperature_k": 298
+      }
+    },
+    {
+      "id": "TD2-054",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ปฏิกิริยามี $\\Delta H^\\circ=40\\ \\mathrm{kJ\\,mol^{-1}}$ และ $\\Delta S^\\circ=95\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$ ที่ 350 K จงหา $\\Delta G^\\circ$ โดยถือว่าค่าคงที่ในช่วงนี้",
+      "explanation": "แปลง $T\\Delta S$ เป็น kJ mol$^{-1}$ ก่อนลบ\n\n$$\\Delta G^\\circ=\\Delta H^\\circ-T\\Delta S^\\circ=40-350(95/1000)=6.75\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nเครื่องหมายบวกบอกว่าทิศไปข้างหน้าไม่เกิดได้เองภายใต้ภาวะมาตรฐาน",
+      "misconception": "ใช้ค่าเอนโทรปีหน่วย J ร่วมกับเอนทัลปีหน่วย kJ โดยไม่แปลงหน่วย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 6.75,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "gibbs_h_ts",
+        "delta_h_kj_mol": 40,
+        "delta_s_j_mol_k": 95,
+        "temperature_k": 350
+      }
+    },
+    {
+      "id": "TD2-055",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ปฏิกิริยามี $\\Delta H^\\circ=-20\\ \\mathrm{kJ\\,mol^{-1}}$ และ $\\Delta S^\\circ=-45\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$ ที่ 500 K จงหา $\\Delta G^\\circ$ โดยถือว่าค่าคงที่ในช่วงนี้",
+      "explanation": "แปลง $T\\Delta S$ เป็น kJ mol$^{-1}$ ก่อนลบ\n\n$$\\Delta G^\\circ=\\Delta H^\\circ-T\\Delta S^\\circ=-20-500(-45/1000)=2.5\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nเครื่องหมายบวกบอกว่าทิศไปข้างหน้าไม่เกิดได้เองภายใต้ภาวะมาตรฐาน",
+      "misconception": "ใช้ค่าเอนโทรปีหน่วย J ร่วมกับเอนทัลปีหน่วย kJ โดยไม่แปลงหน่วย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 2.5,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "gibbs_h_ts",
+        "delta_h_kj_mol": -20,
+        "delta_s_j_mol_k": -45,
+        "temperature_k": 500
+      }
+    },
+    {
+      "id": "TD2-056",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "ปฏิกิริยามี $\\Delta H^\\circ=75\\ \\mathrm{kJ\\,mol^{-1}}$ และ $\\Delta S^\\circ=160\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$ ที่ 400 K จงหา $\\Delta G^\\circ$ โดยถือว่าค่าคงที่ในช่วงนี้",
+      "explanation": "แปลง $T\\Delta S$ เป็น kJ mol$^{-1}$ ก่อนลบ\n\n$$\\Delta G^\\circ=\\Delta H^\\circ-T\\Delta S^\\circ=75-400(160/1000)=11\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nเครื่องหมายบวกบอกว่าทิศไปข้างหน้าไม่เกิดได้เองภายใต้ภาวะมาตรฐาน",
+      "misconception": "ใช้ค่าเอนโทรปีหน่วย J ร่วมกับเอนทัลปีหน่วย kJ โดยไม่แปลงหน่วย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 11,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "gibbs_h_ts",
+        "delta_h_kj_mol": 75,
+        "delta_s_j_mol_k": 160,
+        "temperature_k": 400
+      }
+    },
+    {
+      "id": "TD2-057",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายความต่างระหว่าง $\\Delta G$ กับ $\\Delta G^\\circ$",
+      "explanation": "ต้องกล่าวถึงมาตรฐานและ Q",
+      "misconception": "คิดว่าสัญลักษณ์ ° หมายถึง 0°C",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "$\\Delta G^\\circ$ อ้างสารในสถานะมาตรฐานที่อุณหภูมิกำหนด ส่วน $\\Delta G$ ใช้องค์ประกอบจริงและสัมพันธ์ด้วย $\\Delta G=\\Delta G^\\circ+RT\\ln Q$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-058",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใด $\\Delta G<0$ ไม่รับประกันว่าปฏิกิริยาเกิดเร็ว",
+      "explanation": "ต้องแยก thermodynamics กับ kinetics",
+      "misconception": "ถือว่าแรงขับมากทำให้อัตราเร็วสูงเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "$\\Delta G$ บอกแรงขับและทิศทางทางอุณหพลศาสตร์ แต่อัตราขึ้นกับ activation barrier และกลไก ปฏิกิริยาอาจมี ΔG ลบแต่ barrier สูง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-059",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "สร้างตารางสี่กรณีเครื่องหมาย $\\Delta H$ และ $\\Delta S$ เพื่อทำนายความเกิดได้เอง",
+      "explanation": "$\\Delta H<0,\\Delta S>0$: ทุก T; $\\Delta H>0,\\Delta S<0$: ไม่เกิดทุก T; $\\Delta H<0,\\Delta S<0$: เกิดที่ T ต่ำ; $\\Delta H>0,\\Delta S>0$: เกิดที่ T สูง โดยพิจารณา $\\Delta G=\\Delta H-T\\Delta S$\n\nเกณฑ์ตรวจคำตอบ: ต้องครบสี่กรณีและระบุ T สูง/ต่ำถูกทิศ",
+      "misconception": "จำตารางโดยไม่ตรวจเครื่องหมายของ -TΔS",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "$\\Delta H<0,\\Delta S>0$: ทุก T; $\\Delta H>0,\\Delta S<0$: ไม่เกิดทุก T; $\\Delta H<0,\\Delta S<0$: เกิดที่ T ต่ำ; $\\Delta H>0,\\Delta S>0$: เกิดที่ T สูง โดยพิจารณา $\\Delta G=\\Delta H-T\\Delta S$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-060",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-free-energy",
+      "subtopic": "พลังงานอิสระกิบส์",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายเชิงกราฟ $G$ กับ extent of reaction ว่าทำไมสมดุลอยู่ที่ค่าต่ำสุด",
+      "explanation": "เมื่อองค์ประกอบเปลี่ยน G ลดลงจนถึง minimum ที่ slope ต่อ extent เป็นศูนย์ ซึ่งเท่ากับ reaction Gibbs energy ศูนย์ ทางซ้าย slope ทำให้ทิศหน้าเกิดเอง ทางขวาทิศย้อนกลับเกิดเอง\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม minimum, slope และทิศทาง",
+      "misconception": "คิดว่าสมดุลอยู่ที่ G=0 แทนที่จะเป็นค่าต่ำสุด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "เมื่อองค์ประกอบเปลี่ยน G ลดลงจนถึง minimum ที่ slope ต่อ extent เป็นศูนย์ ซึ่งเท่ากับ reaction Gibbs energy ศูนย์ ทางซ้าย slope ทำให้ทิศหน้าเกิดเอง ทางขวาทิศย้อนกลับเกิดเอง",
+        "unit": ""
+      }
+    }
+  ]
+}

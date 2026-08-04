@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">ลำดับพลังงานออร์บิทัลโมเลกุลของโมเลกุลอะตอมคู่คาบสอง</title>
+  <desc id="desc">เปรียบเทียบลำดับพลังงานไพสองพีกับซิกมาสองพีในบีสองถึงเอ็นสองและโอสองถึงนีออนสอง</desc>
+  <rect width="1200" height="760" fill="#FFFEFA"/>
+  <text x="60" y="68" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">MO ordering ของโมเลกุลอะตอมคู่คาบ 2</text>
+  <text x="60" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ตำแหน่ง σ2p และ π2p สลับกันเมื่อผล s-p mixing ลดลง</text>
+
+  <line x1="105" y1="660" x2="105" y2="155" stroke="#203B4D" stroke-width="5"/>
+  <path d="M105 155 L87 185 L123 185 Z" fill="#203B4D"/>
+  <text x="55" y="410" transform="rotate(-90 55 410)" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="26">พลังงานสูงขึ้น</text>
+
+  <text x="380" y="165" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="30" font-weight="700">B₂, C₂, N₂</text>
+  <text x="820" y="165" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="30" font-weight="700">O₂, F₂, Ne₂</text>
+  <line x1="600" y1="145" x2="600" y2="680" stroke="#DDB75F" stroke-width="3"/>
+
+  <g stroke="#C86543" stroke-width="6">
+    <line x1="285" y1="610" x2="475" y2="610"/><line x1="285" y1="545" x2="475" y2="545"/>
+    <line x1="285" y1="420" x2="365" y2="420"/><line x1="395" y1="420" x2="475" y2="420"/>
+    <line x1="285" y1="330" x2="475" y2="330"/>
+    <line x1="285" y1="235" x2="365" y2="235"/><line x1="395" y1="235" x2="475" y2="235"/>
+    <line x1="725" y1="610" x2="915" y2="610"/><line x1="725" y1="545" x2="915" y2="545"/>
+    <line x1="725" y1="420" x2="915" y2="420"/>
+    <line x1="725" y1="330" x2="805" y2="330"/><line x1="835" y1="330" x2="915" y2="330"/>
+    <line x1="725" y1="235" x2="805" y2="235"/><line x1="835" y1="235" x2="915" y2="235"/>
+  </g>
+  <g fill="#203B4D" font-family="Cambria Math, serif" font-size="24">
+    <text x="500" y="618">σ2s</text><text x="500" y="553">σ*2s</text>
+    <text x="500" y="428">π2p</text><text x="500" y="338">σ2p</text><text x="500" y="243">π*2p</text>
+    <text x="940" y="618">σ2s</text><text x="940" y="553">σ*2s</text>
+    <text x="940" y="428">σ2p</text><text x="940" y="338">π2p</text><text x="940" y="243">π*2p</text>
+  </g>
+  <text x="380" y="700" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">π2p ต่ำกว่า σ2p</text>
+  <text x="820" y="700" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">σ2p ต่ำกว่า π2p</text>
+</svg>

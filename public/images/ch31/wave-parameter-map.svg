@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">แผนที่แอมพลิจูด ความยาวคลื่น ความถี่ และอัตราเร็ว</title>
+  <desc id="desc">คลื่นไซน์แสดงแอมพลิจูด ความยาวคลื่น และความสัมพันธ์วีเท่ากับแลมบ์ดานิว</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">คลื่นหนึ่งเส้น อ่านได้ทั้งระยะ เวลา และพลังงาน</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">แยก amplitude ออกจาก wavelength และ frequency</text>
+  <path d="M90 360 C155 180 225 180 290 360 S425 540 490 360 S625 180 690 360 S825 540 890 360 S1025 180 1090 360" fill="none" stroke="#C86543" stroke-width="9"/>
+  <path d="M70 360 L1110 360" stroke="#203B4D" stroke-width="4"/>
+  <g stroke="#203B4D" stroke-width="4" stroke-dasharray="8 7"><path d="M222 215 L222 530"/><path d="M622 215 L622 530"/></g>
+  <path d="M222 190 L622 190" stroke="#2E776D" stroke-width="6"/><path d="M222 190 L250 175 L250 205 Z" fill="#2E776D"/><path d="M622 190 L594 175 L594 205 Z" fill="#2E776D"/>
+  <text x="422" y="165" text-anchor="middle" fill="#2E776D" font-family="Cambria Math, serif" font-size="34" font-weight="700">λ</text>
+  <path d="M930 360 L930 205" stroke="#203B4D" stroke-width="6"/><path d="M930 205 L915 235 L945 235 Z" fill="#203B4D"/>
+  <text x="965" y="285" fill="#203B4D" font-family="Cambria Math, serif" font-size="34" font-weight="700">A</text>
+  <rect x="270" y="565" width="660" height="70" rx="8" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="600" y="611" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="36" font-weight="700">v = λν • ν = 1/T</text>
+</svg>

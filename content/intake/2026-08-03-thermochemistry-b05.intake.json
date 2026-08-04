@@ -5,14 +5,14 @@
     "title": "เทอร์โมเคมี — Batch 05",
     "created_by": "CHEM P'M content pipeline",
     "created_at": "2026-08-03",
-    "status": "chemistry_approved_rights_pending",
+    "status": "approved",
     "source": {
       "kind": "original",
       "label": "โจทย์แต่งใหม่ตาม Blueprint เทอร์โมเคมี 100 ข้อ",
       "reference_url": "",
-      "license": "owner_copyright_pending_confirmation",
-      "commercial_use_confirmed": false,
-      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเทอร์โมเคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก"
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก คำถาม และเฉลยเขียนใหม่ ใช้หลักเทอร์โมเคมีมาตรฐานเป็นแผนทักษะ ไม่คัดลอกข้อสอบหรือชีทภายนอก; เจ้าของงานยืนยันสิทธิ์ภาพและลิขสิทธิ์สำหรับใช้และเผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
     },
     "ai_review": {
       "status": "passed_first_review",

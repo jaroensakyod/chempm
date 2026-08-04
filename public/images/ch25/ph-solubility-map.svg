@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">ผลของพีเอชต่อความสามารถละลาย</title>
+  <desc id="desc">กราฟเชิงแนวคิดแสดงเกลือแอนไอออนเบสละลายดีในกรดและตะกอน amphoteric ละลายทั้งกรดและเบสจัด</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="68" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">pH เปลี่ยนชนิดที่อยู่ในสมดุล</text>
+  <text x="60" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">การโปรตอนแอนไอออนและการเกิด hydroxo complex เปลี่ยนความสามารถละลาย</text>
+
+  <line x1="145" y1="550" x2="1080" y2="550" stroke="#203B4D" stroke-width="6"/>
+  <line x1="145" y1="550" x2="145" y2="165" stroke="#203B4D" stroke-width="6"/>
+  <path d="M1080 550 L1050 532 L1050 568 Z" fill="#203B4D"/>
+  <path d="M145 165 L127 195 L163 195 Z" fill="#203B4D"/>
+  <text x="610" y="620" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="30">pH ต่ำ  →  pH สูง</text>
+  <text x="75" y="360" transform="rotate(-90 75 360)" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="26">ความสามารถละลาย</text>
+
+  <path d="M190 230 C360 310 520 420 760 510" fill="none" stroke="#C86543" stroke-width="9"/>
+  <text x="330" y="250" fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="25" font-weight="700">แอนไอออนเป็นเบส</text>
+  <text x="330" y="286" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="21">กรดจับ X⁻ ทำให้ตะกอนละลาย</text>
+
+  <path d="M215 255 C410 520 650 535 1015 250" fill="none" stroke="#203B4D" stroke-width="9"/>
+  <text x="805" y="245" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="25" font-weight="700">โลหะไฮดรอกไซด์ amphoteric</text>
+  <text x="805" y="281" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="21">ละลายในกรดและเบสส่วนเกิน</text>
+
+  <rect x="510" y="455" width="250" height="70" rx="4" fill="#F3E5BD"/>
+  <text x="635" y="498" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="24" font-weight="700">ช่วงตะกอนเสถียร</text>
+</svg>

@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.253Z",
+  "pass": true,
+  "lesson_id": "27-transition-metallurgy-band-theory",
+  "summary": {
+    "sections": 16,
+    "concepts_passed": 16,
+    "concepts_total": 16,
+    "original_visuals": 4,
+    "balanced_equations_rechecked": 9,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "transition_definition",
+      "pass": true
+    },
+    {
+      "id": "ion_configuration",
+      "pass": true
+    },
+    {
+      "id": "transition_properties",
+      "pass": true
+    },
+    {
+      "id": "permanganate_ph",
+      "pass": true
+    },
+    {
+      "id": "confirmatory_tests",
+      "pass": true
+    },
+    {
+      "id": "metallurgy_route",
+      "pass": true
+    },
+    {
+      "id": "ellingham",
+      "pass": true
+    },
+    {
+      "id": "blast_furnace",
+      "pass": true
+    },
+    {
+      "id": "active_metals",
+      "pass": true
+    },
+    {
+      "id": "corrosion_passivation",
+      "pass": true
+    },
+    {
+      "id": "band_formation",
+      "pass": true
+    },
+    {
+      "id": "conductor_classes",
+      "pass": true
+    },
+    {
+      "id": "doping",
+      "pass": true
+    },
+    {
+      "id": "d_band",
+      "pass": true
+    },
+    {
+      "id": "workflow",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "equation_checks": {
+    "permanganate_acid": true,
+    "permanganate_neutral": true,
+    "dichromate_acid": true,
+    "zinc_roasting": true,
+    "titanium_kroll": true,
+    "carbon_combustion": true,
+    "boudouard": true,
+    "iron_reduction": true,
+    "slag_formation": true
+  },
+  "errors": []
+}

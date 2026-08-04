@@ -1,0 +1,814 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-thermodynamics-ii-b01",
+    "title": "Thermodynamics II — Batch 01 ข้อ 001–020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Thermodynamics II 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M; ใช้หลักอุณหพลศาสตร์มาตรฐานเป็นแผนทักษะและไม่คัดลอกข้อสอบหรือ PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent verification of all 40 numeric questions + distribution and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "TD2-001",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ข้อใดอธิบายเอนโทรปีได้เหมาะสมที่สุด",
+      "explanation": "เอนโทรปีเป็น state function และในมุมสถิติสัมพันธ์กับ $S=k_B\\ln W$ จึงไม่ใช่ความร้อนสะสมหรืออัตรา",
+      "misconception": "เรียกเอนโทรปีว่าเป็นความไม่เป็นระเบียบโดยไม่เชื่อมกับสถานะที่เข้าถึงได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ปริมาณความร้อนที่ระบบมีสะสม",
+        "state function ที่เชื่อมกับจำนวนไมโครสเตตที่เข้าถึงได้",
+        "อัตราการเกิดปฏิกิริยา",
+        "พลังงานก่อกัมมันต์"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "TD2-002",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ถ้าจำนวนไมโครสเตตที่เข้าถึงได้เพิ่มขึ้นโดยเงื่อนไขอื่นคงเดิม $\\Delta S$ เป็นอย่างไร",
+      "explanation": "จาก $\\Delta S=k_B\\ln(W_2/W_1)$ เมื่อ $W_2>W_1$ ลอการิทึมเป็นบวก จึงได้เอนโทรปีเพิ่ม",
+      "misconception": "กลับอัตราส่วน W1/W2",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "บวก",
+        "ลบ",
+        "ศูนย์เสมอ",
+        "กำหนดไม่ได้"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-003",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "กฎข้อที่สามกำหนดเอนโทรปีของผลึกสมบูรณ์ที่ 0 K เท่าใด",
+      "explanation": "ผลึกสมบูรณ์ที่ 0 K มีไมโครสเตตพื้นฐานเพียงหนึ่งแบบในอุดมคติ จึงกำหนด $S=0$",
+      "misconception": "คิดว่าสารทุกชนิดต้องมีเอนโทรปีมากกว่าศูนย์แม้ที่ศูนย์สัมบูรณ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ศูนย์",
+        "หนึ่ง J mol⁻¹ K⁻¹",
+        "อนันต์",
+        "เท่ากับเอนทัลปี"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-004",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "การขยายตัวอิสระของแก๊สอุดมคติในภาชนะฉนวนทำให้เอนโทรปีของแก๊สเปลี่ยนอย่างไร",
+      "explanation": "แม้ $q=0$ บนเส้นทางจริง แต่แก๊สเข้าถึงตำแหน่งได้มากขึ้น จึงมี $\\Delta S>0$; เอนโทรปีเป็น state function และคำนวณผ่านเส้นทางผันกลับได้",
+      "misconception": "สรุปว่า q=0 ทำให้ ΔS=0 ทุกกระบวนการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "เพิ่ม เพราะปริมาตรและสถานะเชิงตำแหน่งเพิ่ม",
+        "ลด เพราะไม่มีความร้อนเข้า",
+        "คงที่เพราะอุณหภูมิคงที่",
+        "เป็นศูนย์เพราะ q=0"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-005",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "ระบบเปลี่ยนจากจำนวนไมโครสเตต $W_1=3$ เป็น $W_2=12$ จงหา $\\Delta S=k_B\\ln(W_2/W_1)$ ในหน่วย $\\mathrm{J\\,K^{-1}\\,mol^{-1}}$ โดยใช้ค่าต่อโมล $R=8.314\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$",
+      "explanation": "ใช้ความสัมพันธ์ต่อโมล $\\Delta S=R\\ln(W_2/W_1)$\n\n$$\\Delta S=(8.314)\\ln(12/3)=11.5\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$\n\nค่าเป็นบวกเพราะจำนวนไมโครสเตตเพิ่มขึ้น",
+      "misconception": "ใช้ log ฐานสิบแทน natural log หรือกลับอัตราส่วนไมโครสเตต",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 11.5,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "entropy_microstates",
+        "w1": 3,
+        "w2": 12
+      }
+    },
+    {
+      "id": "TD2-006",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ระบบเปลี่ยนจากจำนวนไมโครสเตต $W_1=5$ เป็น $W_2=25$ จงหา $\\Delta S=k_B\\ln(W_2/W_1)$ ในหน่วย $\\mathrm{J\\,K^{-1}\\,mol^{-1}}$ โดยใช้ค่าต่อโมล $R=8.314\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$",
+      "explanation": "ใช้ความสัมพันธ์ต่อโมล $\\Delta S=R\\ln(W_2/W_1)$\n\n$$\\Delta S=(8.314)\\ln(25/5)=13.4\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$\n\nค่าเป็นบวกเพราะจำนวนไมโครสเตตเพิ่มขึ้น",
+      "misconception": "ใช้ log ฐานสิบแทน natural log หรือกลับอัตราส่วนไมโครสเตต",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 13.4,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "entropy_microstates",
+        "w1": 5,
+        "w2": 25
+      }
+    },
+    {
+      "id": "TD2-007",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ระบบเปลี่ยนจากจำนวนไมโครสเตต $W_1=4$ เป็น $W_2=64$ จงหา $\\Delta S=k_B\\ln(W_2/W_1)$ ในหน่วย $\\mathrm{J\\,K^{-1}\\,mol^{-1}}$ โดยใช้ค่าต่อโมล $R=8.314\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$",
+      "explanation": "ใช้ความสัมพันธ์ต่อโมล $\\Delta S=R\\ln(W_2/W_1)$\n\n$$\\Delta S=(8.314)\\ln(64/4)=23.1\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$\n\nค่าเป็นบวกเพราะจำนวนไมโครสเตตเพิ่มขึ้น",
+      "misconception": "ใช้ log ฐานสิบแทน natural log หรือกลับอัตราส่วนไมโครสเตต",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 23.1,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "entropy_microstates",
+        "w1": 4,
+        "w2": 64
+      }
+    },
+    {
+      "id": "TD2-008",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "ระบบเปลี่ยนจากจำนวนไมโครสเตต $W_1=10$ เป็น $W_2=100$ จงหา $\\Delta S=k_B\\ln(W_2/W_1)$ ในหน่วย $\\mathrm{J\\,K^{-1}\\,mol^{-1}}$ โดยใช้ค่าต่อโมล $R=8.314\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$",
+      "explanation": "ใช้ความสัมพันธ์ต่อโมล $\\Delta S=R\\ln(W_2/W_1)$\n\n$$\\Delta S=(8.314)\\ln(100/10)=19.1\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$\n\nค่าเป็นบวกเพราะจำนวนไมโครสเตตเพิ่มขึ้น",
+      "misconception": "ใช้ log ฐานสิบแทน natural log หรือกลับอัตราส่วนไมโครสเตต",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 19.1,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "entropy_microstates",
+        "w1": 10,
+        "w2": 100
+      }
+    },
+    {
+      "id": "TD2-009",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายสั้น ๆ ว่าเหตุใดเอนโทรปีจึงเป็น state function แม้สูตร $dS=\\delta q_{rev}/T$ อ้างถึงเส้นทางผันกลับ",
+      "explanation": "คำตอบต้องแยก state function ออกจาก path function",
+      "misconception": "คิดว่าเพราะมี q ในสูตรจึงเป็น path function",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "เอนโทรปีขึ้นกับสถานะต้นและปลาย ส่วน $\\delta q_{rev}/T$ เป็นวิธีคำนวณความต่างเอนโทรปีโดยเลือกเส้นทางผันกลับสมมติ ไม่ได้แปลว่าเอนโทรปีขึ้นกับเส้นทางจริง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-010",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เปรียบเทียบเอนโทรปีของสารชนิดเดียวกันในสถานะแก๊ส ของเหลว และของแข็งที่อุณหภูมิใกล้กัน",
+      "explanation": "ต้องระบุว่าเป็นแนวโน้มทั่วไปของสารเดียวกัน",
+      "misconception": "เรียงตามแรงยึดเหนี่ยวอย่างเดียวโดยไม่กล่าวถึงสถานะที่เข้าถึงได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "โดยทั่วไป $S_{gas}>S_{liquid}>S_{solid}$ เพราะแก๊สมีปริมาตรและไมโครสเตตเชิงตำแหน่งมากที่สุด ส่วนของแข็งถูกจำกัดในโครงผลึกมากที่สุด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-011",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "ระบบมี $W_1$ และ $W_2$ ไมโครสเตต จงพิสูจน์ว่าการรวมกระบวนการต่อเนื่องทำให้ผลต่างเอนโทรปีบวกกันได้",
+      "explanation": "ใช้ $\\Delta S_{1\\to2}=k_B\\ln(W_2/W_1)$ และ $\\Delta S_{2\\to3}=k_B\\ln(W_3/W_2)$ เมื่อบวกกันได้ $k_B\\ln(W_3/W_1)=\\Delta S_{1\\to3}$ จึงเป็นสมบัติแบบบวกและขึ้นกับปลายทาง\n\nเกณฑ์ตรวจคำตอบ: ต้องใช้สมบัติ log ของผลคูณและตัด W2 ให้เห็นชัด",
+      "misconception": "บวกจำนวนไมโครสเตตแทนการคูณอัตราส่วน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "ใช้ $\\Delta S_{1\\to2}=k_B\\ln(W_2/W_1)$ และ $\\Delta S_{2\\to3}=k_B\\ln(W_3/W_2)$ เมื่อบวกกันได้ $k_B\\ln(W_3/W_1)=\\Delta S_{1\\to3}$ จึงเป็นสมบัติแบบบวกและขึ้นกับปลายทาง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-012",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "entropy-microstates",
+      "subtopic": "เอนโทรปีและไมโครสเตต",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ออกแบบคำอธิบายเชิงอนุภาคว่าทำไมการผสมแก๊สต่างชนิดอุดมคติทำให้เอนโทรปีเพิ่ม",
+      "explanation": "ก่อนผสมแต่ละชนิดถูกจำกัดในบริเวณของตน หลังเปิดกั้นแต่ละโมเลกุลเข้าถึงตำแหน่งได้มากขึ้น จำนวนไมโครสเตตรวมจึงเพิ่มและ $\\Delta S_{mix}>0$ โดยไม่จำเป็นต้องมีความร้อนเข้า\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อมปริมาตรที่เข้าถึงได้กับจำนวนไมโครสเตต และแยกจากความร้อน",
+      "misconception": "กล่าวเพียงว่าแก๊สยุ่งเหยิงขึ้นโดยไม่มีเหตุผลเชิงสถานะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "ก่อนผสมแต่ละชนิดถูกจำกัดในบริเวณของตน หลังเปิดกั้นแต่ละโมเลกุลเข้าถึงตำแหน่งได้มากขึ้น จำนวนไมโครสเตตรวมจึงเพิ่มและ $\\Delta S_{mix}>0$ โดยไม่จำเป็นต้องมีความร้อนเข้า",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-013",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "สูตรใดใช้หา $\\Delta S^\\circ_{rxn}$ จากตาราง",
+      "explanation": "ต้องคูณ entropy มาตรฐานของแต่ละชนิดด้วยสัมประสิทธิ์แล้วใช้ผลิตภัณฑ์ลบสารตั้งต้น",
+      "misconception": "ใช้รูปแบบของพลังงานพันธะซึ่งกลับเครื่องหมาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ผลรวมสารตั้งต้นลบผลิตภัณฑ์",
+        "ผลรวม $\\nu S^\\circ$ ผลิตภัณฑ์ลบสารตั้งต้น",
+        "ผลรวมทั้งหมดโดยไม่ใช้สัมประสิทธิ์",
+        "ใช้เฉพาะแก๊ส"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "TD2-014",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ข้อความใดถูกต้องเกี่ยวกับ $S^\\circ$ ของธาตุในสถานะมาตรฐานที่ 298 K",
+      "explanation": "เอนโทรปีสัมบูรณ์มาตรฐานของธาตุที่ 298 K โดยทั่วไปไม่เป็นศูนย์; ค่าศูนย์อ้างอิงใช้กับผลึกสมบูรณ์ที่ 0 K",
+      "misconception": "สับสน S° กับ ΔHf° ของธาตุมาตรฐาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "เป็นศูนย์เสมอเหมือน $\\Delta H_f^\\circ$",
+        "โดยทั่วไปมากกว่าศูนย์",
+        "เป็นลบเสมอ",
+        "ไม่มีหน่วย"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "TD2-015",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ปฏิกิริยาที่จำนวนโมลแก๊สลดลงมากมักมี $\\Delta S^\\circ$ แบบใด",
+      "explanation": "จำนวนอนุภาคแก๊สที่เข้าถึงปริมาตรอิสระลดลงจึงมักทำให้เอนโทรปีลด แต่ค่าตารางยังเป็นตัวตัดสินสุดท้าย",
+      "misconception": "ใช้จำนวนโมลแก๊สเป็นกฎเด็ดขาดโดยไม่ตรวจชนิดสาร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "มักเป็นลบ",
+        "มักเป็นบวกเสมอ",
+        "ต้องเป็นศูนย์",
+        "เท่ากับ ΔH"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-016",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "เหตุใดสัมประสิทธิ์สมการต้องคูณค่า $S^\\circ$",
+      "explanation": "เอนโทรปีรวมแปรตามปริมาณสาร จึงต้องคูณจำนวนโมลตามสมการเคมี",
+      "misconception": "คิดว่าค่าตารางเป็นค่าต่อสมการอยู่แล้ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "เพราะเอนโทรปีเป็น extensive property",
+        "เพราะเอนโทรปีไม่มีหน่วย",
+        "เพราะอุณหภูมิเพิ่ม",
+        "เพราะตัวเร่งเปลี่ยนค่า"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-017",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "กำหนดค่า $S^\\circ$ ของผลิตภัณฑ์เป็น [190] และสัมประสิทธิ์ [1]; ของสารตั้งต้นเป็น [120, 45] และสัมประสิทธิ์ [1, 1] ในหน่วย $\\mathrm{J\\,mol^{-1}\\,K^{-1}}$ จงหา $\\Delta S^\\circ_{rxn}$",
+      "explanation": "คูณค่าเอนโทรปีมาตรฐานด้วยสัมประสิทธิ์ก่อนรวม\n\n$$\\Delta S^\\circ_{rxn}=\\sum\\nu S^\\circ_{products}-\\sum\\nu S^\\circ_{reactants}=25\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$\n\nเครื่องหมายได้จากผลรวมผลิตภัณฑ์ลบสารตั้งต้น ไม่ได้ตัดสินจากจำนวนสูตรเพียงอย่างเดียว",
+      "misconception": "ลืมคูณสัมประสิทธิ์หรือสลับผลิตภัณฑ์กับสารตั้งต้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 25,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "reaction_entropy",
+        "products": [
+          190
+        ],
+        "reactants": [
+          120,
+          45
+        ],
+        "product_coefficients": [
+          1
+        ],
+        "reactant_coefficients": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "TD2-018",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "กำหนดค่า $S^\\circ$ ของผลิตภัณฑ์เป็น [230, 75] และสัมประสิทธิ์ [1, 1]; ของสารตั้งต้นเป็น [95] และสัมประสิทธิ์ [2] ในหน่วย $\\mathrm{J\\,mol^{-1}\\,K^{-1}}$ จงหา $\\Delta S^\\circ_{rxn}$",
+      "explanation": "คูณค่าเอนโทรปีมาตรฐานด้วยสัมประสิทธิ์ก่อนรวม\n\n$$\\Delta S^\\circ_{rxn}=\\sum\\nu S^\\circ_{products}-\\sum\\nu S^\\circ_{reactants}=115\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$\n\nเครื่องหมายได้จากผลรวมผลิตภัณฑ์ลบสารตั้งต้น ไม่ได้ตัดสินจากจำนวนสูตรเพียงอย่างเดียว",
+      "misconception": "ลืมคูณสัมประสิทธิ์หรือสลับผลิตภัณฑ์กับสารตั้งต้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 115,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "reaction_entropy",
+        "products": [
+          230,
+          75
+        ],
+        "reactants": [
+          95
+        ],
+        "product_coefficients": [
+          1,
+          1
+        ],
+        "reactant_coefficients": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "TD2-019",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "กำหนดค่า $S^\\circ$ ของผลิตภัณฑ์เป็น [205] และสัมประสิทธิ์ [2]; ของสารตั้งต้นเป็น [80, 55] และสัมประสิทธิ์ [1, 2] ในหน่วย $\\mathrm{J\\,mol^{-1}\\,K^{-1}}$ จงหา $\\Delta S^\\circ_{rxn}$",
+      "explanation": "คูณค่าเอนโทรปีมาตรฐานด้วยสัมประสิทธิ์ก่อนรวม\n\n$$\\Delta S^\\circ_{rxn}=\\sum\\nu S^\\circ_{products}-\\sum\\nu S^\\circ_{reactants}=220\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$\n\nเครื่องหมายได้จากผลรวมผลิตภัณฑ์ลบสารตั้งต้น ไม่ได้ตัดสินจากจำนวนสูตรเพียงอย่างเดียว",
+      "misconception": "ลืมคูณสัมประสิทธิ์หรือสลับผลิตภัณฑ์กับสารตั้งต้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 220,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "reaction_entropy",
+        "products": [
+          205
+        ],
+        "reactants": [
+          80,
+          55
+        ],
+        "product_coefficients": [
+          2
+        ],
+        "reactant_coefficients": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "TD2-020",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "กำหนดค่า $S^\\circ$ ของผลิตภัณฑ์เป็น [150, 210] และสัมประสิทธิ์ [1, 2]; ของสารตั้งต้นเป็น [100, 65] และสัมประสิทธิ์ [2, 1] ในหน่วย $\\mathrm{J\\,mol^{-1}\\,K^{-1}}$ จงหา $\\Delta S^\\circ_{rxn}$",
+      "explanation": "คูณค่าเอนโทรปีมาตรฐานด้วยสัมประสิทธิ์ก่อนรวม\n\n$$\\Delta S^\\circ_{rxn}=\\sum\\nu S^\\circ_{products}-\\sum\\nu S^\\circ_{reactants}=305\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$\n\nเครื่องหมายได้จากผลรวมผลิตภัณฑ์ลบสารตั้งต้น ไม่ได้ตัดสินจากจำนวนสูตรเพียงอย่างเดียว",
+      "misconception": "ลืมคูณสัมประสิทธิ์หรือสลับผลิตภัณฑ์กับสารตั้งต้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 305,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "reaction_entropy",
+        "products": [
+          150,
+          210
+        ],
+        "reactants": [
+          100,
+          65
+        ],
+        "product_coefficients": [
+          1,
+          2
+        ],
+        "reactant_coefficients": [
+          2,
+          1
+        ]
+      }
+    }
+  ]
+}

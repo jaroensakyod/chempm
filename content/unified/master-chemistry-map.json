@@ -46,6 +46,15 @@
       "priority": 1
     },
     {
+      "id": "inorganic-nomenclature",
+      "title": "การเรียกชื่อและเขียนสูตรสารอนินทรีย์",
+      "group": "พื้นฐานและการวัด",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["การเรียกชื่อสารอนินทรีย์"],
+      "priority": 1
+    },
+    {
       "id": "periodic-table",
       "title": "ตารางธาตุและสมบัติของธาตุ",
       "group": "อะตอมและธาตุ",
@@ -62,6 +71,15 @@
       "lesson_ids": ["04-chemical-bonding"],
       "question_topics": ["พันธะเคมี"],
       "priority": 1
+    },
+    {
+      "id": "advanced-bonding",
+      "title": "ทฤษฎีพันธะเวเลนซ์และออร์บิทัลโมเลกุล",
+      "group": "โครงสร้างและสมบัติสาร",
+      "tracks": ["posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["พันธะเคมีขั้นสูง"],
+      "priority": 3
     },
     {
       "id": "mole-stoichiometry",
@@ -91,6 +109,15 @@
       "priority": 1
     },
     {
+      "id": "aqueous-reactions",
+      "title": "ปฏิกิริยาในสารละลายน้ำ",
+      "group": "ปฏิกิริยาเคมี",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["ปฏิกิริยาในสารละลายน้ำ"],
+      "priority": 1
+    },
+    {
       "id": "solids-liquids",
       "title": "ของแข็ง ของเหลว และแผนภาพวัฏภาค",
       "group": "สถานะและพลังงาน",
@@ -106,6 +133,15 @@
       "tracks": ["core", "alevel", "posn_camp"],
       "lesson_ids": [],
       "question_topics": ["เทอร์โมเคมี"],
+      "priority": 2
+    },
+    {
+      "id": "thermodynamics-ii",
+      "title": "เอนโทรปีและพลังงานอิสระกิบส์",
+      "group": "สถานะและพลังงาน",
+      "tracks": ["core", "alevel", "posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["เทอร์โมไดนามิกส์ ตอนที่ 2"],
       "priority": 2
     },
     {
@@ -125,6 +161,15 @@
       "lesson_ids": [],
       "question_topics": ["สมดุลเคมี"],
       "priority": 1
+    },
+    {
+      "id": "advanced-solution-equilibria",
+      "title": "สมดุลการละลายและไอออนเชิงซ้อนขั้นสูง",
+      "group": "ปฏิกิริยาเคมี",
+      "tracks": ["alevel", "posn_selection", "posn_camp"],
+      "lesson_ids": [],
+      "question_topics": ["สมดุลสารละลายขั้นสูง"],
+      "priority": 2
     },
     {
       "id": "acid-base",
@@ -170,6 +215,69 @@
       "lesson_ids": [],
       "question_topics": ["เคมีอนินทรีย์", "สารประกอบเชิงซ้อน"],
       "priority": 3
+    },
+    {
+      "id": "main-group-chemistry",
+      "title": "ปฏิกิริยาของธาตุ Main Group",
+      "group": "โอลิมปิกขั้นสูง",
+      "tracks": ["alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["26-main-group-chemistry"],
+      "question_topics": ["ปฏิกิริยา Main Group"],
+      "priority": 2
+    },
+    {
+      "id": "transition-metallurgy-band-theory",
+      "title": "โลหะแทรนซิชัน โลหะวิทยา และทฤษฎีแถบพลังงาน",
+      "group": "โอลิมปิกขั้นสูง",
+      "tracks": ["alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["27-transition-metallurgy-band-theory"],
+      "question_topics": ["โลหะแทรนซิชัน", "โลหะวิทยา", "ทฤษฎีแถบพลังงาน"],
+      "priority": 2
+    },
+    {
+      "id": "crystallography-xray",
+      "title": "ผลึกศาสตร์ Unit Cell และการเลี้ยวเบนรังสีเอกซ์",
+      "group": "โครงสร้างและสมบัติของสาร",
+      "tracks": ["alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["28-crystallography-xray"],
+      "question_topics": ["unit cell", "ความหนาแน่นผลึก", "กฎของ Bragg", "X-ray diffraction"],
+      "priority": 2
+    },
+    {
+      "id": "biochemical-stereochemistry",
+      "title": "สเตอริโอเคมีของชีวโมเลกุล",
+      "group": "เคมีอินทรีย์และชีวโมเลกุล",
+      "tracks": ["alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["29-biochemical-stereochemistry"],
+      "question_topics": ["Fischer projection", "Haworth projection", "D/L", "epimer", "anomer"],
+      "priority": 2
+    },
+    {
+      "id": "matter-classification-properties",
+      "title": "การจำแนกสสารและสมบัติของสาร",
+      "group": "พื้นฐานและปริมาณสาร",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection"],
+      "lesson_ids": ["30-matter-classification-properties"],
+      "question_topics": ["การจำแนกสสาร", "สมบัติกายภาพและเคมี", "extensive/intensive", "การแยกสาร"],
+      "priority": 1
+    },
+    {
+      "id": "wave-quantum-blackbody",
+      "title": "สมบัติของคลื่น ควอนตัม และการแผ่รังสีวัตถุดำ",
+      "group": "อะตอมและโครงสร้างอิเล็กทรอนิกส์",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["31-wave-quantum-blackbody"],
+      "question_topics": ["สมบัติคลื่น", "วัตถุดำ", "กฎ Wien", "photoelectric effect", "สเปกตรัมเส้น"],
+      "priority": 1
+    },
+    {
+      "id": "chemistry-toolkit-appendices",
+      "title": "ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย",
+      "group": "ภาคผนวก",
+      "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+      "lesson_ids": ["32-chemistry-toolkit-appendices"],
+      "question_topics": ["คณิตศาสตร์สำหรับเคมี", "ฟิสิกส์พื้นฐาน", "ค่าคงที่", "การนับอิเล็กตรอน", "เครื่องคิดเลขวิทยาศาสตร์"],
+      "priority": 1
     },
     {
       "id": "analytical-chemistry",

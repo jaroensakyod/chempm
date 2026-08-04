@@ -1,0 +1,752 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-advanced-bonding-b04",
+    "title": "Advanced Bonding - Batch 04 ข้อ 061-080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Bonding 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางข้อมูล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลัก VBT, hybridization และ MO theory มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + model, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ADB-061",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "สูตรอันดับพันธะใน MO theory คือข้อใด",
+      "explanation": "อิเล็กตรอน bonding ช่วยยึดเหนี่ยว แต่อิเล็กตรอน antibonding หักล้างผล จึงใช้ผลต่างแล้วหารสองเพราะอิเล็กตรอนสองตัวให้หนึ่งหน่วยอันดับพันธะ",
+      "misconception": "จำสูตรโดยไม่รู้ว่า Nb และ Na กลุ่มใดต้องลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "(Nb-Na)/2",
+        "Nb+Na",
+        "Na/Nb",
+        "2(Nb-Na)"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ADB-062",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "โดยทั่วไป เมื่ออันดับพันธะเพิ่มขึ้นในชุดชนิดสารที่เปรียบเทียบกันได้ แนวโน้มใดถูกต้อง",
+      "explanation": "อันดับพันธะสูงหมายถึงผลยึดเหนี่ยวสุทธิมากขึ้น จึงมักสัมพันธ์กับพลังงานสลายพันธะสูงและระยะพันธะสั้น แต่สมบัติแม่เหล็กต้องดูอิเล็กตรอนเดี่ยวแยกต่างหาก",
+      "misconception": "ผูกอันดับพันธะกับจำนวนอิเล็กตรอนเดี่ยวโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "พันธะยาวและอ่อนลง",
+        "พันธะสั้นและแข็งแรงขึ้น",
+        "ความยาวไม่เปลี่ยนเสมอ",
+        "ต้องเป็นพาราแมกเนติก"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-063",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "MO theory ทำนาย He₂ สถานะพื้นให้มีอันดับพันธะเท่าใด",
+      "explanation": "He₂ มี σ1s²σ*1s² จำนวน bonding และ antibonding เท่ากัน จึงได้ (2-2)/2=0 และไม่มีพันธะสุทธิที่เสถียรตามแบบจำลองพื้นฐาน",
+      "misconception": "นับเฉพาะ σ1s แล้วละเลยอิเล็กตรอนใน σ*1s",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "0",
+        "0.5",
+        "1",
+        "2"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ADB-064",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "ถ้าเอาอิเล็กตรอนหนึ่งตัวออกจาก bonding MO โดยไม่มีการเปลี่ยนอื่น อันดับพันธะเปลี่ยนอย่างไร",
+      "explanation": "Nb ลดลงหนึ่งตัว ทำให้ (Nb-Na)/2 ลดลง 1/2 ดังนั้นอันดับพันธะลด 0.5 ตรงข้ามกับการเอาอิเล็กตรอนออกจาก antibonding MO ซึ่งทำให้อันดับพันธะเพิ่ม 0.5",
+      "misconception": "จำว่าการไอออไนซ์ทำให้พันธะแข็งแรงขึ้นเสมอโดยไม่ดูว่าอิเล็กตรอนออกจาก MO ชนิดใด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "เพิ่ม 1",
+        "เพิ่ม 0.5",
+        "ลด 0.5",
+        "ไม่เปลี่ยน"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-065",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "H₂ มีอิเล็กตรอนใน bonding MO 2 ตัวและใน antibonding MO 0 ตัว จงคำนวณอันดับพันธะตาม MO theory",
+      "explanation": "ใช้สูตร bond order=(N_b-N_a)/2 แทนค่าได้ (2-0)/2=1 อิเล็กตรอนใน bonding MO เพิ่มความหนาแน่นระหว่างนิวเคลียส ส่วนอิเล็กตรอนใน antibonding MO หักผลการยึดเหนี่ยว จึงต้องลบก่อนหารสอง",
+      "misconception": "บวกจำนวนอิเล็กตรอนสองกลุ่มเข้าด้วยกัน หรือหารด้วยสองก่อนทำผลต่างจนได้เครื่องหมายและขนาดผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 1,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "mo_bond_order",
+        "bonding_electrons": 2,
+        "antibonding_electrons": 0
+      }
+    },
+    {
+      "id": "ADB-066",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "He₂ มีอิเล็กตรอนใน bonding MO 2 ตัวและใน antibonding MO 2 ตัว จงคำนวณอันดับพันธะตาม MO theory",
+      "explanation": "ใช้สูตร bond order=(N_b-N_a)/2 แทนค่าได้ (2-2)/2=0 อิเล็กตรอนใน bonding MO เพิ่มความหนาแน่นระหว่างนิวเคลียส ส่วนอิเล็กตรอนใน antibonding MO หักผลการยึดเหนี่ยว จึงต้องลบก่อนหารสอง",
+      "misconception": "บวกจำนวนอิเล็กตรอนสองกลุ่มเข้าด้วยกัน หรือหารด้วยสองก่อนทำผลต่างจนได้เครื่องหมายและขนาดผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 0,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "mo_bond_order",
+        "bonding_electrons": 2,
+        "antibonding_electrons": 2
+      }
+    },
+    {
+      "id": "ADB-067",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "N₂ โดยนับเฉพาะ MO เวเลนซ์ มีอิเล็กตรอนใน bonding MO 8 ตัวและใน antibonding MO 2 ตัว จงคำนวณอันดับพันธะตาม MO theory",
+      "explanation": "ใช้สูตร bond order=(N_b-N_a)/2 แทนค่าได้ (8-2)/2=3 อิเล็กตรอนใน bonding MO เพิ่มความหนาแน่นระหว่างนิวเคลียส ส่วนอิเล็กตรอนใน antibonding MO หักผลการยึดเหนี่ยว จึงต้องลบก่อนหารสอง",
+      "misconception": "บวกจำนวนอิเล็กตรอนสองกลุ่มเข้าด้วยกัน หรือหารด้วยสองก่อนทำผลต่างจนได้เครื่องหมายและขนาดผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "mo_bond_order",
+        "bonding_electrons": 8,
+        "antibonding_electrons": 2
+      }
+    },
+    {
+      "id": "ADB-068",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "O₂⁺ โดยนับเฉพาะ MO เวเลนซ์ มีอิเล็กตรอนใน bonding MO 8 ตัวและใน antibonding MO 3 ตัว จงคำนวณอันดับพันธะตาม MO theory",
+      "explanation": "ใช้สูตร bond order=(N_b-N_a)/2 แทนค่าได้ (8-3)/2=2.5 อิเล็กตรอนใน bonding MO เพิ่มความหนาแน่นระหว่างนิวเคลียส ส่วนอิเล็กตรอนใน antibonding MO หักผลการยึดเหนี่ยว จึงต้องลบก่อนหารสอง",
+      "misconception": "บวกจำนวนอิเล็กตรอนสองกลุ่มเข้าด้วยกัน หรือหารด้วยสองก่อนทำผลต่างจนได้เครื่องหมายและขนาดผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 2.5,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "mo_bond_order",
+        "bonding_electrons": 8,
+        "antibonding_electrons": 3
+      }
+    },
+    {
+      "id": "ADB-069",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายว่าทำไมอิเล็กตรอนใน antibonding MO จึงลดอันดับพันธะ",
+      "explanation": "antibonding MO มีโหนดระหว่างนิวเคลียสและย้ายความหนาแน่นอิเล็กตรอนออกจากบริเวณยึดเหนี่ยว การเติมอิเล็กตรอนจึงเพิ่มพลังงานและหักล้างผลของ bonding electron ในสูตรอันดับพันธะหนึ่งอิเล็กตรอน antibonding ลดค่า 0.5\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อมโหนด ความหนาแน่น พลังงาน และเครื่องหมายลบในสูตร",
+      "misconception": "บอกว่า antibonding electron ผลัก bonding electron โดยตรงโดยไม่อธิบายลักษณะออร์บิทัล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "antibonding MO มีโหนดระหว่างนิวเคลียสและย้ายความหนาแน่นอิเล็กตรอนออกจากบริเวณยึดเหนี่ยว การเติมอิเล็กตรอนจึงเพิ่มพลังงานและหักล้างผลของ bonding electron ในสูตรอันดับพันธะหนึ่งอิเล็กตรอน antibonding ลดค่า 0.5",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-070",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดอันดับพันธะศูนย์จึงไม่จำเป็นต้องแปลว่าไม่มีแรงระหว่างอะตอมทุกชนิดเลย",
+      "explanation": "อันดับพันธะศูนย์บอกว่าผล bonding กับ antibonding ใน configuration นั้นหักล้างกันและไม่เกิดพันธะโคเวเลนต์สุทธิที่เสถียรตามแบบจำลอง แต่ยังอาจมีแรงกระจาย แรงระหว่างโมเลกุล สถานะกระตุ้น หรือสภาวะกักที่ทำให้ตรวจพบชั่วคราว จึงต้องระบุขอบเขตคำทำนาย\n\nเกณฑ์ตรวจคำตอบ: แยกคำว่าไม่มี bond order สุทธิจากคำว่าไม่มี interaction ใด ๆ",
+      "misconception": "สรุปว่าค่า zero ทำให้พลังงานศักย์ทุกระยะเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "อันดับพันธะศูนย์บอกว่าผล bonding กับ antibonding ใน configuration นั้นหักล้างกันและไม่เกิดพันธะโคเวเลนต์สุทธิที่เสถียรตามแบบจำลอง แต่ยังอาจมีแรงกระจาย แรงระหว่างโมเลกุล สถานะกระตุ้น หรือสภาวะกักที่ทำให้ตรวจพบชั่วคราว จึงต้องระบุขอบเขตคำทำนาย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-071",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "คำนวณและเรียงความยาวพันธะของ O₂⁺, O₂, O₂⁻ และ O₂²⁻ พร้อมอธิบายอิเล็กตรอนที่เปลี่ยน",
+      "explanation": "เริ่ม O₂ มี BO=2 อิเล็กตรอนเพิ่มหรือลดเกิดที่ π*2p: O₂⁺ เอาออกหนึ่งจึง BO=2.5; O₂⁻ เพิ่มหนึ่งจึง BO=1.5; O₂²⁻ เพิ่มสองจึง BO=1 ดังนั้นอันดับพันธะ 2.5>2>1.5>1 และความยาวเรียงกลับเป็น O₂⁺<O₂<O₂⁻<O₂²⁻\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนตำแหน่ง HOMO/π* การเปลี่ยนครั้งละ 0.5 ค่า BO ทั้งสี่ และการกลับทิศเมื่อเรียงความยาว",
+      "misconception": "เรียงความยาวทิศเดียวกับอันดับพันธะหรือคิดว่าเติมอิเล็กตรอนทำให้พันธะแข็งแรงเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "เริ่ม O₂ มี BO=2 อิเล็กตรอนเพิ่มหรือลดเกิดที่ π*2p: O₂⁺ เอาออกหนึ่งจึง BO=2.5; O₂⁻ เพิ่มหนึ่งจึง BO=1.5; O₂²⁻ เพิ่มสองจึง BO=1 ดังนั้นอันดับพันธะ 2.5>2>1.5>1 และความยาวเรียงกลับเป็น O₂⁺<O₂<O₂⁻<O₂²⁻",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-072",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-bond-order",
+      "subtopic": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์ผลต่ออันดับพันธะเมื่อกระตุ้นอิเล็กตรอนหนึ่งตัวจาก bonding MO ไป antibonding MO",
+      "explanation": "การกระตุ้นทำให้ Nb ลดหนึ่งและ Na เพิ่มหนึ่ง ผลต่าง Nb-Na จึงลดรวมสองหน่วย เมื่อหารสองอันดับพันธะลดลง 1 หน่วย พันธะจึงมักยาวและอ่อนลงในสถานะกระตุ้น แต่ต้องพิจารณาว่าอิเล็กตรอนย้ายจาก/ไป MO ใดจริงและสถานะอาจสลายตัวเร็ว\n\nเกณฑ์ตรวจคำตอบ: ต้องแสดงการเปลี่ยน Nb, Na แยกกันและได้ ΔBO=-1 พร้อมเชื่อมสมบัติพันธะอย่างมีเงื่อนไข",
+      "misconception": "คิดว่าการย้ายอิเล็กตรอนหนึ่งตัวเปลี่ยน bond order เพียง 0.5 โดยลืมว่าทั้งสองจำนวนเปลี่ยน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "การกระตุ้นทำให้ Nb ลดหนึ่งและ Na เพิ่มหนึ่ง ผลต่าง Nb-Na จึงลดรวมสองหน่วย เมื่อหารสองอันดับพันธะลดลง 1 หน่วย พันธะจึงมักยาวและอ่อนลงในสถานะกระตุ้น แต่ต้องพิจารณาว่าอิเล็กตรอนย้ายจาก/ไป MO ใดจริงและสถานะอาจสลายตัวเร็ว",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-073",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "สาเหตุโดยตรงที่ O₂ เป็นพาราแมกเนติกตาม MO theory คืออะไร",
+      "explanation": "อิเล็กตรอนสองตัวสุดท้ายของ O₂ เติมแยกใน π*2p สองออร์บิทัลตาม Hund จึงมีโมเมนต์แม่เหล็กสุทธิและถูกดูดในสนามแม่เหล็ก",
+      "misconception": "ใช้ค่า bond order หรือจำนวนพันธะเป็นตัวตัดสินแม่เหล็กแทนการนับอิเล็กตรอนเดี่ยว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "มีพันธะคู่ใน Lewis structure",
+        "มีอิเล็กตรอนเดี่ยวสองตัวใน π*2p ที่เสื่อมพลังงาน",
+        "มีประจุรวมเป็นศูนย์",
+        "มีอันดับพันธะเท่ากับสอง"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-074",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "N₂ สถานะพื้นเป็นไดอะแมกเนติกเพราะเหตุใด",
+      "explanation": "N₂ มีอิเล็กตรอนเวเลนซ์ 10 ตัวและเมื่อเติมตามลำดับที่ถูกต้อง อิเล็กตรอนทุกตัวจับคู่ แม้มี π MO อยู่ จึงเป็นไดอะแมกเนติก",
+      "misconception": "คิดว่าสารมีพันธะสามต้องเป็นพาราแมกเนติกเพราะมี π สองพันธะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "ไม่มีอิเล็กตรอน",
+        "อันดับพันธะเป็นศูนย์",
+        "อิเล็กตรอนใน MO ทุกตัวจับคู่",
+        "ไม่มี π MO"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-075",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "O₂⁺ มีจำนวนอิเล็กตรอนเดี่ยวและอันดับพันธะเท่าใด",
+      "explanation": "เอาอิเล็กตรอนหนึ่งตัวออกจาก π* ของ O₂ ทำให้ antibonding electron ลดหนึ่ง อันดับพันธะเพิ่มจาก 2 เป็น 2.5 และใน π* เหลืออิเล็กตรอนเดี่ยวหนึ่งตัว",
+      "misconception": "เอาอิเล็กตรอนออกจาก bonding MO โดยอัตโนมัติหรือจับคู่อิเล็กตรอนที่เหลือผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "0 และ 2",
+        "1 และ 2.5",
+        "2 และ 1.5",
+        "1 และ 1"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-076",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "ชนิดใดคาดว่าเป็นไดอะแมกเนติก",
+      "explanation": "O₂²⁻ มีอิเล็กตรอนใน π*2p ครบสี่ตัว จับคู่ทั้งสองออร์บิทัลจึงไดอะแมกเนติก ส่วน B₂, O₂ และ O₂⁻ มีอิเล็กตรอนเดี่ยว",
+      "misconception": "ดูเพียงว่ามีเลขชี้กำลังประจุเป็นคู่แล้วสรุปว่าอิเล็กตรอนจับคู่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "B₂",
+        "O₂",
+        "O₂⁻",
+        "O₂²⁻"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ADB-077",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "ใน B₂ ชุด MO เสื่อมพลังงานที่กำลังพิจารณามีจำนวนอิเล็กตรอนต่อออร์บิทัลเป็น [1, 1] จงหาจำนวนอิเล็กตรอนเดี่ยว",
+      "explanation": "อิเล็กตรอนสองตัวอยู่แยกกันใน π₂p ที่เสื่อมพลังงาน ออร์บิทัลที่มี occupancy เท่ากับ 1 แต่ละออร์บิทัลให้อิเล็กตรอนเดี่ยวหนึ่งตัว จึงนับได้ 2 ตัว และสารเป็นพาราแมกเนติก",
+      "misconception": "ดูเพียงว่า MO ใดมีอิเล็กตรอนโดยไม่แยก occupancy 1 กับ 2 หรือสรุปสมบัติแม่เหล็กจากอันดับพันธะเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "unpaired_from_occupancies",
+        "orbital_occupancies": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ADB-078",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ใน O₂ ชุด MO เสื่อมพลังงานที่กำลังพิจารณามีจำนวนอิเล็กตรอนต่อออร์บิทัลเป็น [1, 1] จงหาจำนวนอิเล็กตรอนเดี่ยว",
+      "explanation": "อิเล็กตรอนสองตัวสุดท้ายอยู่แยกใน π*₂p สองออร์บิทัล ออร์บิทัลที่มี occupancy เท่ากับ 1 แต่ละออร์บิทัลให้อิเล็กตรอนเดี่ยวหนึ่งตัว จึงนับได้ 2 ตัว และสารเป็นพาราแมกเนติก",
+      "misconception": "ดูเพียงว่า MO ใดมีอิเล็กตรอนโดยไม่แยก occupancy 1 กับ 2 หรือสรุปสมบัติแม่เหล็กจากอันดับพันธะเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "unpaired_from_occupancies",
+        "orbital_occupancies": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ADB-079",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ใน O₂⁻ ชุด MO เสื่อมพลังงานที่กำลังพิจารณามีจำนวนอิเล็กตรอนต่อออร์บิทัลเป็น [2, 1] จงหาจำนวนอิเล็กตรอนเดี่ยว",
+      "explanation": "อิเล็กตรอนที่เติมเพิ่มทำให้ π* หนึ่งออร์บิทัลจับคู่ แต่อีกออร์บิทัลยังเดี่ยว ออร์บิทัลที่มี occupancy เท่ากับ 1 แต่ละออร์บิทัลให้อิเล็กตรอนเดี่ยวหนึ่งตัว จึงนับได้ 1 ตัว และสารเป็นพาราแมกเนติก",
+      "misconception": "ดูเพียงว่า MO ใดมีอิเล็กตรอนโดยไม่แยก occupancy 1 กับ 2 หรือสรุปสมบัติแม่เหล็กจากอันดับพันธะเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 1,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "unpaired_from_occupancies",
+        "orbital_occupancies": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ADB-080",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "ใน O₂²⁻ ชุด MO เสื่อมพลังงานที่กำลังพิจารณามีจำนวนอิเล็กตรอนต่อออร์บิทัลเป็น [2, 2] จงหาจำนวนอิเล็กตรอนเดี่ยว",
+      "explanation": "π*₂p ทั้งสองออร์บิทัลมีอิเล็กตรอนจับคู่ครบ ออร์บิทัลที่มี occupancy เท่ากับ 1 แต่ละออร์บิทัลให้อิเล็กตรอนเดี่ยวหนึ่งตัว จึงนับได้ 0 ตัว และสารเป็นไดอะแมกเนติกเมื่ออิเล็กตรอนอื่นจับคู่หมด",
+      "misconception": "ดูเพียงว่า MO ใดมีอิเล็กตรอนโดยไม่แยก occupancy 1 กับ 2 หรือสรุปสมบัติแม่เหล็กจากอันดับพันธะเพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 0,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "unpaired_from_occupancies",
+        "orbital_occupancies": [
+          2,
+          2
+        ]
+      }
+    }
+  ]
+}

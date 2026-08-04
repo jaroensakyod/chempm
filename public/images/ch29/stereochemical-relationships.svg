@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">แผนที่ enantiomer epimer และ anomer</title>
+  <desc id="desc">ดีไกลโคสเชื่อมกับแอลไกลโคส ดีแมนโนส ดีกาแลกโทส และแอลฟาเบตากลูโคไพราโนสด้วยความสัมพันธ์ต่างกัน</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">ชื่อความสัมพันธ์บอกว่า “ต่างตรงไหน”</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">epimer ต่างหนึ่ง stereocenter; anomer ต่างเฉพาะ anomeric carbon</text>
+  <rect x="430" y="270" width="340" height="130" rx="12" fill="#F3E5BD" stroke="#203B4D" stroke-width="5"/>
+  <text x="600" y="348" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="34" font-weight="700">D-glucose</text>
+  <g fill="#F8F5EE" stroke="#203B4D" stroke-width="4"><rect x="70" y="185" width="260" height="100" rx="8"/><rect x="70" y="440" width="260" height="100" rx="8"/><rect x="870" y="185" width="260" height="100" rx="8"/><rect x="870" y="440" width="260" height="100" rx="8"/></g>
+  <g fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="27" font-weight="700" text-anchor="middle"><text x="200" y="245">L-glucose</text><text x="200" y="500">D-mannose</text><text x="1000" y="245">D-galactose</text><text x="1000" y="488" font-size="20">α/β-D-glucopyranose</text></g>
+  <g stroke="#C86543" stroke-width="6"><path d="M430 300 L330 250"/><path d="M430 370 L330 480"/><path d="M770 300 L870 250"/><path d="M770 370 L870 480"/></g>
+  <g fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="21" font-weight="700" text-anchor="middle"><text x="375" y="315">enantiomer</text><text x="375" y="410">C-2 epimer</text><text x="825" y="315">C-4 epimer</text><text x="825" y="410">anomer</text></g>
+  <text x="600" y="615" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="24">anomer ⊂ epimer ⊂ diastereomer</text>
+</svg>

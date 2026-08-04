@@ -9,10 +9,12 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const configOverrides = {
   polymers: { chapter:"13", expected:80, lesson:"13-polymers.lesson.intake.md", title:"พอลิเมอร์ · โครงสร้าง สมบัติ และการเลือกใช้", shortTitle:"พอลิเมอร์", headline:"อ่านสายให้ขาด", accent:"ออกแบบคำตอบให้ครบ", coverImage:"/images/ch13/structure-property-map.svg", mapPrinciple:"อย่าตัดสินสมบัติจากชื่อพอลิเมอร์เพียงอย่างเดียว ให้ไล่จากหน่วยซ้ำ รูปร่างสาย แรงยึดเหนี่ยว การเรียงตัว อุณหภูมิใช้งาน และปลายทางหลังใช้", fileSlug:"Polymers" },
   kinetics: { chapter:"14", expected:100, lesson:"14-kinetics.lesson.intake.md", title:"อัตราการเกิดปฏิกิริยาเคมี", shortTitle:"จลนพลศาสตร์เคมี", headline:"อ่านข้อมูลให้เป็น", accent:"เห็นกฎอัตราและกลไก", coverImage:"/images/ch14/catalyzed-energy-profile.svg", mapPrinciple:"แยกสิ่งที่สังเกตได้ออกจากแบบจำลอง: อ่านอัตรา หาอันดับ เลือกสมการ ตรวจหน่วย แล้วจึงอธิบายกลไกจากหลักฐาน", fileSlug:"Kinetics" },
-  thermochemistry: { chapter:"15", expected:100, lesson:"15-thermochemistry.lesson.intake.md", title:"เทอร์โมเคมีและการถ่ายเทพลังงาน", shortTitle:"เทอร์โมเคมี", headline:"รักษาขอบเขตให้ชัด", accent:"จัดบัญชีพลังงานให้ครบ", coverImage:"/images/ch15/heating-curve.svg", mapPrinciple:"กำหนดระบบก่อนเลือกสมการ รักษาเครื่องหมายและหน่วย แยกความร้อนของแต่ละส่วน แล้วจึงแปลงเป็นเอนทัลปีต่อโมล", fileSlug:"Thermochemistry" },
+  thermochemistry: { chapter:"15", expected:120, lesson:"15-thermochemistry.lesson.intake.md", title:"เทอร์โมเคมีและการถ่ายเทพลังงาน", shortTitle:"เทอร์โมเคมี", headline:"รักษาขอบเขตให้ชัด", accent:"จัดบัญชีพลังงานให้ครบ", coverImage:"/images/ch15/heating-curve.svg", mapPrinciple:"กำหนดระบบและชนิดกระบวนการก่อนเลือกสมการ รักษาเครื่องหมายและหน่วย แยก q, w, ΔU และ ΔH แล้วตรวจผลด้วยกฎข้อที่หนึ่ง", fileSlug:"Thermochemistry" },
   "analytical-chemistry": { chapter:"16", expected:120, lesson:"16-analytical-chemistry.lesson.intake.md", title:"เคมีวิเคราะห์เชิงปริมาณ", shortTitle:"เคมีวิเคราะห์", headline:"เริ่มจากตัวอย่างที่ใช่", accent:"จบด้วยผลที่ตรวจสอบได้", coverImage:"/images/ch16/calibration-residuals.svg", mapPrinciple:"คุณภาพผลวิเคราะห์เริ่มตั้งแต่การสุ่มตัวอย่าง ไม่ใช่หน้าเครื่องมือ: ควบคุม traceability, calibration, blank, recovery, precision และ QC ก่อนตัดสินใจ", fileSlug:"Analytical-Chemistry" },
   "inorganic-advanced": { chapter:"17", expected:150, lesson:"17-inorganic-advanced.lesson.intake.md", title:"เคมีอนินทรีย์และสารประกอบเชิงซ้อน", shortTitle:"เคมีอนินทรีย์", headline:"เริ่มจากประจุและ d count", accent:"จบด้วยหลักฐานที่สอดคล้อง", coverImage:"/images/ch17/cft-splitting.svg", mapPrinciple:"รักษาประจุให้ครบก่อนหา oxidation state และ d count จากนั้นจึงเลือก geometry, splitting และ spin state แล้วตรวจด้วยสี แม่เหล็ก สมดุล และข้อมูลทดลอง", fileSlug:"Inorganic-Advanced" }
 };
+configOverrides.thermochemistry.coverImage = "/images/ch15/system-boundary-energy.svg";
+configOverrides.thermochemistry.coverFormula = "$\\Delta U=q+w$ · $\\Delta H=\\Delta U+\\Delta n_gRT$ · $w=-P_{ext}\\Delta V$";
 const flag=(name,fallback=null)=>process.argv.includes(name)?process.argv[process.argv.indexOf(name)+1]:fallback;
 const unitArg = flag("--unit", "polymers");
 const trackArg = flag("--track", null);
@@ -54,6 +56,90 @@ const config={...generic,...(!trackArg?(configOverrides[unitArg]??{}):{}),produc
 const TMP = path.join(ROOT, "tmp", "pdfs", (trackArg??unitArg) + "-" + preset.slug.toLowerCase());
 const OUT = path.join(ROOT, "output", "pdf");
 const labels = ["ก", "ข", "ค", "ง", "จ"];
+
+const subtopicGuides = {
+  "system-surroundings-sign": {
+    route: "กำหนดขอบเขตระบบ → วาดทิศ q และ w → ใส่เครื่องหมาย → ใช้ ΔU = q + w",
+    check: "คำตอบต้องสอดคล้องกับว่าใครรับหรือคายพลังงาน",
+  },
+  "solution-calorimetry": {
+    route: "รวมมวลสารละลาย → หา ΔT → คำนวณ q ของสิ่งแวดล้อม → กลับเครื่องหมาย → หารด้วยโมล",
+    check: "อุณหภูมิสูงขึ้นต้องได้ q_solution > 0 และ q_rxn < 0",
+  },
+  "calorimeter-constant": {
+    route: "เขียนสมดุลพลังงาน → รวม q_solution และ q_cal → ตรวจหน่วย J/K หรือ kJ/K",
+    check: "C_cal ต้องคูณ ΔT และพลังงานทุกพจน์ต้องอยู่หน่วยเดียวกัน",
+  },
+  "thermochemical-equations": {
+    route: "ดุลสมการและสถานะ → ระบุหนึ่งรอบปฏิกิริยา → ปรับจำนวนโมล → ปรับ ΔH ด้วยตัวคูณเดียวกัน",
+    check: "กลับทิศต้องกลับเครื่องหมาย และคูณสมการต้องคูณ ΔH",
+  },
+  "hess-law": {
+    route: "เขียนสมการเป้าหมาย → กลับทิศ/คูณสมการย่อย → ตัดสารกลาง → รวม ΔH",
+    check: "หลังรวมต้องเหลือสูตร สถานะ และสัมประสิทธิ์ตรงสมการเป้าหมายทุกตัว",
+  },
+  "standard-formation-enthalpy": {
+    route: "ทำตาราง νΔHf° แยกสองฝั่ง → รวมผลิตภัณฑ์ → ลบสารตั้งต้น",
+    check: "ตรวจสัมประสิทธิ์ สถานะ และวงเล็บเมื่อลบค่าติดลบ",
+  },
+  "bond-enthalpy": {
+    route: "ดุลสมการ → วาดโครงสร้าง → นับพันธะที่แตก → นับพันธะที่เกิด → แตก ลบ เกิด",
+    check: "พลังงานพันธะเป็นค่าประมาณเฟสแก๊สและต้องนับพันธะทุกเส้น",
+  },
+  "phase-change-heating-curve": {
+    route: "แบ่งเส้นทางเป็นช่วงเอียงและช่วงราบ → ใช้ mcΔT หรือ nΔHphase ตามช่วง → รวมทุกพจน์",
+    check: "ช่วงราบมี ΔT = 0 แต่ยังรับหรือคายพลังงานแฝง",
+  },
+  "fuel-energy-sustainability": {
+    route: "เลือกฐานเปรียบเทียบเดียวกัน → หาพลังงานป้อน → คิดประสิทธิภาพ → ตรวจต้นทุนและผลกระทบ",
+    check: "ค่าต่อ mol, kg และ L เปรียบเทียบกันตรง ๆ ไม่ได้จนกว่าจะแปลงฐาน",
+  },
+  "thermochemistry-synthesis-lab": {
+    route: "กำหนดระบบ → ทำบัญชีพลังงาน → หาสารจำกัด → รายงานต่อโมล → ประเมินความร้อนรั่วและความไม่แน่นอน",
+    check: "ผลทดลองต้องมีหน่วย เลขนัยสำคัญ สมมติฐาน และทิศทางความคลาดเคลื่อน",
+  },
+  "advanced-thermodynamic-relations": {
+    route: "ระบุระบบและเงื่อนไข → แยกฟังก์ชันสภาวะ/เส้นทาง → เลือก ΔU, ΔH, CP หรือ CV → ตรวจหน่วยและเครื่องหมาย",
+    check: "ทุกสมการต้องมีเงื่อนไขกำกับ โดยเฉพาะ ideal gas, อุณหภูมิคงที่ และชนิดงาน",
+  },
+  "thermodynamic-processes-pv": {
+    route: "ตั้ง q, w จากชนิดกระบวนการ → อ่านเส้นทางบนกราฟ P–V → ใช้กฎข้อที่หนึ่ง → ตรวจจุดต้นและปลาย",
+    check: "แยก isothermal ออกจาก adiabatic และแยก reversible ออกจาก free expansion ให้ชัด",
+  },
+};
+
+const sectionGuideKeys = [
+  "advanced-thermodynamic-relations",
+  "advanced-thermodynamic-relations",
+  "advanced-thermodynamic-relations",
+  "advanced-thermodynamic-relations",
+  "solution-calorimetry",
+  "calorimeter-constant",
+  "thermochemical-equations",
+  "hess-law",
+  "standard-formation-enthalpy",
+  "advanced-thermodynamic-relations",
+  "bond-enthalpy",
+  "phase-change-heating-curve",
+  "advanced-thermodynamic-relations",
+  "advanced-thermodynamic-relations",
+  "thermodynamic-processes-pv",
+  "thermodynamic-processes-pv",
+  "thermodynamic-processes-pv",
+  "thermodynamic-processes-pv",
+  "fuel-energy-sustainability",
+  "thermochemistry-synthesis-lab",
+  "thermochemistry-synthesis-lab",
+];
+
+const defaultGuide = {
+  route: "ระบุข้อมูล → เลือกหลักเคมี → แสดงวิธีทำ → ตรวจหน่วยและความสมเหตุผล",
+  check: "คำตอบต้องตอบสิ่งที่โจทย์ถามและตรวจย้อนกลับได้",
+};
+
+function guideForQuestion(question) {
+  return subtopicGuides[question.blueprint_subtopic_id || question.subtopic] || defaultGuide;
+}
 
 fs.mkdirSync(TMP, { recursive: true });
 fs.mkdirSync(OUT, { recursive: true });
@@ -181,13 +267,19 @@ function writingLines(count) {
 function solution(question) {
   const isChoice = question.response_type === "multiple_choice";
   const heading = isChoice ? `ตอบ ${labels[question.correct_index] ?? "-"}` : question.response_type === "numeric" ? "คำตอบ" : "แนวคำตอบ";
-  const answer = !isChoice && shouldShowAnswer(question)
-    ? `<div class="answer-value">${renderMarkdown(`${question.answer.value}${question.answer.unit ? ` ${question.answer.unit}` : ""}`)}</div>`
+  const answer = !isChoice && question.answer
+    ? `<div class="answer-value"><small>คำตอบสรุป</small>${renderMarkdown(`${question.answer.value}${question.answer.unit ? ` ${question.answer.unit}` : ""}`)}</div>`
     : "";
+  const answerText = String(question.answer?.value ?? "").trim();
+  let explanationText = formatSolution(question.explanation);
+  if (answerText && explanationText.startsWith(answerText)) {
+    explanationText = explanationText.slice(answerText.length).trim();
+  }
+  const guide = guideForQuestion(question);
   const misconception = question.misconception
-    ? `<aside class="teacher-note"><b>จุดที่มักพลาด</b><span>${renderInline(question.misconception)}</span></aside>`
+    ? `<aside class="teacher-note"><b>จุดหลอก/ความเข้าใจผิด</b><span>${renderInline(question.misconception)}</span></aside>`
     : "";
-  return `<div class="solution"><h3>${heading}</h3>${answer}${renderMarkdown(formatSolution(question.explanation))}${misconception}</div>`;
+  return `<div class="solution"><h3>${heading}</h3>${answer}<div class="solution-reason"><b>หลักที่ใช้</b>${renderMarkdown(explanationText)}</div>${misconception}<div class="repair-note"><b>เส้นทางตรวจ</b><span>${renderInline(guide.route)}</span><b>ตรวจคำตอบ</b><span>${renderInline(guide.check)}</span></div></div>`;
 }
 
 function questionBlock(question, tutor, compact = false) {
@@ -213,30 +305,52 @@ function cover(edition) {
       <h2>${preset.lessons ? `${sections.length} บทเรียน · ` : ""}${bank.length} โจทย์ต้นฉบับพร้อมแนวตรวจ</h2>
     </div>
     <div class="cover-visual"><img src="${localImage(config.coverImage)}" alt="${esc(config.shortTitle)}"></div>
+    ${config.coverFormula ? `<div class="cover-formula">${renderInline(config.coverFormula)}</div>` : ""}
     <div class="cover-path"><b>เข้าใจแกน</b><span>→</span><b>เห็นความสัมพันธ์</b><span>→</span><b>ลงมือทำ</b><span>→</span><b>ซ่อมจุดพลาด</b></div>
     <div class="cover-bottom"><span>${edition}</span><span>ฉบับตรวจคุณภาพ · สิงหาคม 2026</span></div>
   </section>`;
 }
 
 function mapPage() {
+  const responseCounts = Object.fromEntries(["multiple_choice", "numeric", "short_answer", "written_solution"].map((type) => [type, bank.filter((question) => question.response_type === type).length]));
+  const subtopicCount = new Set(bank.map((question) => question.blueprint_subtopic_id || question.subtopic)).size;
   return `<section class="map-page">
     <h2>เส้นทางเรียนทั้งบท</h2>
     <p>ใช้แผนนี้เป็นสารบัญและเช็กลิสต์: อ่านภาพรวมก่อน แล้วทำโจทย์ตามระดับโดยบันทึกจุดพลาดท้ายเล่ม</p>
     <ol>${sections.map((section, index) => `<li><b>${String(index + 1).padStart(2, "0")}</b><span>${esc(section.title.replace(/^\d+\.\s*/, ""))}</span></li>`).join("")}</ol>
+    <div class="coverage-line"><b>${bank.length} โจทย์ต้นฉบับ</b><span>${subtopicCount} หัวข้อย่อย · ระดับ 1-5 · ปรนัย ${responseCounts.multiple_choice} · ตัวเลข ${responseCounts.numeric} · คำตอบสั้น ${responseCounts.short_answer} · อธิบาย ${responseCounts.written_solution}</span></div>
     <aside><b>หลักคิดประจำบท</b><span>${config.mapPrinciple}</span></aside>
   </section>`;
 }
 
 function lessonPage(section, index, tutor) {
+  const guide = subtopicGuides[sectionGuideKeys[index]] || defaultGuide;
   return `<section class="lesson-page">
     <div class="lesson-title"><b>${String(index + 1).padStart(2, "0")}</b><div><small>LESSON NOTE</small><h2>${esc(section.title.replace(/^\d+\.\s*/, ""))}</h2></div></div>
     <div class="lesson-body">${renderMarkdown(section.body)}</div>
-    <div class="lesson-note">${tutor ? "ชวนผู้เรียนสรุปความสัมพันธ์ด้วยลูกศรหนึ่งบรรทัด และระบุเงื่อนไขที่ทำให้ข้อสรุปเปลี่ยน" : "สรุปด้วยคำของฉัน: ________________________________________________"}</div>
+    <div class="lesson-note"><div><b>เส้นทางทำโจทย์</b><span>${renderInline(guide.route)}</span></div><div><b>${tutor ? "คำถามชวนตรวจ" : "ก่อนข้ามหน้า"}</b><span>${tutor ? `ให้ผู้เรียนอธิบายว่า: ${renderInline(guide.check)}` : renderInline(guide.check)}</span></div></div>
   </section>`;
 }
 
 function errorLog(tutor) {
-  const rows = Array.from({ length: 10 }, (_, index) => `<tr><td>${index + 1}</td><td>${tutor && index < 3 ? ["หน่วยซ้ำ/มอนอเมอร์", "โครงสร้าง-สมบัติ", "Tg/Tm และอุณหภูมิ"][index] : ""}</td><td>${tutor && index < 3 ? ["ย้อนโครงสร้างผิดตำแหน่ง", "สรุปจากชื่อวัสดุ", "ไม่เทียบอุณหภูมิใช้งาน"][index] : ""}</td><td>${tutor && index < 3 ? ["วาดวาเลนซ์ใหม่แล้วคืนพันธะ", "เขียนสายเหตุผล 3 ขั้น", "วางอุณหภูมิบนเส้น Tg-Tm"][index] : ""}</td></tr>`).join("");
+  const examples = [];
+  const seenSkills = new Set();
+  for (const question of bank) {
+    const skill = question.blueprint_subtopic_id || question.subtopic || question.id;
+    if (!question.misconception || seenSkills.has(skill)) continue;
+    seenSkills.add(skill);
+    const repair = question.response_type === "multiple_choice"
+      ? `ทำข้อ ${question.id} ใหม่ แล้วขีดข้อมูลที่ใช้ตัดตัวลวงทีละตัวเลือก`
+      : question.response_type === "numeric"
+        ? `ทำข้อ ${question.id} ใหม่ โดยเขียนสมการและหน่วยทุกบรรทัด แล้วตรวจขนาดคำตอบ`
+        : `ทำข้อ ${question.id} ใหม่เป็นสายเหตุผล 3 ขั้น: หลักฐาน → หลักเคมี → ข้อสรุป`;
+    examples.push({ skill, misconception: question.misconception, repair });
+    if (examples.length === 3) break;
+  }
+  const rows = Array.from({ length: 10 }, (_, index) => {
+    const example = tutor ? examples[index] : null;
+    return `<tr><td>${index + 1}</td><td>${example ? esc(example.skill) : ""}</td><td>${example ? renderInline(example.misconception) : ""}</td><td>${example ? esc(example.repair) : ""}</td></tr>`;
+  }).join("");
   return `<section class="log-page"><h2>บันทึกข้อผิดพลาดเพื่อซ่อมครั้งถัดไป</h2><p>บันทึกให้ครบสามส่วน: ข้อหรือทักษะที่พลาด → แนวคิดที่ทำให้พลาด → การซ่อมที่ลงมือทำได้ทันที</p><table><thead><tr><th>#</th><th>ข้อ/ทักษะ</th><th>แนวคิดหรือขั้นที่พลาด</th><th>การซ่อมครั้งถัดไป</th></tr></thead><tbody>${rows}</tbody></table><aside><b>ก่อนจบบท</b><span>เลือก 3 ข้อที่เคยผิด ทำใหม่โดยไม่เปิดเฉลย แล้วอธิบายเหตุผลออกเสียงให้ครบทุกขั้น</span></aside></section>`;
 }
 
@@ -276,9 +390,9 @@ const css = `
 @font-face{font-family:Sarabun;src:url("${fontRegular}");font-weight:400}@font-face{font-family:Sarabun;src:url("${fontSemiBold}");font-weight:600}@font-face{font-family:Sarabun;src:url("${fontBold}");font-weight:700}@font-face{font-family:Sarabun;src:url("${fontExtraBold}");font-weight:800}
 :root{--ink:#202b33;--navy:#203b4d;--orange:#c86543;--ochre:#ddb75f;--page:#fffefa;--paper:#f5efe3;--wash:#f8f5ee;--note:#f3e5bd;--muted:#6d7478}@page{size:A4;margin:0}*{box-sizing:border-box}html,body{margin:0;background:#ddd;color:var(--ink);font-family:Sarabun,"Leelawadee UI",sans-serif;font-size:9.4pt;line-height:1.48}.page{position:relative;width:210mm;height:297mm;margin:0 auto;overflow:hidden;page-break-after:always;background:var(--page)}.interior{padding:13mm 15mm 16mm}.paper-head{height:17mm;display:grid;grid-template-columns:34mm 1fr 29mm;align-items:start;border-bottom:.45mm solid var(--navy);padding-bottom:4mm}.brand{font-size:13.5pt;color:var(--navy);font-weight:600;letter-spacing:.05em}.brand strong{color:var(--orange);font-weight:800}.paper-head>div:nth-child(2) small{display:block;color:var(--orange);font-size:7pt;font-weight:700;letter-spacing:.12em}.paper-head>div:nth-child(2) b{display:block;color:var(--navy);font-size:13pt}.paper-head>span{text-align:right;color:var(--muted);font-size:7.5pt}main{padding-top:5mm}footer{position:absolute;left:15mm;right:15mm;bottom:7mm;display:flex;justify-content:space-between;color:#8a9093;font-size:7pt}.katex{font-size:1em}.katex-display{margin:.25em 0}
 .cover{padding:15mm;background:var(--paper)}.cover-top{display:flex;justify-content:space-between;color:var(--navy)}.cover-top span{font-size:16pt;font-weight:600;letter-spacing:.08em}.cover-top strong{color:var(--orange);font-weight:800}.cover-top em{font-style:normal;color:var(--muted);font-size:8pt;letter-spacing:.14em}.cover-copy{margin-top:31mm;width:170mm}.cover-copy p{color:var(--orange);font-weight:700;font-size:11pt}.cover-copy h1{margin:4mm 0 2mm;color:var(--navy);font-size:30pt;line-height:1.2}.cover-copy h1 span{color:var(--orange)}.cover-copy h2{margin:0;color:var(--muted);font-size:13pt;font-weight:600}.polymer-art{margin-top:14mm}.polymer-art svg{width:100%;height:68mm}.polymer-art path{fill:none;stroke:var(--navy);stroke-width:8}.polymer-art line{stroke:var(--orange);stroke-width:6}.polymer-art circle{fill:var(--ochre);stroke:var(--orange);stroke-width:3}.cover-path{display:flex;justify-content:center;gap:5mm;align-items:center;color:var(--muted);font-size:12pt}.cover-path b{color:var(--navy)}.cover-bottom{position:absolute;left:15mm;right:15mm;bottom:15mm;display:flex;justify-content:space-between;color:var(--muted);font-size:8pt}
-.cover-visual{margin:12mm auto 7mm;height:77mm;display:flex;align-items:center;justify-content:center}.cover-visual img{width:100%;height:100%;object-fit:contain}.map-page h2,.log-page h2{margin:0;color:var(--navy);font-size:22pt}.map-page>p,.log-page>p{color:var(--muted);max-width:155mm}.map-page ol{margin:8mm 0 7mm;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:3mm 9mm}.map-page li{display:grid;grid-template-columns:10mm 1fr;align-items:start}.map-page li b{color:var(--orange);font-size:14pt}.map-page li span{padding-top:1mm}.map-page aside,.log-page aside{padding:4mm 5mm;background:var(--note)}.map-page aside b,.log-page aside b{display:block;color:var(--navy);margin-bottom:1mm}
-.lesson-title{display:grid;grid-template-columns:14mm 1fr;gap:3mm;align-items:start}.lesson-title>b{color:var(--orange);font-size:27pt;line-height:1}.lesson-title small{color:var(--muted);font-size:7pt;letter-spacing:.13em}.lesson-title h2{margin:1mm 0 0;color:var(--navy);font-size:19pt;line-height:1.22}.lesson-body{margin-top:5mm;font-size:9.2pt}.lesson-body h3{margin:4mm 0 1.5mm;color:var(--navy);font-size:12pt}.lesson-body p{margin:1.6mm 0}.lesson-body ul,.lesson-body ol{margin:2mm 0;padding-left:6mm}.lesson-body table{width:100%;border-collapse:collapse;margin:3mm 0;font-size:8.4pt}.lesson-body th,.lesson-body td{padding:1.5mm 2mm;border-bottom:.2mm solid #cfc8bb;text-align:left}.lesson-body th{color:var(--navy);background:var(--wash)}.lesson-body blockquote{margin:3mm 0;padding:3mm 4mm;border-left:1mm solid var(--ochre);background:var(--wash)}.lesson-figure{margin:4mm auto;text-align:center}.lesson-figure img{display:block;max-width:100%;max-height:71mm;margin:auto}.lesson-figure figcaption{margin-top:1mm;color:var(--muted);font-size:7pt}.lesson-note{position:absolute;left:15mm;right:15mm;bottom:15mm;padding:2.5mm 3mm;background:var(--wash);color:var(--muted);font-size:8pt}
-.question-pair{display:grid;gap:6mm}.question{position:relative}.question.compact{height:116mm}.question.long{height:232mm}.question>header{display:flex;align-items:baseline;gap:3mm}.question>header b{color:var(--orange);font-size:13pt}.question>header span{color:var(--muted);font-size:7.5pt}.stem p{margin:2mm 0}.choices{display:grid;grid-template-columns:1fr 1fr;gap:1mm 7mm;margin:2mm 0;padding:0;list-style:none}.choices li{display:flex;gap:2mm}.choices li b{color:var(--orange)}.response{position:absolute;left:0;right:0;bottom:0;padding:3mm 3.5mm}.compact .response{height:58mm}.long .response{height:174mm}.response.student{border-top:.25mm solid #8c8c86}.response.tutor{border-left:1mm solid var(--orange);background:var(--wash)}.response>small{display:block;color:var(--muted);font-size:7pt}.writing-lines{display:grid;gap:6mm;margin-top:5mm}.writing-lines i{border-bottom:.2mm solid #c7c3ba}.solution{font-size:8.6pt}.solution h3{margin:1mm 0;color:var(--orange);font-size:11pt}.solution p{margin:1.2mm 0}.solution .katex-display{padding:1mm 0;background:#efe7d9}.answer-value p{margin:0;color:var(--orange);font-weight:700}.teacher-note{display:grid;grid-template-columns:26mm 1fr;gap:2mm;margin-top:2mm;padding:2mm 3mm;background:var(--note)}.teacher-note b{color:var(--navy)}
+.cover-visual{margin:9mm auto 4mm;height:69mm;display:flex;align-items:center;justify-content:center}.cover-visual img{width:100%;height:100%;object-fit:contain}.cover-formula{display:flex;justify-content:center;gap:7mm;margin:2mm auto 5mm;padding:3mm 4mm;background:var(--page);color:var(--navy);font-family:"Cambria Math","Times New Roman",serif}.map-page h2,.log-page h2{margin:0;color:var(--navy);font-size:22pt}.map-page>p,.log-page>p{color:var(--muted);max-width:155mm}.map-page ol{margin:7mm 0 5mm;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:3mm 9mm}.map-page li{display:grid;grid-template-columns:10mm 1fr;align-items:start}.map-page li b{color:var(--orange);font-size:14pt}.map-page li span{padding-top:1mm}.coverage-line{display:grid;grid-template-columns:38mm 1fr;gap:3mm;margin:4mm 0;padding:3mm 4mm;background:var(--wash)}.coverage-line b{color:var(--orange)}.map-page aside,.log-page aside{padding:4mm 5mm;background:var(--note)}.map-page aside b,.log-page aside b{display:block;color:var(--navy);margin-bottom:1mm}
+.lesson-title{display:grid;grid-template-columns:14mm 1fr;gap:3mm;align-items:start}.lesson-title>b{color:var(--orange);font-size:27pt;line-height:1}.lesson-title small{color:var(--muted);font-size:7pt;letter-spacing:.13em}.lesson-title h2{margin:1mm 0 0;color:var(--navy);font-size:19pt;line-height:1.22}.lesson-body{margin-top:5mm;font-size:9.2pt}.lesson-body h3{margin:4mm 0 1.5mm;color:var(--navy);font-size:12pt}.lesson-body p{margin:1.6mm 0}.lesson-body ul,.lesson-body ol{margin:2mm 0;padding-left:6mm}.lesson-body table{width:100%;border-collapse:collapse;margin:3mm 0;font-size:8.4pt}.lesson-body th,.lesson-body td{padding:1.5mm 2mm;border-bottom:.2mm solid #cfc8bb;text-align:left}.lesson-body th{color:var(--navy);background:var(--wash)}.lesson-body blockquote{margin:3mm 0;padding:3mm 4mm;border-left:1mm solid var(--ochre);background:var(--wash)}.lesson-figure{margin:4mm auto;text-align:center}.lesson-figure img{display:block;max-width:100%;max-height:67mm;margin:auto}.lesson-figure figcaption{margin-top:1mm;color:var(--muted);font-size:7pt}.lesson-note{position:absolute;left:15mm;right:15mm;bottom:14mm;display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:3mm 4mm;background:var(--wash);color:var(--muted);font-size:8pt}.lesson-note b{display:block;margin-bottom:1mm;color:var(--navy)}
+.question-pair{display:grid;gap:6mm}.question{position:relative}.question.compact{height:116mm}.question.long{height:232mm}.question>header{display:flex;align-items:baseline;gap:3mm}.question>header b{color:var(--orange);font-size:13pt}.question>header span{color:var(--muted);font-size:7.5pt}.stem p{margin:2mm 0}.choices{display:grid;grid-template-columns:1fr 1fr;gap:1mm 7mm;margin:2mm 0;padding:0;list-style:none}.choices li{display:flex;gap:2mm}.choices li b{color:var(--orange)}.response{position:absolute;left:0;right:0;bottom:0;padding:3mm 3.5mm}.compact .response{height:58mm}.long .response{height:174mm}.response.student{border-top:.25mm solid #8c8c86}.response.tutor{border-left:1mm solid var(--orange);background:var(--wash)}.response>small{display:block;color:var(--muted);font-size:7pt}.writing-lines{display:grid;gap:6mm;margin-top:5mm}.writing-lines i{border-bottom:.2mm solid #c7c3ba}.solution{font-size:8.2pt}.solution h3{margin:1mm 0;color:var(--orange);font-size:11pt}.solution p{margin:1mm 0}.solution .katex-display{padding:1mm 0;background:#efe7d9}.answer-value{margin:1mm 0 2mm;padding:1.5mm 2mm;background:var(--page)}.answer-value small{display:block;color:var(--muted);font-size:6.8pt}.answer-value p{margin:0;color:var(--orange);font-weight:700}.solution-reason>b{display:block;color:var(--navy);font-size:7pt}.teacher-note{display:grid;grid-template-columns:31mm 1fr;gap:2mm;margin-top:2mm;padding:1.7mm 2.5mm;background:var(--note)}.teacher-note b{color:var(--navy)}.repair-note{display:grid;grid-template-columns:21mm 1fr 21mm 1fr;gap:2mm;margin-top:2mm;padding-top:1.5mm;border-top:.2mm solid #c8c1b5}.repair-note b{color:var(--navy)}
 .log-page table{width:100%;border-collapse:collapse;margin-top:6mm}.log-page th,.log-page td{height:15mm;padding:2mm;border-bottom:.2mm solid #bdb8af;text-align:left;vertical-align:top}.log-page th{height:auto;color:var(--navy);background:var(--wash)}.log-page th:first-child,.log-page td:first-child{width:8mm;text-align:center}.log-page aside{margin-top:7mm}
 `;
 
@@ -291,12 +405,25 @@ async function buildEdition(tutor) {
   const htmlPath = path.join(TMP, `CHEM-PM-${config.fileSlug}-${config.productSlug}-${suffix}.html`);
   const pdfPath = path.join(OUT, `CHEM-PM-${config.fileSlug}-${config.productSlug}-${suffix}.pdf`);
   fs.writeFileSync(htmlPath, html, "utf8");
-  const browser = await puppeteer.launch({ headless: true });
+  const bundledChrome = path.join(process.env.USERPROFILE || "", ".cache", "puppeteer", "chrome", "win64-150.0.7871.24", "chrome-win64", "chrome.exe");
+  const browser = await puppeteer.launch({
+    headless: true,
+    executablePath: fs.existsSync(bundledChrome) ? bundledChrome : undefined,
+    args: ["--no-sandbox", "--disable-setuid-sandbox"],
+    timeout: 120000,
+    protocolTimeout: 120000
+  });
   try {
     const page = await browser.newPage();
-    await page.goto(pathToFileURL(htmlPath).href, { waitUntil: "networkidle0" });
+    page.setDefaultTimeout(120000);
+    page.setDefaultNavigationTimeout(120000);
+    console.error(`[build] loading ${suffix} HTML`);
+    await page.goto(pathToFileURL(htmlPath).href, { waitUntil: "load", timeout: 120000 });
+    console.error(`[build] waiting for ${suffix} fonts`);
     await page.evaluate(() => document.fonts.ready);
-    await page.pdf({ path: pdfPath, printBackground: true, preferCSSPageSize: true });
+    console.error(`[build] printing ${suffix} PDF`);
+    await page.pdf({ path: pdfPath, printBackground: true, preferCSSPageSize: true, timeout: 120000 });
+    console.error(`[build] wrote ${suffix} PDF`);
   } finally {
     await browser.close();
   }

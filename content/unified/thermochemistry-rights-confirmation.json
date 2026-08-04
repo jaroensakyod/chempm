@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "record_id": "thermochemistry-rights-confirmation-2026-08-04",
+  "unit_id": "thermochemistry",
+  "confirmed_by": "project owner (user)",
+  "confirmed_at": "2026-08-04",
+  "confirmation_basis": "คำยืนยันโดยตรงในบทสนทนาโครงการว่าเรื่องสิทธิ์ภาพและลิขสิทธิ์ยืนยันได้",
+  "scope": {
+    "lesson": "content/intake/lessons/15-thermochemistry.lesson.intake.md",
+    "question_batches": [
+      "content/intake/2026-08-03-thermochemistry-b01.intake.json",
+      "content/intake/2026-08-03-thermochemistry-b02.intake.json",
+      "content/intake/2026-08-03-thermochemistry-b03.intake.json",
+      "content/intake/2026-08-03-thermochemistry-b04.intake.json",
+      "content/intake/2026-08-03-thermochemistry-b05.intake.json",
+      "content/intake/2026-08-04-thermochemistry-b06.intake.json"
+    ],
+    "original_visuals": [
+      "public/images/ch15/bond-enthalpy-ledger.svg",
+      "public/images/ch15/coffee-cup-calorimetry.svg",
+      "public/images/ch15/enthalpy-internal-energy.svg",
+      "public/images/ch15/heating-curve.svg",
+      "public/images/ch15/hess-law-workflow.svg",
+      "public/images/ch15/pressure-volume-work.svg",
+      "public/images/ch15/system-boundary-energy.svg",
+      "public/images/ch15/thermochemical-equation-rules.svg",
+      "public/images/ch15/thermodynamic-processes-pv.svg"
+    ],
+    "final_product_family": "CHEM P'M Thermochemistry student and tutor editions"
+  },
+  "assertions": [
+    "เจ้าของยืนยันสิทธิ์ใช้ ทำซ้ำ ดัดแปลง จัดจำหน่าย และใช้เชิงพาณิชย์สำหรับขอบเขตที่ระบุ",
+    "เนื้อหา โจทย์ ตัวเลือก ตัวเลข เฉลย และภาพ SVG ในผลิตภัณฑ์เรียบเรียงหรือวาดใหม่",
+    "ไฟล์อ้างอิงภายนอกใช้เพื่อตรวจขอบเขตหัวข้อเท่านั้น ไม่ได้นำภาพหรือข้อความมาเผยแพร่ซ้ำในเล่ม"
+  ],
+  "note": "ทะเบียนนี้บันทึกคำรับรองของเจ้าของโครงการและขอบเขตสินทรัพย์ ไม่ใช่คำปรึกษากฎหมายหรือการตรวจทะเบียนสิทธิ์ของบุคคลภายนอก"
+}

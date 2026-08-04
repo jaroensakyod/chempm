@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.260Z",
+  "pass": true,
+  "lesson_id": "23-aqueous-reactions",
+  "summary": {
+    "sections": 14,
+    "concepts_passed": 12,
+    "concepts_total": 12,
+    "original_visuals": 3,
+    "numeric_examples_recomputed": 4,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "electrolytes",
+      "pass": true
+    },
+    {
+      "id": "solubility_rules",
+      "pass": true
+    },
+    {
+      "id": "reaction_drivers",
+      "pass": true
+    },
+    {
+      "id": "net_ionic",
+      "pass": true
+    },
+    {
+      "id": "precipitation_qsp",
+      "pass": true
+    },
+    {
+      "id": "acid_base",
+      "pass": true
+    },
+    {
+      "id": "gas_evolution",
+      "pass": true
+    },
+    {
+      "id": "redox",
+      "pass": true
+    },
+    {
+      "id": "solution_stoichiometry",
+      "pass": true
+    },
+    {
+      "id": "titration",
+      "pass": true
+    },
+    {
+      "id": "selective_precipitation",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "calculations": {
+    "silver_mmol": 5.000000000000001,
+    "chloride_mmol": 3,
+    "silver_chloride_mass_g": 0.42996,
+    "silver_leftover_m": 0.025
+  },
+  "errors": []
+}

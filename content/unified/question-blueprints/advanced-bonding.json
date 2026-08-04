@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "unit_id": "advanced-bonding",
+  "title": "Blueprint คลังโจทย์ทฤษฎีพันธะเวเลนซ์และออร์บิทัลโมเลกุล",
+  "target_questions": 120,
+  "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด ใช้หลัก VBT, hybridization และ MO theory มาตรฐานเป็นแผนทักษะ โดยไม่คัดลอกโจทย์หรือภาพจากเอกสารอ้างอิง",
+  "subtopic_quotas": [
+    {"id": "vbt-overlap", "label": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล", "target": 12},
+    {"id": "hybridization-geometry", "label": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน", "target": 12},
+    {"id": "sigma-pi-counting", "label": "พันธะซิกมา พันธะไพ และการนับพันธะ", "target": 12},
+    {"id": "resonance-delocalization", "label": "เรโซแนนซ์และการกระจายอิเล็กตรอน", "target": 12},
+    {"id": "mo-construction-order", "label": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง", "target": 12},
+    {"id": "mo-bond-order", "label": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล", "target": 12},
+    {"id": "mo-magnetism-ions", "label": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่", "target": 12},
+    {"id": "heteronuclear-mo", "label": "MO ของโมเลกุลอะตอมต่างชนิด", "target": 12},
+    {"id": "conjugation-aromaticity", "label": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก", "target": 12},
+    {"id": "model-evidence-integration", "label": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ", "target": 12}
+  ],
+  "difficulty_quotas": [
+    {"difficulty": 1, "target": 10},
+    {"difficulty": 2, "target": 20},
+    {"difficulty": 3, "target": 30},
+    {"difficulty": 4, "target": 40},
+    {"difficulty": 5, "target": 20}
+  ],
+  "response_type_quotas": [
+    {"response_type": "multiple_choice", "target": 40},
+    {"response_type": "numeric", "target": 40},
+    {"response_type": "short_answer", "target": 20},
+    {"response_type": "written_solution", "target": 20}
+  ],
+  "batch_plan": [
+    {"batch": 1, "range": "001-020", "status": "created"},
+    {"batch": 2, "range": "021-040", "status": "created"},
+    {"batch": 3, "range": "041-060", "status": "created"},
+    {"batch": 4, "range": "061-080", "status": "created"},
+    {"batch": 5, "range": "081-100", "status": "created"},
+    {"batch": 6, "range": "101-120", "status": "created"}
+  ]
+}

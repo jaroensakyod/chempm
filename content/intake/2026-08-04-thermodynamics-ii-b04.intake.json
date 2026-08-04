@@ -1,0 +1,764 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-thermodynamics-ii-b04",
+    "title": "Thermodynamics II — Batch 04 ข้อ 061–080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Thermodynamics II 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M; ใช้หลักอุณหพลศาสตร์มาตรฐานเป็นแผนทักษะและไม่คัดลอกข้อสอบหรือ PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent verification of all 40 numeric questions + distribution and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "TD2-061",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ถ้า $\\Delta H>0$ และ $\\Delta S>0$ กระบวนการมักเกิดได้เองเมื่อใด",
+      "explanation": "ที่ T สูงพจน์ $-T\\Delta S$ เป็นลบมากและเอาชนะ ΔH บวกได้",
+      "misconception": "กลับผลของอุณหภูมิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "T สูงพอ",
+        "T ต่ำพอ",
+        "ทุก T",
+        "ไม่มี T ใด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-062",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ถ้า $\\Delta H<0$ และ $\\Delta S<0$ กระบวนการมักเกิดได้เองเมื่อใด",
+      "explanation": "ที่ T ต่ำโทษจาก $-T\\Delta S$ ซึ่งเป็นบวกยังเล็ก จึงคง ΔG ลบได้",
+      "misconception": "คิดว่า ΔS ลบห้าม spontaneous เสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "T ต่ำพอ",
+        "T สูงพอ",
+        "ทุก T",
+        "ไม่มี T ใด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-063",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "อุณหภูมิขีดแบ่งจาก $T^*=\\Delta H/\\Delta S$ ใช้ตรง ๆ ได้เมื่อใด",
+      "explanation": "สูตรเชิงเส้นนี้สมมติ ΔH และ ΔS ไม่เปลี่ยนมากกับ T และต้องใช้หน่วยพลังงานเดียวกัน",
+      "misconception": "ละเลย heat capacity และหน่วย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "เมื่อ ΔH และ ΔS ถือว่าคงที่ในช่วงและหน่วยสอดคล้อง",
+        "ทุกช่วงอุณหภูมิโดยไม่จำกัด",
+        "เมื่อใช้ °C",
+        "เฉพาะมีตัวเร่ง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-064",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "เหตุใดต้องระวังสูตร $T^*=\\Delta H/\\Delta S$ เมื่อทั้งสองเป็นลบ",
+      "explanation": "อัตราส่วนอาจบวก แต่ทิศ spontaneous อยู่ด้าน T ต่ำ ต้องแทนค่าหรือวิเคราะห์เครื่องหมาย $\\Delta G$",
+      "misconception": "ได้ T* แล้วสรุปว่าเหนือค่านั้นเกิดเองทุกกรณี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ต้องตีความช่วง T จาก ΔG ไม่ใช่ดูค่า T* อย่างเดียว",
+        "เพราะ T* ติดลบเสมอ",
+        "เพราะห้ามหารจำนวนลบ",
+        "เพราะ ΔG เป็นศูนย์ทุก T"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-065",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "กระบวนการมี $\\Delta H^\\circ=+45\\ \\mathrm{kJ\\,mol^{-1}}$ และ $\\Delta S^\\circ=+120\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$ จงหาอุณหภูมิที่ $\\Delta G^\\circ=0$",
+      "explanation": "ที่ขีดแบ่ง $0=\\Delta H-T\\Delta S$ จึงได้\n\n$$T^*=\\frac{\\Delta H}{\\Delta S}=\\frac{45\\times1000}{120}=375\\ \\mathrm{K}$$\n\nเพราะทั้ง $\\Delta H$ และ $\\Delta S$ เป็นบวก กระบวนการเกิดได้เองเมื่อ $T>T^*$",
+      "misconception": "ลืมแปลง kJ เป็น J หรือสรุปช่วงอุณหภูมิกลับด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 375,
+        "unit": "K",
+        "tolerance": 0.5
+      },
+      "verification": {
+        "kind": "threshold_temperature",
+        "delta_h_kj_mol": 45,
+        "delta_s_j_mol_k": 120
+      }
+    },
+    {
+      "id": "TD2-066",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "กระบวนการมี $\\Delta H^\\circ=+80\\ \\mathrm{kJ\\,mol^{-1}}$ และ $\\Delta S^\\circ=+200\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$ จงหาอุณหภูมิที่ $\\Delta G^\\circ=0$",
+      "explanation": "ที่ขีดแบ่ง $0=\\Delta H-T\\Delta S$ จึงได้\n\n$$T^*=\\frac{\\Delta H}{\\Delta S}=\\frac{80\\times1000}{200}=400\\ \\mathrm{K}$$\n\nเพราะทั้ง $\\Delta H$ และ $\\Delta S$ เป็นบวก กระบวนการเกิดได้เองเมื่อ $T>T^*$",
+      "misconception": "ลืมแปลง kJ เป็น J หรือสรุปช่วงอุณหภูมิกลับด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 400,
+        "unit": "K",
+        "tolerance": 0.5
+      },
+      "verification": {
+        "kind": "threshold_temperature",
+        "delta_h_kj_mol": 80,
+        "delta_s_j_mol_k": 200
+      }
+    },
+    {
+      "id": "TD2-067",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "กระบวนการมี $\\Delta H^\\circ=+25\\ \\mathrm{kJ\\,mol^{-1}}$ และ $\\Delta S^\\circ=+75\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$ จงหาอุณหภูมิที่ $\\Delta G^\\circ=0$",
+      "explanation": "ที่ขีดแบ่ง $0=\\Delta H-T\\Delta S$ จึงได้\n\n$$T^*=\\frac{\\Delta H}{\\Delta S}=\\frac{25\\times1000}{75}=333\\ \\mathrm{K}$$\n\nเพราะทั้ง $\\Delta H$ และ $\\Delta S$ เป็นบวก กระบวนการเกิดได้เองเมื่อ $T>T^*$",
+      "misconception": "ลืมแปลง kJ เป็น J หรือสรุปช่วงอุณหภูมิกลับด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 333,
+        "unit": "K",
+        "tolerance": 0.5
+      },
+      "verification": {
+        "kind": "threshold_temperature",
+        "delta_h_kj_mol": 25,
+        "delta_s_j_mol_k": 75
+      }
+    },
+    {
+      "id": "TD2-068",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "กระบวนการมี $\\Delta H^\\circ=+110\\ \\mathrm{kJ\\,mol^{-1}}$ และ $\\Delta S^\\circ=+250\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$ จงหาอุณหภูมิที่ $\\Delta G^\\circ=0$",
+      "explanation": "ที่ขีดแบ่ง $0=\\Delta H-T\\Delta S$ จึงได้\n\n$$T^*=\\frac{\\Delta H}{\\Delta S}=\\frac{110\\times1000}{250}=440\\ \\mathrm{K}$$\n\nเพราะทั้ง $\\Delta H$ และ $\\Delta S$ เป็นบวก กระบวนการเกิดได้เองเมื่อ $T>T^*$",
+      "misconception": "ลืมแปลง kJ เป็น J หรือสรุปช่วงอุณหภูมิกลับด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 440,
+        "unit": "K",
+        "tolerance": 0.5
+      },
+      "verification": {
+        "kind": "threshold_temperature",
+        "delta_h_kj_mol": 110,
+        "delta_s_j_mol_k": 250
+      }
+    },
+    {
+      "id": "TD2-069",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดการเพิ่มอุณหภูมิจึงไม่ทำให้ทุกปฏิกิริยาเกิดได้เองมากขึ้น",
+      "explanation": "ต้องอ้างเครื่องหมาย ΔS",
+      "misconception": "สับสนอัตราเร็วที่มักเพิ่มกับความเกิดได้เอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "ผลต่อ $\\Delta G$ ขึ้นกับเครื่องหมาย $\\Delta S$: ถ้า ΔS บวก พจน์ $-TΔS$ ช่วยให้ ΔG ลด แต่ถ้า ΔS ลบ พจน์นี้เป็นบวกและทำให้ ΔG เพิ่ม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-070",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายผลของ heat capacity ต่อการใช้ $\\Delta G=\\Delta H-T\\Delta S$ ข้ามช่วง T กว้าง",
+      "explanation": "ต้องกล่าวว่า ΔH และ ΔS ไม่คงที่เสมอ",
+      "misconception": "ใช้ค่าที่ 298 K กับทุก T โดยไม่มีเงื่อนไข",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "ΔH และ ΔS เปลี่ยนกับ T ผ่านความต่าง heat capacity จึงไม่ควรถือค่าคงที่ตลอดช่วงกว้าง ต้องปรับด้วยอินทิกรัลของ ΔCp หรือใช้ข้อมูลที่อุณหภูมิเป้าหมาย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-071",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "สร้างวิธีตรวจช่วงอุณหภูมิเมื่อให้ $\\Delta H$ และ $\\Delta S$ โดยไม่ต้องจำตาราง",
+      "explanation": "เขียน $\\Delta G(T)=\\Delta H-T\\Delta S$ ให้หน่วยตรง หา T* ถ้ามี จากนั้นแทน T ต่ำและ T สูงอย่างละค่าเพื่อตรวจเครื่องหมาย และสรุปเฉพาะช่วง T>0\n\nเกณฑ์ตรวจคำตอบ: ต้องมีการแทนค่าทดสอบและตรวจหน่วย",
+      "misconception": "ใช้สัญชาตญาณจาก exothermic/endothermic อย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "เขียน $\\Delta G(T)=\\Delta H-T\\Delta S$ ให้หน่วยตรง หา T* ถ้ามี จากนั้นแทน T ต่ำและ T สูงอย่างละค่าเพื่อตรวจเครื่องหมาย และสรุปเฉพาะช่วง T>0",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-072",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "temperature-dependence",
+      "subtopic": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายเชิงเส้นกราฟ $\\Delta G$ กับ T เมื่อ ΔH และ ΔS คงที่",
+      "explanation": "กราฟมี intercept ที่ T=0 เท่ากับ ΔH และ slope เท่ากับ $-ΔS$ จุดตัดแกน ΔG=0 คือ T*=ΔH/ΔS ดังนั้น ΔS บวกให้ slope ลบ ส่วน ΔS ลบให้ slope บวก\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุ intercept และ slope ถูกต้อง",
+      "misconception": "ใช้ slope เท่ากับ ΔS โดยลืมเครื่องหมายลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "กราฟมี intercept ที่ T=0 เท่ากับ ΔH และ slope เท่ากับ $-ΔS$ จุดตัดแกน ΔG=0 คือ T*=ΔH/ΔS ดังนั้น ΔS บวกให้ slope ลบ ส่วน ΔS ลบให้ slope บวก",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-073",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ถ้า $K>1$ ที่ T กำหนด $\\Delta G^\\circ$ มีแนวโน้มอย่างไร",
+      "explanation": "จาก $\\Delta G^\\circ=-RT\\ln K$ เมื่อ K>1 ค่า ln K บวกจึงได้ ΔG° ลบ",
+      "misconception": "ลืมเครื่องหมายลบหน้า RT ln K",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ลบ",
+        "บวก",
+        "ศูนย์เสมอ",
+        "เท่ากับ K"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-074",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ถ้า $\\Delta G^\\circ=0$ ค่า K เป็นเท่าใด",
+      "explanation": "แทนใน $0=-RT\\ln K$ โดยที่ R และ T เป็นบวก จึงต้องมี $\\ln K=0$ และได้ $K=e^0=1$ ซึ่งหมายถึงไม่มีแรงเอนเอียงมาตรฐานไปด้านใดด้านหนึ่ง",
+      "misconception": "คิดว่า ΔG° ศูนย์หมายถึงไม่มีผลิตภัณฑ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "1",
+        "0",
+        "อนันต์",
+        "-1"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-075",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ค่า K ในสมการ $\\Delta G^\\circ=-RT\\ln K$ ต้องเป็นอย่างไร",
+      "explanation": "นิยามเทอร์โมไดนามิกใช้ activities เทียบ standard state จึงทำให้ K ไร้มิติและใช้ natural log",
+      "misconception": "ใส่หน่วยความเข้มข้นลงใน logarithm",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ไม่มีหน่วยในนิยาม activity",
+        "มีหน่วยตามสัมประสิทธิ์เสมอ",
+        "ต้องเป็นลบ",
+        "ต้องใช้ log10 เท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-076",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "เปลี่ยนสมการปฏิกิริยาเป็นสองเท่ามีผลอย่างไร",
+      "explanation": "state function ต่อปริมาณปฏิกิริยาคูณตามสัมประสิทธิ์ และจาก log relation ทำให้ K ใหม่เท่ากับ K²",
+      "misconception": "เปลี่ยน K แบบเชิงเส้นแทนยกกำลัง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ΔG° คูณ 2 และ K ยกกำลัง 2",
+        "ΔG° เท่าเดิมและ K คูณ 2",
+        "ΔG° หาร 2 และ K รากที่สอง",
+        "ไม่มีผล"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-077",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "ที่ 298 K ปฏิกิริยามี $\\Delta G^\\circ=-5\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $K$ จาก $\\Delta G^\\circ=-RT\\ln K$",
+      "explanation": "จัดรูป $\\ln K=-\\Delta G^\\circ/(RT)$ และแปลง kJ เป็น J\n\n$$K=\\exp\\left[-\\frac{-5\\times1000}{(8.314)(298)}\\right]=7.523$$\n\nค่า K มากกว่า 1 สอดคล้องกับ $\\Delta G^\\circ<0$",
+      "misconception": "ใช้ log ฐานสิบหรือไม่แปลง kJ เป็น J",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 7.523,
+        "unit": "",
+        "tolerance": 0.03761603592132254
+      },
+      "verification": {
+        "kind": "gibbs_to_k",
+        "delta_g_kj_mol": -5,
+        "temperature_k": 298
+      }
+    },
+    {
+      "id": "TD2-078",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ที่ 310 K ปฏิกิริยามี $\\Delta G^\\circ=8\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $K$ จาก $\\Delta G^\\circ=-RT\\ln K$",
+      "explanation": "จัดรูป $\\ln K=-\\Delta G^\\circ/(RT)$ และแปลง kJ เป็น J\n\n$$K=\\exp\\left[-\\frac{8\\times1000}{(8.314)(310)}\\right]=0.04488$$\n\nค่า K น้อยกว่า 1 สอดคล้องกับ $\\Delta G^\\circ>0$",
+      "misconception": "ใช้ log ฐานสิบหรือไม่แปลง kJ เป็น J",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 0.04488,
+        "unit": "",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "gibbs_to_k",
+        "delta_g_kj_mol": 8,
+        "temperature_k": 310
+      }
+    },
+    {
+      "id": "TD2-079",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ที่ 350 K ปฏิกิริยามี $\\Delta G^\\circ=-12\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $K$ จาก $\\Delta G^\\circ=-RT\\ln K$",
+      "explanation": "จัดรูป $\\ln K=-\\Delta G^\\circ/(RT)$ และแปลง kJ เป็น J\n\n$$K=\\exp\\left[-\\frac{-12\\times1000}{(8.314)(350)}\\right]=61.78$$\n\nค่า K มากกว่า 1 สอดคล้องกับ $\\Delta G^\\circ<0$",
+      "misconception": "ใช้ log ฐานสิบหรือไม่แปลง kJ เป็น J",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 61.78,
+        "unit": "",
+        "tolerance": 0.30891356534803877
+      },
+      "verification": {
+        "kind": "gibbs_to_k",
+        "delta_g_kj_mol": -12,
+        "temperature_k": 350
+      }
+    },
+    {
+      "id": "TD2-080",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "ที่ 400 K ปฏิกิริยามี $\\Delta G^\\circ=2.5\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $K$ จาก $\\Delta G^\\circ=-RT\\ln K$",
+      "explanation": "จัดรูป $\\ln K=-\\Delta G^\\circ/(RT)$ และแปลง kJ เป็น J\n\n$$K=\\exp\\left[-\\frac{2.5\\times1000}{(8.314)(400)}\\right]=0.4716$$\n\nค่า K น้อยกว่า 1 สอดคล้องกับ $\\Delta G^\\circ>0$",
+      "misconception": "ใช้ log ฐานสิบหรือไม่แปลง kJ เป็น J",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 0.4716,
+        "unit": "",
+        "tolerance": 0.0023578158268500304
+      },
+      "verification": {
+        "kind": "gibbs_to_k",
+        "delta_g_kj_mol": 2.5,
+        "temperature_k": 400
+      }
+    }
+  ]
+}

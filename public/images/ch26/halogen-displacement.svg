@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">การแทนที่แฮไลด์ด้วยธาตุแฮโลเจน</title>
+  <desc id="desc">ลำดับความแรงออกซิไดซ์ของฟลูออรีน คลอรีน โบรมีน และไอโอดีนใช้ตัดสินปฏิกิริยาแทนที่</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="68" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">halogen ที่แรงกว่าออกซิไดซ์ halide ที่อ่อนกว่า</text>
+  <text x="60" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ใช้ลำดับเดียวตัดสินทิศปฏิกิริยาแทนการจำทุกคู่</text>
+
+  <g font-family="Cambria Math, serif" font-size="35" font-weight="700">
+    <rect x="140" y="185" width="200" height="95" rx="5" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/><text x="240" y="245" text-anchor="middle" fill="#203B4D">F₂</text>
+    <rect x="380" y="275" width="200" height="95" rx="5" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/><text x="480" y="335" text-anchor="middle" fill="#203B4D">Cl₂</text>
+    <rect x="620" y="365" width="200" height="95" rx="5" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/><text x="720" y="425" text-anchor="middle" fill="#203B4D">Br₂</text>
+    <rect x="860" y="455" width="200" height="95" rx="5" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/><text x="960" y="515" text-anchor="middle" fill="#203B4D">I₂</text>
+  </g>
+  <path d="M1030 155 L185 155" stroke="#C86543" stroke-width="8"/>
+  <path d="M185 155 L230 132 L230 178 Z" fill="#C86543"/>
+  <text x="605" y="143" text-anchor="middle" fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="25" font-weight="700">oxidizing strength เพิ่มไปทาง F₂</text>
+  <text x="245" y="615" fill="#203B4D" font-family="Cambria Math, serif" font-size="27" font-weight="700">Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂</text>
+  <text x="710" y="615" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ทิศย้อนกลับไม่เกิดได้เองในสภาวะมาตรฐาน</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">การซ้อนทับของออร์บิทัลและการสร้างออร์บิทัลลูกผสม</title>
+  <desc id="desc">แสดงออร์บิทัลเอสและพีรวมเป็นออร์บิทัลเอสพีสองออร์บิทัลและการซ้อนทับตามแกน</desc>
+  <rect width="1200" height="680" fill="#FFFEFA"/>
+  <text x="65" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">จากออร์บิทัลอะตอมสู่พันธะที่มีทิศทาง</text>
+  <text x="65" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">แบบจำลอง VBT ใช้การซ้อนทับและไฮบริไดเซชันอธิบายเรขาคณิตเฉพาะที่</text>
+
+  <text x="205" y="175" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="30" font-weight="700">s orbital</text>
+  <circle cx="205" cy="325" r="88" fill="#F3E5BD" stroke="#C86543" stroke-width="5"/>
+  <circle cx="205" cy="325" r="12" fill="#203B4D"/>
+
+  <text x="455" y="175" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="30" font-weight="700">p orbital</text>
+  <ellipse cx="405" cy="325" rx="72" ry="115" fill="#F3E5BD" stroke="#C86543" stroke-width="5"/>
+  <ellipse cx="505" cy="325" rx="72" ry="115" fill="#F8F5EE" stroke="#203B4D" stroke-width="5"/>
+  <circle cx="455" cy="325" r="11" fill="#203B4D"/>
+  <text x="455" y="485" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">เฟสตรงข้ามกัน</text>
+
+  <path d="M585 325 H700" stroke="#C86543" stroke-width="7"/>
+  <path d="M700 325 L670 306 L670 344 Z" fill="#C86543"/>
+  <text x="642" y="285" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="28">ผสม</text>
+
+  <text x="915" y="175" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="30" font-weight="700">2 sp hybrids</text>
+  <g>
+    <ellipse cx="815" cy="325" rx="115" ry="62" fill="#F3E5BD" stroke="#C86543" stroke-width="5"/>
+    <ellipse cx="760" cy="325" rx="35" ry="28" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+    <circle cx="795" cy="325" r="10" fill="#203B4D"/>
+    <ellipse cx="1015" cy="325" rx="115" ry="62" fill="#F8F5EE" stroke="#203B4D" stroke-width="5"/>
+    <ellipse cx="1070" cy="325" rx="35" ry="28" fill="#F3E5BD" stroke="#C86543" stroke-width="4"/>
+    <circle cx="1035" cy="325" r="10" fill="#203B4D"/>
+  </g>
+  <line x1="795" y1="325" x2="1035" y2="325" stroke="#DDB75F" stroke-width="5" stroke-dasharray="10 8"/>
+  <text x="915" y="445" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="27" font-weight="700">ชี้ตรงข้ามกัน 180°</text>
+  <text x="600" y="585" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="25">การซ้อนทับตามแกนนิวเคลียสสร้างพันธะ σ ที่มีความหนาแน่นอิเล็กตรอนบนแกน</text>
+</svg>

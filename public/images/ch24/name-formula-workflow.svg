@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">ขั้นเดินระหว่างชื่อสารและสูตรเคมี</title>
+  <desc id="desc">แสดงการแปลงชื่อเป็นสูตรด้วยประจุและการแปลงสูตรเป็นชื่อด้วยการจำแนกชนิด</desc>
+  <rect width="1200" height="680" fill="#FFFEFA"/>
+  <text x="60" y="68" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="40" font-weight="700">ชื่อและสูตรต้องเดินย้อนกลับได้</text>
+  <text x="60" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ใช้ประจุเป็นสะพานสำหรับ ionic และใช้ดัชนีเป็นสะพานสำหรับ molecular</text>
+
+  <rect x="90" y="175" width="365" height="115" rx="5" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="272" y="225" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="28" font-weight="700">ชื่อสาร</text>
+  <text x="272" y="265" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="25">copper(II) nitrate</text>
+
+  <rect x="745" y="175" width="365" height="115" rx="5" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="927" y="225" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="28" font-weight="700">สูตรเคมี</text>
+  <text x="927" y="265" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="29">Cu(NO₃)₂</text>
+
+  <path d="M455 225 H745" stroke="#C86543" stroke-width="7"/>
+  <path d="M745 225 L715 206 L715 244 Z" fill="#C86543"/>
+  <text x="600" y="195" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">เขียนไอออนและทำประจุรวมเป็นศูนย์</text>
+
+  <path d="M745 260 H455" stroke="#203B4D" stroke-width="7"/>
+  <path d="M455 260 L485 241 L485 279 Z" fill="#203B4D"/>
+  <text x="600" y="300" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">จำแนกชนิด แล้วอ่านประจุหรือดัชนี</text>
+
+  <g font-family="Leelawadee UI, Tahoma, sans-serif">
+    <rect x="105" y="390" width="300" height="150" rx="5" fill="#F8F5EE"/>
+    <text x="255" y="430" text-anchor="middle" fill="#C86543" font-size="25" font-weight="700">1. ระบุชนิด</text>
+    <text x="255" y="472" text-anchor="middle" fill="#203B4D" font-size="22">ionic / molecular</text>
+    <text x="255" y="506" text-anchor="middle" fill="#203B4D" font-size="22">acid / hydrate</text>
+    <rect x="450" y="390" width="300" height="150" rx="5" fill="#F8F5EE"/>
+    <text x="600" y="430" text-anchor="middle" fill="#C86543" font-size="25" font-weight="700">2. ใช้กฎตรงชนิด</text>
+    <text x="600" y="472" text-anchor="middle" fill="#203B4D" font-size="22">ประจุและเลขโรมัน</text>
+    <text x="600" y="506" text-anchor="middle" fill="#203B4D" font-size="22">หรือ prefix จำนวน</text>
+    <rect x="795" y="390" width="300" height="150" rx="5" fill="#F8F5EE"/>
+    <text x="945" y="430" text-anchor="middle" fill="#C86543" font-size="25" font-weight="700">3. ตรวจย้อนกลับ</text>
+    <text x="945" y="472" text-anchor="middle" fill="#203B4D" font-size="22">ประจุรวมถูกต้อง</text>
+    <text x="945" y="506" text-anchor="middle" fill="#203B4D" font-size="22">ดัชนีเป็นอัตราส่วนต่ำสุด</text>
+  </g>
+</svg>

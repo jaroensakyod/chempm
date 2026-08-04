@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">ความสัมพันธ์ของเอนทัลปีกับพลังงานภายใน</title>
+  <desc id="desc">แสดง H เท่ากับ U บวก PV และการเลือก q ที่ความดันหรือปริมาตรคงที่</desc>
+  <rect width="1200" height="760" fill="#F8F5EE"/>
+  <rect x="44" y="42" width="1112" height="676" rx="28" fill="#FFFFFF" stroke="#203B4D" stroke-width="3"/>
+  <text x="82" y="105" fill="#203B4D" font-family="Noto Sans Thai, sans-serif" font-size="38" font-weight="700">เอนทัลปีคือบัญชีพลังงานที่รวม PV</text>
+  <text x="82" y="148" fill="#6D7478" font-family="Noto Sans Thai, sans-serif" font-size="23">เลือกค่าที่แคลอริมิเตอร์วัดให้ตรงกับเงื่อนไขของกระบวนการ</text>
+
+  <g transform="translate(88 194)">
+    <rect width="438" height="260" rx="24" fill="#F3E5BD" stroke="#DDB75F" stroke-width="3"/>
+    <text x="219" y="75" text-anchor="middle" fill="#203B4D" font-family="Noto Sans, sans-serif" font-size="55" font-weight="800">H = U + PV</text>
+    <rect x="42" y="116" width="153" height="91" rx="16" fill="#203B4D"/>
+    <text x="119" y="153" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans Thai, sans-serif" font-size="20">พลังงาน</text>
+    <text x="119" y="183" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans Thai, sans-serif" font-size="20">ภายใน U</text>
+    <text x="219" y="170" text-anchor="middle" fill="#203B4D" font-family="Noto Sans, sans-serif" font-size="35" font-weight="700">+</text>
+    <rect x="243" y="116" width="153" height="91" rx="16" fill="#C86543"/>
+    <text x="319" y="153" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans Thai, sans-serif" font-size="20">พลังงาน</text>
+    <text x="319" y="183" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans Thai, sans-serif" font-size="20">ผลักขอบเขต PV</text>
+  </g>
+
+  <g transform="translate(584 194)">
+    <rect width="528" height="118" rx="22" fill="#F8F5EE" stroke="#203B4D" stroke-width="3"/>
+    <text x="30" y="48" fill="#203B4D" font-family="Noto Sans Thai, sans-serif" font-size="25" font-weight="700">ความดันคงที่ · งานมีเพียง PV</text>
+    <text x="30" y="88" fill="#C86543" font-family="Noto Sans, sans-serif" font-size="31" font-weight="800">qₚ = ΔH</text>
+    <path d="M355 80 H474" stroke="#C86543" stroke-width="5"/><path d="M474 80 l-18-12 v24 z" fill="#C86543"/>
+  </g>
+  <g transform="translate(584 336)">
+    <rect width="528" height="118" rx="22" fill="#F8F5EE" stroke="#203B4D" stroke-width="3"/>
+    <text x="30" y="48" fill="#203B4D" font-family="Noto Sans Thai, sans-serif" font-size="25" font-weight="700">ปริมาตรคงที่ · ΔV = 0</text>
+    <text x="30" y="88" fill="#C86543" font-family="Noto Sans, sans-serif" font-size="31" font-weight="800">qᵥ = ΔU</text>
+    <path d="M355 80 H474" stroke="#C86543" stroke-width="5"/><path d="M474 80 l-18-12 v24 z" fill="#C86543"/>
+  </g>
+
+  <rect x="88" y="500" width="1024" height="160" rx="22" fill="#203B4D"/>
+  <text x="600" y="557" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans Thai, sans-serif" font-size="24">ปฏิกิริยาแก๊สอุดมคติที่อุณหภูมิเดียวกัน</text>
+  <text x="600" y="613" text-anchor="middle" fill="#DDB75F" font-family="Noto Sans, sans-serif" font-size="40" font-weight="800">ΔH = ΔU + ΔnᵍRT</text>
+  <text x="600" y="645" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans Thai, sans-serif" font-size="20">Δnᵍ = โมลแก๊สผลิตภัณฑ์ − โมลแก๊สสารตั้งต้น</text>
+</svg>

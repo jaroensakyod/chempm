@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-thermochemistry-b06",
+    "title": "เทอร์โมเคมีขั้นสูง — Batch 06",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์แต่งใหม่เพื่อเติมขอบเขตเทอร์โมไดนามิกส์ขั้นสูงให้ครบ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "โจทย์ สถานการณ์ ตัวเลข ตัวเลือก และเฉลยเขียนใหม่ทั้งหมด; เจ้าของงานยืนยันสิทธิ์ภาพและลิขสิทธิ์เพื่อใช้เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04; เจ้าของงานยืนยันสิทธิ์ภาพและลิขสิทธิ์สำหรับใช้และเผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "manual equation-condition audit + independent numeric recomputation + first-law energy-balance checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "THM-101",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "advanced-thermodynamic-relations",
+      "subtopic": "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "ข้อใดจัดกลุ่มฟังก์ชันสภาวะและฟังก์ชันเส้นทางได้ถูกต้อง",
+      "explanation": "$U,H,P,V,T$ เป็นฟังก์ชันสภาวะ เพราะค่าการเปลี่ยนแปลงกำหนดจากสภาวะต้นและปลาย ส่วน $q,w$ เป็นฟังก์ชันเส้นทาง เพราะปริมาณที่ถ่ายเทขึ้นกับวิธีดำเนินกระบวนการ แม้ต้นและปลายเหมือนกัน",
+      "misconception": "จำว่าเอนทัลปีเกี่ยวกับความร้อนแล้วสรุปว่าความร้อนเป็นฟังก์ชันสภาวะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "choices": [
+        "$U,H$ เป็นฟังก์ชันสภาวะ; $q,w$ เป็นฟังก์ชันเส้นทาง",
+        "$q,w$ เป็นฟังก์ชันสภาวะ; $U,H$ เป็นฟังก์ชันเส้นทาง",
+        "$U,q$ เป็นฟังก์ชันสภาวะ; $H,w$ เป็นฟังก์ชันเส้นทาง",
+        "ทุกปริมาณเป็นฟังก์ชันสภาวะ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-102",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "advanced-thermodynamic-relations",
+      "subtopic": "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "แก๊สขยายตัวต้านความดันภายนอกคงที่ ข้อใดอธิบายงานตามข้อตกลงทางเคมีได้ถูกต้อง",
+      "explanation": "ใช้ $w=-P_{ext}\\Delta V$ เมื่อขยายตัว $\\Delta V>0$ จึงได้ $w<0$ หมายถึงพลังงานออกจากระบบในรูปงาน ปริมาณที่ใช้ในสมการคือความดันภายนอกที่ระบบต้องต้าน",
+      "misconception": "ใช้ความดันของแก๊สแทนความดันภายนอกเสมอ หรือทำเครื่องหมายงานขยายเป็นบวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "choices": [
+        "$w<0$ และใช้ $P_{ext}$",
+        "$w>0$ และใช้ $P_{ext}$",
+        "$w<0$ และต้องใช้ $P_{gas}$ เท่านั้น",
+        "$w=0$ เพราะพลังงานภายในเป็นฟังก์ชันสภาวะ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-103",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "advanced-thermodynamic-relations",
+      "subtopic": "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "สำหรับปฏิกิริยาแก๊สอุดมคติที่อุณหภูมิเดียวกัน ข้อใดเป็นความสัมพันธ์ที่ถูกต้อง",
+      "explanation": "จาก $H=U+PV$ และ $PV=nRT$ ได้ $\\Delta H=\\Delta U+\\Delta n_gRT$ โดย $\\Delta n_g$ นับเฉพาะสัมประสิทธิ์ของสารสถานะแก๊สด้านผลิตภัณฑ์ลบด้านสารตั้งต้น",
+      "misconception": "นับโมลของของแข็งและของเหลวรวมใน $\\Delta n_g$ หรือสลับเครื่องหมายพจน์แก๊ส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "choices": [
+        "$\\Delta H=\\Delta U+\\Delta n_gRT$",
+        "$\\Delta U=\\Delta H+\\Delta n_gRT$",
+        "$\\Delta H=\\Delta U+n_{total}RT$",
+        "$\\Delta H=\\Delta U$ สำหรับทุกปฏิกิริยา"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-104",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "advanced-thermodynamic-relations",
+      "subtopic": "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "การละลายเกลือมีพลังงานแยกแลตทิซ $+720 \\mathrm{kJ\\,mol^{-1}}$ และพลังงานไฮเดรชัน $-750 \\mathrm{kJ\\,mol^{-1}}$ ข้อสรุปใดถูกต้อง",
+      "explanation": "$\\Delta H_{sol}=+720+(-750)=-30 \\mathrm{kJ\\,mol^{-1}}$ จึงเป็นการละลายคายความร้อน ในแคลอริเมตรีแบบฉนวนโดยประมาณ สารละลายรับความร้อนและอุณหภูมิมีแนวโน้มสูงขึ้น",
+      "misconception": "นำเฉพาะขนาดมาบวก หรือคิดว่าการแตกผลึกคายพลังงาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "choices": [
+        "คายความร้อน $30 \\mathrm{kJ\\,mol^{-1}}$",
+        "ดูดความร้อน $30 \\mathrm{kJ\\,mol^{-1}}$",
+        "คายความร้อน $1470 \\mathrm{kJ\\,mol^{-1}}$",
+        "สรุปไม่ได้เพราะพลังงานทั้งสองต้องเป็นบวก"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-105",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "advanced-thermodynamic-relations",
+      "subtopic": "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "แก๊สอุดมคติอะตอมเดี่ยวในช่วงอุณหภูมิที่แบบจำลอง equipartition ใช้ได้ มีค่า $C_{P,m}$ และ $C_{V,m}$ ตามข้อใด",
+      "explanation": "การเคลื่อนที่สามมิติให้ $C_{V,m}=3R/2$ และเพราะ $C_{P,m}-C_{V,m}=R$ จึงได้ $C_{P,m}=5R/2$ ค่านี้เป็นแบบจำลองของแก๊สอุดมคติ ไม่ใช่ค่าคงที่สากลของสารทุกสถานะ",
+      "misconception": "สลับ $C_P$ กับ $C_V$ หรือคิดว่าทั้งสองเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "choices": [
+        "$C_{P,m}=5R/2, C_{V,m}=3R/2$",
+        "$C_{P,m}=3R/2, C_{V,m}=5R/2$",
+        "$C_{P,m}=C_{V,m}=R$",
+        "$C_{P,m}=7R/2, C_{V,m}=5R/2$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-106",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "advanced-thermodynamic-relations",
+      "subtopic": "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 5.3,
+      "stem": "แก๊สขยายจาก $2.00$ เป็น $5.00 \\mathrm{L}$ ต้านความดันภายนอกคงที่ $1.50 \\mathrm{atm}$ จงหางานในหน่วย J ใช้ $1 \\mathrm{L\\,atm}=101.325 \\mathrm{J}$",
+      "explanation": "$\\Delta V=5.00-2.00=3.00 \\mathrm{L}$ แล้วใช้ $w=-P_{ext}\\Delta V=-(1.50)(3.00)=-4.50 \\mathrm{L\\,atm}$ แปลงหน่วยได้ $w=(-4.50)(101.325)=-455.96 \\mathrm{J}$ รายงานสามเลขนัยสำคัญเป็น $-456 \\mathrm{J}$\n\nเครื่องหมายลบสอดคล้องกับการที่ระบบทำงานออก",
+      "misconception": "ลืมหาปริมาตรเปลี่ยนแปลงหรือไม่แปลง L·atm เป็น J",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "answer": {
+        "value": -456,
+        "unit": "J",
+        "tolerance": 1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -456
+      }
+    },
+    {
+      "id": "THM-107",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "advanced-thermodynamic-relations",
+      "subtopic": "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.9,
+      "stem": "ปฏิกิริยา $\\mathrm{N_2(g)+3H_2(g)\\rightarrow2NH_3(g)}$ มี $\\Delta H=-92.4 \\mathrm{kJ}$ ที่ 298 K จงหา $\\Delta U$ ต่อสมการหนึ่งรอบ ใช้ $R=8.314 \\mathrm{J\\,mol^{-1}K^{-1}}$",
+      "explanation": "$\\Delta n_g=2-(1+3)=-2$ และ $\\Delta H=\\Delta U+\\Delta n_gRT$ ดังนั้น $\\Delta U=\\Delta H-\\Delta n_gRT=-92.4-(-2)(8.314)(298)/1000=-87.44 \\mathrm{kJ}$\n\nค่าของ $\\Delta U$ ติดลบน้อยกว่า $\\Delta H$ เพราะจำนวนโมลแก๊สลดลง",
+      "misconception": "นับ $\\Delta n_g$ เป็นจำนวนโมลรวม หรือใช้ R หน่วย J ร่วมกับเอนทัลปีหน่วย kJ โดยไม่แปลง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "answer": {
+        "value": -87.44,
+        "unit": "kJ",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -87.44
+      }
+    },
+    {
+      "id": "THM-108",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "advanced-thermodynamic-relations",
+      "subtopic": "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายความหมายของกฎของเคียร์ชฮอฟฟ์ และระบุว่าเมื่อใดใช้รูป $\\Delta H(T_2)approxDelta H(T_1)+\\Delta C_P(T_2-T_1)$ ได้",
+      "explanation": "กฎของเคียร์ชฮอฟฟ์บอกว่าอัตราการเปลี่ยน $\\Delta H$ ของปฏิกิริยาตามอุณหภูมิที่ความดันคงที่เท่ากับ $\\Delta C_P$ ของผลิตภัณฑ์ลบสารตั้งต้น รูปประมาณเชิงเส้นใช้เมื่อช่วงอุณหภูมิไม่กว้าง ไม่มีการเปลี่ยนสถานะ และถือว่า $\\Delta C_P$ คงที่ได้ พร้อมรักษาหน่วยของ J กับ kJ ให้สอดคล้อง",
+      "misconception": "คิดว่า $\\Delta H$ ไม่ขึ้นกับอุณหภูมิ หรือใช้ $C_P$ ของสารชนิดเดียวแทนผลต่างของทั้งปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "answer": {
+        "value": "อัตราการเปลี่ยนเอนทัลปีปฏิกิริยาตามอุณหภูมิเท่ากับผลต่างความจุความร้อนของผลิตภัณฑ์และสารตั้งต้น; ใช้รูปเชิงเส้นเมื่อ ΔCP คงที่โดยประมาณและไม่มีการเปลี่ยนสถานะ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-109",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "advanced-thermodynamic-relations",
+      "subtopic": "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ปฏิกิริยาหนึ่งมี $\\Delta H(298 \\mathrm{K})=-85.0 \\mathrm{kJ\\,mol^{-1}}$ และ $\\Delta C_P=-45.0 \\mathrm{J\\,mol^{-1}K^{-1}}$ ซึ่งถือว่าคงที่ จงประมาณ $\\Delta H$ ที่ 500 K พร้อมแปลความหมายของเครื่องหมาย",
+      "explanation": "ใช้รูปประมาณของกฎเคียร์ชฮอฟฟ์: $\\Delta T=500-298=202 \\mathrm{K}$ และ $\\Delta C_PDelta T=(-45.0)(202)=-9090 \\mathrm{J\\,mol^{-1}}=-9.09 \\mathrm{kJ\\,mol^{-1}}$ ดังนั้น $\\Delta H(500)=-85.0-9.09=-94.09 \\mathrm{kJ\\,mol^{-1}}$ หรือ $-94.1 \\mathrm{kJ\\,mol^{-1}}$ ตามเลขนัยสำคัญ ค่าเป็นลบมากขึ้นเพราะผลิตภัณฑ์มีความจุความร้อนรวมน้อยกว่าสารตั้งต้นตาม $\\Delta C_P<0$\n\nเกณฑ์ตรวจคำตอบ: ต้องแสดง $\\Delta T$, แปลง J เป็น kJ, บวก correction พร้อมเครื่องหมาย และอธิบายแนวโน้มได้",
+      "misconception": "บวก 45×202 เป็นค่าบวก หรือลืมแปลง J เป็น kJ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "answer": {
+        "value": "-94.1 kJ mol^-1; ที่ 500 K ปฏิกิริยาคายความร้อนมากขึ้นตามแบบจำลอง ΔCP คงที่",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-110",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "advanced-thermodynamic-relations",
+      "subtopic": "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "การละลายสารประกอบไอออนิก X มีพลังงานแยกแลตทิซ $+780 \\mathrm{kJ\\,mol^{-1}}$ และผลรวมพลังงานไฮเดรชัน $-805 \\mathrm{kJ\\,mol^{-1}}$ จงทำ energy ledger และทำนายการเปลี่ยนอุณหภูมิของสารละลายในแคลอริมิเตอร์ฉนวน",
+      "explanation": "ledger ขั้นที่ 1 แยกผลึก: $+780 \\mathrm{kJ\\,mol^{-1}}$ เพราะต้องใส่พลังงานเพื่อเอาชนะแรงยึดเหนี่ยว ขั้นที่ 2 ไฮเดรตไอออน: $-805 \\mathrm{kJ\\,mol^{-1}}$ เพราะเกิดแรงยึดเหนี่ยวไอออน–ไดโพล รวม $\\Delta H_{sol}=780-805=-25 \\mathrm{kJ\\,mol^{-1}}$ ระบบจึงคายความร้อน และภายใต้สมมติฐานฉนวน ความร้อนนั้นเข้าสู่สารละลายทำให้อุณหภูมิสูงขึ้น\n\nเกณฑ์ตรวจคำตอบ: ต้องแยกสองขั้น ระบุเครื่องหมาย รวมได้ $-25$ และเชื่อม $q_{system}<0$ กับ $q_{surroundings}>0$",
+      "misconception": "สรุปว่าแยกผลึกคายความร้อน หรือทำนายว่าอุณหภูมิลดลงทั้งที่ผลรวมเป็นลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "answer": {
+        "value": "ΔHsol = -25 kJ mol^-1 เป็นการคายความร้อน สารละลายจึงมีอุณหภูมิสูงขึ้นในแบบจำลองฉนวน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-111",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermodynamic-processes-pv",
+      "subtopic": "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.4,
+      "stem": "สำหรับระบบปิดที่มีเฉพาะงานความดัน–ปริมาตร กระบวนการปริมาตรคงที่มีผลใด",
+      "explanation": "เมื่อ $\\Delta V=0$ จะได้ $w=-P_{ext}\\Delta V=0$ จากกฎข้อที่หนึ่งจึงมี $\\Delta U=q_v$ ความร้อนที่วัดที่ปริมาตรคงที่ไม่ต้องหักงานขยายตัว",
+      "misconception": "คิดว่าปริมาตรคงที่ทำให้อุณหภูมิหรือความร้อนเป็นศูนย์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "choices": [
+        "$w=0$ และ $q_v=\\Delta U$",
+        "$q=0$ และ $w=\\Delta U$",
+        "$\\Delta U=0$ เสมอ",
+        "$q_v=\\Delta H$ เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-112",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermodynamic-processes-pv",
+      "subtopic": "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "แก๊สอุดมคติขยายตัวแบบอุณหภูมิคงที่ ข้อใดถูกต้อง",
+      "explanation": "พลังงานภายในและเอนทัลปีของแก๊สอุดมคติขึ้นกับอุณหภูมิเท่านั้น เมื่อ $\\Delta T=0$ จึง $\\Delta U=\\Delta H=0$ และกฎข้อที่หนึ่งให้ $q=-w$ ไม่ได้หมายความว่า $q$ กับ $w$ แยกกันเป็นศูนย์",
+      "misconception": "เห็นอุณหภูมิคงที่แล้วสรุปว่าไม่มีการถ่ายเทพลังงานทุกชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "choices": [
+        "$\\Delta U=0$ และ $q=-w$",
+        "$q=0$ และ $\\Delta U=w$",
+        "$w=0$ เพราะ $T$ คงที่",
+        "$\\Delta H=q+w$ และต้องเป็นบวก"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-113",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermodynamic-processes-pv",
+      "subtopic": "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.8,
+      "stem": "คำว่า adiabatic กำหนดเงื่อนไขใดโดยตรง",
+      "explanation": "adiabatic หมายถึงไม่มีความร้อนถ่ายผ่านขอบเขต จึงกำหนด $q=0$ โดยตรง อุณหภูมิยังเปลี่ยนได้เพราะงานเปลี่ยนพลังงานภายใน และกระบวนการไม่จำเป็นต้องผันกลับได้",
+      "misconception": "ตีความ adiabatic ว่าอุณหภูมิคงที่หรือผันกลับได้เสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "choices": [
+        "$q=0$",
+        "$\\Delta T=0$",
+        "$w=0$",
+        "$\\Delta U=0$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-114",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermodynamic-processes-pv",
+      "subtopic": "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "แก๊สอุดมคติขยายอิสระเข้าสู่สูญญากาศในภาชนะฉนวนแข็ง ข้อใดสรุปถูกต้อง",
+      "explanation": "สูญญากาศให้ $P_{ext}=0$ จึง $w=0$ และผนังฉนวนให้ $q=0$ ดังนั้น $\\Delta U=0$ สำหรับแก๊สอุดมคติ $U$ ขึ้นกับ $T$ เท่านั้น จึง $\\Delta T=0$ กระบวนการนี้ยังผันกลับไม่ได้เพราะเกิดจากความต่างความดันจำกัด",
+      "misconception": "คิดว่าการขยายทุกชนิดต้องมีงานลบ หรือคิดว่าไม่มี q และ w แล้วกระบวนการต้องผันกลับได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "choices": [
+        "$q=w=\\Delta U=\\Delta T=0$ แต่กระบวนการผันกลับไม่ได้",
+        "$q=0$ แต่ $w<0$ และ $T$ ลดลง",
+        "$w=0$ แต่ $q>0$ และ $T$ สูงขึ้น",
+        "$q=w=0$ จึงเป็นกระบวนการผันกลับได้"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-115",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermodynamic-processes-pv",
+      "subtopic": "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.2,
+      "stem": "แก๊สขยายจากสภาวะต้นไปสภาวะปลายเดียวกัน เปรียบเทียบเส้นทางผันกลับได้กับผันกลับไม่ได้ ข้อใดถูกต้อง",
+      "explanation": "สำหรับการขยาย เส้นทางผันกลับได้รักษาความดันต้านให้ต่างจากความดันระบบเพียงเล็กน้อยตลอดทาง จึงให้ขนาดงานที่ระบบทำต่อสิ่งแวดล้อมมากที่สุด ค่า $w$ ตามข้อตกลงทางเคมีจึงติดลบมากกว่า ขณะที่ $\\Delta U$ เท่ากันเพราะต้นและปลายเหมือนกัน",
+      "misconception": "คิดว่างานเป็นฟังก์ชันสภาวะจึงต้องเท่ากันทุกเส้นทาง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "choices": [
+        "$|w_{rev}|>|w_{irrev}|$ และ $\\Delta U$ เท่ากัน",
+        "$|w_{rev}|<|w_{irrev}|$ และ $\\Delta U$ ต่างกัน",
+        "$w$ เท่ากันเพราะต้นและปลายเหมือนกัน",
+        "$\\Delta U_{rev}=0$ แต่ $\\Delta U_{irrev}\\ne0$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "THM-116",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermodynamic-processes-pv",
+      "subtopic": "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 5.3,
+      "stem": "แก๊สอุดมคติ $1.00 \\mathrm{mol}$ ที่ 298 K ขยายแบบผันกลับได้และอุณหภูมิคงที่จาก $V_i$ เป็น $2V_i$ จงหางานในหน่วย kJ ใช้ $R=8.314 \\mathrm{J\\,mol^{-1}K^{-1}}$",
+      "explanation": "$w_{rev}=-nRT\\ln(V_f/V_i)=-(1.00)(8.314)(298)\\ln 2=-1717 \\mathrm{J}=-1.72 \\mathrm{kJ}$\n\nเครื่องหมายลบหมายถึงระบบถ่ายพลังงานออกเป็นงาน และเพราะ $\\Delta U=0$ ระบบต้องดูดความร้อน $q=+1.72 \\mathrm{kJ}$",
+      "misconception": "ใช้ log ฐานสิบแทน ln หรือรายงานงานขยายเป็นบวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "answer": {
+        "value": -1.72,
+        "unit": "kJ",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "literal",
+        "value": -1.72
+      }
+    },
+    {
+      "id": "THM-117",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermodynamic-processes-pv",
+      "subtopic": "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.9,
+      "stem": "แก๊สอุดมคติอะตอมเดี่ยวที่ 400 K ขยายแบบอะเดียแบติกผันกลับได้จนปริมาตรเป็นสองเท่า จงหาอุณหภูมิปลาย ใช้ $\\gamma=5/3$",
+      "explanation": "ใช้ $TV^{\\gamma-1}=constant$ จึง $T_2=T_1(V_1/V_2)^{\\gamma-1}=400(1/2)^{2/3}=251.98 \\mathrm{K}$ หรือประมาณ $252 \\mathrm{K}$\n\nอุณหภูมิลดลงเพราะ $q=0$ และระบบทำงานออก ทำให้พลังงานภายในลดลง",
+      "misconception": "ใช้เลขชี้กำลัง $\\gamma$ แทน $\\gamma-1$ หรือทำนายว่าอุณหภูมิคงที่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "answer": {
+        "value": 252,
+        "unit": "K",
+        "tolerance": 1
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 252
+      }
+    },
+    {
+      "id": "THM-118",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermodynamic-processes-pv",
+      "subtopic": "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายจากกราฟ $P$–$V$ ว่าทำไมงานของกระบวนการผันกลับได้และผันกลับไม่ได้จึงต่างกัน แม้สภาวะต้นและปลายเหมือนกัน",
+      "explanation": "งานขยายมีค่า $w=-\\int P_{ext},dV$ จึงเท่ากับลบของพื้นที่ใต้เส้นทาง เส้นทางต่างกันให้ $P_{ext}$ ในแต่ละปริมาตรต่างกันและพื้นที่ต่างกัน จึงได้งานต่างกัน ส่วน $\\Delta U$ ขึ้นกับสภาวะต้นและปลายเท่านั้นจึงเท่ากัน ความร้อนต้องปรับตาม $\\Delta U=q+w$",
+      "misconception": "สรุปว่าพื้นที่ขึ้นกับจุดต้นปลายเท่านั้น หรือคิดว่า $\\Delta U$ ต่างเพราะงานต่าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "answer": {
+        "value": "งานเป็นลบของพื้นที่ใต้เส้น Pext–V จึงขึ้นกับเส้นทาง แต่ ΔU เป็นฟังก์ชันสภาวะจึงเท่ากันเมื่อจุดต้นและปลายเหมือนกัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-119",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermodynamic-processes-pv",
+      "subtopic": "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "แก๊สอุดมคติอะตอมเดี่ยว $2.00 \\mathrm{mol}$ ถูกให้ความร้อนที่ปริมาตรคงที่จาก 300 เป็น 450 K แล้วขยายแบบผันกลับได้และอุณหภูมิคงที่ที่ 450 K จนปริมาตรเป็นสองเท่า จงหา $q,w,\\Delta U$ ของแต่ละช่วงและรวม ใช้ $C_{V,m}=3R/2$ และ $R=8.314 \\mathrm{J\\,mol^{-1}K^{-1}}$",
+      "explanation": "ช่วง 1 ปริมาตรคงที่: $w_1=0$ และ $\\Delta U_1=nC_VDelta T=(2.00)(3R/2)(150)=3741 \\mathrm{J}=3.74 \\mathrm{kJ}$ จึง $q_1=+3.74 \\mathrm{kJ}$ ช่วง 2 อุณหภูมิคงที่: $\\Delta U_2=0$ และ $w_2=-nRT\\ln2=-(2.00)(8.314)(450)\\ln2=-5187 \\mathrm{J}=-5.19 \\mathrm{kJ}$ จึง $q_2=+5.19 \\mathrm{kJ}$ รวม $q=8.93 \\mathrm{kJ}, w=-5.19 \\mathrm{kJ}, \\Delta U=3.74 \\mathrm{kJ}$ ตรวจได้จาก $q+w=8.93-5.19=3.74 \\mathrm{kJ}$\n\nเกณฑ์ตรวจคำตอบ: ต้องแยกสองช่วง ใช้ $C_V$ ในช่วงแรก ใช้ ln ในช่วงสอง และตรวจผลรวมด้วยกฎข้อที่หนึ่ง",
+      "misconception": "รวมสองช่วงด้วยสูตรเดียว หรือให้ $q_2=0$ เพราะอุณหภูมิคงที่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "answer": {
+        "value": "ช่วง 1: q=+3.74 kJ, w=0, ΔU=+3.74 kJ; ช่วง 2: q=+5.19 kJ, w=-5.19 kJ, ΔU=0; รวม q=+8.93 kJ, w=-5.19 kJ, ΔU=+3.74 kJ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "THM-120",
+      "unit_id": "thermochemistry",
+      "topic": "เทอร์โมเคมี",
+      "blueprint_subtopic_id": "thermodynamic-processes-pv",
+      "subtopic": "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V",
+      "tracks": [
+        "core",
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "แก๊สอุดมคติ $1.00 \\mathrm{mol}$ ที่ 300 K ขยายอุณหภูมิคงที่จาก 10.0 เป็น 20.0 L เปรียบเทียบ (ก) ผันกลับได้ และ (ข) ผันกลับไม่ได้ต้าน $P_{ext}$ คงที่เท่ากับความดันปลาย จงหา $w$ และ $q$ ของทั้งสองเส้นทาง ใช้ $R=8.314 \\mathrm{J\\,mol^{-1}K^{-1}}$ และ $1 \\mathrm{L\\,atm}=101.325 \\mathrm{J}$",
+      "explanation": "(ก) $w_{rev}=-nRT\\ln(20.0/10.0)=-(1)(8.314)(300)\\ln2=-1729 \\mathrm{J}=-1.73 \\mathrm{kJ}$ ดังนั้น $q_{rev}=+1.73 \\mathrm{kJ}$ เพราะ $\\Delta U=0$ (ข) ความดันปลาย $P_f=nRT/V_f=(1)(0.082057)(300)/20.0=1.231 \\mathrm{atm}$ จึง $w_{irrev}=-P_{ext}\\Delta V=-(1.231)(10.0)=-12.31 \\mathrm{L\\,atm}=-1248 \\mathrm{J}=-1.25 \\mathrm{kJ}$ และ $q_{irrev}=+1.25 \\mathrm{kJ}$ เส้นทางผันกลับได้มี $|w|$ มากกว่า แต่ทั้งสองมี $\\Delta U=0$\n\nเกณฑ์ตรวจคำตอบ: ต้องคำนวณ $P_f$, ใช้สมการงานคนละแบบ แปลงหน่วย และให้ $q=-w$ ของแต่ละเส้นทาง",
+      "misconception": "ใช้ $-nRT\\ln(V_f/V_i)$ กับเส้นทางผันกลับไม่ได้ หรือคิดว่า q เท่ากันเพราะจุดต้นปลายเหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจนิยาม เครื่องหมาย เงื่อนไขสมการ หน่วย ตัวเลข และสมดุลพลังงานย้อนกลับแล้ว; เจ้าของยืนยันสิทธิ์เผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
+      },
+      "answer": {
+        "value": "ผันกลับได้: w=-1.73 kJ, q=+1.73 kJ; ผันกลับไม่ได้ที่ Pext=1.231 atm: w=-1.25 kJ, q=+1.25 kJ",
+        "unit": ""
+      }
+    }
+  ]
+}

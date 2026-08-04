@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.452Z",
+  "pass": true,
+  "lesson_id": "30-matter-classification-properties",
+  "summary": {
+    "sections": 14,
+    "concepts_passed": 14,
+    "concepts_total": 14,
+    "original_visuals": 3,
+    "classification_logic_checks": 6,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "system_boundary",
+      "pass": true
+    },
+    {
+      "id": "classification_tree",
+      "pass": true
+    },
+    {
+      "id": "elements_compounds",
+      "pass": true
+    },
+    {
+      "id": "mixtures",
+      "pass": true
+    },
+    {
+      "id": "dispersion_classes",
+      "pass": true
+    },
+    {
+      "id": "physical_chemical_properties",
+      "pass": true
+    },
+    {
+      "id": "extensive_intensive",
+      "pass": true
+    },
+    {
+      "id": "physical_chemical_changes",
+      "pass": true
+    },
+    {
+      "id": "separation_methods",
+      "pass": true
+    },
+    {
+      "id": "phase_component",
+      "pass": true
+    },
+    {
+      "id": "density_evidence",
+      "pass": true
+    },
+    {
+      "id": "mass_conservation",
+      "pass": true
+    },
+    {
+      "id": "workflow",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "classification_checks": {
+    "salt_water": "homogeneous_mixture",
+    "sodium_chloride": "compound",
+    "chlorine_gas": "element",
+    "ice_liquid_water_components": 1,
+    "ice_liquid_water_phases": 2,
+    "doubled_homogeneous_sample_density_factor": 1
+  },
+  "errors": []
+}

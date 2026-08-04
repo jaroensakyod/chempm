@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">พลังงานอิสระกับองค์ประกอบของระบบและสมดุล</title>
+  <desc id="desc">กราฟพลังงานอิสระมีค่าต่ำสุดที่สมดุลและแสดงทิศทางเมื่อคิวต่ำหรือสูงกว่าค่าคงที่สมดุล</desc>
+  <rect width="1200" height="680" fill="#FFFEFA"/>
+  <text x="70" y="68" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="40" font-weight="700">ระบบเคลื่อนไปหาค่า G ต่ำสุด</text>
+  <text x="70" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">องค์ประกอบเปลี่ยนจน ΔG = 0 และ Q = K</text>
+
+  <line x1="150" y1="560" x2="1080" y2="560" stroke="#203B4D" stroke-width="5"/>
+  <line x1="150" y1="560" x2="150" y2="155" stroke="#203B4D" stroke-width="5"/>
+  <path d="M1080 560 L1050 542 L1050 578 Z" fill="#203B4D"/>
+  <path d="M150 155 L132 185 L168 185 Z" fill="#203B4D"/>
+  <text x="615" y="630" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="29">องค์ประกอบหรือความคืบหน้าของปฏิกิริยา</text>
+  <text x="80" y="360" transform="rotate(-90 80 360)" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="32">G</text>
+
+  <path d="M220 235 C390 300 405 500 615 505 C825 500 840 300 1010 235" fill="none" stroke="#C86543" stroke-width="10"/>
+  <circle cx="615" cy="505" r="15" fill="#203B4D"/>
+  <line x1="615" y1="505" x2="615" y2="560" stroke="#DDB75F" stroke-width="4" stroke-dasharray="10 9"/>
+  <text x="615" y="470" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="29" font-weight="700">สมดุล</text>
+  <text x="615" y="535" text-anchor="middle" fill="#6D7478" font-family="Cambria Math, serif" font-size="24">Q = K, ΔG = 0</text>
+
+  <path d="M300 330 C370 375 430 420 510 465" fill="none" stroke="#203B4D" stroke-width="6"/>
+  <path d="M510 465 L478 458 L494 431 Z" fill="#203B4D"/>
+  <text x="300" y="245" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="28" font-weight="700">Q &lt; K</text>
+  <text x="300" y="282" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="24">เดินหน้า, ΔG &lt; 0</text>
+
+  <path d="M930 330 C860 375 800 420 720 465" fill="none" stroke="#203B4D" stroke-width="6"/>
+  <path d="M720 465 L736 431 L752 458 Z" fill="#203B4D"/>
+  <text x="930" y="245" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="28" font-weight="700">Q &gt; K</text>
+  <text x="930" y="282" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="24">ย้อนกลับ, ΔG ของทิศหน้า &gt; 0</text>
+</svg>

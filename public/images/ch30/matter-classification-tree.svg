@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">ผังตัดสินใจจำแนกสสาร</title>
+  <desc id="desc">จำแนกตัวอย่างจากองค์ประกอบ การแยกทางกายภาพ และการสลายทางเคมีเป็นสารผสม ธาตุ หรือสารประกอบ</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">จำแนกสสารด้วยคำถาม ไม่ใช่ด้วยหน้าตา</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">องค์ประกอบ → การแยกทางกายภาพ → การสลายทางเคมี</text>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle">
+    <rect x="430" y="145" width="340" height="85" rx="9" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/><text x="600" y="198" fill="#203B4D" font-size="28" font-weight="700">ตัวอย่างสสาร</text>
+    <rect x="385" y="285" width="430" height="85" rx="9" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/><text x="600" y="338" fill="#203B4D" font-size="26" font-weight="700">แยกองค์ประกอบด้วยวิธีกายภาพได้?</text>
+    <rect x="90" y="455" width="300" height="90" rx="9" fill="#DDE8E6" stroke="#203B4D" stroke-width="4"/><text x="240" y="492" fill="#203B4D" font-size="26" font-weight="700">สารผสม</text><text x="240" y="528" fill="#203B4D" font-size="21">เนื้อเดียว / เนื้อผสม</text>
+    <rect x="470" y="455" width="300" height="90" rx="9" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/><text x="620" y="492" fill="#203B4D" font-size="25" font-weight="700">สลายทางเคมีได้?</text><text x="620" y="528" fill="#6D7478" font-size="20">พิจารณาสารบริสุทธิ์</text>
+    <rect x="830" y="430" width="270" height="75" rx="9" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/><text x="965" y="478" fill="#203B4D" font-size="27" font-weight="700">สารประกอบ</text>
+    <rect x="830" y="545" width="270" height="75" rx="9" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/><text x="965" y="593" fill="#203B4D" font-size="27" font-weight="700">ธาตุ</text>
+  </g>
+  <g stroke="#C86543" stroke-width="7" fill="none"><path d="M600 230 L600 285"/><path d="M385 327 L240 327 L240 455"/><path d="M600 370 L620 455"/><path d="M770 485 L830 467"/><path d="M770 520 L830 580"/></g>
+  <g fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="22" font-weight="700"><text x="275" y="315">ได้</text><text x="625" y="410">ไม่ได้</text><text x="790" y="455">ได้</text><text x="790" y="575">ไม่ได้</text></g>
+</svg>

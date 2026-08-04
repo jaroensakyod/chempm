@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:29:10.174Z",
+  "pass": true,
+  "scope_locked": true,
+  "summary": {
+    "chapters": 24,
+    "sections": 174,
+    "appendices": 5,
+    "volumes": 4,
+    "final_pdfs_planned": 8,
+    "chapter_status": {
+      "covered": 13,
+      "partial": 11,
+      "missing": 0
+    },
+    "appendix_status": {
+      "covered": 5,
+      "partial": 0,
+      "missing": 0
+    },
+    "mapped_lesson_files": 31,
+    "actionable_gap_groups": 20,
+    "reference_asset_direct_reuse_allowed": false
+  },
+  "priority_queue": [
+    {
+      "priority": 1,
+      "chapter": 16,
+      "task": "สร้าง proof ของ Thermodynamics II ในบริบทเล่ม 3"
+    },
+    {
+      "priority": 2,
+      "chapter": 19,
+      "task": "สร้างคลังโจทย์ VBT/MO และตรวจบทเรียนรอบสอง"
+    },
+    {
+      "priority": 3,
+      "chapter": 4,
+      "task": "สร้างคลังโจทย์ปฏิกิริยาในน้ำและตรวจ proof เล่ม 1"
+    },
+    {
+      "priority": 4,
+      "chapter": 2,
+      "task": "สร้างคลังโจทย์การเรียกชื่อสารและตรวจศัพท์ใน proof เล่ม 1"
+    },
+    {
+      "priority": 5,
+      "chapter": 15,
+      "task": "สร้างคลังโจทย์สมดุลสารละลายขั้นสูงและตรวจ proof เล่ม 3"
+    },
+    {
+      "priority": 6,
+      "chapter": 18,
+      "task": "สร้างคลังโจทย์ Main Group และตรวจบทเรียนรอบสอง"
+    },
+    {
+      "priority": 7,
+      "chapter": 20,
+      "task": "สร้างคลังโจทย์โลหะแทรนซิชัน/Band theory และตรวจบทเรียนรอบสอง"
+    },
+    {
+      "priority": 8,
+      "chapter": 10,
+      "task": "สร้างคลังโจทย์ผลึกศาสตร์/X-ray และตรวจบทเรียนรอบสอง"
+    },
+    {
+      "priority": 9,
+      "chapter": 24,
+      "task": "สร้างคลังโจทย์สเตอริโอเคมีชีวโมเลกุลและตรวจบทเรียนรอบสอง"
+    },
+    {
+      "priority": 10,
+      "chapter": 1,
+      "task": "สร้างคลังโจทย์การจำแนกสสารและตรวจบทเรียนรอบสอง"
+    },
+    {
+      "priority": 11,
+      "chapter": 7,
+      "task": "สร้างคลังโจทย์คลื่น/ควอนตัมและตรวจบทเรียนรอบสอง"
+    }
+  ],
+  "evidence_checks": [
+    {
+      "id": "thermodynamics_ii",
+      "label": "เอนโทรปีและพลังงานอิสระกิบส์",
+      "expected_status": "partial",
+      "pattern_hits": [
+        true,
+        true
+      ],
+      "all_patterns_present": true
+    },
+    {
+      "id": "advanced_bonding",
+      "label": "VBT และ Molecular Orbital",
+      "expected_status": "partial",
+      "pattern_hits": [
+        true,
+        true
+      ],
+      "all_patterns_present": true
+    },
+    {
+      "id": "aqueous_ionic_equations",
+      "label": "สมการไอออนิกสุทธิและกฎการละลาย",
+      "expected_status": "partial",
+      "pattern_hits": [
+        true,
+        true
+      ],
+      "all_patterns_present": true
+    },
+    {
+      "id": "xray_crystallography",
+      "label": "ผลึกศาสตร์รังสีเอกซ์และกฎของ Bragg",
+      "expected_status": "partial",
+      "pattern_hits": [
+        false,
+        true
+      ],
+      "all_patterns_present": false
+    },
+    {
+      "id": "main_group_13_16",
+      "label": "ปฏิกิริยา Main Group หมู่ 13-16",
+      "expected_status": "partial",
+      "pattern_hits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "all_patterns_present": true
+    },
+    {
+      "id": "biochemical_projections",
+      "label": "Fischer และ Haworth projections",
+      "expected_status": "partial",
+      "pattern_hits": [
+        true,
+        true
+      ],
+      "all_patterns_present": true
+    }
+  ],
+  "rights_gate": {
+    "reference_license": "CC BY-NC-ND 4.0",
+    "direct_copy_of_reference_text_tables_or_images": "blocked_without_separate_commercial_permission",
+    "approved_workflow": "original_text_original_questions_original_tables_original_visuals"
+  },
+  "errors": [],
+  "warnings": []
+}

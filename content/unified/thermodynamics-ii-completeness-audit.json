@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.161Z",
+  "pass": true,
+  "lesson_id": "21-thermodynamics-ii",
+  "summary": {
+    "sections": 16,
+    "concepts_passed": 11,
+    "concepts_total": 11,
+    "original_visuals": 3,
+    "numeric_examples_recomputed": 5,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "microstates",
+      "pass": true
+    },
+    {
+      "id": "second_law",
+      "pass": true
+    },
+    {
+      "id": "third_law",
+      "pass": true
+    },
+    {
+      "id": "standard_reaction_entropy",
+      "pass": true
+    },
+    {
+      "id": "gibbs_energy",
+      "pass": true
+    },
+    {
+      "id": "nonstandard_gibbs",
+      "pass": true
+    },
+    {
+      "id": "equilibrium_constant",
+      "pass": true
+    },
+    {
+      "id": "temperature_crossover",
+      "pass": true
+    },
+    {
+      "id": "ideal_gas_entropy",
+      "pass": true
+    },
+    {
+      "id": "entropy_generation",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "calculations": {
+    "ice_fusion_entropy_j_mol_k": 22.00256269449021,
+    "ammonia_reaction_entropy_j_mol_k": -197.9999999999999,
+    "ammonia_reaction_gibbs_kj_mol": -33.196,
+    "ln_k_from_minus_5_71_kj": 2.3046757066999466,
+    "k_from_minus_5_71_kj": 10.020928005624263
+  },
+  "errors": []
+}

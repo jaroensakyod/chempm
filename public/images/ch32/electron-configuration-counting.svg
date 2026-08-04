@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">แผนการนับออร์บิทัล spin orbital และจำนวนอิเล็กตรอนสูงสุด</title>
+  <desc id="desc">เลขควอนตัมแอลกำหนดจำนวนออร์บิทัลสองแอลบวกหนึ่ง และแต่ละออร์บิทัลรับอิเล็กตรอนได้สองตัว</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">นับเป็นชั้น: subshell → orbital → spin orbital</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">อย่าสับสนจำนวนกล่องกับจำนวนอิเล็กตรอน</text>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle">
+    <g fill="#F8F5EE" stroke="#203B4D" stroke-width="4"><rect x="80" y="185" width="230" height="330" rx="10"/><rect x="350" y="185" width="230" height="330" rx="10"/><rect x="620" y="185" width="230" height="330" rx="10"/><rect x="890" y="185" width="230" height="330" rx="10"/></g>
+    <g fill="#C86543" font-size="35" font-weight="700"><text x="195" y="245">s</text><text x="465" y="245">p</text><text x="735" y="245">d</text><text x="1005" y="245">f</text></g>
+    <g fill="#203B4D" font-size="24"><text x="195" y="300">ℓ = 0</text><text x="465" y="300">ℓ = 1</text><text x="735" y="300">ℓ = 2</text><text x="1005" y="300">ℓ = 3</text><text x="195" y="360">1 orbital</text><text x="465" y="360">3 orbitals</text><text x="735" y="360">5 orbitals</text><text x="1005" y="360">7 orbitals</text><text x="195" y="420">2 spin orbitals</text><text x="465" y="420">6 spin orbitals</text><text x="735" y="420">10 spin orbitals</text><text x="1005" y="420">14 spin orbitals</text></g>
+    <g fill="#2E776D" font-size="27" font-weight="700"><text x="195" y="475">สูงสุด 2 e⁻</text><text x="465" y="475">สูงสุด 6 e⁻</text><text x="735" y="475">สูงสุด 10 e⁻</text><text x="1005" y="475">สูงสุด 14 e⁻</text></g>
+  </g>
+  <rect x="245" y="565" width="710" height="65" rx="8" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="600" y="608" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="32" font-weight="700">orbitals = 2ℓ + 1 • max e⁻ = 2(2ℓ + 1)</text>
+</svg>

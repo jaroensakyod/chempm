@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">แนวโน้มกรดเบสของออกไซด์ในพีบล็อก</title>
+  <desc id="desc">แสดงออกไซด์คาบสามเปลี่ยนจากเบสผ่าน amphoteric ไปเป็นกรดเมื่อเลื่อนไปทางขวา</desc>
+  <rect width="1200" height="680" fill="#FFFEFA"/>
+  <text x="60" y="68" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">ออกไซด์คาบ 3: basic → amphoteric → acidic</text>
+  <text x="60" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ความเป็นโคเวเลนต์และเลขออกซิเดชันสูงขึ้นทำให้ความเป็นกรดเด่นขึ้น</text>
+
+  <path d="M120 540 H1080" stroke="#C86543" stroke-width="9"/>
+  <path d="M1080 540 L1045 518 L1045 562 Z" fill="#C86543"/>
+  <text x="600" y="605" text-anchor="middle" fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="26" font-weight="700">ความเป็นกรดของออกไซด์เพิ่ม</text>
+
+  <g font-family="Cambria Math, serif" font-size="25" font-weight="700">
+    <rect x="105" y="205" width="135" height="240" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/><text x="172" y="300" text-anchor="middle" fill="#203B4D">Na₂O</text><text x="172" y="350" text-anchor="middle" fill="#6D7478">basic</text>
+    <rect x="250" y="205" width="135" height="240" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/><text x="317" y="300" text-anchor="middle" fill="#203B4D">MgO</text><text x="317" y="350" text-anchor="middle" fill="#6D7478">basic</text>
+    <rect x="395" y="205" width="135" height="240" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/><text x="462" y="300" text-anchor="middle" fill="#203B4D">Al₂O₃</text><text x="462" y="350" text-anchor="middle" fill="#6D7478">amphoteric</text>
+    <rect x="540" y="205" width="135" height="240" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/><text x="607" y="300" text-anchor="middle" fill="#203B4D">SiO₂</text><text x="607" y="350" text-anchor="middle" fill="#6D7478">acidic</text>
+    <rect x="685" y="205" width="135" height="240" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/><text x="752" y="300" text-anchor="middle" fill="#203B4D">P₄O₁₀</text><text x="752" y="350" text-anchor="middle" fill="#6D7478">acidic</text>
+    <rect x="830" y="205" width="135" height="240" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/><text x="897" y="300" text-anchor="middle" fill="#203B4D">SO₃</text><text x="897" y="350" text-anchor="middle" fill="#6D7478">acidic</text>
+    <rect x="975" y="205" width="135" height="240" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/><text x="1042" y="300" text-anchor="middle" fill="#203B4D">Cl₂O₇</text><text x="1042" y="350" text-anchor="middle" fill="#6D7478">acidic</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">ตารางเปรียบเทียบโครงสร้างลูกบาศก์พื้นฐาน</title>
+  <desc id="desc">เปรียบเทียบ simple cubic body-centered cubic และ face-centered cubic ด้วยจำนวนอะตอม เลขโคออร์ดิเนชัน และแนวสัมผัส</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">SC, BCC, FCC ต่างกันที่ตำแหน่งและแนวสัมผัส</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ค่า Z ไม่ใช่ coordination number และ packing efficiency ไม่ใช่ความหนาแน่น</text>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle">
+    <g fill="#F8F5EE" stroke="#203B4D" stroke-width="4"><rect x="70" y="170" width="315" height="370" rx="10"/><rect x="442" y="170" width="315" height="370" rx="10"/><rect x="815" y="170" width="315" height="370" rx="10"/></g>
+    <g fill="#203B4D" font-size="32" font-weight="700"><text x="227" y="225">SC</text><text x="599" y="225">BCC</text><text x="972" y="225">FCC</text></g>
+    <g fill="none" stroke="#203B4D" stroke-width="5"><rect x="142" y="265" width="170" height="155"/><rect x="514" y="265" width="170" height="155"/><rect x="887" y="265" width="170" height="155"/></g>
+    <g fill="#C86543" stroke="#203B4D" stroke-width="3">
+      <circle cx="142" cy="265" r="17"/><circle cx="312" cy="265" r="17"/><circle cx="142" cy="420" r="17"/><circle cx="312" cy="420" r="17"/>
+      <circle cx="514" cy="265" r="17"/><circle cx="684" cy="265" r="17"/><circle cx="514" cy="420" r="17"/><circle cx="684" cy="420" r="17"/><circle cx="599" cy="342" r="24"/>
+      <circle cx="887" cy="265" r="17"/><circle cx="1057" cy="265" r="17"/><circle cx="887" cy="420" r="17"/><circle cx="1057" cy="420" r="17"/><circle cx="972" cy="265" r="22"/><circle cx="972" cy="420" r="22"/><circle cx="887" cy="342" r="22"/><circle cx="1057" cy="342" r="22"/>
+    </g>
+    <g fill="#203B4D" font-size="23"><text x="227" y="470">Z = 1 • CN = 6</text><text x="227" y="505">สัมผัสตามขอบ</text><text x="599" y="470">Z = 2 • CN = 8</text><text x="599" y="505">สัมผัสตาม body diagonal</text><text x="972" y="470">Z = 4 • CN = 12</text><text x="972" y="505">สัมผัสตาม face diagonal</text></g>
+  </g>
+  <g stroke="#C86543" stroke-width="7"><path d="M142 445 L312 445"/><path d="M514 420 L684 265"/><path d="M887 420 L1057 265"/></g>
+  <text x="600" y="615" text-anchor="middle" fill="#C86543" font-family="Cambria Math, Leelawadee UI, sans-serif" font-size="29" font-weight="700">SC: a=2r  BCC: √3a=4r  FCC: √2a=4r</text>
+</svg>

@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T08:02:07.761Z",
+  "unit_id": "thermochemistry",
+  "summary": {
+    "pass": true,
+    "checks_passed": 20,
+    "checks_total": 20,
+    "lesson_sections": 21,
+    "questions": 120,
+    "original_visuals": 9,
+    "owner_rights_confirmed": true
+  },
+  "advanced_counts": {
+    "advanced-thermodynamic-relations": 10,
+    "thermodynamic-processes-pv": 10
+  },
+  "reference_comparison": {
+    "source_label": "สรุปเคมี สอวน.pdf (ไฟล์ที่เจ้าของให้ใช้ตรวจขอบเขต)",
+    "source_pdf_pages_reviewed": "89-110",
+    "method": "ตรวจภาพเรนเดอร์ครบทุกหน้าของบทเทอร์โมไดนามิกส์ แล้วเทียบขอบเขตหัวข้อโดยไม่คัดลอกข้อความหรือภาพ",
+    "topic_matrix": [
+      {
+        "reference_topic": "งาน ความร้อน พลังงาน และชนิดของระบบ",
+        "lesson_sections": [
+          1
+        ]
+      },
+      {
+        "reference_topic": "ฟังก์ชันสภาวะ ฟังก์ชันเส้นทาง และกฎข้อที่หนึ่ง",
+        "lesson_sections": [
+          2
+        ]
+      },
+      {
+        "reference_topic": "งานความดัน–ปริมาตรและการแปลง L·atm เป็น J",
+        "lesson_sections": [
+          3
+        ]
+      },
+      {
+        "reference_topic": "เอนทัลปี qP/qV และความสัมพันธ์ ΔH–ΔU",
+        "lesson_sections": [
+          4,
+          6
+        ]
+      },
+      {
+        "reference_topic": "สมการเทอร์โมเคมี กฎของเฮสส์ และเอนทัลปีการเกิด",
+        "lesson_sections": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "reference_topic": "เอนทัลปีการละลาย แลตทิซ และไฮเดรชัน",
+        "lesson_sections": [
+          10
+        ]
+      },
+      {
+        "reference_topic": "แคลอริเมตรี ความจุความร้อน และการเปลี่ยนสถานะ",
+        "lesson_sections": [
+          5,
+          6,
+          12
+        ]
+      },
+      {
+        "reference_topic": "กฎของเคียร์ชฮอฟฟ์และผลของอุณหภูมิ",
+        "lesson_sections": [
+          13
+        ]
+      },
+      {
+        "reference_topic": "CP/CV ของแก๊สอุดมคติ",
+        "lesson_sections": [
+          14
+        ]
+      },
+      {
+        "reference_topic": "กระบวนการผันกลับได้/ไม่ได้และกราฟ P–V",
+        "lesson_sections": [
+          15
+        ]
+      },
+      {
+        "reference_topic": "isobaric และ isochoric",
+        "lesson_sections": [
+          16
+        ]
+      },
+      {
+        "reference_topic": "reversible isothermal",
+        "lesson_sections": [
+          17
+        ]
+      },
+      {
+        "reference_topic": "reversible adiabatic และ free expansion",
+        "lesson_sections": [
+          18
+        ]
+      },
+      {
+        "reference_topic": "โจทย์ฝึกและเฉลยละเอียด",
+        "lesson_sections": [
+          20,
+          21
+        ],
+        "question_ids": "THM-001..THM-120"
+      }
+    ]
+  },
+  "numeric_recomputations": [
+    {
+      "id": "THM-106",
+      "expected": -455.96250000000003,
+      "actual": -456,
+      "allowed": 1.01,
+      "pass": true
+    },
+    {
+      "id": "THM-107",
+      "expected": -87.444856,
+      "actual": -87.44,
+      "allowed": 0.04,
+      "pass": true
+    },
+    {
+      "id": "THM-116",
+      "expected": -1.717322046434265,
+      "actual": -1.72,
+      "allowed": 0.02,
+      "pass": true
+    },
+    {
+      "id": "THM-117",
+      "expected": 251.98420997897463,
+      "actual": 252,
+      "allowed": 1.01,
+      "pass": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "batch-count",
+      "status": "pass",
+      "detail": "ต้องมี 6 batch"
+    },
+    {
+      "id": "question-count",
+      "status": "pass",
+      "detail": "ต้องมี 120 ข้อ"
+    },
+    {
+      "id": "unique-ids",
+      "status": "pass",
+      "detail": "id ต้องไม่ซ้ำ"
+    },
+    {
+      "id": "id-sequence",
+      "status": "pass",
+      "detail": "id ต้องเรียง THM-001 ถึง THM-120"
+    },
+    {
+      "id": "batch-rights",
+      "status": "pass",
+      "detail": "ทุก batch ต้องมีสิทธิ์เชิงพาณิชย์ที่เจ้าของยืนยัน"
+    },
+    {
+      "id": "chemistry-review",
+      "status": "pass",
+      "detail": "ทุกข้อต้องผ่าน chemistry review"
+    },
+    {
+      "id": "solution-depth",
+      "status": "pass",
+      "detail": "เฉลยทุกข้อต้องยาวอย่างน้อย 30 ตัวอักษร"
+    },
+    {
+      "id": "worked-solutions",
+      "status": "pass",
+      "detail": "ข้อเขียนต้องมีเฉลยหลายขั้นและยาวพอ"
+    },
+    {
+      "id": "choice-integrity",
+      "status": "pass",
+      "detail": "ปรนัยต้องมีตัวเลือกไม่ซ้ำ 4 ตัว"
+    },
+    {
+      "id": "advanced-relations",
+      "status": "pass",
+      "detail": "หัวข้อความสัมพันธ์ขั้นสูงต้องมี 10 ข้อ"
+    },
+    {
+      "id": "advanced-processes",
+      "status": "pass",
+      "detail": "หัวข้อกระบวนการ P–V ต้องมี 10 ข้อ"
+    },
+    {
+      "id": "control-characters",
+      "status": "pass",
+      "detail": "ข้อมูลต้องไม่มี control character แฝง"
+    },
+    {
+      "id": "question-math",
+      "status": "pass",
+      "detail": "KaTeX และคำสั่งสูตรผ่าน"
+    },
+    {
+      "id": "independent-numeric-checks",
+      "status": "pass",
+      "detail": "[{\"id\":\"THM-106\",\"expected\":-455.96250000000003,\"actual\":-456,\"allowed\":1.01,\"pass\":true},{\"id\":\"THM-107\",\"expected\":-87.444856,\"actual\":-87.44,\"allowed\":0.04,\"pass\":true},{\"id\":\"THM-116\",\"expected\":-1.717322046434265,\"actual\":-1.72,\"allowed\":0.02,\"pass\":true},{\"id\":\"THM-117\",\"expected\":251.98420997897463,\"actual\":252,\"allowed\":1.01,\"pass\":true}]"
+    },
+    {
+      "id": "derived-worked-values",
+      "status": "pass",
+      "detail": "[{\"id\":\"THM-109\",\"independently_computed\":-94.09},{\"id\":\"THM-110\",\"independently_computed\":-25},{\"id\":\"THM-119\",\"independently_computed\":3.7413000000000003},{\"id\":\"THM-120\",\"independently_computed\":-1.7288476977526155}]"
+    },
+    {
+      "id": "lesson-sections",
+      "status": "pass",
+      "detail": "บทเรียนต้องมี 21 หัวข้อ"
+    },
+    {
+      "id": "lesson-rights",
+      "status": "pass",
+      "detail": "metadata บทเรียนต้องบันทึกสิทธิ์ยืนยันแล้ว"
+    },
+    {
+      "id": "reference-scope-coverage",
+      "status": "pass",
+      "detail": "[{\"id\":\"first-law\",\"present\":true},{\"id\":\"pv-work\",\"present\":true},{\"id\":\"enthalpy-internal-energy\",\"present\":true},{\"id\":\"dissolution\",\"present\":true},{\"id\":\"kirchhoff\",\"present\":true},{\"id\":\"heat-capacity\",\"present\":true},{\"id\":\"reversible-isothermal\",\"present\":true},{\"id\":\"reversible-adiabatic\",\"present\":true},{\"id\":\"free-expansion\",\"present\":true},{\"id\":\"reversible-irreversible\",\"present\":true}]"
+    },
+    {
+      "id": "visual-count",
+      "status": "pass",
+      "detail": "ต้องใช้ภาพ SVG ต้นฉบับ 9 ภาพโดยไม่ซ้ำ"
+    },
+    {
+      "id": "visual-files",
+      "status": "pass",
+      "detail": "ภาพอ้างอิงทุกภาพต้องเป็น SVG ที่มีอยู่จริง"
+    }
+  ],
+  "errors": []
+}

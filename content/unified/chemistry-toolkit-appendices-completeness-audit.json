@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.287Z",
+  "pass": true,
+  "lesson_id": "32-chemistry-toolkit-appendices",
+  "summary": {
+    "sections": 16,
+    "concepts_passed": 16,
+    "concepts_total": 16,
+    "reference_appendices_covered": 5,
+    "original_visuals": 3,
+    "numeric_checks": 7,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "scientific_notation",
+      "pass": true
+    },
+    {
+      "id": "logs_exponentials",
+      "pass": true
+    },
+    {
+      "id": "algebra_graphs",
+      "pass": true
+    },
+    {
+      "id": "dimensional_analysis",
+      "pass": true
+    },
+    {
+      "id": "energy_pressure",
+      "pass": true
+    },
+    {
+      "id": "electricity_waves",
+      "pass": true
+    },
+    {
+      "id": "constants",
+      "pass": true
+    },
+    {
+      "id": "unit_conversions",
+      "pass": true
+    },
+    {
+      "id": "constant_selection",
+      "pass": true
+    },
+    {
+      "id": "orbital_capacity",
+      "pass": true
+    },
+    {
+      "id": "electron_configuration",
+      "pass": true
+    },
+    {
+      "id": "microstates",
+      "pass": true
+    },
+    {
+      "id": "calculator_modes",
+      "pass": true
+    },
+    {
+      "id": "calculator_keyflow",
+      "pass": true
+    },
+    {
+      "id": "calculator_verification",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "calculations": {
+    "faraday_from_exact_constants_c_mol": 96485.33212331001,
+    "r_l_atm_from_si": 0.08205736607944733,
+    "d2_slater_determinants": 45,
+    "shell_n3_orbitals": 9,
+    "shell_n3_max_electrons": 18,
+    "p_subshell_capacity": 6,
+    "hydrogen_concentration_at_ph_3_2": 0.000630957344480193
+  },
+  "errors": []
+}

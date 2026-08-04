@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">แผนจากหน่วยตั้งต้นไปหน่วยเป้าหมายและการตรวจมิติ</title>
+  <desc id="desc">ลำดับอ่านค่ากำหนด วาง conversion factor ใช้สัญกรณ์วิทยาศาสตร์ แทนสมการ และตรวจหน่วยกับขนาด</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">หน่วยต้องพาคำตอบไปถึงปลายทาง</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ขีดฆ่าหน่วยก่อนคูณตัวเลข</text>
+  <g fill="#F3E5BD" stroke="#203B4D" stroke-width="4"><rect x="55" y="220" width="205" height="115" rx="9"/><rect x="345" y="220" width="205" height="115" rx="9"/><rect x="635" y="220" width="205" height="115" rx="9"/><rect x="925" y="220" width="220" height="115" rx="9"/></g>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" fill="#203B4D" text-anchor="middle"><g font-size="25" font-weight="700"><text x="157" y="265">ข้อมูลตั้งต้น</text><text x="447" y="265">conversion factor</text><text x="737" y="265">แทนสมการ</text><text x="1035" y="265">ตรวจคำตอบ</text></g><g font-size="20"><text x="157" y="305">ค่า • หน่วย • uncertainty</text><text x="447" y="305">จัดให้หน่วยตัดกัน</text><text x="737" y="305">วงเล็บ + เลขยกกำลัง</text><text x="1035" y="305">มิติ • ขนาด • sig fig</text></g></g>
+  <g stroke="#C86543" stroke-width="7" fill="#C86543"><path d="M260 278 L345 278"/><path d="M335 261 L365 278 L335 295 Z"/><path d="M550 278 L635 278"/><path d="M625 261 L655 278 L625 295 Z"/><path d="M840 278 L925 278"/><path d="M915 261 L945 278 L915 295 Z"/></g>
+  <rect x="155" y="430" width="890" height="135" rx="10" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <text x="600" y="480" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="31" font-weight="700">25.0 mL × (1 L / 1000 mL) = 0.0250 L</text>
+  <text x="600" y="530" text-anchor="middle" fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="24" font-weight="700">mL ตัดกัน • เหลือ L • order of magnitude สมเหตุผล</text>
+  <text x="600" y="625" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="22">มิติถูกเป็นเงื่อนไขจำเป็น แต่ยังต้องตรวจหลักเคมีด้วย</text>
+</svg>

@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.440Z",
+  "pass": true,
+  "lesson_id": "29-biochemical-stereochemistry",
+  "summary": {
+    "sections": 16,
+    "concepts_passed": 16,
+    "concepts_total": 16,
+    "original_visuals": 4,
+    "stereochemical_logic_checks": 4,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "projection_languages",
+      "pass": true
+    },
+    {
+      "id": "stereoisomer_relations",
+      "pass": true
+    },
+    {
+      "id": "fischer_orientation",
+      "pass": true
+    },
+    {
+      "id": "fischer_rotation",
+      "pass": true
+    },
+    {
+      "id": "d_l_sugars",
+      "pass": true
+    },
+    {
+      "id": "d_l_not_optical_rotation",
+      "pass": true
+    },
+    {
+      "id": "sugar_relations",
+      "pass": true
+    },
+    {
+      "id": "anomeric_carbon",
+      "pass": true
+    },
+    {
+      "id": "fischer_haworth",
+      "pass": true
+    },
+    {
+      "id": "alpha_beta",
+      "pass": true
+    },
+    {
+      "id": "mutarotation",
+      "pass": true
+    },
+    {
+      "id": "reducing_sugar",
+      "pass": true
+    },
+    {
+      "id": "glycosidic_notation",
+      "pass": true
+    },
+    {
+      "id": "amino_acid_stereochemistry",
+      "pass": true
+    },
+    {
+      "id": "nucleic_acid_stereochemistry",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "logic_checks": {
+    "aldohexose_maximum_stereoisomers": 16,
+    "ketohexose_maximum_stereoisomers": 8,
+    "one_pair_swap_changes_configuration": -1,
+    "two_pair_swaps_preserve_configuration": 1
+  },
+  "errors": []
+}

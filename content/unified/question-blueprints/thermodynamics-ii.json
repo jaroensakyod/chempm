@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "unit_id": "thermodynamics-ii",
+  "title": "Blueprint คลังโจทย์ Thermodynamics II",
+  "target_questions": 120,
+  "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด ใช้หัวข้อจากหลักอุณหพลศาสตร์มาตรฐานเป็นแผนทักษะ",
+  "subtopic_quotas": [
+    {"id": "entropy-microstates", "label": "เอนโทรปีและไมโครสเตต", "target": 12},
+    {"id": "standard-reaction-entropy", "label": "เอนโทรปีมาตรฐานของปฏิกิริยา", "target": 12},
+    {"id": "phase-heating-entropy", "label": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน", "target": 12},
+    {"id": "universe-spontaneity", "label": "เอนโทรปีของเอกภพและความเกิดได้เอง", "target": 12},
+    {"id": "gibbs-free-energy", "label": "พลังงานอิสระกิบส์", "target": 12},
+    {"id": "temperature-dependence", "label": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง", "target": 12},
+    {"id": "gibbs-equilibrium-constant", "label": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K", "target": 12},
+    {"id": "nonstandard-gibbs-q", "label": "พลังงานอิสระนอกภาวะมาตรฐานและ Q", "target": 12},
+    {"id": "coupled-reactions", "label": "ปฏิกิริยาควบคู่และการรวมค่า ΔG", "target": 12},
+    {"id": "thermo-integration", "label": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า", "target": 12}
+  ],
+  "difficulty_quotas": [
+    {"difficulty": 1, "target": 10}, {"difficulty": 2, "target": 20}, {"difficulty": 3, "target": 30}, {"difficulty": 4, "target": 30}, {"difficulty": 5, "target": 30}
+  ],
+  "response_type_quotas": [
+    {"response_type": "multiple_choice", "target": 40},
+    {"response_type": "numeric", "target": 40},
+    {"response_type": "short_answer", "target": 20},
+    {"response_type": "written_solution", "target": 20}
+  ],
+  "batch_plan": [
+    {"batch": 1, "range": "001-020", "status": "created"},
+    {"batch": 2, "range": "021-040", "status": "created"},
+    {"batch": 3, "range": "041-060", "status": "created"},
+    {"batch": 4, "range": "061-080", "status": "created"},
+    {"batch": 5, "range": "081-100", "status": "created"},
+    {"batch": 6, "range": "101-120", "status": "created"}
+  ]
+}

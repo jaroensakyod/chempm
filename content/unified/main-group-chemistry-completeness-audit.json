@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.180Z",
+  "pass": true,
+  "lesson_id": "26-main-group-chemistry",
+  "summary": {
+    "sections": 16,
+    "concepts_passed": 16,
+    "concepts_total": 16,
+    "original_visuals": 4,
+    "balanced_equations_rechecked": 6,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "hydrogen",
+      "pass": true
+    },
+    {
+      "id": "group_1",
+      "pass": true
+    },
+    {
+      "id": "group_2",
+      "pass": true
+    },
+    {
+      "id": "group_13",
+      "pass": true
+    },
+    {
+      "id": "group_14",
+      "pass": true
+    },
+    {
+      "id": "group_15",
+      "pass": true
+    },
+    {
+      "id": "group_16",
+      "pass": true
+    },
+    {
+      "id": "group_17",
+      "pass": true
+    },
+    {
+      "id": "halogen_disproportionation",
+      "pass": true
+    },
+    {
+      "id": "group_18",
+      "pass": true
+    },
+    {
+      "id": "hydride_trends",
+      "pass": true
+    },
+    {
+      "id": "oxide_acid_base",
+      "pass": true
+    },
+    {
+      "id": "industry_links",
+      "pass": true
+    },
+    {
+      "id": "inert_pair_effect",
+      "pass": true
+    },
+    {
+      "id": "prediction_workflow",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "equation_checks": {
+    "group_1_water": true,
+    "halogen_displacement": true,
+    "chlorine_cold_base": true,
+    "chlorine_hot_base": true,
+    "aluminium_hydroxide_acid": true,
+    "aluminium_hydroxide_base": true
+  },
+  "errors": []
+}

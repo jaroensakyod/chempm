@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">ขั้นจากตำแหน่งพีกไปสู่ชนิด lattice และค่าคงที่โครงผลึก</title>
+  <desc id="desc">อ่านสองทีตา คำนวณทีตาและดี จัดดัชนีพีก ตรวจ extinction แล้วคำนวณเอ</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">Powder XRD: ใช้หลาย peak สร้างคำตอบเดียวกัน</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ตำแหน่ง peak → d-spacing → indexing → lattice parameter</text>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle">
+    <g fill="#F3E5BD" stroke="#203B4D" stroke-width="4"><rect x="55" y="205" width="205" height="120" rx="9"/><rect x="345" y="205" width="205" height="120" rx="9"/><rect x="635" y="205" width="205" height="120" rx="9"/><rect x="925" y="205" width="220" height="120" rx="9"/></g>
+    <g fill="#203B4D" font-size="25" font-weight="700"><text x="157" y="252">อ่าน 2θ</text><text x="157" y="287" font-size="20" font-weight="400">ตรวจ zero shift</text><text x="447" y="252">หา d</text><text x="447" y="287" font-size="20" font-weight="400">Bragg law</text><text x="737" y="252">index (hkl)</text><text x="737" y="287" font-size="20" font-weight="400">normalize sin²θ</text><text x="1035" y="252">หา a</text><text x="1035" y="287" font-size="20" font-weight="400">เฉลี่ยหลาย peak</text></g>
+  </g>
+  <g stroke="#C86543" stroke-width="7" fill="#C86543"><path d="M260 265 L345 265"/><path d="M335 248 L365 265 L335 282 Z"/><path d="M550 265 L635 265"/><path d="M625 248 L655 265 L625 282 Z"/><path d="M840 265 L925 265"/><path d="M915 248 L945 265 L915 282 Z"/></g>
+  <rect x="115" y="415" width="970" height="145" rx="10" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23" fill="#203B4D"><text x="155" y="462" font-weight="700" fill="#C86543">ตรวจ lattice centering</text><text x="155" y="505">P: ทุกชุด • BCC: h+k+l คู่ • FCC: h,k,l คู่ทั้งหมดหรือคี่ทั้งหมด</text><text x="155" y="540">ถ้า a จากแต่ละ peak ไม่ตรงกัน ให้ตรวจ index, wavelength, peak position และ phase ผสม</text></g>
+  <text x="600" y="625" text-anchor="middle" fill="#6D7478" font-family="Cambria Math, Leelawadee UI, sans-serif" font-size="25">d = λ/(2 sin θ) • a = d√(h²+k²+l²)</text>
+</svg>

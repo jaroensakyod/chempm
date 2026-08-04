@@ -1,0 +1,732 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-advanced-bonding-b05",
+    "title": "Advanced Bonding - Batch 05 ข้อ 081-100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Bonding 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางข้อมูล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลัก VBT, hybridization และ MO theory มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + model, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ADB-081",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียนวิธีตัดสิน paramagnetic หรือ diamagnetic จากแผนภาพ MO",
+      "explanation": "เติมอิเล็กตรอนทุกตัวตามลำดับพลังงาน Pauli และ Hund ให้เสร็จ แล้วนับออร์บิทัลที่มีอิเล็กตรอนตัวเดียว หากมีอย่างน้อยหนึ่งตัวเป็น paramagnetic หากทุกตัวจับคู่เป็น diamagnetic ต้องไม่ตัดสินจาก bond order หรือประจุเพียงอย่างเดียว\n\nเกณฑ์ตรวจคำตอบ: ขั้นสำคัญคือวาด occupancy ของ degenerate orbitals ก่อนนับ",
+      "misconception": "เห็นจำนวนอิเล็กตรอนรวมเป็นเลขคู่แล้วสรุปว่า diamagnetic เสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "เติมอิเล็กตรอนทุกตัวตามลำดับพลังงาน Pauli และ Hund ให้เสร็จ แล้วนับออร์บิทัลที่มีอิเล็กตรอนตัวเดียว หากมีอย่างน้อยหนึ่งตัวเป็น paramagnetic หากทุกตัวจับคู่เป็น diamagnetic ต้องไม่ตัดสินจาก bond order หรือประจุเพียงอย่างเดียว",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-082",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เปรียบเทียบผลของการเติมอิเล็กตรอนหนึ่งตัวให้ O₂ กับการเอาออกหนึ่งตัวต่อพันธะและแม่เหล็ก",
+      "explanation": "เติมอิเล็กตรอนให้ O₂ เกิด O₂⁻ ใน π* ทำให้ BO ลดเป็น 1.5 และเหลืออิเล็กตรอนเดี่ยวหนึ่งตัว ส่วนเอาออกเกิด O₂⁺ ทำให้ BO เพิ่มเป็น 2.5 และเหลืออิเล็กตรอนเดี่ยวหนึ่งตัว ทั้งสองยัง paramagnetic แต่แนวโน้มความยาวพันธะตรงข้ามกัน\n\nเกณฑ์ตรวจคำตอบ: ต้องแยกผลต่อ BO และ unpaired electron ซึ่งไม่ใช่ตัวแปรเดียวกัน",
+      "misconception": "เห็นทั้งสองมีอิเล็กตรอนเดี่ยวหนึ่งตัวแล้วสรุปว่าความแข็งแรงพันธะเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "เติมอิเล็กตรอนให้ O₂ เกิด O₂⁻ ใน π* ทำให้ BO ลดเป็น 1.5 และเหลืออิเล็กตรอนเดี่ยวหนึ่งตัว ส่วนเอาออกเกิด O₂⁺ ทำให้ BO เพิ่มเป็น 2.5 และเหลืออิเล็กตรอนเดี่ยวหนึ่งตัว ทั้งสองยัง paramagnetic แต่แนวโน้มความยาวพันธะตรงข้ามกัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-083",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "สร้างตารางเปรียบเทียบ B₂, C₂, N₂, O₂ และ F₂ ด้านอิเล็กตรอนเวเลนซ์ อันดับพันธะ และแม่เหล็ก",
+      "explanation": "B₂: 6 ตัว BO1 paramagnetic 2 unpaired; C₂: 8 ตัว BO2 diamagnetic; N₂: 10 ตัว BO3 diamagnetic; O₂: 12 ตัว BO2 paramagnetic 2 unpaired; F₂: 14 ตัว BO1 diamagnetic ต้องใช้ลำดับ B-C-N กับสามชนิดแรกและ O-F กับสองชนิดหลัง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนจำนวนอิเล็กตรอน ค่า BO แม่เหล็ก และการเลือก ordering โดยต้องสอดคล้องกันทั้งห้าชนิด",
+      "misconception": "ใช้ parity ของจำนวนอิเล็กตรอนตัดสินแม่เหล็กโดยไม่ใช้ Hund",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "B₂: 6 ตัว BO1 paramagnetic 2 unpaired; C₂: 8 ตัว BO2 diamagnetic; N₂: 10 ตัว BO3 diamagnetic; O₂: 12 ตัว BO2 paramagnetic 2 unpaired; F₂: 14 ตัว BO1 diamagnetic ต้องใช้ลำดับ B-C-N กับสามชนิดแรกและ O-F กับสองชนิดหลัง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-084",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-magnetism-ions",
+      "subtopic": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายว่าการทดลองกับออกซิเจนเหลวในสนามแม่เหล็กสนับสนุน MO theory อย่างไรและมีข้อจำกัดอะไร",
+      "explanation": "การถูกดูดเข้าบริเวณสนามแรงแสดงว่ามีอิเล็กตรอนเดี่ยว สอดคล้องกับ configuration ที่มี π*2p สองออร์บิทัลครึ่งเต็มของ O₂ ขณะที่ Lewis structure พื้นฐานที่จับคู่ทั้งหมดไม่ทำนายผลนี้โดยตรง อย่างไรก็ตามการทดลองยืนยันสมบัติแม่เหล็ก ไม่ได้พิสูจน์รายละเอียดพลังงาน MO ทุกระดับ ต้องใช้ spectroscopy เพิ่ม\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม observation-unpaired-MO และแยกสิ่งที่หลักฐานยืนยันจากสิ่งที่ยังต้องวัด",
+      "misconception": "กล่าวว่าการถูกดูดพิสูจน์รูปแผนภาพ MO ทุกเส้นอย่างสมบูรณ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "การถูกดูดเข้าบริเวณสนามแรงแสดงว่ามีอิเล็กตรอนเดี่ยว สอดคล้องกับ configuration ที่มี π*2p สองออร์บิทัลครึ่งเต็มของ O₂ ขณะที่ Lewis structure พื้นฐานที่จับคู่ทั้งหมดไม่ทำนายผลนี้โดยตรง อย่างไรก็ตามการทดลองยืนยันสมบัติแม่เหล็ก ไม่ได้พิสูจน์รายละเอียดพลังงาน MO ทุกระดับ ต้องใช้ spectroscopy เพิ่ม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-085",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ใน heteronuclear diatomic AO ของอะตอมที่มี EN สูงกว่ามักมีพลังงานอย่างไร",
+      "explanation": "อะตอมที่ยึดอิเล็กตรอนได้มากกว่ามักมี AO เวเลนซ์พลังงานต่ำกว่า ทำให้ bonding MO มีสัดส่วนบนอะตอมนั้นมากขึ้นและ coefficients ไม่สมมาตร",
+      "misconception": "วาดระดับ AO สองด้านเท่ากันเหมือน homonuclear molecule ทุกกรณี",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "ต่ำกว่า",
+        "สูงกว่าเสมอ",
+        "เท่ากันโดยนิยาม",
+        "ไม่มีผลต่อ MO"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ADB-086",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุใด CO มักบริจาคคู่อิเล็กตรอนให้โลหะผ่านปลาย C",
+      "explanation": "HOMO ของ CO ที่เกี่ยวกับ σ donation มี amplitude สำคัญที่ปลายคาร์บอน จึงซ้อนทับกับออร์บิทัลโลหะได้ดี การอธิบายต้องดูรูปร่างและองค์ประกอบของ MO ไม่ใช่ EN อย่างเดียว",
+      "misconception": "ใช้ประจุฟอร์มัลภาพเดียวตัดสิน donor atom โดยไม่ดู frontier orbital",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "C มี EN สูงกว่า O",
+        "HOMO สำคัญมีสัมประสิทธิ์ที่ปลาย C มากและมี lone-pair character พร้อมบริจาค",
+        "O ไม่มีอิเล็กตรอนเวเลนซ์",
+        "CO มีประจุบวกที่ O เท่านั้นจึงบังคับ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-087",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ข้อใดต่างระหว่าง MO ของ homonuclear กับ heteronuclear diatomic อย่างสำคัญ",
+      "explanation": "เมื่อ AO สองอะตอมมีพลังงานต่างกัน MO จะเอนองค์ประกอบไปทาง AO ที่ใกล้พลังงานกว่า ทำให้ coefficients ไม่เท่ากัน แต่ยังคงมี bonding/antibonding และอนุรักษ์จำนวนออร์บิทัล",
+      "misconception": "คิดว่าความไม่สมมาตรทำให้กฎ LCAO และจำนวน MO ใช้ไม่ได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "heteronuclear ไม่มี antibonding MO",
+        "heteronuclear ไม่มี π MO",
+        "สัมประสิทธิ์ AO และพลังงานสองด้านไม่จำเป็นต้องสมมาตร",
+        "จำนวน MO ไม่เท่าจำนวน AO"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-088",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "NO มีอิเล็กตรอนเวเลนซ์รวม 11 ตัว คาดสมบัติแม่เหล็กใด",
+      "explanation": "จำนวนอิเล็กตรอนเวเลนซ์เป็นเลขคี่ทำให้ต้องเหลืออิเล็กตรอนเดี่ยวอย่างน้อยหนึ่งตัวในสถานะพื้นทั่วไปของ NO จึงเป็นพาราแมกเนติก",
+      "misconception": "เห็นโมเลกุลเป็นกลางแล้วสรุปว่าอิเล็กตรอนต้องจับคู่",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "diamagnetic เพราะโมเลกุลเป็นกลาง",
+        "diamagnetic เพราะมี bond order จำนวนเต็ม",
+        "ไม่มี MO",
+        "paramagnetic เพราะมีอิเล็กตรอนเดี่ยวอย่างน้อยหนึ่งตัว"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ADB-089",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "CO ประกอบด้วยอะตอมที่ให้อิเล็กตรอนเวเลนซ์ 4 และ 6 ตัว และไม่มีประจุรวม จงหาจำนวนอิเล็กตรอนเวเลนซ์รวมสำหรับเติมแผนภาพ MO",
+      "explanation": "ผลรวมจากอะตอมเท่ากับ 4+6=10 แล้วใช้กฎจำนวนอิเล็กตรอน = ผลรวมเวเลนซ์ - ประจุ จึงได้ 10 ตัว ประจุลบต้องเพิ่มอิเล็กตรอน ส่วนประจุบวกต้องเอาอิเล็กตรอนออก",
+      "misconception": "ปรับประจุผิดทิศ โดยลบอิเล็กตรอนเมื่อไอออนเป็นลบหรือเพิ่มอิเล็กตรอนเมื่อไอออนเป็นบวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 10,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "valence_electron_count",
+        "atomic_valence_electrons": [
+          4,
+          6
+        ],
+        "charge": 0
+      }
+    },
+    {
+      "id": "ADB-090",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "NO ประกอบด้วยอะตอมที่ให้อิเล็กตรอนเวเลนซ์ 5 และ 6 ตัว และไม่มีประจุรวม จงหาจำนวนอิเล็กตรอนเวเลนซ์รวมสำหรับเติมแผนภาพ MO",
+      "explanation": "ผลรวมจากอะตอมเท่ากับ 5+6=11 แล้วใช้กฎจำนวนอิเล็กตรอน = ผลรวมเวเลนซ์ - ประจุ จึงได้ 11 ตัว ประจุลบต้องเพิ่มอิเล็กตรอน ส่วนประจุบวกต้องเอาอิเล็กตรอนออก",
+      "misconception": "ปรับประจุผิดทิศ โดยลบอิเล็กตรอนเมื่อไอออนเป็นลบหรือเพิ่มอิเล็กตรอนเมื่อไอออนเป็นบวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 11,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "valence_electron_count",
+        "atomic_valence_electrons": [
+          5,
+          6
+        ],
+        "charge": 0
+      }
+    },
+    {
+      "id": "ADB-091",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "CN⁻ ประกอบด้วยอะตอมที่ให้อิเล็กตรอนเวเลนซ์ 4 และ 5 ตัว และมีประจุรวม -1 จงหาจำนวนอิเล็กตรอนเวเลนซ์รวมสำหรับเติมแผนภาพ MO",
+      "explanation": "ผลรวมจากอะตอมเท่ากับ 4+5=9 แล้วใช้กฎจำนวนอิเล็กตรอน = ผลรวมเวเลนซ์ - ประจุ จึงได้ 10 ตัว ประจุลบต้องเพิ่มอิเล็กตรอน ส่วนประจุบวกต้องเอาอิเล็กตรอนออก",
+      "misconception": "ปรับประจุผิดทิศ โดยลบอิเล็กตรอนเมื่อไอออนเป็นลบหรือเพิ่มอิเล็กตรอนเมื่อไอออนเป็นบวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 10,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "valence_electron_count",
+        "atomic_valence_electrons": [
+          4,
+          5
+        ],
+        "charge": -1
+      }
+    },
+    {
+      "id": "ADB-092",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "NO⁺ ประกอบด้วยอะตอมที่ให้อิเล็กตรอนเวเลนซ์ 5 และ 6 ตัว และมีประจุรวม +1 จงหาจำนวนอิเล็กตรอนเวเลนซ์รวมสำหรับเติมแผนภาพ MO",
+      "explanation": "ผลรวมจากอะตอมเท่ากับ 5+6=11 แล้วใช้กฎจำนวนอิเล็กตรอน = ผลรวมเวเลนซ์ - ประจุ จึงได้ 10 ตัว ประจุลบต้องเพิ่มอิเล็กตรอน ส่วนประจุบวกต้องเอาอิเล็กตรอนออก",
+      "misconception": "ปรับประจุผิดทิศ โดยลบอิเล็กตรอนเมื่อไอออนเป็นลบหรือเพิ่มอิเล็กตรอนเมื่อไอออนเป็นบวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 10,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "valence_electron_count",
+        "atomic_valence_electrons": [
+          5,
+          6
+        ],
+        "charge": 1
+      }
+    },
+    {
+      "id": "ADB-093",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายว่าทำไม bonding MO ของ heteronuclear molecule จึงมักมี character บนอะตอม EN สูงกว่ามากกว่า",
+      "explanation": "AO ของอะตอม EN สูงกว่ามีพลังงานต่ำกว่า bonding MO ที่เกิดจึงอยู่ใกล้ระดับนั้นและมี coefficient จาก AO นั้นมากกว่า ส่วน antibonding MO มักเอน character ไปทางอะตอมพลังงานสูงกว่า ทั้งนี้ต้องให้สมมาตรเข้ากันและมี overlap\n\nเกณฑ์ตรวจคำตอบ: ต้องใช้ energy matching และ coefficients ไม่ใช่กล่าวว่าอิเล็กตรอนย้ายสมบูรณ์",
+      "misconception": "ตีความ MO มีขั้วเป็นพันธะไอออนิกล้วนและอิเล็กตรอนอยู่บนอะตอมเดียวทั้งหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "AO ของอะตอม EN สูงกว่ามีพลังงานต่ำกว่า bonding MO ที่เกิดจึงอยู่ใกล้ระดับนั้นและมี coefficient จาก AO นั้นมากกว่า ส่วน antibonding MO มักเอน character ไปทางอะตอมพลังงานสูงกว่า ทั้งนี้ต้องให้สมมาตรเข้ากันและมี overlap",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-094",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดการนับอิเล็กตรอนของ CN⁻ และ CO จึงให้ค่าเท่ากัน และคำว่า isoelectronic บอกอะไรได้บ้าง",
+      "explanation": "CO มี 4+6=10 เวเลนซ์อิเล็กตรอน ส่วน CN⁻ มี 4+5+1=10 จึง isoelectronic และอาจมี pattern การเติม MO กับ bond order ใกล้กัน แต่พลังงาน AO, polarity และ coefficients ต่างเพราะนิวเคลียสและ EN ต่างกัน\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุทั้งสิ่งที่อนุมานได้และข้อจำกัดของ isoelectronic analogy",
+      "misconception": "สรุปว่าสองชนิดมีสมบัติทุกอย่างเหมือนกันเพราะจำนวนอิเล็กตรอนเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "CO มี 4+6=10 เวเลนซ์อิเล็กตรอน ส่วน CN⁻ มี 4+5+1=10 จึง isoelectronic และอาจมี pattern การเติม MO กับ bond order ใกล้กัน แต่พลังงาน AO, polarity และ coefficients ต่างเพราะนิวเคลียสและ EN ต่างกัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-095",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "วาดแผนเหตุผลเชิงคุณภาพของ MO ใน CO ตั้งแต่ระดับ AO ถึง polarity และการบริจาคต่อโลหะ",
+      "explanation": "วาง AO ของ O ต่ำกว่า C ตาม EN รวม AO ที่สมมาตรเข้ากันเป็น bonding/antibonding โดย bonding levels มี O character มากกว่า ขณะที่ frontier occupied σ MO สำคัญมี amplitude ที่ C จึงให้ σ donation ผ่าน C ได้ CO ยังรับ back-donation เข้าสู่ π* ได้ การอธิบายต้องแยก total polarity จาก local orbital character\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการจัดระดับ AO ความไม่สมมาตรของ coefficients การระบุ HOMO ที่ C และการแยก σ donation/π back-donation โดยไม่อ้างประจุอย่างเดียว",
+      "misconception": "วาง AO เท่ากันสองด้านหรือสรุปว่าปลาย O ต้องบริจาคเสมอเพราะ EN สูงกว่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "วาง AO ของ O ต่ำกว่า C ตาม EN รวม AO ที่สมมาตรเข้ากันเป็น bonding/antibonding โดย bonding levels มี O character มากกว่า ขณะที่ frontier occupied σ MO สำคัญมี amplitude ที่ C จึงให้ σ donation ผ่าน C ได้ CO ยังรับ back-donation เข้าสู่ π* ได้ การอธิบายต้องแยก total polarity จาก local orbital character",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-096",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "heteronuclear-mo",
+      "subtopic": "MO ของโมเลกุลอะตอมต่างชนิด",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "เปรียบเทียบ CO, NO, CN⁻ และ NO⁺ ด้วยจำนวนอิเล็กตรอน แม่เหล็ก และข้อควรระวังในการใช้แผน MO เดียวกัน",
+      "explanation": "CO, CN⁻ และ NO⁺ มี 10 เวเลนซ์อิเล็กตรอนจึงมักปิดเชลล์และไดอะแมกเนติกในสถานะพื้น ส่วน NO มี 11 ตัวจึง paramagnetic อย่างไรก็ตาม ordering และ coefficients ต้องปรับตามพลังงาน AO ของแต่ละคู่ อันดับพันธะที่ได้เป็นแบบจำลองและ polarity ไม่อนุมานจาก electron count เพียงอย่างเดียว\n\nเกณฑ์ตรวจคำตอบ: ต้องคำนวณ electron count ถูก ปรับประจุถูก แยก magnetic prediction และกล่าวถึง heteronuclear energy offsets",
+      "misconception": "คัดลอกแผน N₂ มาใช้โดยไม่เปลี่ยนระดับ AO หรือพิจารณาประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "CO, CN⁻ และ NO⁺ มี 10 เวเลนซ์อิเล็กตรอนจึงมักปิดเชลล์และไดอะแมกเนติกในสถานะพื้น ส่วน NO มี 11 ตัวจึง paramagnetic อย่างไรก็ตาม ordering และ coefficients ต้องปรับตามพลังงาน AO ของแต่ละคู่ อันดับพันธะที่ได้เป็นแบบจำลองและ polarity ไม่อนุมานจาก electron count เพียงอย่างเดียว",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-097",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "เงื่อนไขเชิงออร์บิทัลสำคัญของคอนจูเกชันคือข้อใด",
+      "explanation": "คอนจูเกชันเกิดเมื่อ p orbitals ต่อเนื่องกันและวางแนวขนานพอให้เกิด π MOs ที่แผ่หลายอะตอม อะตอม sp³ ตรงกลางมักตัดการซ้อนทับ",
+      "misconception": "ดูเพียงรูปแบบเส้นเดี่ยวสลับคู่โดยไม่ตรวจว่ามี p orbital ต่อเนื่องจริง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "p orbitals ที่อยู่ติดกันต้องจัดแนวซ้อนทับต่อเนื่อง",
+        "ทุกอะตอมต้องเป็น sp³",
+        "ต้องมีประจุลบเท่านั้น",
+        "ต้องไม่มีพันธะ σ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ADB-098",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "benzene มีอิเล็กตรอน π กี่ตัว",
+      "explanation": "คาร์บอน sp² หกอะตอมแต่ละอะตอมให้อิเล็กตรอน p หนึ่งตัว รวม 6 π electrons ซึ่งเติมชุด bonding π MOs และสอดคล้อง 4n+2 เมื่อ n=1",
+      "misconception": "นับพันธะคู่สามตำแหน่งเป็นเพียงสามอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-099",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "cyclopentadienyl anion มี π electrons กี่ตัวและจัดเป็นอะไรเมื่อวงแบนราบคอนจูเกต",
+      "explanation": "พันธะคู่สองคู่ให้ 4 และคู่โดดเดี่ยวใน p orbital ของคาร์บอนประจุลบให้อีก 2 รวม 6 อิเล็กตรอน ตรง 4n+2 และหากแบนราบคอนจูเกตจึง aromatic",
+      "misconception": "นับเฉพาะพันธะคู่และไม่รวมคู่โดดเดี่ยวที่อยู่ใน p orbital",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "4 ตัว aromatic",
+        "5 ตัว nonaromatic",
+        "6 ตัว aromatic",
+        "8 ตัว antiaromatic"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-100",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "การบิด p orbitals สองชุดให้ตั้งฉากกันมีผลอย่างไรต่อคอนจูเกชัน",
+      "explanation": "เมื่อ p orbitals ตั้งฉาก ผลคูณการซ้อนทับเข้าใกล้ศูนย์ การ coupling ระหว่างสองส่วนจึงลดลงและอิเล็กตรอน localized มากขึ้น ซึ่งมักเพิ่มพลังงานของระบบ",
+      "misconception": "คิดว่าการหมุนเปลี่ยนเพียงตำแหน่งอะตอมแต่ไม่กระทบรูปร่างออร์บิทัล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "เพิ่ม overlap สูงสุด",
+        "ไม่เปลี่ยนเพราะพลังงาน AO เท่าเดิม",
+        "ทำให้ทุกพันธะเป็น σ*",
+        "ลด overlap จนอาจตัดการกระจายอิเล็กตรอนระหว่างสองส่วน"
+      ],
+      "correct_index": 3
+    }
+  ]
+}

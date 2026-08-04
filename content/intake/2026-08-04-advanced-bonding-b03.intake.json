@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-advanced-bonding-b03",
+    "title": "Advanced Bonding - Batch 03 ข้อ 041-060",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Bonding 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางข้อมูล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลัก VBT, hybridization และ MO theory มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + model, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ADB-041",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "แบบจำลองเรโซแนนซ์ของโอโซน O₃ทำให้ผลรวมอันดับพันธะ 3 กระจายเท่า ๆ กันบนพันธะสมมูล 2 ตำแหน่ง จงหาอันดับพันธะเฉลี่ยต่อหนึ่งตำแหน่ง",
+      "explanation": "หนึ่งพันธะเดี่ยวและหนึ่งพันธะคู่กระจายบนตำแหน่ง O-O สองตำแหน่ง จึงคำนวณค่าเฉลี่ยจากผลรวมอันดับพันธะหารด้วยจำนวนตำแหน่งสมมูล: 3/2=1.5 ค่านี้อธิบายว่าความยาวพันธะจริงอยู่ระหว่างค่าของพันธะเดี่ยวกับพันธะคู่ ไม่ใช่การสลับตำแหน่งอย่างรวดเร็ว",
+      "misconception": "เลือกภาพเรโซแนนซ์ภาพเดียวเป็นโครงสร้างจริง หรือหารด้วยจำนวนภาพแทนจำนวนพันธะที่สมมูลกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 1.5,
+        "unit": "",
+        "tolerance": 0.005
+      },
+      "verification": {
+        "kind": "resonance_average_bond_order",
+        "total_bond_order": 3,
+        "equivalent_bonds": 2
+      }
+    },
+    {
+      "id": "ADB-042",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "แบบจำลองเรโซแนนซ์ของไนเตรต NO₃⁻ทำให้ผลรวมอันดับพันธะ 4 กระจายเท่า ๆ กันบนพันธะสมมูล 3 ตำแหน่ง จงหาอันดับพันธะเฉลี่ยต่อหนึ่งตำแหน่ง",
+      "explanation": "ผลรวมอันดับพันธะ N-O ในแต่ละภาพเท่ากับ 4 และกระจายบนสามตำแหน่ง จึงคำนวณค่าเฉลี่ยจากผลรวมอันดับพันธะหารด้วยจำนวนตำแหน่งสมมูล: 4/3=1.333 ค่านี้อธิบายว่าความยาวพันธะจริงอยู่ระหว่างค่าของพันธะเดี่ยวกับพันธะคู่ ไม่ใช่การสลับตำแหน่งอย่างรวดเร็ว",
+      "misconception": "เลือกภาพเรโซแนนซ์ภาพเดียวเป็นโครงสร้างจริง หรือหารด้วยจำนวนภาพแทนจำนวนพันธะที่สมมูลกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 1.333,
+        "unit": "",
+        "tolerance": 0.005
+      },
+      "verification": {
+        "kind": "resonance_average_bond_order",
+        "total_bond_order": 4,
+        "equivalent_bonds": 3
+      }
+    },
+    {
+      "id": "ADB-043",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "แบบจำลองเรโซแนนซ์ของคาร์บอเนต CO₃²⁻ทำให้ผลรวมอันดับพันธะ 4 กระจายเท่า ๆ กันบนพันธะสมมูล 3 ตำแหน่ง จงหาอันดับพันธะเฉลี่ยต่อหนึ่งตำแหน่ง",
+      "explanation": "พันธะ C-O สามตำแหน่งสมมูลกันจากเรโซแนนซ์ จึงคำนวณค่าเฉลี่ยจากผลรวมอันดับพันธะหารด้วยจำนวนตำแหน่งสมมูล: 4/3=1.333 ค่านี้อธิบายว่าความยาวพันธะจริงอยู่ระหว่างค่าของพันธะเดี่ยวกับพันธะคู่ ไม่ใช่การสลับตำแหน่งอย่างรวดเร็ว",
+      "misconception": "เลือกภาพเรโซแนนซ์ภาพเดียวเป็นโครงสร้างจริง หรือหารด้วยจำนวนภาพแทนจำนวนพันธะที่สมมูลกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 1.333,
+        "unit": "",
+        "tolerance": 0.005
+      },
+      "verification": {
+        "kind": "resonance_average_bond_order",
+        "total_bond_order": 4,
+        "equivalent_bonds": 3
+      }
+    },
+    {
+      "id": "ADB-044",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "แบบจำลองเรโซแนนซ์ของเบนซีน C₆H₆ทำให้ผลรวมอันดับพันธะ 9 กระจายเท่า ๆ กันบนพันธะสมมูล 6 ตำแหน่ง จงหาอันดับพันธะเฉลี่ยต่อหนึ่งตำแหน่ง",
+      "explanation": "ผลรวมอันดับพันธะ C-C จากสามเดี่ยวและสามคู่เท่ากับ 9 จึงคำนวณค่าเฉลี่ยจากผลรวมอันดับพันธะหารด้วยจำนวนตำแหน่งสมมูล: 9/6=1.5 ค่านี้อธิบายว่าความยาวพันธะจริงอยู่ระหว่างค่าของพันธะเดี่ยวกับพันธะคู่ ไม่ใช่การสลับตำแหน่งอย่างรวดเร็ว",
+      "misconception": "เลือกภาพเรโซแนนซ์ภาพเดียวเป็นโครงสร้างจริง หรือหารด้วยจำนวนภาพแทนจำนวนพันธะที่สมมูลกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 1.5,
+        "unit": "",
+        "tolerance": 0.005
+      },
+      "verification": {
+        "kind": "resonance_average_bond_order",
+        "total_bond_order": 9,
+        "equivalent_bonds": 6
+      }
+    },
+    {
+      "id": "ADB-045",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แยกความหมายของลูกศรเรโซแนนซ์กับลูกศรสมดุล",
+      "explanation": "ลูกศรเรโซแนนซ์เชื่อมภาพ Lewis หลายภาพของโครงอะตอมเดียวกันและไม่ใช่ชนิดสารที่แยกจากกัน ส่วนลูกศรสมดุลเชื่อมสารหรือโครงสร้างที่มีอยู่จริงและเปลี่ยนกลับไปมาได้ โดยองค์ประกอบหรือตำแหน่งอะตอมอาจต่างกัน\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุว่า resonance forms ไม่ใช่ species ในสมดุลและอะตอมไม่ย้ายตำแหน่ง",
+      "misconception": "ใช้สัญลักษณ์สองชนิดแทนกันจนตีความภาพ canonical เป็นสารคนละชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "ลูกศรเรโซแนนซ์เชื่อมภาพ Lewis หลายภาพของโครงอะตอมเดียวกันและไม่ใช่ชนิดสารที่แยกจากกัน ส่วนลูกศรสมดุลเชื่อมสารหรือโครงสร้างที่มีอยู่จริงและเปลี่ยนกลับไปมาได้ โดยองค์ประกอบหรือตำแหน่งอะตอมอาจต่างกัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-046",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายความสัมพันธ์ระหว่าง resonance stabilization กับการกระจายประจุ",
+      "explanation": "เมื่อประจุหรือคู่อิเล็กตรอนกระจายบนหลายอะตอมที่มี p orbitals ต่อเนื่อง ความหนาแน่นไม่กระจุกที่ตำแหน่งเดียวและระบบมักมีพลังงานต่ำกว่าภาพ localized ที่ดีที่สุด ผลจะเด่นเมื่ออะตอมที่รับประจุมีความเหมาะสมทาง EN และโครงสร้างรักษาการซ้อนทับได้\n\nเกณฑ์ตรวจคำตอบ: คำตอบต้องไม่กล่าวว่าเรโซแนนซ์สร้างพลังงานเพิ่มจากการสลับภาพ แต่เป็นสมบัติของโครงสร้างจริง",
+      "misconception": "นับจำนวนภาพเรโซแนนซ์มากเท่ากับเสถียรมากเสมอโดยไม่ดูคุณภาพและความสมมูลของภาพ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "เมื่อประจุหรือคู่อิเล็กตรอนกระจายบนหลายอะตอมที่มี p orbitals ต่อเนื่อง ความหนาแน่นไม่กระจุกที่ตำแหน่งเดียวและระบบมักมีพลังงานต่ำกว่าภาพ localized ที่ดีที่สุด ผลจะเด่นเมื่ออะตอมที่รับประจุมีความเหมาะสมทาง EN และโครงสร้างรักษาการซ้อนทับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-047",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "เปรียบเทียบ O₃, NO₃⁻ และ C₆H₆ ด้วย Lewis resonance และภาพ delocalized MO",
+      "explanation": "O₃ มี π electron กระจายบน O สามอะตอมทำให้ O-O สองตำแหน่งมี bond order เฉลี่ย 1.5; NO₃⁻ กระจาย π และประจุลบบน N-O สามตำแหน่งให้ bond order 4/3; C₆H₆ มี p orbital หกอันต่อเนื่องเป็นวงและ π electron หกตัวกระจาย ทำให้ C-C ทุกเส้นใกล้ 1.5 ภาพ Lewis แสดง canonical forms ส่วน MO อธิบายออร์บิทัลที่แผ่จริง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการระบุโครงอะตอมเดิม ค่า bond order เฉลี่ย การจัดแนว p และความต่างระหว่าง bookkeeping กับออร์บิทัลจริง",
+      "misconception": "บอกว่าอะตอมหรือพันธะคู่เคลื่อนที่ไปรอบโมเลกุลตามเวลา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "O₃ มี π electron กระจายบน O สามอะตอมทำให้ O-O สองตำแหน่งมี bond order เฉลี่ย 1.5; NO₃⁻ กระจาย π และประจุลบบน N-O สามตำแหน่งให้ bond order 4/3; C₆H₆ มี p orbital หกอันต่อเนื่องเป็นวงและ π electron หกตัวกระจาย ทำให้ C-C ทุกเส้นใกล้ 1.5 ภาพ Lewis แสดง canonical forms ส่วน MO อธิบายออร์บิทัลที่แผ่จริง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-048",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ออกแบบหลักฐานทดลองสองชนิดเพื่อแยกโครงสร้าง localized สลับเดี่ยว-คู่จากโครงสร้าง delocalized ที่พันธะสมมูลกัน",
+      "explanation": "ใช้ diffraction วัดความยาวพันธะ หาก delocalized จะได้พันธะสมมูลและค่ากลางระหว่างเดี่ยว-คู่ และใช้ vibrational/electronic spectroscopy ตรวจจำนวนโหมดหรือการกระจายระดับพลังงานที่สอดคล้องกับสมมาตรสูงกว่า อาจเสริมด้วยความร้อนปฏิกิริยาเปรียบเทียบเสถียรภาพ แต่ต้องควบคุมโครงสร้างและอุณหภูมิ\n\nเกณฑ์ตรวจคำตอบ: ต้องมีอย่างน้อยสองเทคนิค ผลที่คาดสำหรับแต่ละสมมติฐาน และตัวแปรควบคุมหรือข้อจำกัด",
+      "misconception": "กล่าวเพียงวาดภาพเรโซแนนซ์ได้หลายภาพจึงพิสูจน์การกระจายอิเล็กตรอนแล้ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "ใช้ diffraction วัดความยาวพันธะ หาก delocalized จะได้พันธะสมมูลและค่ากลางระหว่างเดี่ยว-คู่ และใช้ vibrational/electronic spectroscopy ตรวจจำนวนโหมดหรือการกระจายระดับพลังงานที่สอดคล้องกับสมมาตรสูงกว่า อาจเสริมด้วยความร้อนปฏิกิริยาเปรียบเทียบเสถียรภาพ แต่ต้องควบคุมโครงสร้างและอุณหภูมิ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-049",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "สำหรับ B₂, C₂ และ N₂ ลำดับ MO ส่วน 2p ใดถูกต้อง",
+      "explanation": "ในช่วง B-C-N การผสม s-p มีผลมาก ทำให้ π2p อยู่ต่ำกว่า σ2p จากนั้นจึงเป็น π*2p และ σ*2p ต้องเลือกชุดลำดับก่อนเติมอิเล็กตรอน",
+      "misconception": "ใช้ลำดับของ O-F-Ne กับทุกโมเลกุลคาบสอง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "σ2p < π2p < π*2p < σ*2p",
+        "π2p < σ2p < π*2p < σ*2p",
+        "π*2p < σ2p < π2p < σ*2p",
+        "σ*2p < π*2p < π2p < σ2p"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-050",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "สำหรับ O₂ และ F₂ ลำดับ MO ส่วน 2p ใดถูกต้อง",
+      "explanation": "ในช่วง O-F ความต่างพลังงาน 2s-2p มากขึ้นและ s-p mixing ลดลง จึงได้ σ2p ต่ำกว่า π2p ตามลำดับมาตรฐานที่ใช้ในระดับนี้",
+      "misconception": "จำเส้นแบ่งลำดับไม่ได้และเลือกจากจำนวนอิเล็กตรอนหลังเติมแล้ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "σ2p < π2p < π*2p < σ*2p",
+        "π2p < σ2p < σ*2p < π*2p",
+        "π*2p < π2p < σ2p < σ*2p",
+        "σ*2p < π*2p < σ2p < π2p"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ADB-051",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เมื่อเติมอิเล็กตรอนใน π2p สองออร์บิทัลที่เสื่อมพลังงาน ควรทำอย่างไร",
+      "explanation": "กฎของ Hund กำหนดให้อิเล็กตรอนเติมออร์บิทัลเสื่อมพลังงานแยกกันด้วยสปินขนานก่อนจับคู่ ช่วงนี้เป็นจุดสำคัญต่อการทำนายพาราแมกเนติก",
+      "misconception": "ใช้ Aufbau อย่างเดียวโดยลืม Hund ในชุด π ที่มีพลังงานเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "จับคู่ในออร์บิทัลแรกทันที",
+        "เติมได้เฉพาะออร์บิทัลเดียว",
+        "เติมแยกออร์บิทัลด้วยสปินขนานก่อนแล้วจึงจับคู่",
+        "ข้ามไป σ* ก่อนเสมอ"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-052",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "ถ้านำ AO 6 ออร์บิทัลมาสร้าง LCAO จะได้ MO กี่ออร์บิทัล",
+      "explanation": "LCAO รักษาจำนวนฟังก์ชันฐานไว้ จึงได้ MO เท่ากับ AO ที่นำมารวม คือ 6 ออร์บิทัล ซึ่งรวมทั้งระดับ bonding, nonbonding หากมี และ antibonding",
+      "misconception": "หารจำนวน AO ด้วยสองเพราะคิดว่าทุกคู่ให้ MO เดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-053",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "จงหาจำนวนอิเล็กตรอนเวเลนซ์ที่ต้องเติมในแผนภาพ MO ของ B₂ โดยอะตอมแต่ละตัวให้อิเล็กตรอนเวเลนซ์ 3 และ 3 ตัว",
+      "explanation": "รวมอิเล็กตรอนเวเลนซ์ของอะตอมทุกตัวและปรับด้วยประจุรวม สำหรับ B₂ ได้ 3+3-0=6 อิเล็กตรอน จากนั้นจึงเติมตาม Aufbau, Pauli และ Hund ในลำดับ MO ที่เหมาะกับช่วง B-C-N หรือ O-F",
+      "misconception": "นำเลขอะตอมทั้งหมดมาใช้แทนอิเล็กตรอนเวเลนซ์ หรือเริ่มเติม MO ก่อนตรวจจำนวนอิเล็กตรอนรวม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "valence_electron_count",
+        "atomic_valence_electrons": [
+          3,
+          3
+        ],
+        "charge": 0
+      }
+    },
+    {
+      "id": "ADB-054",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "จงหาจำนวนอิเล็กตรอนเวเลนซ์ที่ต้องเติมในแผนภาพ MO ของ C₂ โดยอะตอมแต่ละตัวให้อิเล็กตรอนเวเลนซ์ 4 และ 4 ตัว",
+      "explanation": "รวมอิเล็กตรอนเวเลนซ์ของอะตอมทุกตัวและปรับด้วยประจุรวม สำหรับ C₂ ได้ 4+4-0=8 อิเล็กตรอน จากนั้นจึงเติมตาม Aufbau, Pauli และ Hund ในลำดับ MO ที่เหมาะกับช่วง B-C-N หรือ O-F",
+      "misconception": "นำเลขอะตอมทั้งหมดมาใช้แทนอิเล็กตรอนเวเลนซ์ หรือเริ่มเติม MO ก่อนตรวจจำนวนอิเล็กตรอนรวม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 8,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "valence_electron_count",
+        "atomic_valence_electrons": [
+          4,
+          4
+        ],
+        "charge": 0
+      }
+    },
+    {
+      "id": "ADB-055",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "จงหาจำนวนอิเล็กตรอนเวเลนซ์ที่ต้องเติมในแผนภาพ MO ของ N₂ โดยอะตอมแต่ละตัวให้อิเล็กตรอนเวเลนซ์ 5 และ 5 ตัว",
+      "explanation": "รวมอิเล็กตรอนเวเลนซ์ของอะตอมทุกตัวและปรับด้วยประจุรวม สำหรับ N₂ ได้ 5+5-0=10 อิเล็กตรอน จากนั้นจึงเติมตาม Aufbau, Pauli และ Hund ในลำดับ MO ที่เหมาะกับช่วง B-C-N หรือ O-F",
+      "misconception": "นำเลขอะตอมทั้งหมดมาใช้แทนอิเล็กตรอนเวเลนซ์ หรือเริ่มเติม MO ก่อนตรวจจำนวนอิเล็กตรอนรวม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 10,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "valence_electron_count",
+        "atomic_valence_electrons": [
+          5,
+          5
+        ],
+        "charge": 0
+      }
+    },
+    {
+      "id": "ADB-056",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "จงหาจำนวนอิเล็กตรอนเวเลนซ์ที่ต้องเติมในแผนภาพ MO ของ O₂ โดยอะตอมแต่ละตัวให้อิเล็กตรอนเวเลนซ์ 6 และ 6 ตัว",
+      "explanation": "รวมอิเล็กตรอนเวเลนซ์ของอะตอมทุกตัวและปรับด้วยประจุรวม สำหรับ O₂ ได้ 6+6-0=12 อิเล็กตรอน จากนั้นจึงเติมตาม Aufbau, Pauli และ Hund ในลำดับ MO ที่เหมาะกับช่วง B-C-N หรือ O-F",
+      "misconception": "นำเลขอะตอมทั้งหมดมาใช้แทนอิเล็กตรอนเวเลนซ์ หรือเริ่มเติม MO ก่อนตรวจจำนวนอิเล็กตรอนรวม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 12,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "valence_electron_count",
+        "atomic_valence_electrons": [
+          6,
+          6
+        ],
+        "charge": 0
+      }
+    },
+    {
+      "id": "ADB-057",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายสาเหตุที่ลำดับ π2p กับ σ2p สลับกันระหว่าง B-C-N และ O-F",
+      "explanation": "ใน B-C-N ระดับ 2s กับ 2p อยู่ใกล้กันกว่า จึงเกิด s-p mixing ระหว่าง MO สมมาตร σ ได้มากและดัน σ2p สูงขึ้นเหนือ π2p เมื่อไป O-F ช่องว่าง 2s-2p มากขึ้น การผสมลดลง จึงได้ σ2p ต่ำกว่า π2p\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อมความใกล้ของพลังงาน สมมาตร σ และผลผลักระดับ ไม่ใช่จำเพียงเส้นแบ่ง",
+      "misconception": "อธิบายว่าการสลับเกิดจาก π orbital เปลี่ยนจำนวนกลีบเมื่อเลขอะตอมเพิ่ม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "ใน B-C-N ระดับ 2s กับ 2p อยู่ใกล้กันกว่า จึงเกิด s-p mixing ระหว่าง MO สมมาตร σ ได้มากและดัน σ2p สูงขึ้นเหนือ π2p เมื่อไป O-F ช่องว่าง 2s-2p มากขึ้น การผสมลดลง จึงได้ σ2p ต่ำกว่า π2p",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-058",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เขียน checklist ก่อนเติมอิเล็กตรอนในแผนภาพ MO ของโมเลกุลอะตอมคู่คาบสอง",
+      "explanation": "นับอิเล็กตรอนเวเลนซ์และปรับประจุ เลือกลำดับ B-C-N หรือ O-F ระบุ degeneracy ของ π เติมตาม Aufbau, Pauli และ Hund แล้วตรวจจำนวนอิเล็กตรอนรวม จากนั้นจึงนับ bonding/antibonding และอิเล็กตรอนเดี่ยว\n\nเกณฑ์ตรวจคำตอบ: คำตอบต้องมีทั้งการเลือกลำดับ การปรับประจุ และการตรวจหลังเติม",
+      "misconception": "เริ่มเติมจากภาพที่จำได้โดยไม่เขียนจำนวนอิเล็กตรอนรวมและไม่ตรวจประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "นับอิเล็กตรอนเวเลนซ์และปรับประจุ เลือกลำดับ B-C-N หรือ O-F ระบุ degeneracy ของ π เติมตาม Aufbau, Pauli และ Hund แล้วตรวจจำนวนอิเล็กตรอนรวม จากนั้นจึงนับ bonding/antibonding และอิเล็กตรอนเดี่ยว",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-059",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "สร้างและเปรียบเทียบแผนภาพ MO เวเลนซ์ของ B₂, N₂ และ O₂ โดยระบุลำดับ การเติม และสมบัติสำคัญ",
+      "explanation": "B₂ มี 6 เวเลนซ์อิเล็กตรอน ใช้ π2p<σ2p และมีอิเล็กตรอนเดี่ยวสองตัวใน π2p จึง BO=1 และ paramagnetic; N₂ มี 10 ตัวในลำดับเดียวกัน เติมถึง σ2p² จึง BO=3 และ diamagnetic; O₂ มี 12 ตัว ใช้ σ2p<π2p แล้วสองตัวสุดท้ายแยกใน π*2p จึง BO=2 และ paramagnetic\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนจำนวนอิเล็กตรอน ลำดับเฉพาะช่วง การใช้ Hund ค่า bond order และแม่เหล็กครบทั้งสามชนิด",
+      "misconception": "ใช้ลำดับเดียวกับทั้งสามแล้วจับคู่อิเล็กตรอน π* ของ O₂ ก่อนเวลา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "B₂ มี 6 เวเลนซ์อิเล็กตรอน ใช้ π2p<σ2p และมีอิเล็กตรอนเดี่ยวสองตัวใน π2p จึง BO=1 และ paramagnetic; N₂ มี 10 ตัวในลำดับเดียวกัน เติมถึง σ2p² จึง BO=3 และ diamagnetic; O₂ มี 12 ตัว ใช้ σ2p<π2p แล้วสองตัวสุดท้ายแยกใน π*2p จึง BO=2 และ paramagnetic",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-060",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "mo-construction-order",
+      "subtopic": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายวิธีสร้าง MO จาก AO โดยใช้เงื่อนไขสมมาตรและพลังงาน พร้อมยกตัวอย่างคู่ AO ที่ผสมกันไม่ได้ดี",
+      "explanation": "AO จะผสมกันได้ดีเมื่อสมมาตรสัมพันธ์กับแกนโมเลกุลตรงกัน พลังงานใกล้กัน และมี overlap ไม่เป็นศูนย์ การรวมแต่ละชุดให้ combinations ที่จำนวนรวมเท่ากับ AO เดิม เช่น s กับ p ที่ตั้งฉากแกนอาจมี integral จากสมมาตรเป็นศูนย์ จึงไม่ผสมโดยตรง ขณะที่ p ตามแกนจากสองอะตอมสร้าง σ/σ* ได้\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าวถึง symmetry, energy match, overlap และอนุรักษ์จำนวนออร์บิทัล พร้อมตัวอย่างที่มีเหตุผล",
+      "misconception": "ตัดสินการผสมจากพลังงานใกล้กันอย่างเดียวโดยไม่ตรวจสมมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "AO จะผสมกันได้ดีเมื่อสมมาตรสัมพันธ์กับแกนโมเลกุลตรงกัน พลังงานใกล้กัน และมี overlap ไม่เป็นศูนย์ การรวมแต่ละชุดให้ combinations ที่จำนวนรวมเท่ากับ AO เดิม เช่น s กับ p ที่ตั้งฉากแกนอาจมี integral จากสมมาตรเป็นศูนย์ จึงไม่ผสมโดยตรง ขณะที่ p ตามแกนจากสองอะตอมสร้าง σ/σ* ได้",
+        "unit": ""
+      }
+    }
+  ]
+}

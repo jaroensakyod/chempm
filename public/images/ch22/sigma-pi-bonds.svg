@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">ความแตกต่างระหว่างพันธะซิกมากับพันธะไพ</title>
+  <desc id="desc">แสดงความหนาแน่นอิเล็กตรอนของพันธะซิกมาตามแกนและพันธะไพเหนือใต้แกน</desc>
+  <rect width="1200" height="680" fill="#FFFEFA"/>
+  <text x="65" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="40" font-weight="700">หนึ่งพันธะคู่ = 1σ + 1π</text>
+  <text x="65" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ทิศการซ้อนทับกำหนดทั้งสมมาตรและการหมุนรอบพันธะ</text>
+
+  <line x1="150" y1="350" x2="1050" y2="350" stroke="#DDB75F" stroke-width="4" stroke-dasharray="12 10"/>
+  <circle cx="450" cy="350" r="34" fill="#203B4D"/>
+  <circle cx="750" cy="350" r="34" fill="#203B4D"/>
+  <text x="450" y="360" text-anchor="middle" fill="#FFFEFA" font-family="Cambria Math, serif" font-size="26">C</text>
+  <text x="750" y="360" text-anchor="middle" fill="#FFFEFA" font-family="Cambria Math, serif" font-size="26">C</text>
+
+  <ellipse cx="600" cy="350" rx="125" ry="48" fill="#F3E5BD" stroke="#C86543" stroke-width="5"/>
+  <text x="600" y="360" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="28" font-weight="700">σ</text>
+
+  <path d="M430 285 C500 220 700 220 770 285 C700 315 500 315 430 285 Z" fill="#C86543" opacity="0.82"/>
+  <path d="M430 415 C500 480 700 480 770 415 C700 385 500 385 430 415 Z" fill="#203B4D" opacity="0.84"/>
+  <line x1="450" y1="190" x2="450" y2="510" stroke="#6D7478" stroke-width="3"/>
+  <line x1="750" y1="190" x2="750" y2="510" stroke="#6D7478" stroke-width="3"/>
+  <text x="600" y="210" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="28" font-weight="700">π ด้านบนแกน</text>
+  <text x="600" y="520" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="28" font-weight="700">π ด้านล่างแกน</text>
+
+  <text x="230" y="610" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="25" font-weight="700">σ: ซ้อนทับตามแกน</text>
+  <text x="600" y="610" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="25" font-weight="700">π: ซ้อนทับด้านข้าง</text>
+  <text x="970" y="610" text-anchor="middle" fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="25" font-weight="700">หมุนอิสระไม่ได้</text>
+</svg>

@@ -8,7 +8,7 @@
     "alevel",
     "posn_camp"
   ],
-  "status": "chemistry_approved_rights_pending",
+  "status": "approved",
   "markdown_file": "15-thermochemistry.lesson.intake.md",
   "created_at": "2026-08-03",
   "created_by": "CHEM P'M content pipeline",
@@ -16,9 +16,9 @@
   "source": {
     "kind": "original",
     "label": "เรียบเรียงใหม่จากหลักเทอร์โมเคมีมาตรฐานและ Blueprint CHEM P'M",
-    "license": "owner_copyright_pending_confirmation",
-    "commercial_use_confirmed": false,
-    "evidence_note": "เนื้อหา ตัวอย่าง สมการ ตาราง Error log และภาพ SVG เขียนหรือวาดใหม่ทั้งหมด ใช้หลักสูตรเป็นขอบเขตทักษะเท่านั้น ไม่คัดลอกข้อความ โจทย์ หรือภาพจากภายนอก"
+    "license": "owner_confirmed_commercial_use",
+    "commercial_use_confirmed": true,
+    "evidence_note": "เนื้อหา ตัวอย่าง สมการ ตาราง Error log และภาพ SVG เขียนหรือวาดใหม่ทั้งหมด ใช้หลักสูตรเป็นขอบเขตทักษะเท่านั้น ไม่คัดลอกข้อความ โจทย์ หรือภาพจากภายนอก; เจ้าของงานยืนยันสิทธิ์ภาพและลิขสิทธิ์สำหรับใช้และเผยแพร่เชิงพาณิชย์ในบทสนทนาเมื่อ 2026-08-04"
   },
   "ai_review": {
     "status": "passed_first_review",
@@ -30,6 +30,6 @@
     "chemistry_status": "approved",
     "reviewer": "Codex chemistry second-pass QA",
     "reviewed_at": "2026-08-04",
-    "notes": "ตรวจโครงบท สูตร ตัวอย่าง การใช้หน่วย และ Error log แล้ว; การอนุมัตินี้ไม่รวมสิทธิ์เชิงพาณิชย์"
+    "notes": "ตรวจโครงบท 21 หัวข้อ สูตร ตัวอย่าง การใช้หน่วย กระบวนการเทอร์โมไดนามิกส์ขั้นสูง และ Error log แล้ว; สิทธิ์เชิงพาณิชย์บันทึกแยกตามคำยืนยันเจ้าของเมื่อ 2026-08-04"
   }
 }

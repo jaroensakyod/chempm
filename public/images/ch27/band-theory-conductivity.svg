@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">แถบพลังงานของตัวนำ สารกึ่งตัวนำ และฉนวน</title>
+  <desc id="desc">เปรียบเทียบการซ้อนแถบและขนาด band gap ที่ควบคุมจำนวนผู้พาประจุ</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">การนำไฟฟ้าขึ้นกับสถานะว่างและขนาด band gap</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">แถบที่เติมไม่เต็มหรือซ้อนกันนำได้ง่ายกว่าแถบที่คั่นด้วย gap ใหญ่</text>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle">
+    <text x="230" y="165" fill="#203B4D" font-size="30" font-weight="700">metal</text><text x="600" y="165" fill="#203B4D" font-size="30" font-weight="700">semiconductor</text><text x="970" y="165" fill="#203B4D" font-size="30" font-weight="700">insulator</text>
+    <g stroke="#203B4D" stroke-width="4">
+      <rect x="100" y="225" width="260" height="115" fill="#F3E5BD"/><rect x="100" y="315" width="260" height="115" fill="#DDE8E6"/>
+      <rect x="470" y="205" width="260" height="95" fill="#F8F5EE"/><rect x="470" y="375" width="260" height="95" fill="#DDE8E6"/>
+      <rect x="840" y="185" width="260" height="95" fill="#F8F5EE"/><rect x="840" y="420" width="260" height="95" fill="#DDE8E6"/>
+    </g>
+    <g fill="#203B4D" font-size="23" font-weight="700"><text x="230" y="275">band ซ้อน / เติมไม่เต็ม</text><text x="600" y="260">conduction band</text><text x="600" y="430">valence band</text><text x="970" y="240">conduction band</text><text x="970" y="475">valence band</text></g>
+    <g stroke="#C86543" stroke-width="6" fill="#C86543"><path d="M600 370 L600 305"/><path d="M582 325 L600 295 L618 325 Z"/><path d="M970 415 L970 285"/><path d="M952 305 L970 275 L988 305 Z"/></g>
+    <g fill="#C86543" font-size="24" font-weight="700"><text x="650" y="345">E<tspan baseline-shift="sub" font-size="17">g</tspan> เล็ก</text><text x="1025" y="355">E<tspan baseline-shift="sub" font-size="17">g</tspan> ใหญ่</text></g>
+    <g fill="#6D7478" font-size="22"><text x="230" y="555">มีสถานะว่างใกล้ Fermi level</text><text x="600" y="555">ความร้อน/แสงสร้าง e⁻–hole</text><text x="970" y="555">ผู้พาประจุน้อยมาก</text></g>
+  </g>
+  <text x="600" y="630" text-anchor="middle" fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="26" font-weight="700">อุณหภูมิสูงขึ้น: metal มักนำแย่ลง แต่ intrinsic semiconductor มักนำดีขึ้น</text>
+</svg>

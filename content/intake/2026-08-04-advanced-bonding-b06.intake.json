@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-advanced-bonding-b06",
+    "title": "Advanced Bonding - Batch 06 ข้อ 101-120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Bonding 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางข้อมูล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลัก VBT, hybridization และ MO theory มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + model, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ADB-101",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "allyl cation C₃H₅⁺ มีจำนวนอิเล็กตรอนจาก p orbital ที่ต่อเนื่องกันเป็น [1, 1, 0] จงหาจำนวนอิเล็กตรอน π ที่กระจายในระบบ",
+      "explanation": "มีอิเล็กตรอน π จากพันธะคู่สองตัวและ p orbital ว่างหนึ่งตำแหน่ง รวมจำนวนอิเล็กตรอนที่อยู่ในชุด p ต่อเนื่องได้ 1+1+0=2 อิเล็กตรอน การนับนี้ต้องแยกจากจำนวนพันธะ σ และต้องตรวจว่าทุก p orbital วางตัวต่อเนื่องกันจริง",
+      "misconception": "นับจำนวนอะตอมในระบบแทนจำนวนอิเล็กตรอน π หรือรวมคู่โดดเดี่ยวที่อยู่ใน hybrid orbital ซึ่งไม่ร่วมคอนจูเกชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "pi_electron_count",
+        "contributions": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "id": "ADB-102",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "allyl radical C₃H₅· มีจำนวนอิเล็กตรอนจาก p orbital ที่ต่อเนื่องกันเป็น [1, 1, 1] จงหาจำนวนอิเล็กตรอน π ที่กระจายในระบบ",
+      "explanation": "ระบบ p ต่อเนื่องมีอิเล็กตรอนจากพันธะคู่สองตัวและอิเล็กตรอนเดี่ยวหนึ่งตัว รวมจำนวนอิเล็กตรอนที่อยู่ในชุด p ต่อเนื่องได้ 1+1+1=3 อิเล็กตรอน การนับนี้ต้องแยกจากจำนวนพันธะ σ และต้องตรวจว่าทุก p orbital วางตัวต่อเนื่องกันจริง",
+      "misconception": "นับจำนวนอะตอมในระบบแทนจำนวนอิเล็กตรอน π หรือรวมคู่โดดเดี่ยวที่อยู่ใน hybrid orbital ซึ่งไม่ร่วมคอนจูเกชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "pi_electron_count",
+        "contributions": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ADB-103",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "allyl anion C₃H₅⁻ มีจำนวนอิเล็กตรอนจาก p orbital ที่ต่อเนื่องกันเป็น [1, 1, 2] จงหาจำนวนอิเล็กตรอน π ที่กระจายในระบบ",
+      "explanation": "คู่โดดเดี่ยวใน p orbital เพิ่มอีกสองตัวให้ระบบคอนจูเกต รวมจำนวนอิเล็กตรอนที่อยู่ในชุด p ต่อเนื่องได้ 1+1+2=4 อิเล็กตรอน การนับนี้ต้องแยกจากจำนวนพันธะ σ และต้องตรวจว่าทุก p orbital วางตัวต่อเนื่องกันจริง",
+      "misconception": "นับจำนวนอะตอมในระบบแทนจำนวนอิเล็กตรอน π หรือรวมคู่โดดเดี่ยวที่อยู่ใน hybrid orbital ซึ่งไม่ร่วมคอนจูเกชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "pi_electron_count",
+        "contributions": [
+          1,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "ADB-104",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "benzene C₆H₆ มีจำนวนอิเล็กตรอนจาก p orbital ที่ต่อเนื่องกันเป็น [1, 1, 1, 1, 1, 1] จงหาจำนวนอิเล็กตรอน π ที่กระจายในระบบ",
+      "explanation": "คาร์บอน sp² แต่ละอะตอมให้อิเล็กตรอน p หนึ่งตัว รวมจำนวนอิเล็กตรอนที่อยู่ในชุด p ต่อเนื่องได้ 1+1+1+1+1+1=6 อิเล็กตรอน การนับนี้ต้องแยกจากจำนวนพันธะ σ และต้องตรวจว่าทุก p orbital วางตัวต่อเนื่องกันจริง",
+      "misconception": "นับจำนวนอะตอมในระบบแทนจำนวนอิเล็กตรอน π หรือรวมคู่โดดเดี่ยวที่อยู่ใน hybrid orbital ซึ่งไม่ร่วมคอนจูเกชัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "pi_electron_count",
+        "contributions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ADB-105",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แยกคำว่า conjugated, delocalized และ aromatic ให้ชัด",
+      "explanation": "conjugated หมายถึงมีชุด p orbitals ต่อเนื่องที่ซ้อนทับได้ delocalized บอกว่าอิเล็กตรอนหรือ MO แผ่บนมากกว่าสองอะตอม ส่วน aromatic ต้องเป็นวง ปกติแบนราบ คอนจูเกตตลอดวง และมี 4n+2 π electrons จึงเป็นเงื่อนไขเข้มกว่าคอนจูเกต\n\nเกณฑ์ตรวจคำตอบ: ต้องไม่ใช้สามคำเป็นคำพ้อง และต้องให้เงื่อนไข aromatic ครบ",
+      "misconception": "เห็นระบบมีเรโซแนนซ์แล้วเรียก aromatic ทุกชนิดแม้ไม่เป็นวง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "conjugated หมายถึงมีชุด p orbitals ต่อเนื่องที่ซ้อนทับได้ delocalized บอกว่าอิเล็กตรอนหรือ MO แผ่บนมากกว่าสองอะตอม ส่วน aromatic ต้องเป็นวง ปกติแบนราบ คอนจูเกตตลอดวง และมี 4n+2 π electrons จึงเป็นเงื่อนไขเข้มกว่าคอนจูเกต",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-106",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายว่าคู่โดดเดี่ยวจะร่วมระบบ π หรือไม่ต้องตรวจอะไร",
+      "explanation": "ตรวจว่าอะตอมมี p orbital ที่วางตัวขนานกับ p orbitals ข้างเคียงหรือไม่ และคู่โดดเดี่ยวอยู่ใน p orbital นั้นหรืออยู่ใน hybrid orbital หากอยู่ใน p และการซ้อนทับต่อเนื่อง คู่โดดเดี่ยวอาจให้สอง π electrons แต่หากใช้สร้าง π bond อยู่แล้วหรืออยู่ในระนาบ hybrid จะไม่นับซ้ำ\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าวถึง orientation, orbital occupancy และการไม่ double count",
+      "misconception": "นับ lone pair ทุกคู่ที่อยู่ติดพันธะคู่เป็น π electrons โดยอัตโนมัติ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "ตรวจว่าอะตอมมี p orbital ที่วางตัวขนานกับ p orbitals ข้างเคียงหรือไม่ และคู่โดดเดี่ยวอยู่ใน p orbital นั้นหรืออยู่ใน hybrid orbital หากอยู่ใน p และการซ้อนทับต่อเนื่อง คู่โดดเดี่ยวอาจให้สอง π electrons แต่หากใช้สร้าง π bond อยู่แล้วหรืออยู่ในระนาบ hybrid จะไม่นับซ้ำ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-107",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์ allyl cation, allyl radical และ allyl anion ด้วยชุด π MO สามออร์บิทัล",
+      "explanation": "p AO สามอันรวมเป็น π1 bonding, π2 nonbonding และ π3* antibonding; allyl cation มี 2 e เติม π1 จึงปิดเชลล์, radical มี 3 e โดยตัวที่สามอยู่ π2 จึง paramagnetic, anion มี 4 e เติม π1²π2² จึงปิดเชลล์ ประจุหรือสปินกระจายบนปลายตาม coefficients ของ MO\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนจำนวน MO เท่ากับสาม ลำดับ bonding-nonbonding-antibonding การเติม 2/3/4 e และผลต่อแม่เหล็ก/การกระจาย",
+      "misconception": "วาดพันธะคู่ย้ายตำแหน่งอย่างเดียวโดยไม่สร้าง nonbonding MO กลาง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "p AO สามอันรวมเป็น π1 bonding, π2 nonbonding และ π3* antibonding; allyl cation มี 2 e เติม π1 จึงปิดเชลล์, radical มี 3 e โดยตัวที่สามอยู่ π2 จึง paramagnetic, anion มี 4 e เติม π1²π2² จึงปิดเชลล์ ประจุหรือสปินกระจายบนปลายตาม coefficients ของ MO",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-108",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "conjugation-aromaticity",
+      "subtopic": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ใช้เกณฑ์ออร์บิทัลอธิบายว่าทำไม benzene เสถียรกว่าโครง localized ที่มีพันธะเดี่ยว-คู่สลับแบบอิสระ",
+      "explanation": "p orbitals หกอันซ้อนต่อเนื่องรอบวง สร้าง π MOs หกระดับ โดย 6 π electrons เติม bonding levels ครบตาม 4n+2 เกิด closed-shell delocalization พันธะ C-C จึงสมมูลและพลังงานต่ำกว่าการจำกัดอิเล็กตรอนเป็นสามพันธะคู่แยกกัน หลักฐานคือความยาวพันธะเท่ากันและความร้อนปฏิกิริยา\n\nเกณฑ์ตรวจคำตอบ: ต้องมีการสร้าง MO จำนวนหก การเติม bonding levels 6 e เกณฑ์ 4n+2 และหลักฐานอย่างน้อยหนึ่งชนิด",
+      "misconception": "อธิบายเสถียรภาพจากการมีภาพเรโซแนนซ์สองภาพเพียงเชิงนับโดยไม่กล่าวถึงวง p ต่อเนื่อง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "p orbitals หกอันซ้อนต่อเนื่องรอบวง สร้าง π MOs หกระดับ โดย 6 π electrons เติม bonding levels ครบตาม 4n+2 เกิด closed-shell delocalization พันธะ C-C จึงสมมูลและพลังงานต่ำกว่าการจำกัดอิเล็กตรอนเป็นสามพันธะคู่แยกกัน หลักฐานคือความยาวพันธะเท่ากันและความร้อนปฏิกิริยา",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-109",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "หากโจทย์ถามประจุฟอร์มัลและโครงเชื่อมต่อ ควรเริ่มด้วยแบบจำลองใด",
+      "explanation": "Lewis structure เป็นเครื่องมือเร็วและตรงสำหรับนับอิเล็กตรอนเวเลนซ์ พันธะ คู่โดดเดี่ยว และประจุฟอร์มัล จากนั้นค่อยเลือก VSEPR, VBT หรือ MO ตามคำถามต่อไป",
+      "misconception": "เริ่มด้วยแบบจำลองซับซ้อนที่สุดแม้โจทย์ต้องการเพียงบัญชีอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "Lewis structure",
+        "MO diagram เต็ม",
+        "band theory",
+        "crystal field เท่านั้น"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ADB-110",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "หลักฐานใดชี้ชัดว่าภาพ Lewis พื้นฐานของ O₂ ยังไม่พอ",
+      "explanation": "การตอบสนองแบบพาราแมกเนติกต้องมีอิเล็กตรอนเดี่ยว ซึ่ง MO theory ให้จาก π*2p สองออร์บิทัล ขณะที่ Lewis structure พื้นฐาน O=O แสดงอิเล็กตรอนจับคู่หมด",
+      "misconception": "เลือกสมบัติทั่วไปที่หลายแบบจำลองอธิบายได้และไม่เกี่ยวกับ electron occupancy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "O₂ เป็นก๊าซ",
+        "O₂ ไม่มีสีเข้ม",
+        "O₂ เป็นพาราแมกเนติก",
+        "O₂ มีมวลโมเลกุล 32"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-111",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ลำดับความยาวพันธะใดถูกต้อง",
+      "explanation": "อันดับพันธะลดจาก O₂⁺ 2.5, O₂ 2, O₂⁻ 1.5 ถึง O₂²⁻ 1 ความยาวพันธะจึงเพิ่มในลำดับตรงข้าม ได้ O₂⁺ สั้นที่สุดและ peroxide ยาวที่สุด",
+      "misconception": "เรียงความยาวพันธะทิศเดียวกับ bond order ทั้งที่อันดับพันธะสูงหมายถึงพันธะสั้นกว่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "O₂²⁻<O₂⁻<O₂<O₂⁺",
+        "O₂⁺<O₂<O₂⁻<O₂²⁻",
+        "O₂<O₂⁺<O₂²⁻<O₂⁻",
+        "เท่ากันทั้งหมด"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-112",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "การดูดกลืนแสงกระตุ้นอิเล็กตรอนจาก bonding MO ไป antibonding MO โดยทั่วไปทำอะไรกับพันธะในสถานะกระตุ้น",
+      "explanation": "การย้ายหนึ่งอิเล็กตรอนทำให้ Nb ลดหนึ่งและ Na เพิ่มหนึ่ง ผลต่างลดสอง จึงทำให้อันดับพันธะลดหนึ่งหน่วยสำหรับการเปลี่ยนที่ระบุ และพันธะมักอ่อนลงในสถานะกระตุ้น",
+      "misconception": "คิดว่าการกระตุ้นเปลี่ยนพลังงานอย่างเดียวโดยไม่เปลี่ยนการยึดเหนี่ยว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "เพิ่ม bond order 1",
+        "ไม่กระทบ bond order",
+        "ลด bond order เพราะ Nb ลดและ Na เพิ่ม",
+        "ทำให้อิเล็กตรอนทุกตัวจับคู่"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-113",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "การดูดกลืนแสงที่ความยาวคลื่น 250 nm กระตุ้นอิเล็กตรอนจาก bonding MO ไปยัง antibonding MO จงหาพลังงานโฟตอนต่อโมลในหน่วย kJ mol⁻¹ โดยใช้ E=hc/λ",
+      "explanation": "แปลง 250 nm เป็น 250×10⁻⁹ m แล้วคำนวณต่อหนึ่งโฟตอนด้วย E=hc/λ จากนั้นคูณ N_A และหาร 1000 เพื่อเปลี่ยน J เป็น kJ ได้ 478.5 kJ mol⁻¹ ค่านี้เป็นขนาดช่องว่างพลังงานโดยประมาณของการเปลี่ยนระดับที่สังเกต",
+      "misconception": "แทนความยาวคลื่นหน่วย nm ลงในสูตร SI โดยไม่คูณ 10⁻⁹ หรือลืมคูณจำนวนอโวกาโดรเมื่อคำถามต้องการพลังงานต่อโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 478.5,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.15
+      },
+      "verification": {
+        "kind": "photon_energy",
+        "wavelength_nm": 250
+      }
+    },
+    {
+      "id": "ADB-114",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "การดูดกลืนแสงที่ความยาวคลื่น 300 nm กระตุ้นอิเล็กตรอนจาก bonding MO ไปยัง antibonding MO จงหาพลังงานโฟตอนต่อโมลในหน่วย kJ mol⁻¹ โดยใช้ E=hc/λ",
+      "explanation": "แปลง 300 nm เป็น 300×10⁻⁹ m แล้วคำนวณต่อหนึ่งโฟตอนด้วย E=hc/λ จากนั้นคูณ N_A และหาร 1000 เพื่อเปลี่ยน J เป็น kJ ได้ 398.8 kJ mol⁻¹ ค่านี้เป็นขนาดช่องว่างพลังงานโดยประมาณของการเปลี่ยนระดับที่สังเกต",
+      "misconception": "แทนความยาวคลื่นหน่วย nm ลงในสูตร SI โดยไม่คูณ 10⁻⁹ หรือลืมคูณจำนวนอโวกาโดรเมื่อคำถามต้องการพลังงานต่อโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 398.8,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.15
+      },
+      "verification": {
+        "kind": "photon_energy",
+        "wavelength_nm": 300
+      }
+    },
+    {
+      "id": "ADB-115",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "การดูดกลืนแสงที่ความยาวคลื่น 400 nm กระตุ้นอิเล็กตรอนจาก bonding MO ไปยัง antibonding MO จงหาพลังงานโฟตอนต่อโมลในหน่วย kJ mol⁻¹ โดยใช้ E=hc/λ",
+      "explanation": "แปลง 400 nm เป็น 400×10⁻⁹ m แล้วคำนวณต่อหนึ่งโฟตอนด้วย E=hc/λ จากนั้นคูณ N_A และหาร 1000 เพื่อเปลี่ยน J เป็น kJ ได้ 299.1 kJ mol⁻¹ ค่านี้เป็นขนาดช่องว่างพลังงานโดยประมาณของการเปลี่ยนระดับที่สังเกต",
+      "misconception": "แทนความยาวคลื่นหน่วย nm ลงในสูตร SI โดยไม่คูณ 10⁻⁹ หรือลืมคูณจำนวนอโวกาโดรเมื่อคำถามต้องการพลังงานต่อโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 299.1,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.15
+      },
+      "verification": {
+        "kind": "photon_energy",
+        "wavelength_nm": 400
+      }
+    },
+    {
+      "id": "ADB-116",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "การดูดกลืนแสงที่ความยาวคลื่น 500 nm กระตุ้นอิเล็กตรอนจาก bonding MO ไปยัง antibonding MO จงหาพลังงานโฟตอนต่อโมลในหน่วย kJ mol⁻¹ โดยใช้ E=hc/λ",
+      "explanation": "แปลง 500 nm เป็น 500×10⁻⁹ m แล้วคำนวณต่อหนึ่งโฟตอนด้วย E=hc/λ จากนั้นคูณ N_A และหาร 1000 เพื่อเปลี่ยน J เป็น kJ ได้ 239.3 kJ mol⁻¹ ค่านี้เป็นขนาดช่องว่างพลังงานโดยประมาณของการเปลี่ยนระดับที่สังเกต",
+      "misconception": "แทนความยาวคลื่นหน่วย nm ลงในสูตร SI โดยไม่คูณ 10⁻⁹ หรือลืมคูณจำนวนอโวกาโดรเมื่อคำถามต้องการพลังงานต่อโมล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 239.3,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.15
+      },
+      "verification": {
+        "kind": "photon_energy",
+        "wavelength_nm": 500
+      }
+    },
+    {
+      "id": "ADB-117",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สร้างผังเลือก Lewis, VSEPR, VBT และ MO theory ตามชนิดคำถาม",
+      "explanation": "ใช้ Lewis เมื่อต้องนับอิเล็กตรอน ประจุ และโครงเชื่อมต่อ; ใช้ VSEPR เมื่อถามรูปร่างและมุมโดยประมาณ; ใช้ VBT/hybridization เมื่อถามทิศทางพันธะเฉพาะที่และ σ/π; ใช้ MO เมื่อถาม bond order แม่เหล็ก สถานะกระตุ้น หรือ delocalization แล้วตรวจคำตอบข้ามแบบจำลองเมื่อทำได้\n\nเกณฑ์ตรวจคำตอบ: ผังที่ดีต้องเริ่มจากสิ่งที่โจทย์ถามและอนุญาตให้ใช้มากกว่าหนึ่งแบบจำลองต่อเนื่อง",
+      "misconception": "เลือก MO สำหรับทุกข้อเพราะซับซ้อนกว่า โดยไม่คำนึงถึงข้อมูลและเวลา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "ใช้ Lewis เมื่อต้องนับอิเล็กตรอน ประจุ และโครงเชื่อมต่อ; ใช้ VSEPR เมื่อถามรูปร่างและมุมโดยประมาณ; ใช้ VBT/hybridization เมื่อถามทิศทางพันธะเฉพาะที่และ σ/π; ใช้ MO เมื่อถาม bond order แม่เหล็ก สถานะกระตุ้น หรือ delocalization แล้วตรวจคำตอบข้ามแบบจำลองเมื่อทำได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-118",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "ระบุหลักฐานอย่างน้อยสามชนิดที่ใช้ตรวจคำทำนายจาก MO theory และสิ่งที่แต่ละชนิดวัด",
+      "explanation": "magnetic susceptibility ตรวจอิเล็กตรอนเดี่ยว; diffraction หรือ rotational spectroscopy ให้ความยาวพันธะ; vibrational spectroscopy เชื่อม force constant และความแข็งแรงพันธะ; photoelectron/electronic spectroscopy ให้ช่องว่างและลำดับพลังงานออร์บิทัล ควรใช้หลายชนิดเพราะแต่ละการทดลองทดสอบคนละส่วน\n\nเกณฑ์ตรวจคำตอบ: ต้องจับคู่เทคนิคกับ observable อย่างถูกต้องอย่างน้อยสามคู่",
+      "misconception": "ให้รายชื่อเครื่องมือโดยไม่บอกว่าผลใดสนับสนุนคำทำนายใด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "magnetic susceptibility ตรวจอิเล็กตรอนเดี่ยว; diffraction หรือ rotational spectroscopy ให้ความยาวพันธะ; vibrational spectroscopy เชื่อม force constant และความแข็งแรงพันธะ; photoelectron/electronic spectroscopy ให้ช่องว่างและลำดับพลังงานออร์บิทัล ควรใช้หลายชนิดเพราะแต่ละการทดลองทดสอบคนละส่วน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-119",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "แก้โจทย์บูรณาการ: สาร X₂ มีเวเลนซ์อิเล็กตรอน 12 ตัว วัดได้พาราแมกเนติกและเมื่อไอออไนซ์เป็น X₂⁺ พันธะสั้นลง จงสร้างคำอธิบายแบบ MO",
+      "explanation": "เลือก ordering แบบ O₂-like เติม 12 e ให้มี π* สองอิเล็กตรอนแยกกัน จึง paramagnetic และ BO=2 เมื่อเอาอิเล็กตรอนออกจาก HOMO ซึ่งเป็น π* จำนวน antibonding ลดหนึ่ง ทำให้ BO=2.5 พันธะจึงสั้นลง หลักฐานแม่เหล็กตรวจ occupancy ส่วนความยาวพันธะตรวจแนวโน้ม BO ทั้งสองสอดคล้องกัน\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการเลือก ordering การเติมตาม Hund ตำแหน่ง ionization ค่า BO ก่อน-หลัง และการเชื่อมหลักฐานสองชนิด",
+      "misconception": "เอาอิเล็กตรอนออกจาก bonding MO เพราะคิดว่าไอออไนซ์ต้องทำลายพันธะเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "เลือก ordering แบบ O₂-like เติม 12 e ให้มี π* สองอิเล็กตรอนแยกกัน จึง paramagnetic และ BO=2 เมื่อเอาอิเล็กตรอนออกจาก HOMO ซึ่งเป็น π* จำนวน antibonding ลดหนึ่ง ทำให้ BO=2.5 พันธะจึงสั้นลง หลักฐานแม่เหล็กตรวจ occupancy ส่วนความยาวพันธะตรวจแนวโน้ม BO ทั้งสองสอดคล้องกัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-120",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "model-evidence-integration",
+      "subtopic": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ออกแบบขั้นตรวจคำตอบอิสระสำหรับโจทย์ MO หนึ่งข้อ ตั้งแต่ electron count ถึงการเทียบกับการทดลอง",
+      "explanation": "รอบแรกนับ valence electrons และประจุ รอบสองเลือก ordering โดยไม่ดูคำตอบ เติมตามกฎสามข้อและ recount จาก occupancy รอบสามคำนวณ Nb, Na และ BO แยกตาราง รอบสี่นับ unpaired electrons รอบห้าทำนายความยาว/แรง/แม่เหล็ก แล้วเทียบข้อมูลทดลองหรือแนวโน้ม isoelectronic พร้อมบันทึกจุดที่ไม่สอดคล้องและย้อนแก้ขั้นต้นเหตุ\n\nเกณฑ์ตรวจคำตอบ: ต้องมีการคำนวณซ้ำอย่างเป็นอิสระ จุดตรวจจำนวนอิเล็กตรอน เครื่องหมาย bond order แม่เหล็ก และการตรวจภายนอก ไม่ใช่อ่านเฉลยซ้ำ",
+      "misconception": "ตรวจเฉพาะเลขสุดท้ายโดยไม่ตรวจ ordering และ occupancy ซึ่งเป็นต้นเหตุของข้อผิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "รอบแรกนับ valence electrons และประจุ รอบสองเลือก ordering โดยไม่ดูคำตอบ เติมตามกฎสามข้อและ recount จาก occupancy รอบสามคำนวณ Nb, Na และ BO แยกตาราง รอบสี่นับ unpaired electrons รอบห้าทำนายความยาว/แรง/แม่เหล็ก แล้วเทียบข้อมูลทดลองหรือแนวโน้ม isoelectronic พร้อมบันทึกจุดที่ไม่สอดคล้องและย้อนแก้ขั้นต้นเหตุ",
+        "unit": ""
+      }
+    }
+  ]
+}

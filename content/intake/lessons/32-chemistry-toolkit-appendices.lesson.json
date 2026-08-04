@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "lesson_id": "32-chemistry-toolkit-appendices",
+  "unit_id": "chemistry-toolkit-appendices",
+  "title": "ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย",
+  "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+  "status": "approved",
+  "markdown_file": "32-chemistry-toolkit-appendices.lesson.intake.md",
+  "created_at": "2026-08-04",
+  "created_by": "CHEM P'M content pipeline",
+  "visual_policy": "required",
+  "source": {
+    "kind": "original",
+    "label": "เรียบเรียงใหม่จากเครื่องมือคณิตศาสตร์ ฟิสิกส์ ค่าคงที่ การนับอิเล็กตรอน และหลักใช้เครื่องคิดเลขมาตรฐาน",
+    "license": "owner_confirmed_commercial_use",
+    "commercial_use_confirmed": true,
+    "evidence_note": "ข้อความ ตาราง ตัวอย่าง และภาพ SVG ของภาคผนวกนี้สร้างใหม่สำหรับ CHEM P'M ไม่คัดลอกข้อความ ตาราง หรือภาพจาก PDF อ้างอิง"
+  },
+  "ai_review": {
+    "status": "passed_first_review",
+    "reviewed_by": "Codex chemistry first-pass QA",
+    "reviewed_at": "2026-08-04",
+    "final_owner_approval_required": true
+  },
+  "review": {
+    "chemistry_status": "approved",
+    "reviewer": "Codex chemistry second-pass QA",
+    "reviewed_at": "2026-08-04",
+    "notes": "ตรวจภาคผนวก 5 ชุดใน 16 หัวข้อ แนวคิด 16 กลุ่ม ตัวเลข 7 ค่า และภาพเวกเตอร์ต้นฉบับ 3 ภาพผ่าน audit-chemistry-toolkit-appendices-completeness.mjs พร้อมตรวจ render"
+  }
+}

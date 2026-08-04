@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">เมทริกซ์สมบัติกายภาพ เคมี extensive และ intensive</title>
+  <desc id="desc">การจำแนกสมบัติต้องใช้สองแกนอิสระคือมีการเปลี่ยนชนิดสารหรือไม่ และค่าขึ้นกับปริมาณหรือไม่</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">สมบัติหนึ่งข้อ ต้องจำแนกสองแกน</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">physical/chemical และ extensive/intensive ตอบคนละคำถาม</text>
+  <g stroke="#203B4D" stroke-width="4"><rect x="250" y="175" width="850" height="400" fill="#F8F5EE"/><path d="M675 175 L675 575"/><path d="M250 375 L1100 375"/></g>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle"><text x="462" y="160" fill="#203B4D" font-size="29" font-weight="700">Extensive</text><text x="887" y="160" fill="#203B4D" font-size="29" font-weight="700">Intensive</text><text x="150" y="285" fill="#203B4D" font-size="28" font-weight="700">Physical</text><text x="150" y="485" fill="#203B4D" font-size="28" font-weight="700">Chemical</text>
+    <g fill="#203B4D" font-size="25"><text x="462" y="275">มวล • ปริมาตร • พลังงานรวม</text><text x="887" y="255">ความหนาแน่น • อุณหภูมิ</text><text x="887" y="295">จุดหลอมเหลว • การนำไฟฟ้า</text><text x="462" y="465">จำนวน mol ที่ทำปฏิกิริยาได้</text><text x="887" y="455">ความไวต่อการติดไฟ</text><text x="887" y="495">แนวโน้มออกซิไดซ์</text></g>
+  </g>
+  <rect x="315" y="605" width="770" height="55" rx="8" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="700" y="641" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23" font-weight="700">เพิ่มตัวอย่างเป็น 2 เท่า: extensive เปลี่ยน • intensive คงเดิมเมื่อสภาวะเดิม</text>
+</svg>

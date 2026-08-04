@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "lesson_id": "01-lab-basics",
+  "unit_id": "lab-basics",
+  "title": "ทักษะพื้นฐานปฏิบัติการเคมี",
+  "tracks": [
+    "core",
+    "alevel",
+    "posn_selection",
+    "posn_camp"
+  ],
+  "status": "chemistry_review_pending_rights_pending",
+  "markdown_file": "01-lab-basics.lesson.intake.md",
+  "created_at": "2026-08-04",
+  "created_by": "CHEM P'M foundation lesson migration",
+  "visual_policy": "required",
+  "source": {
+    "kind": "original_internal_migration",
+    "label": "ย้ายเนื้อหาต้นฉบับภายในจาก content/lessons/01-lab-basics.md เข้าสู่โครงสร้าง intake โดยไม่ใช้ข้อความ ตาราง หรือภาพจาก PDF อ้างอิง",
+    "license": "owner_copyright_pending_confirmation",
+    "commercial_use_confirmed": false,
+    "evidence_note": "การย้ายไฟล์นี้รักษาเนื้อหาเดิมและเพิ่มเฉพาะ Error log มาตรฐาน CHEM P'M; ต้องยืนยันสิทธิ์เชิงพาณิชย์ของต้นฉบับเดิมก่อนเผยแพร่"
+  },
+  "ai_review": {
+    "status": "migration_structure_checked",
+    "reviewed_by": "Codex structure QA",
+    "reviewed_at": "2026-08-04",
+    "final_owner_approval_required": true
+  },
+  "review": {
+    "chemistry_status": "pending",
+    "reviewer": "",
+    "reviewed_at": "",
+    "notes": "รอตรวจวิชาเคมีรายบทตาม reference-chemistry-scope.json"
+  }
+}

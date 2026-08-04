@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-thermodynamics-ii-b05",
+    "title": "Thermodynamics II — Batch 05 ข้อ 081–100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Thermodynamics II 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M; ใช้หลักอุณหพลศาสตร์มาตรฐานเป็นแผนทักษะและไม่คัดลอกข้อสอบหรือ PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent verification of all 40 numeric questions + distribution and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "TD2-081",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายเหตุใด K มากไม่ได้แปลว่าปฏิกิริยาเร็ว",
+      "explanation": "ต้องแยก equilibrium position จาก rate",
+      "misconception": "ใช้ K เป็นค่าคงที่อัตรา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "K บอกอัตราส่วนกิจกรรมที่สมดุลและสัมพันธ์กับ ΔG° ไม่บอก activation barrier หรือกลไก ปฏิกิริยา K ใหญ่มากอาจยังช้า",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-082",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เมื่อกลับทิศสมการ ความสัมพันธ์ของ K และ $\\Delta G^\\circ$ เปลี่ยนอย่างไร",
+      "explanation": "ต้องให้ทั้งสองความสัมพันธ์",
+      "misconception": "กลับ K แต่ไม่กลับเครื่องหมาย ΔG°",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "$K_{rev}=1/K$ และ $\\Delta G^\\circ_{rev}=-\\Delta G^\\circ$ ซึ่งสอดคล้องกับ $-RT\\ln(1/K)=+RT\\ln K$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-083",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "พิสูจน์จากสมการ Gibbs ว่าที่สมดุล $\\Delta G=0$ ให้ $\\Delta G^\\circ=-RT\\ln K$",
+      "explanation": "เริ่ม $\\Delta G=\\Delta G^\\circ+RT\\ln Q$ ที่สมดุล ΔG=0 และ Q=K จึงจัดรูปได้ $\\Delta G^\\circ=-RT\\ln K$\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุทั้ง ΔG=0 และ Q=K",
+      "misconception": "แทน Q=K แต่ยังให้ ΔG≠0",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "เริ่ม $\\Delta G=\\Delta G^\\circ+RT\\ln Q$ ที่สมดุล ΔG=0 และ Q=K จึงจัดรูปได้ $\\Delta G^\\circ=-RT\\ln K$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-084",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "gibbs-equilibrium-constant",
+      "subtopic": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายผลของการคูณสัมประสิทธิ์สมการด้วย n ต่อ K โดยใช้ logarithm",
+      "explanation": "เมื่อสมการคูณ n ค่า $\\Delta G^\\circ$ คูณ n ดังนั้น $-RT\\ln K'=n(-RT\\ln K)$ ให้ $\\ln K'=\\ln K^n$ และ $K'=K^n$\n\nเกณฑ์ตรวจคำตอบ: ต้องใช้สมบัติ log และ state function",
+      "misconception": "สรุป K'=nK",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "เมื่อสมการคูณ n ค่า $\\Delta G^\\circ$ คูณ n ดังนั้น $-RT\\ln K'=n(-RT\\ln K)$ ให้ $\\ln K'=\\ln K^n$ และ $K'=K^n$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-085",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ถ้า $Q<K$ ทิศใดลด Gibbs energy",
+      "explanation": "เมื่อ Q<K ระบบต้องสร้างผลิตภัณฑ์เพิ่มเพื่อไป K และ $\\Delta G<0$ สำหรับทิศหน้า",
+      "misconception": "สลับ Q<K กับ Q>K",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ทิศไปข้างหน้า",
+        "ทิศย้อนกลับ",
+        "ไม่มีทิศใด",
+        "ขึ้นกับตัวเร่ง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-086",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เมื่อ $Q=K$ ค่า $\\Delta G$ เป็นเท่าใด",
+      "explanation": "ที่องค์ประกอบสมดุลไม่มีแรงขับสุทธิ จึง ΔG=0 แม้ ΔG° อาจไม่ศูนย์",
+      "misconception": "คิดว่า ΔG กับ ΔG° เท่ากันทุกองค์ประกอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "0",
+        "ΔG° เสมอ",
+        "บวก",
+        "ลบ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-087",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "pure solid ปรากฏใน Q หรือไม่",
+      "explanation": "กิจกรรมของของแข็งบริสุทธิ์ถูกดูดเข้าในค่าคงที่และมีค่า 1 จึงไม่เขียนใน Q",
+      "misconception": "ใส่ปริมาณของแข็งลงในนิพจน์สมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ไม่ เพราะ activity ของ pure solid ใน standard state เท่ากับ 1",
+        "ปรากฏเป็นมวล",
+        "ปรากฏเป็นความหนาแน่น",
+        "ต้องใส่เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-088",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "เพิ่ม Q ที่ T คงที่มีผลต่อ $\\Delta G=\\Delta G^\\circ+RT\\ln Q$ อย่างไร",
+      "explanation": "ln Q เพิ่มเมื่อ Q เพิ่มและ RT เป็นบวก จึงทำให้ reaction Gibbs energy เพิ่ม โดย ΔG° คงเดิมที่ T เดิม",
+      "misconception": "คิดว่า Q เปลี่ยนค่ามาตรฐาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ทำให้ ΔG เพิ่ม",
+        "ทำให้ ΔG ลดเสมอ",
+        "ไม่มีผล",
+        "ทำให้ ΔG° เปลี่ยน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-089",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "ที่ 298 K ปฏิกิริยามี $\\Delta G^\\circ=-4\\ \\mathrm{kJ\\,mol^{-1}}$ และ $Q=10$ จงหา $\\Delta G$",
+      "explanation": "ใช้ $\\Delta G=\\Delta G^\\circ+RT\\ln Q$\n\n$$\\Delta G=-4+\\frac{(8.314)(298)\\ln(10)}{1000}=1.71\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nทิศย้อนกลับเป็นทิศที่ลด G ภายใต้องค์ประกอบนี้",
+      "misconception": "สลับ Q กับ K หรือใช้ log ฐานสิบโดยไม่ใส่ตัวประกอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 1.71,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "nonstandard_gibbs",
+        "delta_g_standard_kj_mol": -4,
+        "temperature_k": 298,
+        "reaction_quotient": 10
+      }
+    },
+    {
+      "id": "TD2-090",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ที่ 310 K ปฏิกิริยามี $\\Delta G^\\circ=6\\ \\mathrm{kJ\\,mol^{-1}}$ และ $Q=0.05$ จงหา $\\Delta G$",
+      "explanation": "ใช้ $\\Delta G=\\Delta G^\\circ+RT\\ln Q$\n\n$$\\Delta G=6+\\frac{(8.314)(310)\\ln(0.05)}{1000}=-1.72\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nทิศไปข้างหน้าลด G ภายใต้องค์ประกอบนี้",
+      "misconception": "สลับ Q กับ K หรือใช้ log ฐานสิบโดยไม่ใส่ตัวประกอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -1.72,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "nonstandard_gibbs",
+        "delta_g_standard_kj_mol": 6,
+        "temperature_k": 310,
+        "reaction_quotient": 0.05
+      }
+    },
+    {
+      "id": "TD2-091",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ที่ 350 K ปฏิกิริยามี $\\Delta G^\\circ=-8\\ \\mathrm{kJ\\,mol^{-1}}$ และ $Q=50$ จงหา $\\Delta G$",
+      "explanation": "ใช้ $\\Delta G=\\Delta G^\\circ+RT\\ln Q$\n\n$$\\Delta G=-8+\\frac{(8.314)(350)\\ln(50)}{1000}=3.38\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nทิศย้อนกลับเป็นทิศที่ลด G ภายใต้องค์ประกอบนี้",
+      "misconception": "สลับ Q กับ K หรือใช้ log ฐานสิบโดยไม่ใส่ตัวประกอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 3.38,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "nonstandard_gibbs",
+        "delta_g_standard_kj_mol": -8,
+        "temperature_k": 350,
+        "reaction_quotient": 50
+      }
+    },
+    {
+      "id": "TD2-092",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "ที่ 400 K ปฏิกิริยามี $\\Delta G^\\circ=3\\ \\mathrm{kJ\\,mol^{-1}}$ และ $Q=0.2$ จงหา $\\Delta G$",
+      "explanation": "ใช้ $\\Delta G=\\Delta G^\\circ+RT\\ln Q$\n\n$$\\Delta G=3+\\frac{(8.314)(400)\\ln(0.2)}{1000}=-2.35\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nทิศไปข้างหน้าลด G ภายใต้องค์ประกอบนี้",
+      "misconception": "สลับ Q กับ K หรือใช้ log ฐานสิบโดยไม่ใส่ตัวประกอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -2.35,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "nonstandard_gibbs",
+        "delta_g_standard_kj_mol": 3,
+        "temperature_k": 400,
+        "reaction_quotient": 0.2
+      }
+    },
+    {
+      "id": "TD2-093",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แยกหน้าที่ของ Q กับ K ในการทำนายทิศปฏิกิริยา",
+      "explanation": "ต้องระบุความหมายและสามกรณี",
+      "misconception": "ใช้ Q เป็นค่าคงที่ของปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "Q คำนวณจากองค์ประกอบปัจจุบัน ส่วน K เป็นค่าที่สมดุล ณ T เดียวกัน เปรียบเทียบ Q<K ให้ทิศหน้า Q>K ให้ทิศย้อน และ Q=K สมดุล",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-094",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใด Q และ K ต้องเขียนด้วย activity ไม่ใช่ความเข้มข้นดิบในนิยามเทอร์โมไดนามิก",
+      "explanation": "ต้องกล่าวถึง dimensionless และ nonideality",
+      "misconception": "ใส่ปริมาณมีหน่วยใน logarithm",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "activity เป็นอัตราส่วนต่อ standard state จึงไร้มิติและรวม nonideality ได้ ความเข้มข้นดิบเป็นเพียง approximation เมื่อสารละลายเจือจางเหมาะสม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-095",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "สร้างขั้นตอนตัดสินทิศปฏิกิริยาจากองค์ประกอบโดยไม่คำนวณ ΔG เต็ม",
+      "explanation": "เขียน Q ถูกต้องโดยตัด pure solid/liquid เปรียบเทียบ Q กับ K ที่ T เดียวกัน: Q<K ทิศหน้า, Q>K ทิศย้อน, Q=K สมดุล แล้วตรวจว่า reaction equation ตรงกับนิยาม K\n\nเกณฑ์ตรวจคำตอบ: ต้องตรวจสมการและ T ก่อนเปรียบเทียบ",
+      "misconception": "คำนวณ Q จากสัมประสิทธิ์ผิดหรือใช้ K คนละอุณหภูมิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "เขียน Q ถูกต้องโดยตัด pure solid/liquid เปรียบเทียบ Q กับ K ที่ T เดียวกัน: Q<K ทิศหน้า, Q>K ทิศย้อน, Q=K สมดุล แล้วตรวจว่า reaction equation ตรงกับนิยาม K",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-096",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "nonstandard-gibbs-q",
+      "subtopic": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายว่าทำไม ΔG เปลี่ยนเมื่อองค์ประกอบเปลี่ยนแต่ ΔG° ไม่เปลี่ยนที่ T เดียวกัน",
+      "explanation": "ΔG° อ้าง standard-state chemical potentials จึงขึ้นกับ T และสมการ ส่วน ΔG เพิ่มเทอม RT ln Q ที่สะท้อนองค์ประกอบจริง เมื่อ Q เปลี่ยนแรงขับจึงเปลี่ยนโดย ΔG° เดิม\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก standard state จาก actual composition",
+      "misconception": "คิดว่าเครื่องหมาย ° หมายถึงสมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "ΔG° อ้าง standard-state chemical potentials จึงขึ้นกับ T และสมการ ส่วน ΔG เพิ่มเทอม RT ln Q ที่สะท้อนองค์ประกอบจริง เมื่อ Q เปลี่ยนแรงขับจึงเปลี่ยนโดย ΔG° เดิม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-097",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "เงื่อนไขให้ปฏิกิริยาควบคู่รวมเกิดได้เองภายใต้มาตรฐานคืออะไร",
+      "explanation": "ต้องคูณค่าตามสัมประสิทธิ์และรวม state functions; แรงขับสุทธิตัดสินจากผลรวม",
+      "misconception": "ดูเฉพาะขั้นที่คายพลังงานมากที่สุด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ผลรวม ΔG° ของทุกขั้นเป็นลบ",
+        "มีขั้นหนึ่งเป็นลบก็พอ",
+        "ทุกขั้นต้องมีค่าเท่ากัน",
+        "ตัวเร่งต้องมี ΔG ลบ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-098",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ถ้ากลับทิศปฏิกิริยาหนึ่งก่อนรวม ต้องทำอย่างไรกับ ΔG°",
+      "explanation": "การกลับสถานะต้น–ปลายทำให้ความต่าง Gibbs energy กลับเครื่องหมาย",
+      "misconception": "กลับสมการแต่ไม่กลับค่า thermodynamic",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "กลับเครื่องหมาย",
+        "คงเดิม",
+        "ยกกำลังสอง",
+        "หารด้วย T"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-099",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ถ้าคูณสมการหนึ่งด้วย 3 ก่อนควบคู่ ค่า ΔG° เปลี่ยนอย่างไร",
+      "explanation": "ΔG° เป็น extensive ต่อ extent ของ reaction จึงคูณตามสมการ",
+      "misconception": "ใช้กฎของค่าคงที่ K กับ ΔG โดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "คูณ 3",
+        "หาร 3",
+        "ยกกำลัง 3",
+        "ไม่เปลี่ยน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-100",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "ปฏิกิริยาไม่เกิดเองสามารถถูกขับด้วยปฏิกิริยาอื่นได้อย่างไร",
+      "explanation": "coupling ต้องมีการเชื่อมทางเคมี/พลังงานที่ทำให้สมการรวมมีแรงขับ ไม่ใช่เพียงเกิดพร้อมเวลา",
+      "misconception": "คิดว่าปฏิกิริยาสองอันในภาชนะเดียวกันควบคู่เสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "เชื่อมกลไกหรือสปีชีส์ร่วมจนผลรวม ΔG เป็นลบ",
+        "เพียงวางภาชนะใกล้กัน",
+        "เพิ่มตัวเร่งให้ ΔG เปลี่ยน",
+        "ทำให้ทุกขั้นสมดุล"
+      ],
+      "correct_index": 0
+    }
+  ]
+}

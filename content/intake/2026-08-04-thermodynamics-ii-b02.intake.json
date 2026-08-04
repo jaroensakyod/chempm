@@ -1,0 +1,740 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-thermodynamics-ii-b02",
+    "title": "Thermodynamics II — Batch 02 ข้อ 021–040",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Thermodynamics II 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M; ใช้หลักอุณหพลศาสตร์มาตรฐานเป็นแผนทักษะและไม่คัดลอกข้อสอบหรือ PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent verification of all 40 numeric questions + distribution and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "TD2-021",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายความต่างระหว่าง $S^\\circ$ กับ $\\Delta S^\\circ_{rxn}$",
+      "explanation": "ต้องกล่าวถึงค่าของสารเดี่ยวและผลต่างของสมการ",
+      "misconception": "ถือว่าเป็นชื่อสองแบบของค่าเดียวกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "$S^\\circ$ เป็นเอนโทรปีโมลาร์มาตรฐานของสารหนึ่งชนิด ส่วน $\\Delta S^\\circ_{rxn}$ เป็นผลต่างรวมของปฏิกิริยา คำนวณจากผลรวมผลิตภัณฑ์ลบสารตั้งต้นพร้อมสัมประสิทธิ์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-022",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดการนับโมลแก๊สจึงใช้ทำนายเครื่องหมายได้เพียงคร่าว ๆ",
+      "explanation": "ต้องระบุอย่างน้อยสองปัจจัยนอกเหนือจากจำนวนโมล",
+      "misconception": "ใช้แนวโน้มเป็นคำตอบเชิงปริมาณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "เพราะ $S^\\circ$ ยังขึ้นกับมวลโมเลกุล โครงสร้าง สถานะ และอุณหภูมิ การเปลี่ยนจำนวนโมลแก๊สให้แนวโน้มเด่นแต่ไม่แทนค่าตารางได้ทุกกรณี",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-023",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "สร้างขั้นตอนตรวจ $\\Delta S^\\circ_{rxn}$ จากตารางที่ป้องกันความผิดพลาดเรื่องสัมประสิทธิ์",
+      "explanation": "เขียนสมการดุล ทำตารางสาร/สัมประสิทธิ์/$S^\\circ$ คูณทีละแถว รวมผลิตภัณฑ์และสารตั้งต้นแยกกัน แล้วลบพร้อมตรวจหน่วย J mol$^{-1}$ K$^{-1}$ ต่อสมการ\n\nเกณฑ์ตรวจคำตอบ: ต้องมีการตรวจสมการดุลและหน่วยก่อนสรุปเครื่องหมาย",
+      "misconception": "แทนค่าทันทีจากสูตรที่ยังไม่ดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "เขียนสมการดุล ทำตารางสาร/สัมประสิทธิ์/$S^\\circ$ คูณทีละแถว รวมผลิตภัณฑ์และสารตั้งต้นแยกกัน แล้วลบพร้อมตรวจหน่วย J mol$^{-1}$ K$^{-1}$ ต่อสมการ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-024",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "standard-reaction-entropy",
+      "subtopic": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ปฏิกิริยาหนึ่งมีโมลแก๊สเท่าเดิมแต่ $\\Delta S^\\circ$ ไม่เป็นศูนย์ อธิบายได้อย่างไร",
+      "explanation": "จำนวนโมลแก๊สเป็นเพียงตัวชี้แนวโน้ม แต่สารแต่ละชนิดมีระดับพลังงาน การหมุน การสั่น มวล และโครงสร้างต่างกัน จึงมี $S^\\circ$ ต่างกัน แม้จำนวนโมลแก๊สสุทธิเท่าเดิมผลต่างยังไม่จำเป็นต้องศูนย์\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก heuristic จากการคำนวณด้วยค่าตาราง",
+      "misconception": "สรุปว่าโมลแก๊สเท่ากันบังคับให้ ΔS=0",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "จำนวนโมลแก๊สเป็นเพียงตัวชี้แนวโน้ม แต่สารแต่ละชนิดมีระดับพลังงาน การหมุน การสั่น มวล และโครงสร้างต่างกัน จึงมี $S^\\circ$ ต่างกัน แม้จำนวนโมลแก๊สสุทธิเท่าเดิมผลต่างยังไม่จำเป็นต้องศูนย์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-025",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ที่จุดหลอมเหลวสมดุล เอนโทรปีการหลอมคำนวณจากอะไร",
+      "explanation": "บนเส้นทางผันกลับที่อุณหภูมิเปลี่ยนสถานะคงที่ $\\Delta S_{fus}=\\Delta H_{fus}/T_m$",
+      "misconception": "กลับเศษส่วนหรือใช้ความร้อนจากเส้นทางไม่ผันกลับโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "$\\Delta H_{fus}/T_m$",
+        "$T_m/\\Delta H_{fus}$",
+        "$q_{irrev}/T$ เท่านั้น",
+        "$C_pT$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-026",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "การควบแน่นที่อุณหภูมิสมดุลมี $\\Delta S_{sys}$ อย่างไร",
+      "explanation": "แก๊สเปลี่ยนเป็นของเหลวและปล่อยความร้อน จึงเป็นทิศกลับของการกลายเป็นไอที่มี $\\Delta S>0$",
+      "misconception": "จำว่าการคายความร้อนทำให้ entropy บวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ลบ",
+        "บวก",
+        "ศูนย์",
+        "ขึ้นกับตัวเร่ง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-027",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "สูตรใดใช้กับการให้ความร้อนที่ $C_p$ คงที่",
+      "explanation": "อินทิเกรต $dS=nC_p dT/T$ จาก T1 ถึง T2 จึงได้ logarithm ของอัตราส่วนอุณหภูมิ",
+      "misconception": "ใช้ ΔT แทน ln(T2/T1) ในสูตร entropy",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "$\\Delta S=nC_p\\ln(T_2/T_1)$",
+        "$nC_p(T_2-T_1)$ โดยไม่มี T",
+        "$q/T_1$ เสมอ",
+        "$RT$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-028",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "เหตุใดต้องแยกช่วงใน heating curve เมื่อผ่านการเปลี่ยนสถานะ",
+      "explanation": "กลไกการรับความร้อนต่างกัน: ในเฟสเดียวอุณหภูมิเปลี่ยน แต่ช่วงเปลี่ยนเฟสอุณหภูมิคงที่และมี latent heat",
+      "misconception": "ใช้สูตรเดียวทั้งเส้นทางโดยไม่แยกเฟส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "เพราะช่วงอุ่นใช้ integral ส่วนช่วงเปลี่ยนสถานะใช้ ΔHtrans/T",
+        "เพราะ entropy ใช้ได้เฉพาะของแข็ง",
+        "เพราะอุณหภูมิเป็นศูนย์",
+        "เพราะพลังงานไม่อนุรักษ์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-029",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "การเปลี่ยนสถานะแบบผันกลับที่อุณหภูมิ 273.15 K มี $\\Delta H_{trans}=6.01\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $\\Delta S_{trans}$",
+      "explanation": "ที่อุณหภูมิเปลี่ยนสถานะสมดุล ใช้ $\\Delta S_{trans}=\\Delta H_{trans}/T$ และต้องแปลง kJ เป็น J\n\n$$\\Delta S=(6.01\\times1000)/273.15=22\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$",
+      "misconception": "หารค่า kJ ด้วย K โดยไม่แปลงเป็น J ทำให้คำตอบเล็กพันเท่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 22,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "phase_entropy",
+        "delta_h_kj_mol": 6.01,
+        "temperature_k": 273.15
+      }
+    },
+    {
+      "id": "TD2-030",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "การเปลี่ยนสถานะแบบผันกลับที่อุณหภูมิ 373.15 K มี $\\Delta H_{trans}=40.7\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $\\Delta S_{trans}$",
+      "explanation": "ที่อุณหภูมิเปลี่ยนสถานะสมดุล ใช้ $\\Delta S_{trans}=\\Delta H_{trans}/T$ และต้องแปลง kJ เป็น J\n\n$$\\Delta S=(40.7\\times1000)/373.15=109\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$",
+      "misconception": "หารค่า kJ ด้วย K โดยไม่แปลงเป็น J ทำให้คำตอบเล็กพันเท่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 109,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "phase_entropy",
+        "delta_h_kj_mol": 40.7,
+        "temperature_k": 373.15
+      }
+    },
+    {
+      "id": "TD2-031",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "การเปลี่ยนสถานะแบบผันกลับที่อุณหภูมิ 310 K มี $\\Delta H_{trans}=9.5\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $\\Delta S_{trans}$",
+      "explanation": "ที่อุณหภูมิเปลี่ยนสถานะสมดุล ใช้ $\\Delta S_{trans}=\\Delta H_{trans}/T$ และต้องแปลง kJ เป็น J\n\n$$\\Delta S=(9.5\\times1000)/310=30.6\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$",
+      "misconception": "หารค่า kJ ด้วย K โดยไม่แปลงเป็น J ทำให้คำตอบเล็กพันเท่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 30.6,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "phase_entropy",
+        "delta_h_kj_mol": 9.5,
+        "temperature_k": 310
+      }
+    },
+    {
+      "id": "TD2-032",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "การเปลี่ยนสถานะแบบผันกลับที่อุณหภูมิ 440 K มี $\\Delta H_{trans}=22\\ \\mathrm{kJ\\,mol^{-1}}$ จงหา $\\Delta S_{trans}$",
+      "explanation": "ที่อุณหภูมิเปลี่ยนสถานะสมดุล ใช้ $\\Delta S_{trans}=\\Delta H_{trans}/T$ และต้องแปลง kJ เป็น J\n\n$$\\Delta S=(22\\times1000)/440=50\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$$",
+      "misconception": "หารค่า kJ ด้วย K โดยไม่แปลงเป็น J ทำให้คำตอบเล็กพันเท่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 50,
+        "unit": "J mol^-1 K^-1",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "phase_entropy",
+        "delta_h_kj_mol": 22,
+        "temperature_k": 440
+      }
+    },
+    {
+      "id": "TD2-033",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "การกลายเป็นไอและการควบแน่นที่อุณหภูมิเดียวกันมีความสัมพันธ์ของ $\\Delta S$ อย่างไร",
+      "explanation": "ต้องกล่าวทั้งขนาดและเครื่องหมาย",
+      "misconception": "คิดว่าการควบแน่นมีขนาดเล็กกว่าเพราะเกิดเร็ว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "มีขนาดเท่ากันแต่เครื่องหมายตรงข้าม เพราะเป็นกระบวนการกลับทิศกัน: $\\Delta S_{cond}=-\\Delta S_{vap}$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-034",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายเหตุผลที่ใช้ kelvin ในสูตร entropy",
+      "explanation": "ต้องเชื่อมกับอุณหภูมิสัมบูรณ์และอัตราส่วน",
+      "misconception": "ใช้ Celsius เพราะช่วงหนึ่งองศาเท่ากัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "entropy เกี่ยวกับอุณหภูมิสัมบูรณ์และมีตัวหาร T; ศูนย์ของ Celsius เป็นค่าตั้งตามอำเภอใจ การใช้องศาเซลเซียสทำให้อัตราส่วนและลอการิทึมไม่มีความหมายทางอุณหพลศาสตร์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-035",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "เขียนแผนคำนวณ $\\Delta S$ เมื่อน้ำแข็งต่ำกว่า 0°C ถูกอุ่นจนเป็นไอน้ำเหนือ 100°C",
+      "explanation": "แบ่งเป็นห้าช่วง: อุ่นน้ำแข็งด้วย $nC_{p,s}\\ln(T_m/T_1)$, หลอมด้วย $\\Delta H_{fus}/T_m$, อุ่นน้ำด้วย $nC_{p,l}\\ln(T_b/T_m)$, กลายเป็นไอด้วย $\\Delta H_{vap}/T_b$, และอุ่นไอด้วย $nC_{p,g}\\ln(T_2/T_b)$ แล้วบวกทั้งหมด\n\nเกณฑ์ตรวจคำตอบ: ต้องแยกช่วงและใช้ kelvinทุกช่วง",
+      "misconception": "ใช้ qtotal หารด้วยอุณหภูมิเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "แบ่งเป็นห้าช่วง: อุ่นน้ำแข็งด้วย $nC_{p,s}\\ln(T_m/T_1)$, หลอมด้วย $\\Delta H_{fus}/T_m$, อุ่นน้ำด้วย $nC_{p,l}\\ln(T_b/T_m)$, กลายเป็นไอด้วย $\\Delta H_{vap}/T_b$, และอุ่นไอด้วย $nC_{p,g}\\ln(T_2/T_b)$ แล้วบวกทั้งหมด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-036",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "phase-heating-entropy",
+      "subtopic": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายว่าทำไม $\\Delta S=\\Delta H/T$ ใช้ตรง ๆ กับ phase transition ที่สมดุล แต่ไม่ใช่กับการอุ่นทั่วไป",
+      "explanation": "phase transition ที่สมดุลเกิดผันกลับได้ที่อุณหภูมิคงที่ จึงดึง T ออกจาก integral ได้ ส่วนการอุ่นในเฟสเดียว T เปลี่ยน ต้องอินทิเกรต $dS=\\delta q_{rev}/T$\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าวเงื่อนไข reversible และ constant T",
+      "misconception": "ใช้สูตร ΔH/T กับทุกกระบวนการโดยไม่ตรวจ T",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "phase transition ที่สมดุลเกิดผันกลับได้ที่อุณหภูมิคงที่ จึงดึง T ออกจาก integral ได้ ส่วนการอุ่นในเฟสเดียว T เปลี่ยน ต้องอินทิเกรต $dS=\\delta q_{rev}/T$",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-037",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "เกณฑ์ทั่วไปของกระบวนการเกิดได้เองคือข้อใด",
+      "explanation": "กฎข้อที่สองใช้ผลรวมระบบและสิ่งแวดล้อม กระบวนการจริงเกิดได้เองเมื่อเอนโทรปีเอกภพเพิ่ม",
+      "misconception": "พิจารณาเฉพาะระบบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "$\\Delta S_{univ}>0$",
+        "$\\Delta S_{sys}>0$ เท่านั้น",
+        "$\\Delta H<0$ เท่านั้น",
+        "อัตราเร็วสูง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-038",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ที่สมดุลแบบผันกลับ $\\Delta S_{univ}$ เป็นเท่าใด",
+      "explanation": "กระบวนการผันกลับที่สมดุลไม่สร้าง entropy จึงมีผลรวมเอกภพเป็นศูนย์",
+      "misconception": "คิดว่าทุกกระบวนการต้องทำให้ entropy เพิ่มอย่างเคร่งครัด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ศูนย์",
+        "บวกเสมอ",
+        "ลบเสมอ",
+        "เท่ากับ ΔH"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-039",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "ปฏิกิริยาคายความร้อนทุกปฏิกิริยาเกิดได้เองทุกอุณหภูมิหรือไม่",
+      "explanation": "ความเกิดได้เองที่ T,P คงที่ตัดสินด้วย $\\Delta G=\\Delta H-T\\Delta S$ ไม่ใช่เครื่องหมาย ΔH อย่างเดียว",
+      "misconception": "ใช้ exothermic เท่ากับ spontaneous",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ไม่ เพราะต้องรวมผลของเอนโทรปีระบบและอุณหภูมิ",
+        "ใช่ เพราะ ΔH ลบ",
+        "ใช่ถ้ามีตัวเร่ง",
+        "ไม่เพราะปฏิกิริยาคายความร้อนไม่เคยเกิดเอง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-040",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "universe-spontaneity",
+      "subtopic": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "ถ้าระบบรับความร้อน q จาก reservoir ที่ T เอนโทรปีสิ่งแวดล้อมเป็นเท่าใด",
+      "explanation": "เมื่อระบบรับ +q สิ่งแวดล้อมเสีย -q ดังนั้น $\\Delta S_{surr}=q_{surr}/T=-q_{sys}/T$",
+      "misconception": "ไม่กลับเครื่องหมายระหว่างระบบกับสิ่งแวดล้อม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "$-q/T$",
+        "$+q/T$",
+        "qT",
+        "ศูนย์"
+      ],
+      "correct_index": 0
+    }
+  ]
+}

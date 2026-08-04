@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">แผนตัดสินการเกิดได้เองจากเครื่องหมายของเอนทัลปีและเอนโทรปี</title>
+  <desc id="desc">แผนสี่ช่องแสดงผลของเครื่องหมายเดลตาเอชและเดลตาเอสต่อเดลตาจีและอุณหภูมิ</desc>
+  <rect width="1200" height="720" fill="#FFFEFA"/>
+  <text x="70" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="40" font-weight="700">แผนตัดสิน ΔG = ΔH - TΔS</text>
+  <text x="70" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ใช้เครื่องหมายก่อนแทนตัวเลข แล้วตรวจช่วงอุณหภูมิ</text>
+
+  <rect x="190" y="160" width="820" height="450" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <line x1="600" y1="160" x2="600" y2="610" stroke="#203B4D" stroke-width="4"/>
+  <line x1="190" y1="385" x2="1010" y2="385" stroke="#203B4D" stroke-width="4"/>
+
+  <rect x="194" y="164" width="402" height="217" fill="#F3E5BD"/>
+  <rect x="604" y="389" width="402" height="217" fill="#F3E5BD"/>
+
+  <text x="395" y="215" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="34" font-weight="700">ΔH &gt; 0, ΔS &lt; 0</text>
+  <text x="395" y="272" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="30" font-weight="700">ไม่เกิดได้เองทุก T</text>
+  <text x="395" y="320" text-anchor="middle" fill="#6D7478" font-family="Cambria Math, serif" font-size="27">ΔG &gt; 0</text>
+
+  <text x="805" y="215" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="34" font-weight="700">ΔH &gt; 0, ΔS &gt; 0</text>
+  <text x="805" y="272" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="30" font-weight="700">เกิดได้เองเมื่อ T สูง</text>
+  <text x="805" y="320" text-anchor="middle" fill="#6D7478" font-family="Cambria Math, serif" font-size="27">TΔS ชนะ ΔH</text>
+
+  <text x="395" y="445" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="34" font-weight="700">ΔH &lt; 0, ΔS &lt; 0</text>
+  <text x="395" y="502" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="30" font-weight="700">เกิดได้เองเมื่อ T ต่ำ</text>
+  <text x="395" y="550" text-anchor="middle" fill="#6D7478" font-family="Cambria Math, serif" font-size="27">ΔH ชนะ TΔS</text>
+
+  <text x="805" y="445" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="34" font-weight="700">ΔH &lt; 0, ΔS &gt; 0</text>
+  <text x="805" y="502" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="30" font-weight="700">เกิดได้เองทุก T</text>
+  <text x="805" y="550" text-anchor="middle" fill="#6D7478" font-family="Cambria Math, serif" font-size="27">ΔG &lt; 0</text>
+
+  <path d="M1040 385 H1130" stroke="#C86543" stroke-width="5"/><path d="M1130 385 L1102 368 L1102 402 Z" fill="#C86543"/>
+  <text x="1085" y="350" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="28">ΔS +</text>
+  <path d="M160 385 H70" stroke="#C86543" stroke-width="5"/><path d="M70 385 L98 368 L98 402 Z" fill="#C86543"/>
+  <text x="115" y="350" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="28">ΔS -</text>
+  <path d="M600 140 V90" stroke="#C86543" stroke-width="5"/><path d="M600 90 L583 118 L617 118 Z" fill="#C86543"/>
+  <text x="640" y="105" fill="#203B4D" font-family="Cambria Math, serif" font-size="28">ΔH +</text>
+  <path d="M600 630 V680" stroke="#C86543" stroke-width="5"/><path d="M600 680 L583 652 L617 652 Z" fill="#C86543"/>
+  <text x="640" y="675" fill="#203B4D" font-family="Cambria Math, serif" font-size="28">ΔH -</text>
+</svg>

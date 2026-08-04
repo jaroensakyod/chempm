@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">เขตปฏิกิริยาในเตาสูง</title>
+  <desc id="desc">วัตถุดิบไหลลง แก๊สร้อนไหลขึ้น เกิดการสร้างคาร์บอนมอนอกไซด์ การรีดิวซ์แร่ และการเกิดตะกรัน</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="33" font-weight="700">เตาสูง: ของแข็งลง แก๊สร้อนขึ้น ปฏิกิริยาเปลี่ยนตามเขต</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">CO เป็นตัวรีดิวซ์สำคัญ ส่วน CaO จับ SiO₂ เป็น slag</text>
+  <path d="M350 150 L850 150 L790 560 L410 560 Z" fill="#F8F5EE" stroke="#203B4D" stroke-width="5"/>
+  <path d="M372 280 L828 280" stroke="#203B4D" stroke-width="3" stroke-dasharray="10 8"/><path d="M392 420 L808 420" stroke="#203B4D" stroke-width="3" stroke-dasharray="10 8"/>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" fill="#203B4D" text-anchor="middle">
+    <text x="600" y="205" font-size="27" font-weight="700">เขตอุ่นและรีดิวซ์ทางอ้อม</text><text x="600" y="245" font-size="21">Fe₂O₃ → Fe₃O₄ → FeO → Fe โดย CO</text>
+    <text x="600" y="337" font-size="27" font-weight="700">เขตสลายหินปูนและเกิด slag</text><text x="600" y="378" font-size="21">CaCO₃ → CaO;  CaO + SiO₂ → CaSiO₃</text>
+    <text x="600" y="478" font-size="27" font-weight="700">เขตร้อนและสร้าง CO</text><text x="600" y="520" font-size="21">C + O₂ → CO₂;  CO₂ + C → 2CO</text>
+  </g>
+  <g stroke="#C86543" stroke-width="8" fill="#C86543"><path d="M245 175 L245 500"/><path d="M225 480 L245 520 L265 480 Z"/><path d="M955 520 L955 185"/><path d="M935 205 L955 165 L975 205 Z"/></g>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" font-size="22" font-weight="700" fill="#C86543" text-anchor="middle"><text x="245" y="145">แร่ + coke + limestone</text><text x="955" y="565">CO / N₂ ร้อนขึ้น</text></g>
+  <rect x="355" y="575" width="490" height="55" rx="8" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="600" y="612" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="25" font-weight="700">เหล็กหลอมเหลว + slag แยกชั้น</text>
+</svg>

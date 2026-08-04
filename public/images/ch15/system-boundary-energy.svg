@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
-<rect width="960" height="420" rx="28" fill="#F8F6F0"/>
-<rect x="270" y="78" width="420" height="264" rx="28" fill="#E8F5F1" stroke="#176B5B" stroke-width="4" stroke-dasharray="10 8"/>
-<text x="480" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#123C46">ระบบ</text>
-<circle cx="420" cy="220" r="55" fill="#FFFFFF" stroke="#176B5B" stroke-width="4"/>
-<circle cx="540" cy="220" r="55" fill="#FFFFFF" stroke="#176B5B" stroke-width="4"/>
-<text x="420" y="229" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#123C46">สารตั้งต้น</text>
-<text x="540" y="229" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#123C46">ผลิตภัณฑ์</text>
-<path d="M170 174 H300" stroke="#D96848" stroke-width="7" marker-end="url(#a)"/>
-<path d="M660 267 H790" stroke="#176B5B" stroke-width="7" marker-end="url(#b)"/>
-<text x="180" y="153" font-family="Arial,sans-serif" font-size="22" fill="#D96848">q &gt; 0 รับเข้า</text>
-<text x="698" y="247" font-family="Arial,sans-serif" font-size="22" fill="#176B5B">q &lt; 0 คายออก</text>
-<text x="480" y="382" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#62717A">เส้นประคือขอบเขตที่ต้องคงเดิมตลอดการคำนวณ</text>
-<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#D96848"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#176B5B"/></marker></defs>
+<rect width="960" height="420" rx="28" fill="#F8F5EE"/>
+<rect x="270" y="78" width="420" height="264" rx="28" fill="#FFFEFA" stroke="#203B4D" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="480" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#203B4D">ระบบ</text>
+<circle cx="420" cy="220" r="55" fill="#F8F5EE" stroke="#C86543" stroke-width="4"/>
+<circle cx="540" cy="220" r="55" fill="#F8F5EE" stroke="#C86543" stroke-width="4"/>
+<text x="420" y="229" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#203B4D">สารตั้งต้น</text>
+<text x="540" y="229" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#203B4D">ผลิตภัณฑ์</text>
+<path d="M170 174 H300" stroke="#C86543" stroke-width="7" marker-end="url(#a)"/>
+<path d="M660 267 H790" stroke="#203B4D" stroke-width="7" marker-end="url(#b)"/>
+<text x="180" y="153" font-family="Arial,sans-serif" font-size="22" fill="#C86543">q &gt; 0 รับเข้า</text>
+<text x="698" y="247" font-family="Arial,sans-serif" font-size="22" fill="#203B4D">q &lt; 0 คายออก</text>
+<text x="480" y="382" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#6D7478">เส้นประคือขอบเขตที่ต้องคงเดิมตลอดการคำนวณ</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#C86543"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#203B4D"/></marker></defs>
 </svg>

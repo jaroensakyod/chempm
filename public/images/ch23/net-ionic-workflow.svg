@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">ขั้นแปลงสมการโมเลกุลเป็นสมการไอออนิกสุทธิ</title>
+  <desc id="desc">สามขั้นจากสมการโมเลกุล แยกอิเล็กโทรไลต์แก่ และตัดไอออนผู้ชม</desc>
+  <rect width="1200" height="720" fill="#FFFEFA"/>
+  <text x="60" y="67" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="40" font-weight="700">สมการไอออนิกสุทธิใน 3 ขั้น</text>
+  <text x="60" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">แยกเฉพาะอิเล็กโทรไลต์แก่ที่เป็น aqueous แล้วตัดชนิดที่ไม่เปลี่ยน</text>
+
+  <g font-family="Leelawadee UI, Tahoma, sans-serif">
+    <circle cx="165" cy="190" r="34" fill="#C86543"/><text x="165" y="201" text-anchor="middle" fill="#FFFEFA" font-size="28" font-weight="700">1</text>
+    <text x="220" y="198" fill="#203B4D" font-size="29" font-weight="700">สมการโมเลกุลพร้อมสถานะ</text>
+    <rect x="120" y="230" width="960" height="105" rx="5" fill="#F8F5EE"/>
+    <text x="600" y="293" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="29">AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)</text>
+
+    <circle cx="165" cy="390" r="34" fill="#C86543"/><text x="165" y="401" text-anchor="middle" fill="#FFFEFA" font-size="28" font-weight="700">2</text>
+    <text x="220" y="398" fill="#203B4D" font-size="29" font-weight="700">แยก strong electrolyte ใน aqueous</text>
+    <rect x="120" y="430" width="960" height="105" rx="5" fill="#F8F5EE"/>
+    <text x="600" y="492" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="26">Ag⁺ + NO₃⁻ + Na⁺ + Cl⁻ → AgCl(s) + Na⁺ + NO₃⁻</text>
+
+    <circle cx="165" cy="590" r="34" fill="#C86543"/><text x="165" y="601" text-anchor="middle" fill="#FFFEFA" font-size="28" font-weight="700">3</text>
+    <text x="220" y="598" fill="#203B4D" font-size="29" font-weight="700">ตัดไอออนผู้ชมและตรวจประจุ</text>
+    <rect x="500" y="565" width="580" height="105" rx="5" fill="#F3E5BD"/>
+    <text x="790" y="628" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="30" font-weight="700">Ag⁺(aq) + Cl⁻(aq) → AgCl(s)</text>
+  </g>
+
+  <path d="M600 335 V365" stroke="#C86543" stroke-width="6"/><path d="M600 365 L584 340 H616 Z" fill="#C86543"/>
+  <path d="M600 535 V555" stroke="#C86543" stroke-width="6"/><path d="M600 555 L584 530 H616 Z" fill="#C86543"/>
+</svg>

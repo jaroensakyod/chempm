@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">กราฟ threshold frequency และผลของความเข้มใน photoelectric effect</title>
+  <desc id="desc">พลังงานจลน์สูงสุดเพิ่มเชิงเส้นหลังความถี่ขีดเริ่ม ส่วนความเข้มเพิ่มจำนวนอิเล็กตรอนและกระแสแต่ไม่เพิ่มพลังงานจลน์สูงสุด</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">Photoelectric: frequency คุมพลังงาน intensity คุมจำนวน</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ต่ำกว่า threshold ต่อให้สว่างขึ้นก็ไม่ปล่อยอิเล็กตรอนในแบบจำลองอุดมคติ</text>
+  <g stroke="#203B4D" stroke-width="5"><path d="M100 525 L590 525"/><path d="M100 525 L100 170"/></g>
+  <path d="M250 525 L545 205" stroke="#C86543" stroke-width="9"/>
+  <path d="M250 510 L250 540" stroke="#203B4D" stroke-width="4"/>
+  <g font-family="Cambria Math, Leelawadee UI, sans-serif" fill="#203B4D"><text x="265" y="555" font-size="27">ν₀</text><text x="545" y="565" font-size="27">ν</text><text x="65" y="215" transform="rotate(-90 65 215)" font-size="27">Kmax</text><text x="350" y="315" fill="#C86543" font-size="28" font-weight="700">slope = h</text></g>
+  <rect x="665" y="175" width="445" height="350" rx="10" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <text x="887" y="225" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="28" font-weight="700">เมื่อ ν &gt; ν₀ คงที่</text>
+  <g fill="#2E776D"><rect x="755" y="385" width="95" height="90"/><rect x="925" y="285" width="95" height="190"/></g>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle"><text x="802" y="510" fill="#203B4D" font-size="22">intensity ต่ำ</text><text x="972" y="510" fill="#203B4D" font-size="22">intensity สูง</text><text x="887" y="265" fill="#C86543" font-size="23" font-weight="700">photocurrent เพิ่ม แต่ Kmax เท่าเดิม</text></g>
+  <rect x="290" y="590" width="620" height="60" rx="8" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="600" y="630" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="32" font-weight="700">Kmax = hν − φ • ν₀ = φ/h</text>
+</svg>

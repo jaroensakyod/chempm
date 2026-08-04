@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">เกณฑ์เริ่มตกและช่วงแยกตะกอนแบบเลือก</title>
+  <desc id="desc">แสดงช่วงความเข้มข้นไอออนตกตะกอนที่สารแรกตกเกือบหมดก่อนสารที่สองเริ่มตก</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="68" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">แยกได้ดีเมื่อมีหน้าต่างความเข้มข้น</text>
+  <text x="60" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ตรวจตั้งแต่เริ่มตกจนสารแรกเหลือ 0.1% ก่อนสารที่สองเริ่มตก</text>
+
+  <line x1="130" y1="500" x2="1090" y2="500" stroke="#203B4D" stroke-width="6"/>
+  <path d="M1090 500 L1060 482 L1060 518 Z" fill="#203B4D"/>
+  <text x="610" y="570" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="28">[X⁻] ที่เติมเพิ่มขึ้น</text>
+
+  <rect x="255" y="205" width="275" height="295" fill="#F3E5BD" opacity="0.92"/>
+  <rect x="530" y="205" width="275" height="295" fill="#F8F5EE"/>
+  <rect x="805" y="205" width="210" height="295" fill="#F3E5BD" opacity="0.92"/>
+
+  <line x1="255" y1="170" x2="255" y2="530" stroke="#C86543" stroke-width="5" stroke-dasharray="10 8"/>
+  <line x1="530" y1="170" x2="530" y2="530" stroke="#C86543" stroke-width="5" stroke-dasharray="10 8"/>
+  <line x1="805" y1="170" x2="805" y2="530" stroke="#C86543" stroke-width="5" stroke-dasharray="10 8"/>
+
+  <g font-family="Leelawadee UI, Tahoma, sans-serif">
+    <text x="255" y="155" text-anchor="middle" fill="#C86543" font-size="23" font-weight="700">M₁ เริ่มตก</text>
+    <text x="530" y="155" text-anchor="middle" fill="#C86543" font-size="23" font-weight="700">M₁ ตก 99.9%</text>
+    <text x="805" y="155" text-anchor="middle" fill="#C86543" font-size="23" font-weight="700">M₂ เริ่มตก</text>
+
+    <text x="392" y="300" text-anchor="middle" fill="#203B4D" font-size="28" font-weight="700">ตกตะกอน M₁</text>
+    <text x="392" y="340" text-anchor="middle" fill="#6D7478" font-size="22">ความเข้มข้น M₁ ลดลง</text>
+    <text x="667" y="300" text-anchor="middle" fill="#203B4D" font-size="28" font-weight="700">หน้าต่างแยก</text>
+    <text x="667" y="340" text-anchor="middle" fill="#C86543" font-size="22" font-weight="700">M₁ เกือบหมด แต่ M₂ ยังไม่ตก</text>
+    <text x="910" y="300" text-anchor="middle" fill="#203B4D" font-size="28" font-weight="700">เริ่มปน M₂</text>
+    <text x="910" y="340" text-anchor="middle" fill="#6D7478" font-size="22">ความบริสุทธิ์ลดลง</text>
+  </g>
+  <text x="600" y="640" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ไม่มีหน้าต่างระหว่างเกณฑ์ 99.9% กับเกณฑ์เริ่มของ M₂ → แยกเชิงปริมาณไม่ได้</text>
+</svg>

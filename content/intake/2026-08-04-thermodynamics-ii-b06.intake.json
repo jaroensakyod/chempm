@@ -1,0 +1,760 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-thermodynamics-ii-b06",
+    "title": "Thermodynamics II — Batch 06 ข้อ 101–120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Thermodynamics II 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M; ใช้หลักอุณหพลศาสตร์มาตรฐานเป็นแผนทักษะและไม่คัดลอกข้อสอบหรือ PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent verification of all 40 numeric questions + distribution and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "TD2-101",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "ปฏิกิริยาเป้าหมายมี $\\Delta G^\\circ_1=12\\ \\mathrm{kJ\\,mol^{-1}}$ และควบคู่กับปฏิกิริยา $\\Delta G^\\circ_2=-25\\ \\mathrm{kJ\\,mol^{-1}}$ ในอัตราส่วนสมการตามที่เขียน จงหา $\\Delta G^\\circ_{overall}$",
+      "explanation": "พลังงานอิสระเป็น state function และบวกตามสมการที่รวมกัน\n\n$$\\Delta G^\\circ_{overall}=12+(-25)=-13\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nผลรวมเป็นลบจึงทำให้กระบวนการรวมเกิดได้เองภายใต้มาตรฐาน",
+      "misconception": "คิดว่าปฏิกิริยาคายพลังงานหนึ่งขั้นทำให้ทุกขั้นเกิดได้เองโดยไม่รวมค่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -13,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "coupled_gibbs",
+        "delta_g_steps_kj_mol": [
+          12,
+          -25
+        ]
+      }
+    },
+    {
+      "id": "TD2-102",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ปฏิกิริยาเป้าหมายมี $\\Delta G^\\circ_1=18\\ \\mathrm{kJ\\,mol^{-1}}$ และควบคู่กับปฏิกิริยา $\\Delta G^\\circ_2=-30\\ \\mathrm{kJ\\,mol^{-1}}$ ในอัตราส่วนสมการตามที่เขียน จงหา $\\Delta G^\\circ_{overall}$",
+      "explanation": "พลังงานอิสระเป็น state function และบวกตามสมการที่รวมกัน\n\n$$\\Delta G^\\circ_{overall}=18+(-30)=-12\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nผลรวมเป็นลบจึงทำให้กระบวนการรวมเกิดได้เองภายใต้มาตรฐาน",
+      "misconception": "คิดว่าปฏิกิริยาคายพลังงานหนึ่งขั้นทำให้ทุกขั้นเกิดได้เองโดยไม่รวมค่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -12,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "coupled_gibbs",
+        "delta_g_steps_kj_mol": [
+          18,
+          -30
+        ]
+      }
+    },
+    {
+      "id": "TD2-103",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ปฏิกิริยาเป้าหมายมี $\\Delta G^\\circ_1=8\\ \\mathrm{kJ\\,mol^{-1}}$ และควบคู่กับปฏิกิริยา $\\Delta G^\\circ_2=-14\\ \\mathrm{kJ\\,mol^{-1}}$ ในอัตราส่วนสมการตามที่เขียน จงหา $\\Delta G^\\circ_{overall}$",
+      "explanation": "พลังงานอิสระเป็น state function และบวกตามสมการที่รวมกัน\n\n$$\\Delta G^\\circ_{overall}=8+(-14)=-6\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nผลรวมเป็นลบจึงทำให้กระบวนการรวมเกิดได้เองภายใต้มาตรฐาน",
+      "misconception": "คิดว่าปฏิกิริยาคายพลังงานหนึ่งขั้นทำให้ทุกขั้นเกิดได้เองโดยไม่รวมค่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -6,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "coupled_gibbs",
+        "delta_g_steps_kj_mol": [
+          8,
+          -14
+        ]
+      }
+    },
+    {
+      "id": "TD2-104",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "ปฏิกิริยาเป้าหมายมี $\\Delta G^\\circ_1=35\\ \\mathrm{kJ\\,mol^{-1}}$ และควบคู่กับปฏิกิริยา $\\Delta G^\\circ_2=-50\\ \\mathrm{kJ\\,mol^{-1}}$ ในอัตราส่วนสมการตามที่เขียน จงหา $\\Delta G^\\circ_{overall}$",
+      "explanation": "พลังงานอิสระเป็น state function และบวกตามสมการที่รวมกัน\n\n$$\\Delta G^\\circ_{overall}=35+(-50)=-15\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nผลรวมเป็นลบจึงทำให้กระบวนการรวมเกิดได้เองภายใต้มาตรฐาน",
+      "misconception": "คิดว่าปฏิกิริยาคายพลังงานหนึ่งขั้นทำให้ทุกขั้นเกิดได้เองโดยไม่รวมค่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -15,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "coupled_gibbs",
+        "delta_g_steps_kj_mol": [
+          35,
+          -50
+        ]
+      }
+    },
+    {
+      "id": "TD2-105",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายความเหมือนระหว่างการรวม ΔG กับกฎของ Hess",
+      "explanation": "ต้องกล่าว state function และการจัดสมการ",
+      "misconception": "บวกค่าโดยไม่จัดให้ intermediate ตัดกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "ทั้ง ΔG และ ΔH เป็น state functions จึงบวก ลบ กลับทิศ และคูณตามสมการย่อยได้ โดยผลรวมขึ้นกับสถานะต้นปลายของสมการรวม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-106",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดการมีผลรวม ΔG ลบยังไม่บอกว่าการควบคู่เกิดขึ้นจริงเร็ว",
+      "explanation": "ต้องกล่าวกลไกและ kinetics",
+      "misconception": "ใช้ผลรวมลบแทนหลักฐานกลไก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "ผลรวมลบบอกความเป็นไปได้ทางอุณหพลศาสตร์ แต่ต้องมีกลไกเชื่อม intermediate/energy transfer และมีอัตราที่เหมาะสม มิฉะนั้น barrier อาจสูง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-107",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "วางแผนรวมปฏิกิริยาสามขั้นเพื่อหาค่า ΔG° ของสมการเป้าหมาย",
+      "explanation": "เขียนสมการเป้าหมาย จัดแต่ละขั้นโดยกลับหรือคูณให้ intermediates อยู่คนละด้าน จากนั้นปรับ ΔG° ตามการเปลี่ยน บวกสมการและค่า ตรวจว่า intermediates ตัดหมดและหน่วยต่อ mol reaction ถูกต้อง\n\nเกณฑ์ตรวจคำตอบ: ต้องแสดงการจัดสมการและตรวจ species",
+      "misconception": "บวกค่าก่อนจัดสมการ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "เขียนสมการเป้าหมาย จัดแต่ละขั้นโดยกลับหรือคูณให้ intermediates อยู่คนละด้าน จากนั้นปรับ ΔG° ตามการเปลี่ยน บวกสมการและค่า ตรวจว่า intermediates ตัดหมดและหน่วยต่อ mol reaction ถูกต้อง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-108",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "coupled-reactions",
+      "subtopic": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายตัวอย่างเชิงหลักการที่ปฏิกิริยา ΔG บวกถูกขับด้วย gradient",
+      "explanation": "เมื่อการเคลื่อนสปีชีส์ลง gradient มี ΔG ลบและเชื่อมกับการขนส่งอีกสปีชีส์ขึ้น gradient ผ่านตัวพาเดียวกัน ผลรวมอาจลบ จึงเกิด coupled transport ได้ ต้องคำนวณ electrochemical potentials ของทั้งสองขั้น\n\nเกณฑ์ตรวจคำตอบ: ต้องเน้นการเชื่อมและผลรวมแรงขับ",
+      "misconception": "เพียงมี gradient ใกล้กันโดยไม่มีตัวเชื่อม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "เมื่อการเคลื่อนสปีชีส์ลง gradient มี ΔG ลบและเชื่อมกับการขนส่งอีกสปีชีส์ขึ้น gradient ผ่านตัวพาเดียวกัน ผลรวมอาจลบ จึงเกิด coupled transport ได้ ต้องคำนวณ electrochemical potentials ของทั้งสองขั้น",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-109",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ความสัมพันธ์ที่ถูกต้องระหว่าง Gibbs energy กับศักย์เซลล์คือข้อใด",
+      "explanation": "งานไฟฟ้าสูงสุดเชื่อมกับศักย์เซลล์ด้วย $\\Delta G=-nFE$ จึง E บวกให้ ΔG ลบ",
+      "misconception": "ลืมเครื่องหมายลบหรือสลับตัวคูณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "$\\Delta G=-nFE$",
+        "$\\Delta G=nF/E$",
+        "$E=-nF\\Delta G$",
+        "$\\Delta G=RT$"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-110",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "ผลการทดลองใดบอก kinetics มากกว่า thermodynamics",
+      "explanation": "เวลาเปลี่ยนบอกอัตรา ส่วน K, E° และ ΔG° เชื่อมตำแหน่งสมดุลและแรงขับ",
+      "misconception": "ใช้เวลาสั้นเป็นหลักฐานว่า ΔG ลบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "เวลาที่สีเปลี่ยนครึ่งหนึ่ง",
+        "ค่า K ที่สมดุล",
+        "ค่า E°cell",
+        "ค่า ΔG°"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-111",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "การหาค่า entropy จาก calorimetry ต้องระวังอะไร",
+      "explanation": "ต้องแก้ heat loss/calorimeter constant และสร้างเส้นทางผันกลับทางคณิตศาสตร์พร้อม T เป็น kelvin",
+      "misconception": "ใช้ q ที่วัดได้หารอุณหภูมิใดก็ได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ความร้อนสูญเสียและเส้นทาง reversible ที่ใช้คำนวณ",
+        "สีของ calorimeter เท่านั้น",
+        "ตัวเร่งเปลี่ยน entropy",
+        "ใช้ Celsius ในตัวหาร"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-112",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "ถ้า $E_{cell}>0$ สำหรับสมการตามที่เขียน สรุปใดถูกต้อง",
+      "explanation": "จาก $\\Delta G=-nFE$ เมื่อ n,F บวก E บวกจึง ΔG ลบ แต่ไม่บอกอัตรา",
+      "misconception": "สับสนศักย์บวกกับพลังงานอิสระบวก",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "choices": [
+        "ΔG<0 สำหรับทิศนั้น",
+        "ΔG>0",
+        "K=0",
+        "ปฏิกิริยาเร็วเสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TD2-113",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "เซลล์ถ่ายโอนอิเล็กตรอน $n=2$ mol e$^-$ ต่อสมการและมี $E_{cell}=0.8\\ \\mathrm{V}$ จงหา $\\Delta G$ จาก $\\Delta G=-nFE$",
+      "explanation": "ใช้ $F=96485\\ \\mathrm{C\\,mol^{-1}}$ และ $1\\ \\mathrm{V\\,C}=1\\ \\mathrm{J}$\n\n$$\\Delta G=-(2)(96485)(0.8)/1000=-154\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nศักย์เซลล์บวกให้กระบวนการตามสมการเกิดได้เอง",
+      "misconception": "ลืมเครื่องหมายลบหรือไม่แปลง J เป็น kJ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -154,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "electrochemical_gibbs",
+        "electron_moles": 2,
+        "cell_potential_v": 0.8
+      }
+    },
+    {
+      "id": "TD2-114",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "เซลล์ถ่ายโอนอิเล็กตรอน $n=1$ mol e$^-$ ต่อสมการและมี $E_{cell}=1.1\\ \\mathrm{V}$ จงหา $\\Delta G$ จาก $\\Delta G=-nFE$",
+      "explanation": "ใช้ $F=96485\\ \\mathrm{C\\,mol^{-1}}$ และ $1\\ \\mathrm{V\\,C}=1\\ \\mathrm{J}$\n\n$$\\Delta G=-(1)(96485)(1.1)/1000=-106\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nศักย์เซลล์บวกให้กระบวนการตามสมการเกิดได้เอง",
+      "misconception": "ลืมเครื่องหมายลบหรือไม่แปลง J เป็น kJ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -106,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "electrochemical_gibbs",
+        "electron_moles": 1,
+        "cell_potential_v": 1.1
+      }
+    },
+    {
+      "id": "TD2-115",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "เซลล์ถ่ายโอนอิเล็กตรอน $n=3$ mol e$^-$ ต่อสมการและมี $E_{cell}=0.45\\ \\mathrm{V}$ จงหา $\\Delta G$ จาก $\\Delta G=-nFE$",
+      "explanation": "ใช้ $F=96485\\ \\mathrm{C\\,mol^{-1}}$ และ $1\\ \\mathrm{V\\,C}=1\\ \\mathrm{J}$\n\n$$\\Delta G=-(3)(96485)(0.45)/1000=-130\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nศักย์เซลล์บวกให้กระบวนการตามสมการเกิดได้เอง",
+      "misconception": "ลืมเครื่องหมายลบหรือไม่แปลง J เป็น kJ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": -130,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "electrochemical_gibbs",
+        "electron_moles": 3,
+        "cell_potential_v": 0.45
+      }
+    },
+    {
+      "id": "TD2-116",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "เซลล์ถ่ายโอนอิเล็กตรอน $n=2$ mol e$^-$ ต่อสมการและมี $E_{cell}=-0.25\\ \\mathrm{V}$ จงหา $\\Delta G$ จาก $\\Delta G=-nFE$",
+      "explanation": "ใช้ $F=96485\\ \\mathrm{C\\,mol^{-1}}$ และ $1\\ \\mathrm{V\\,C}=1\\ \\mathrm{J}$\n\n$$\\Delta G=-(2)(96485)(-0.25)/1000=48.2\\ \\mathrm{kJ\\,mol^{-1}}$$\n\nศักย์เซลล์ลบทำให้ทิศตามสมการไม่เกิดได้เอง",
+      "misconception": "ลืมเครื่องหมายลบหรือไม่แปลง J เป็น kJ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": 48.2,
+        "unit": "kJ mol^-1",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "electrochemical_gibbs",
+        "electron_moles": 2,
+        "cell_potential_v": -0.25
+      }
+    },
+    {
+      "id": "TD2-117",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายเหตุใดค่าที่คำนวณจาก E°cell เป็น $\\Delta G^\\circ$ ไม่ใช่ ΔG ที่องค์ประกอบใด ๆ",
+      "explanation": "ต้องกล่าว standard state และ Nernst",
+      "misconception": "ใช้ E° กับทุกองค์ประกอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "E°cell อ้างทุกสปีชีส์ที่ standard state จึงสัมพันธ์กับ ΔG°; หากองค์ประกอบจริงต่าง ต้องใช้ Nernst equation หา E แล้วจึงใช้ ΔG=-nFE",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-118",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "ระบุหลักฐานสองชนิดที่ช่วยแยกว่าปฏิกิริยาไม่เกิดเพราะไม่เอื้อทาง thermodynamics หรือเพราะช้า",
+      "explanation": "ต้องมีทั้งข้อมูลสมดุลและข้อมูลเวลา",
+      "misconception": "สรุปจากการไม่เห็นการเปลี่ยนครั้งเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "วัดองค์ประกอบสมดุล/ศักย์เพื่อประเมิน K หรือ ΔG และวัดอัตราตามเวลา/ผลของตัวเร่งเพื่อประเมิน kinetics ถ้า ΔG เอื้อแต่ไม่มีการเปลี่ยนจนเติมตัวเร่ง แสดงว่าถูกจำกัดด้วย barrier",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-119",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "ออกแบบการตรวจคำตอบโจทย์บูรณาการที่เชื่อม ΔG°, K และ E°",
+      "explanation": "คำนวณอย่างน้อยสองเส้นทาง: $\\Delta G^\\circ=-RT\\ln K$ และ $\\Delta G^\\circ=-nFE^\\circ$ โดยใช้ T,n และหน่วยเดียวกัน ตรวจว่า K>1 สอดคล้อง E°>0 และ ΔG°<0 รวมทั้งตรวจสมการ electron count\n\nเกณฑ์ตรวจคำตอบ: ต้องตรวจเครื่องหมายสามความสัมพันธ์และ n ของสมการดุล",
+      "misconception": "ใช้ n จากสัมประสิทธิ์รวมแทน electron transfer",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "คำนวณอย่างน้อยสองเส้นทาง: $\\Delta G^\\circ=-RT\\ln K$ และ $\\Delta G^\\circ=-nFE^\\circ$ โดยใช้ T,n และหน่วยเดียวกัน ตรวจว่า K>1 สอดคล้อง E°>0 และ ΔG°<0 รวมทั้งตรวจสมการ electron count",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TD2-120",
+      "unit_id": "thermodynamics-ii",
+      "topic": "เทอร์โมไดนามิกส์ ตอนที่ 2",
+      "blueprint_subtopic_id": "thermo-integration",
+      "subtopic": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+      "tracks": [
+        "alevel",
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์แหล่งคลาดเคลื่อนเมื่อหา ΔG จากเซลล์ไฟฟ้าเคมีจริง",
+      "explanation": "ตรวจ nonstandard concentrations, junction potential, internal resistance, electrode surface, temperature และการใช้ n ผิด จากนั้นใช้ open-circuit potential ใกล้สมดุลและ Nernst correction ก่อนคำนวณ $-nFE$ พร้อม uncertainty\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก thermodynamic open-circuit voltage จากแรงดันขณะมีกระแส",
+      "misconception": "ใช้แรงดันภายใต้โหลดโดยตรงเป็น E สมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแม่แบบ แนวคิด เครื่องหมาย หน่วย และคำนวณย้อนกลับด้วย audit-thermodynamics-ii-bank.mjs"
+      },
+      "answer": {
+        "value": "ตรวจ nonstandard concentrations, junction potential, internal resistance, electrode surface, temperature และการใช้ n ผิด จากนั้นใช้ open-circuit potential ใกล้สมดุลและ Nernst correction ก่อนคำนวณ $-nFE$ พร้อม uncertainty",
+        "unit": ""
+      }
+    }
+  ]
+}

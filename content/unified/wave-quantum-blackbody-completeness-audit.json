@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.373Z",
+  "pass": true,
+  "lesson_id": "31-wave-quantum-blackbody",
+  "summary": {
+    "sections": 16,
+    "concepts_passed": 16,
+    "concepts_total": 16,
+    "original_visuals": 4,
+    "numeric_examples_recomputed": 6,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "wave_parameters",
+      "pass": true
+    },
+    {
+      "id": "wave_equation",
+      "pass": true
+    },
+    {
+      "id": "electromagnetic_spectrum",
+      "pass": true
+    },
+    {
+      "id": "inverse_square",
+      "pass": true
+    },
+    {
+      "id": "interference",
+      "pass": true
+    },
+    {
+      "id": "standing_wave",
+      "pass": true
+    },
+    {
+      "id": "ultraviolet_catastrophe",
+      "pass": true
+    },
+    {
+      "id": "planck_quantization",
+      "pass": true
+    },
+    {
+      "id": "blackbody_graph",
+      "pass": true
+    },
+    {
+      "id": "wien_law",
+      "pass": true
+    },
+    {
+      "id": "stefan_boltzmann",
+      "pass": true
+    },
+    {
+      "id": "photon_energy",
+      "pass": true
+    },
+    {
+      "id": "photoelectric",
+      "pass": true
+    },
+    {
+      "id": "frequency_vs_intensity",
+      "pass": true
+    },
+    {
+      "id": "hydrogen_spectrum",
+      "pass": true
+    },
+    {
+      "id": "matter_waves",
+      "pass": true
+    }
+  ],
+  "calculations": {
+    "frequency_500_nm_hz": 599584916000000,
+    "photon_energy_500_nm_j": 3.972891714297857e-19,
+    "wien_peak_5800_k_nm": 499.65517241379314,
+    "stefan_ratio_double_temperature": 16,
+    "photoelectron_kmax_400_nm_ev": 0.8996049608300067,
+    "balmer_3_to_2_nm": 656.112276419319
+  },
+  "errors": []
+}

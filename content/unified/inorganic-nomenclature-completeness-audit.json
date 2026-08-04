@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.012Z",
+  "pass": true,
+  "lesson_id": "24-inorganic-nomenclature",
+  "summary": {
+    "sections": 14,
+    "concepts_passed": 12,
+    "concepts_total": 12,
+    "original_visuals": 3,
+    "charge_checks": 7,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "classification",
+      "pass": true
+    },
+    {
+      "id": "fixed_charge_ionic",
+      "pass": true
+    },
+    {
+      "id": "roman_numerals",
+      "pass": true
+    },
+    {
+      "id": "polyatomic_ions",
+      "pass": true
+    },
+    {
+      "id": "formula_from_name",
+      "pass": true
+    },
+    {
+      "id": "molecular_prefixes",
+      "pass": true
+    },
+    {
+      "id": "binary_acids",
+      "pass": true
+    },
+    {
+      "id": "oxyacids",
+      "pass": true
+    },
+    {
+      "id": "hydrates",
+      "pass": true
+    },
+    {
+      "id": "oxidation_state_check",
+      "pass": true
+    },
+    {
+      "id": "common_compounds",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "charge_checks": {
+    "iron_in_fecl2": 2,
+    "iron_in_fecl3": 3,
+    "copper_in_cu2o": 1,
+    "copper_in_cuo": 2,
+    "aluminium_sulfate_total_positive": 6,
+    "aluminium_sulfate_total_negative": -6,
+    "chromium_in_dichromate": 6
+  },
+  "errors": []
+}

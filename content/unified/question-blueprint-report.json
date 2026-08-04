@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-04T04:18:48.459Z",
+  "generated_at": "2026-08-04T10:29:10.067Z",
   "policy": "verified คือโจทย์ในคลังหลักที่ผ่านกระบวนการแล้ว; staged คือโจทย์ในห้องพักที่ยังต้องให้ครูตรวจ จึงไม่นับแทนกัน",
   "summary": {
-    "blueprint_count": 9,
-    "target_questions": 1030,
+    "blueprint_count": 11,
+    "target_questions": 1270,
     "verified_questions": 0,
-    "staged_questions": 1144,
+    "staged_questions": 1404,
     "remaining_to_target": 0
   },
   "blueprints": [
@@ -413,6 +413,260 @@
         "first_pass_complete": true,
         "owner_approval_required": true
       }
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "advanced-bonding",
+      "title": "Blueprint คลังโจทย์ทฤษฎีพันธะเวเลนซ์และออร์บิทัลโมเลกุล",
+      "target_questions": 120,
+      "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด ใช้หลัก VBT, hybridization และ MO theory มาตรฐานเป็นแผนทักษะ โดยไม่คัดลอกโจทย์หรือภาพจากเอกสารอ้างอิง",
+      "subtopic_quotas": [
+        {
+          "id": "vbt-overlap",
+          "label": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+          "target": 12
+        },
+        {
+          "id": "hybridization-geometry",
+          "label": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+          "target": 12
+        },
+        {
+          "id": "sigma-pi-counting",
+          "label": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+          "target": 12
+        },
+        {
+          "id": "resonance-delocalization",
+          "label": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+          "target": 12
+        },
+        {
+          "id": "mo-construction-order",
+          "label": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+          "target": 12
+        },
+        {
+          "id": "mo-bond-order",
+          "label": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+          "target": 12
+        },
+        {
+          "id": "mo-magnetism-ions",
+          "label": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+          "target": 12
+        },
+        {
+          "id": "heteronuclear-mo",
+          "label": "MO ของโมเลกุลอะตอมต่างชนิด",
+          "target": 12
+        },
+        {
+          "id": "conjugation-aromaticity",
+          "label": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+          "target": 12
+        },
+        {
+          "id": "model-evidence-integration",
+          "label": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "ทฤษฎีพันธะเวเลนซ์และออร์บิทัลโมเลกุล",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ": 12,
+          "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง": 12,
+          "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล": 12,
+          "พันธะซิกมา พันธะไพ และการนับพันธะ": 12,
+          "เรโซแนนซ์และการกระจายอิเล็กตรอน": 12,
+          "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่": 12,
+          "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก": 12,
+          "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล": 12,
+          "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน": 12,
+          "MO ของโมเลกุลอะตอมต่างชนิด": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "conjugation-aromaticity": 12,
+          "heteronuclear-mo": 12,
+          "hybridization-geometry": 12,
+          "mo-bond-order": 12,
+          "mo-construction-order": 12,
+          "model-evidence-integration": 12,
+          "mo-magnetism-ions": 12,
+          "resonance-delocalization": 12,
+          "sigma-pi-counting": 12,
+          "vbt-overlap": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "vbt-overlap",
+          "label": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "hybridization-geometry",
+          "label": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "sigma-pi-counting",
+          "label": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "resonance-delocalization",
+          "label": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "mo-construction-order",
+          "label": "การสร้าง MO และลำดับพลังงานของโมเลกุลคาบสอง",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "mo-bond-order",
+          "label": "อันดับพันธะจากทฤษฎีออร์บิทัลโมเลกุล",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "mo-magnetism-ions",
+          "label": "สมบัติแม่เหล็กและไอออนของโมเลกุลอะตอมคู่",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "heteronuclear-mo",
+          "label": "MO ของโมเลกุลอะตอมต่างชนิด",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "conjugation-aromaticity",
+          "label": "ออร์บิทัลดีโลคัลไลซ์ ระบบคอนจูเกต และอะโรมาติก",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "model-evidence-integration",
+          "label": "การเลือกแบบจำลอง หลักฐานทดลอง และโจทย์บูรณาการ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
     },
     {
       "schema_version": 1,
@@ -2716,16 +2970,18 @@
       "unit_title": "เทอร์โมเคมีและอุณหพลศาสตร์",
       "progress": {
         "verified_questions": 0,
-        "staged_questions": 100,
-        "pipeline_questions": 100,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
         "remaining_to_target": 0,
-        "pipeline_percent": 100
+        "pipeline_percent": 120
       },
       "actual": {
         "verified_subtopics": {},
         "staged_subtopics": {
           "กฎของเฮสส์": 10,
+          "กระบวนการเทอร์โมไดนามิกส์และกราฟ P–V": 10,
           "การเปลี่ยนสถานะและกราฟการให้ความร้อน": 10,
+          "ความสัมพันธ์เทอร์โมไดนามิกส์และสมบัติความร้อน": 10,
           "ค่าคงที่แคลอริมิเตอร์และการสอบเทียบ": 10,
           "แคลอริเมตรีของสารละลาย": 10,
           "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน": 10,
@@ -2737,20 +2993,21 @@
         },
         "verified_difficulties": {},
         "staged_difficulties": {
-          "1": 10,
-          "2": 20,
-          "3": 30,
-          "4": 20,
-          "5": 20
+          "1": 12,
+          "2": 24,
+          "3": 36,
+          "4": 24,
+          "5": 24
         },
         "verified_response_types": {},
         "staged_response_types": {
-          "multiple_choice": 50,
-          "numeric": 20,
-          "short_answer": 10,
-          "written_solution": 20
+          "multiple_choice": 60,
+          "numeric": 24,
+          "short_answer": 12,
+          "written_solution": 24
         },
         "quota_counts": {
+          "advanced-thermodynamic-relations": 10,
           "bond-enthalpy": 10,
           "calorimeter-constant": 10,
           "fuel-energy-sustainability": 10,
@@ -2760,7 +3017,8 @@
           "standard-formation-enthalpy": 10,
           "system-surroundings-sign": 10,
           "thermochemical-equations": 10,
-          "thermochemistry-synthesis-lab": 10
+          "thermochemistry-synthesis-lab": 10,
+          "thermodynamic-processes-pv": 10
         }
       },
       "quota_progress": [
@@ -2832,6 +3090,260 @@
           "label": "โจทย์สังเคราะห์ การทดลอง และความคลาดเคลื่อน",
           "target": 10,
           "actual": 10,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "thermodynamics-ii",
+      "title": "Blueprint คลังโจทย์ Thermodynamics II",
+      "target_questions": 120,
+      "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด ใช้หัวข้อจากหลักอุณหพลศาสตร์มาตรฐานเป็นแผนทักษะ",
+      "subtopic_quotas": [
+        {
+          "id": "entropy-microstates",
+          "label": "เอนโทรปีและไมโครสเตต",
+          "target": 12
+        },
+        {
+          "id": "standard-reaction-entropy",
+          "label": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+          "target": 12
+        },
+        {
+          "id": "phase-heating-entropy",
+          "label": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+          "target": 12
+        },
+        {
+          "id": "universe-spontaneity",
+          "label": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+          "target": 12
+        },
+        {
+          "id": "gibbs-free-energy",
+          "label": "พลังงานอิสระกิบส์",
+          "target": 12
+        },
+        {
+          "id": "temperature-dependence",
+          "label": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+          "target": 12
+        },
+        {
+          "id": "gibbs-equilibrium-constant",
+          "label": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+          "target": 12
+        },
+        {
+          "id": "nonstandard-gibbs-q",
+          "label": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+          "target": 12
+        },
+        {
+          "id": "coupled-reactions",
+          "label": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+          "target": 12
+        },
+        {
+          "id": "thermo-integration",
+          "label": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 30
+        },
+        {
+          "difficulty": 5,
+          "target": 30
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "เอนโทรปีและพลังงานอิสระกิบส์",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K": 12,
+          "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า": 12,
+          "ปฏิกิริยาควบคู่และการรวมค่า ΔG": 12,
+          "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง": 12,
+          "พลังงานอิสระกิบส์": 12,
+          "พลังงานอิสระนอกภาวะมาตรฐานและ Q": 12,
+          "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน": 12,
+          "เอนโทรปีของเอกภพและความเกิดได้เอง": 12,
+          "เอนโทรปีมาตรฐานของปฏิกิริยา": 12,
+          "เอนโทรปีและไมโครสเตต": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "coupled-reactions": 12,
+          "entropy-microstates": 12,
+          "gibbs-equilibrium-constant": 12,
+          "gibbs-free-energy": 12,
+          "nonstandard-gibbs-q": 12,
+          "phase-heating-entropy": 12,
+          "standard-reaction-entropy": 12,
+          "temperature-dependence": 12,
+          "thermo-integration": 12,
+          "universe-spontaneity": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "entropy-microstates",
+          "label": "เอนโทรปีและไมโครสเตต",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "standard-reaction-entropy",
+          "label": "เอนโทรปีมาตรฐานของปฏิกิริยา",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "phase-heating-entropy",
+          "label": "เอนโทรปีของการเปลี่ยนสถานะและการให้ความร้อน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "universe-spontaneity",
+          "label": "เอนโทรปีของเอกภพและความเกิดได้เอง",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "gibbs-free-energy",
+          "label": "พลังงานอิสระกิบส์",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "temperature-dependence",
+          "label": "ผลของอุณหภูมิและอุณหภูมิขีดแบ่ง",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "gibbs-equilibrium-constant",
+          "label": "ความสัมพันธ์ระหว่างพลังงานอิสระมาตรฐานกับ K",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "nonstandard-gibbs-q",
+          "label": "พลังงานอิสระนอกภาวะมาตรฐานและ Q",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "coupled-reactions",
+          "label": "ปฏิกิริยาควบคู่และการรวมค่า ΔG",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "thermo-integration",
+          "label": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+          "target": 12,
+          "actual": 12,
           "remaining": 0
         }
       ],

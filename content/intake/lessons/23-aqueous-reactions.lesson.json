@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "lesson_id": "23-aqueous-reactions",
+  "unit_id": "aqueous-reactions",
+  "title": "ปฏิกิริยาในสารละลายน้ำและสมการไอออนิก",
+  "tracks": ["core", "alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+  "status": "approved",
+  "markdown_file": "23-aqueous-reactions.lesson.intake.md",
+  "created_at": "2026-08-04",
+  "created_by": "CHEM P'M content pipeline",
+  "visual_policy": "required",
+  "source": {
+    "kind": "original",
+    "label": "เรียบเรียงใหม่จากหลักปฏิกิริยาในสารละลายมาตรฐาน โดยใช้ PDF อ้างอิงเพื่อกำหนดขอบเขตหัวข้อเท่านั้น",
+    "license": "owner_confirmed_commercial_use",
+    "commercial_use_confirmed": true,
+    "evidence_note": "ข้อความ ตัวอย่าง ตาราง และภาพ SVG ของบทนี้สร้างใหม่สำหรับ CHEM P'M ไม่คัดลอกข้อความ ตาราง หรือภาพจาก PDF อ้างอิง"
+  },
+  "ai_review": {
+    "status": "passed_first_review",
+    "reviewed_by": "Codex chemistry first-pass QA",
+    "reviewed_at": "2026-08-04",
+    "final_owner_approval_required": true
+  },
+  "review": {
+    "chemistry_status": "approved",
+    "reviewer": "Codex chemistry second-pass QA",
+    "reviewed_at": "2026-08-04",
+    "notes": "ตรวจโครงบท 14 หัวข้อ แนวคิดหลัก 12 กลุ่ม ตัวอย่างปริมาณสัมพันธ์ 4 ค่า และภาพเวกเตอร์ต้นฉบับ 3 ภาพผ่าน audit-aqueous-reactions-completeness.mjs"
+  }
+}

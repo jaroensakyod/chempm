@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.258Z",
+  "pass": true,
+  "lesson_id": "25-advanced-solution-equilibria",
+  "summary": {
+    "sections": 14,
+    "concepts_passed": 12,
+    "concepts_total": 12,
+    "original_visuals": 3,
+    "numeric_examples_recomputed": 4,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "ksp_definition",
+      "pass": true
+    },
+    {
+      "id": "molar_solubility",
+      "pass": true
+    },
+    {
+      "id": "common_ion",
+      "pass": true
+    },
+    {
+      "id": "qsp",
+      "pass": true
+    },
+    {
+      "id": "selective_precipitation",
+      "pass": true
+    },
+    {
+      "id": "ph_effect",
+      "pass": true
+    },
+    {
+      "id": "hydroxide_threshold",
+      "pass": true
+    },
+    {
+      "id": "complex_formation",
+      "pass": true
+    },
+    {
+      "id": "coupled_ksp_kf",
+      "pass": true
+    },
+    {
+      "id": "conditional_kf",
+      "pass": true
+    },
+    {
+      "id": "amphoteric",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "calculations": {
+    "agcl_ammonia_overall_k": 0.00306,
+    "silver_free_in_point_one_m_chloride": 1.8e-9,
+    "calcium_fluoride_factor": 4,
+    "residual_fraction_for_99_9_percent": 0.0010000000000000009
+  },
+  "errors": []
+}

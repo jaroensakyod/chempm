@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">ตระกูลไอออนหลายอะตอม</title>
+  <desc id="desc">แสดงความสัมพันธ์ของจำนวนออกซิเจนกับชื่อไอออนและชื่อกรด</desc>
+  <rect width="1200" height="700" fill="#FFFEFA"/>
+  <text x="60" y="68" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="40" font-weight="700">จำเป็นตระกูล ไม่จำเป็นรายตัว</text>
+  <text x="60" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">จำนวน O เปลี่ยนชื่อ oxyanion และเชื่อมต่อไปยังชื่อ oxyacid</text>
+
+  <g font-family="Leelawadee UI, Tahoma, sans-serif">
+    <rect x="90" y="170" width="1020" height="95" rx="5" fill="#F3E5BD"/>
+    <text x="210" y="225" text-anchor="middle" fill="#203B4D" font-size="27" font-weight="700">O น้อยที่สุด</text>
+    <text x="500" y="225" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="28">hypo-...-ite</text>
+    <text x="815" y="225" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="27">ClO⁻ hypochlorite</text>
+
+    <rect x="90" y="285" width="1020" height="95" rx="5" fill="#F8F5EE"/>
+    <text x="210" y="340" text-anchor="middle" fill="#203B4D" font-size="27" font-weight="700">O น้อยกว่า -ate</text>
+    <text x="500" y="340" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="28">...-ite</text>
+    <text x="815" y="340" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="27">ClO₂⁻ chlorite</text>
+
+    <rect x="90" y="400" width="1020" height="95" rx="5" fill="#F8F5EE"/>
+    <text x="210" y="455" text-anchor="middle" fill="#203B4D" font-size="27" font-weight="700">ค่าฐานของตระกูล</text>
+    <text x="500" y="455" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="28">...-ate</text>
+    <text x="815" y="455" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="27">ClO₃⁻ chlorate</text>
+
+    <rect x="90" y="515" width="1020" height="95" rx="5" fill="#F3E5BD"/>
+    <text x="210" y="570" text-anchor="middle" fill="#203B4D" font-size="27" font-weight="700">O มากที่สุด</text>
+    <text x="500" y="570" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="28">per-...-ate</text>
+    <text x="815" y="570" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="27">ClO₄⁻ perchlorate</text>
+  </g>
+  <text x="600" y="662" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="26" font-weight="700">-ate → -ic acid      |      -ite → -ous acid</text>
+</svg>

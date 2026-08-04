@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">ลำดับกดเครื่องคิดเลขสำหรับเลขยกกำลัง log และสมการยาว</title>
+  <desc id="desc">ตรวจโหมด ใส่วงเล็บ เลือกปุ่มเอ็กซ์โพเนนต์หรือลอการิทึม และประมาณขนาดก่อนยืนยันคำตอบ</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">กดเครื่องคิดเลขเป็นขั้น และตรวจได้ทุกขั้น</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">หลักเดียวใช้ได้หลายรุ่น: mode → grouping → function → verify</text>
+  <g fill="#F3E5BD" stroke="#203B4D" stroke-width="4"><rect x="55" y="220" width="205" height="125" rx="9"/><rect x="345" y="220" width="205" height="125" rx="9"/><rect x="635" y="220" width="205" height="125" rx="9"/><rect x="925" y="220" width="220" height="125" rx="9"/></g>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" fill="#203B4D" text-anchor="middle"><g font-size="27" font-weight="700"><text x="157" y="268">1 MODE</text><text x="447" y="268">2 GROUP</text><text x="737" y="268">3 FUNCTION</text><text x="1035" y="268">4 VERIFY</text></g><g font-size="21"><text x="157" y="310">DEG / RAD</text><text x="447" y="310">วงเล็บเศษ–ส่วน</text><text x="737" y="310">EXP • log • ln • xʸ</text><text x="1035" y="310">หน่วย • sign • scale</text></g></g>
+  <g stroke="#C86543" stroke-width="7" fill="#C86543"><path d="M260 282 L345 282"/><path d="M335 265 L365 282 L335 299 Z"/><path d="M550 282 L635 282"/><path d="M625 265 L655 282 L625 299 Z"/><path d="M840 282 L925 282"/><path d="M915 265 L945 282 L915 299 Z"/></g>
+  <rect x="145" y="430" width="910" height="145" rx="10" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" fill="#203B4D"><text x="190" y="478" font-size="24" font-weight="700" fill="#C86543">ตัวอย่าง anti-log ของ pH</text><text x="190" y="525" font-size="25">[H⁺] = 10^(−pH) → ใส่เครื่องหมายลบและ pH ไว้ใน exponent เดียวกัน</text><text x="190" y="558" font-size="21" fill="#6D7478">ถ้า pH = 3.20 คำตอบต้องอยู่ระดับ 10⁻⁴–10⁻³ mol L⁻¹</text></g>
+  <text x="600" y="635" text-anchor="middle" fill="#2E776D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="24" font-weight="700">เครื่องคิดเลขให้ตัวเลข • ผู้ทำโจทย์ต้องให้เหตุผลและหน่วย</text>
+</svg>

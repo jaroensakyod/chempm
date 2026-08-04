@@ -1,0 +1,470 @@
+{
+  "schema_version": "1.0.0",
+  "generated_from": {
+    "title": "สรุปเคมีสู่ค่าย สอวน.",
+    "edition_note": "ปรับปรุงครั้งที่ 3 (17 ก.ค. 2565)",
+    "page_count": 433,
+    "license": "CC BY-NC-ND 4.0",
+    "usage_policy": "ใช้เพื่อเทียบขอบเขตและระดับความลึกเท่านั้น เนื้อหา โจทย์ ตาราง และภาพของ CHEM P'M ต้องสร้างใหม่ เว้นแต่มีหลักฐานอนุญาตเชิงพาณิชย์จากเจ้าของสิทธิ์โดยตรง"
+  },
+  "completion_target": {
+    "reference_chapters": 24,
+    "reference_sections": 174,
+    "appendices": 5,
+    "student_editions": 4,
+    "tutor_editions": 4
+  },
+  "volumes": [
+    {"id": 1, "title": "พื้นฐานเคมี", "chapters": [1, 2, 3, 4, 5]},
+    {"id": 2, "title": "โครงสร้างและสมบัติสาร", "chapters": [6, 7, 8, 9, 10, 11]},
+    {"id": 3, "title": "ปฏิกิริยาและสมดุล", "chapters": [12, 13, 14, 15, 16, 17]},
+    {"id": 4, "title": "เคมีขั้นสูงและประยุกต์", "chapters": [18, 19, 20, 21, 22, 23, 24]}
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "บทนำของวิชาเคมี",
+      "reference_print_page": 1,
+      "mapped_units": ["lab-basics", "solutions", "matter-classification-properties"],
+      "mapped_lessons": ["content/lessons/01-lab-basics.md", "content/lessons/07-solutions.md", "content/intake/lessons/30-matter-classification-properties.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "1.1 เคมีคืออะไร",
+        "1.2 การศึกษาเกี่ยวกับวิชาเคมี",
+        "1.3 การจำแนกสสาร",
+        "1.4 สมบัติของสาร",
+        "1.5 หน่วยการวัด",
+        "1.6 สัญกรณ์วิทยาศาสตร์",
+        "1.7 เลขนัยสำคัญ",
+        "1.8 การแปลงหน่วยที่ซับซ้อน"
+      ],
+      "gaps": ["คลังโจทย์บทนำและการจำแนกสสารพร้อมเฉลยละเอียด", "ตรวจ proof ผังจำแนกและเมทริกซ์สมบัติ"]
+    },
+    {
+      "chapter": 2,
+      "title": "ธาตุและสารประกอบ",
+      "reference_print_page": 10,
+      "mapped_units": ["atomic-structure", "inorganic-nomenclature", "chemical-bonding", "organic-chemistry"],
+      "mapped_lessons": ["content/lessons/02-atomic-structure.md", "content/intake/lessons/24-inorganic-nomenclature.lesson.intake.md", "content/lessons/04-chemical-bonding.md", "content/intake/lessons/12-organic-chemistry.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "2.1 ที่มาของทฤษฎีอะตอม",
+        "2.2 โปรตอน อิเล็กตรอน และนิวตรอน",
+        "2.3 เลขอะตอม เลขมวล และไอโซโทป",
+        "2.4 สารประกอบและโมเลกุล",
+        "2.5 สูตรเคมี",
+        "2.6 การเรียกชื่อสารประกอบไอออนิก",
+        "2.7 การเรียกชื่อสารประกอบโมเลกุลและโครงผลึกร่างตาข่าย",
+        "2.8 การเรียกชื่อกรด",
+        "2.9 การเรียกชื่อแอลเคนอย่างง่าย",
+        "2.10 สารประกอบสำคัญที่ควรรู้"
+      ],
+      "gaps": ["สร้างคลังโจทย์ต้นฉบับและเฉลยละเอียดของการเรียกชื่อสาร", "สร้าง proof และตรวจการใช้ศัพท์ไทย-อังกฤษในบริบทเล่ม 1"]
+    },
+    {
+      "chapter": 3,
+      "title": "ปริมาณสารสัมพันธ์",
+      "reference_print_page": 26,
+      "mapped_units": ["mole-stoichiometry"],
+      "mapped_lessons": ["content/lessons/05-mole-stoichiometry.md"],
+      "status": "covered",
+      "sections": [
+        "3.1 หน่วยของมวลอะตอม",
+        "3.2 เลขอาโวกาโดร",
+        "3.3 ความสัมพันธ์ระหว่างโมลกับมวล",
+        "3.4 ร้อยละโดยมวลของธาตุในสารประกอบ",
+        "3.5 ปฏิกิริยาเคมี",
+        "3.6 ปริมาณสารสัมพันธ์ในปฏิกิริยาเคมี",
+        "3.7 สารกำหนดปริมาณ",
+        "3.8 ร้อยละผลได้"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 4,
+      "title": "ปฏิกิริยาของตัวถูกละลายในน้ำ",
+      "reference_print_page": 43,
+      "mapped_units": ["aqueous-reactions", "solutions", "mole-stoichiometry", "acid-base", "electrochemistry", "analytical-chemistry"],
+      "mapped_lessons": ["content/intake/lessons/23-aqueous-reactions.lesson.intake.md", "content/lessons/07-solutions.md", "content/lessons/05-mole-stoichiometry.md", "content/intake/lessons/10-acid-base.lesson.intake.md", "content/intake/lessons/11-electrochemistry.lesson.intake.md", "content/intake/lessons/16-analytical-chemistry.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "4.1 สมบัติการละลายของสาร",
+        "4.2 ปฏิกิริยาการตกตะกอน",
+        "4.3 ปฏิกิริยากรด-เบส",
+        "4.4 ปฏิกิริยารีดอกซ์",
+        "4.5 ความเข้มข้นของสารละลาย",
+        "4.6 การไทเทรต"
+      ],
+      "gaps": ["สร้างคลังโจทย์ต้นฉบับและเฉลยละเอียดของปฏิกิริยาในสารละลายน้ำ", "สร้าง proof และตรวจบทเรียนในบริบทเล่ม 1"]
+    },
+    {
+      "chapter": 5,
+      "title": "แก๊ส",
+      "reference_print_page": 64,
+      "mapped_units": ["gases"],
+      "mapped_lessons": ["content/lessons/06-gases.md"],
+      "status": "covered",
+      "sections": [
+        "5.1 แบบจำลองและสมบัติของแก๊ส",
+        "5.2 ความดันของแก๊ส",
+        "5.3 กฎของแก๊ส",
+        "5.4 ความดันย่อยของแก๊ส",
+        "5.5 ทฤษฎีจลน์โมเลกุลของแก๊ส",
+        "5.6 ความเบี่ยงเบนจากแก๊สอุดมคติ"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 6,
+      "title": "เทอร์โมไดนามิกส์ในเคมี ตอนที่ 1",
+      "reference_print_page": 79,
+      "mapped_units": ["thermochemistry"],
+      "mapped_lessons": ["content/intake/lessons/15-thermochemistry.lesson.intake.md"],
+      "status": "covered",
+      "sections": [
+        "6.1 งานและพลังงาน",
+        "6.2 ระบบและสิ่งแวดล้อม",
+        "6.3 สถานะของระบบ",
+        "6.4 กฎข้อที่หนึ่งของเทอร์โมไดนามิกส์",
+        "6.5 งานจากการขยายตัวของแก๊ส",
+        "6.6 เอนทัลปี",
+        "6.7 เอนทัลปีของการเกิด",
+        "6.8 กระบวนการละลายของสาร",
+        "6.9 แคลอริเมตรี",
+        "6.10 ความจุความร้อนของแก๊สอุดมคติ",
+        "6.11 กระบวนการทางเทอร์โมไดนามิกส์"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 7,
+      "title": "ทฤษฎีควอนตัมและโครงสร้างอะตอม",
+      "reference_print_page": 101,
+      "mapped_units": ["atomic-structure", "wave-quantum-blackbody"],
+      "mapped_lessons": ["content/lessons/02-atomic-structure.md", "content/intake/lessons/31-wave-quantum-blackbody.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "7.1 สมบัติของคลื่น",
+        "7.2 การแผ่รังสีแม่เหล็กไฟฟ้า",
+        "7.3 ทฤษฎีควอนตัมของแพลงก์",
+        "7.4 ปรากฏการณ์โฟโตอิเล็กทริก",
+        "7.5 การแผ่รังสีวัตถุดำ",
+        "7.6 สเปกตรัมการแผ่รังสี",
+        "7.7 สเปกตรัมของอะตอมไฮโดรเจน",
+        "7.8 สมบัติคลื่น-อนุภาคของอิเล็กตรอน",
+        "7.9 กลศาสตร์ควอนตัม",
+        "7.10 เลขควอนตัมและการจัดเรียงอิเล็กตรอน",
+        "7.11 สมบัติแม่เหล็ก",
+        "7.12 รูปร่างของออร์บิทัล"
+      ],
+      "gaps": ["คลังโจทย์คลื่นและควอนตัมพร้อมเฉลยละเอียด", "ตรวจ proof กราฟวัตถุดำและ photoelectric effect"]
+    },
+    {
+      "chapter": 8,
+      "title": "แนวโน้มในตารางธาตุ",
+      "reference_print_page": 118,
+      "mapped_units": ["periodic-table"],
+      "mapped_lessons": ["content/lessons/03-periodic-table.md"],
+      "status": "covered",
+      "sections": [
+        "8.1 ตารางธาตุและการจัดหมวดหมู่",
+        "8.2 ไอออนของธาตุ",
+        "8.3 แนวโน้มสมบัติของธาตุ"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 9,
+      "title": "พันธะเคมี ตอนที่ 1",
+      "reference_print_page": 125,
+      "mapped_units": ["chemical-bonding"],
+      "mapped_lessons": ["content/lessons/04-chemical-bonding.md"],
+      "status": "covered",
+      "sections": [
+        "9.1 จุดของลิวอิส",
+        "9.2 พันธะไอออนิก",
+        "9.3 พันธะโคเวเลนต์",
+        "9.4 การวาดโครงสร้างลิวอิส",
+        "9.5 ประจุฟอร์มัล",
+        "9.6 โครงสร้างเรโซแนนซ์",
+        "9.7 ข้อยกเว้นกฎออกเตต",
+        "9.8 เอนทัลปีพันธะ",
+        "9.9 มุมพันธะ",
+        "9.10 รูปร่างโมเลกุล",
+        "9.11 สภาพขั้วของโมเลกุล"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 10,
+      "title": "แรงระหว่างโมเลกุล ของเหลว และของแข็ง",
+      "reference_print_page": 141,
+      "mapped_units": ["solids-liquids", "chemical-bonding", "crystallography-xray"],
+      "mapped_lessons": ["content/lessons/08-solids-liquids.md", "content/lessons/04-chemical-bonding.md", "content/intake/lessons/28-crystallography-xray.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "10.1 แรงระหว่างโมเลกุล",
+        "10.2 แรงตึงผิวและความหนืด",
+        "10.3 โครงสร้างผลึก",
+        "10.4 ความดันไอ",
+        "10.5 ผลึกศาสตร์รังสีเอกซ์"
+      ],
+      "gaps": ["คลังโจทย์ผลึกศาสตร์และ X-ray พร้อมเฉลยละเอียด", "ตรวจ proof ภาพ unit cell และเรขาคณิตกฎของ Bragg"]
+    },
+    {
+      "chapter": 11,
+      "title": "สมบัติของสารละลาย",
+      "reference_print_page": 155,
+      "mapped_units": ["solutions"],
+      "mapped_lessons": ["content/lessons/07-solutions.md"],
+      "status": "covered",
+      "sections": [
+        "11.1 การเกิดสารละลายจากองค์ประกอบต่างชนิด",
+        "11.2 การละลายของแก๊สในของเหลวและกฎของเฮนรี",
+        "11.3 ความดันไอและกฎของราอูลต์",
+        "11.4 การเพิ่มจุดเดือดและการลดจุดเยือกแข็ง",
+        "11.5 ความดันออสโมติก",
+        "11.6 สารละลายอิเล็กโทรไลต์"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 12,
+      "title": "จลนศาสตร์เคมี",
+      "reference_print_page": 163,
+      "mapped_units": ["kinetics"],
+      "mapped_lessons": ["content/intake/lessons/14-kinetics.lesson.intake.md"],
+      "status": "covered",
+      "sections": [
+        "12.1 อัตราการเกิดปฏิกิริยา",
+        "12.2 กฎอัตรา",
+        "12.3 พลังงานก่อกัมมันต์และเส้นทางปฏิกิริยา",
+        "12.4 กฎอัตราอินทิเกรต"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 13,
+      "title": "สมดุลของปฏิกิริยา",
+      "reference_print_page": 174,
+      "mapped_units": ["equilibrium", "kinetics"],
+      "mapped_lessons": ["content/intake/lessons/09-chemical-equilibrium.lesson.intake.md", "content/intake/lessons/14-kinetics.lesson.intake.md"],
+      "status": "covered",
+      "sections": [
+        "13.1 สมดุลของปฏิกิริยา",
+        "13.2 การคำนวณปริมาณสารที่สมดุล",
+        "13.3 หลักเลอชาเตอลีเย",
+        "13.4 กลไกของปฏิกิริยา"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 14,
+      "title": "กรด-เบส",
+      "reference_print_page": 189,
+      "mapped_units": ["acid-base", "chemical-bonding", "inorganic-advanced"],
+      "mapped_lessons": ["content/intake/lessons/10-acid-base.lesson.intake.md", "content/lessons/04-chemical-bonding.md", "content/intake/lessons/17-inorganic-advanced.lesson.intake.md"],
+      "status": "covered",
+      "sections": [
+        "14.1 คู่กรด-คู่เบส",
+        "14.2 การแตกตัวเองของน้ำ",
+        "14.3 การคำนวณ pH และ pOH",
+        "14.4 กรดแก่และเบสแก่",
+        "14.5 กรดอ่อนและเบสอ่อน",
+        "14.6 ความสัมพันธ์ของคู่กรด-เบส",
+        "14.7 ไฮโดรลิซิสของเกลือ",
+        "14.8 การเปรียบเทียบความแรงของกรด",
+        "14.9 กรด-เบสของออกไซด์ Main Group",
+        "14.10 กรด-เบสลิวอิส"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 15,
+      "title": "บัฟเฟอร์และสมดุลในสารละลาย",
+      "reference_print_page": 204,
+      "mapped_units": ["acid-base", "equilibrium", "advanced-solution-equilibria", "inorganic-advanced"],
+      "mapped_lessons": ["content/intake/lessons/10-acid-base.lesson.intake.md", "content/intake/lessons/09-chemical-equilibrium.lesson.intake.md", "content/intake/lessons/25-advanced-solution-equilibria.lesson.intake.md", "content/intake/lessons/17-inorganic-advanced.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "15.1 สารละลายบัฟเฟอร์",
+        "15.2 การเตรียมสารละลายบัฟเฟอร์",
+        "15.3 การไทเทรตกรด-เบส",
+        "15.4 สมดุลการละลายของสารประกอบไอออนิก",
+        "15.5 การแยกสารด้วยการตกตะกอน",
+        "15.6 ผลของไอออนร่วมต่อการละลาย",
+        "15.7 ผลของ pH ต่อการละลาย",
+        "15.8 ไอออนเชิงซ้อนและสมดุล"
+      ],
+      "gaps": ["สร้างคลังโจทย์ต้นฉบับและเฉลยละเอียดของสมดุลสารละลายขั้นสูง", "สร้าง proof และตรวจการเชื่อมบทกรด-เบส สมดุล และสารเชิงซ้อนในเล่ม 3"]
+    },
+    {
+      "chapter": 16,
+      "title": "เทอร์โมไดนามิกส์ในเคมี ตอนที่ 2",
+      "reference_print_page": 224,
+      "mapped_units": ["thermochemistry", "thermodynamics-ii", "equilibrium", "electrochemistry"],
+      "mapped_lessons": ["content/intake/lessons/15-thermochemistry.lesson.intake.md", "content/intake/lessons/21-thermodynamics-ii.lesson.intake.md", "content/intake/lessons/09-chemical-equilibrium.lesson.intake.md", "content/intake/lessons/11-electrochemistry.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "16.1 เอนโทรปี",
+        "16.2 กฎข้อที่สองและกฎข้อที่สามของเทอร์โมไดนามิกส์",
+        "16.3 เอนโทรปีมาตรฐานของสาร",
+        "16.4 พลังงานอิสระกิบส์",
+        "16.5 พลังงานอิสระกับสมดุล",
+        "16.6 เอนโทรปีของกระบวนการต่าง ๆ"
+      ],
+      "gaps": ["สร้าง proof ของ Thermodynamics II ในบริบทเล่ม 3 ก่อนรวมเล่ม"]
+    },
+    {
+      "chapter": 17,
+      "title": "เคมีไฟฟ้า",
+      "reference_print_page": 241,
+      "mapped_units": ["electrochemistry"],
+      "mapped_lessons": ["content/intake/lessons/11-electrochemistry.lesson.intake.md"],
+      "status": "covered",
+      "sections": [
+        "17.1 ปฏิกิริยารีดอกซ์",
+        "17.2 เซลล์กัลวานิก",
+        "17.3 ศักย์รีดักชัน",
+        "17.4 เทอร์โมไดนามิกส์ในเคมีไฟฟ้า",
+        "17.5 สมการเนิร์นสต์และสภาวะไม่มาตรฐาน",
+        "17.6 แบตเตอรี่",
+        "17.7 การกัดกร่อน",
+        "17.8 อิเล็กโทรลิซิส"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 18,
+      "title": "ปฏิกิริยาของธาตุ Main Group",
+      "reference_print_page": 261,
+      "mapped_units": ["periodic-table", "industrial-chemistry", "inorganic-advanced", "main-group-chemistry"],
+      "mapped_lessons": ["content/lessons/03-periodic-table.md", "content/intake/lessons/18-industrial-chemistry.lesson.intake.md", "content/intake/lessons/17-inorganic-advanced.lesson.intake.md", "content/intake/lessons/26-main-group-chemistry.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "18.1 ไฮโดรเจน",
+        "18.2 ธาตุหมู่ 1",
+        "18.3 ธาตุหมู่ 2",
+        "18.4 ธาตุหมู่ 13",
+        "18.5 ธาตุหมู่ 14",
+        "18.6 ธาตุหมู่ 15",
+        "18.7 ธาตุหมู่ 16",
+        "18.8 ธาตุหมู่ 17",
+        "18.9 ธาตุหมู่ 18"
+      ],
+      "gaps": ["คลังโจทย์ Main Group พร้อมเฉลยละเอียด", "ตรวจ proof ตารางผลิตภัณฑ์และแนวโน้มปฏิกิริยาของ Main Group"]
+    },
+    {
+      "chapter": 19,
+      "title": "พันธะเคมี ตอนที่ 2",
+      "reference_print_page": 276,
+      "mapped_units": ["chemical-bonding", "advanced-bonding", "organic-chemistry"],
+      "mapped_lessons": ["content/lessons/04-chemical-bonding.md", "content/intake/lessons/22-advanced-bonding.lesson.intake.md", "content/intake/lessons/12-organic-chemistry.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "19.1 ทฤษฎีพันธะเวเลนซ์",
+        "19.2 ไฮบริไดเซชันของออร์บิทัลอะตอม",
+        "19.3 พันธะซิกมาและพันธะไพ",
+        "19.4 ทฤษฎีออร์บิทัลโมเลกุล",
+        "19.5 MO diagram ของโมเลกุลอะตอมคู่คาบ 1 และ 2",
+        "19.6 ออร์บิทัลโมเลกุลแบบดีโลคัลไลซ์"
+      ],
+      "gaps": ["สร้าง proof ของ Advanced Bonding ในบริบทเล่ม 4 และตรวจรอบสุดท้ายก่อนรวมเล่ม"]
+    },
+    {
+      "chapter": 20,
+      "title": "โลหะแทรนซิชันและสารประกอบโคออร์ดิเนชัน",
+      "reference_print_page": 290,
+      "mapped_units": ["inorganic-advanced", "industrial-chemistry", "transition-metallurgy-band-theory"],
+      "mapped_lessons": ["content/intake/lessons/17-inorganic-advanced.lesson.intake.md", "content/intake/lessons/18-industrial-chemistry.lesson.intake.md", "content/intake/lessons/27-transition-metallurgy-band-theory.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "20.1 โลหะแทรนซิชัน",
+        "20.2 สมบัติของธาตุแทรนซิชัน",
+        "20.3 กระบวนการทางโลหะ",
+        "20.4 ทฤษฎีแถบพลังงาน",
+        "20.5 สารประกอบโคออร์ดิเนชัน",
+        "20.6 รูปร่างของสารประกอบโคออร์ดิเนชัน",
+        "20.7 ทฤษฎีสนามผลึก",
+        "20.8 ปฏิกิริยาของสารประกอบโคออร์ดิเนชัน"
+      ],
+      "gaps": ["คลังโจทย์โลหะแทรนซิชันและ Band theory พร้อมเฉลยละเอียด", "ตรวจ proof การเชื่อมโลหะวิทยากับโครงสร้างอิเล็กทรอนิกส์"]
+    },
+    {
+      "chapter": 21,
+      "title": "ปฏิกิริยานิวเคลียร์",
+      "reference_print_page": 304,
+      "mapped_units": ["atomic-structure"],
+      "mapped_lessons": ["content/lessons/02-atomic-structure.md"],
+      "status": "covered",
+      "sections": [
+        "21.1 การดุลสมการนิวเคลียร์",
+        "21.2 ความเสถียรของนิวเคลียส",
+        "21.3 การสลายตัวของธาตุกัมมันตรังสี",
+        "21.4 ปฏิกิริยานิวเคลียร์"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 22,
+      "title": "บทนำของเคมีอินทรีย์",
+      "reference_print_page": 310,
+      "mapped_units": ["organic-chemistry", "petroleum-fuels"],
+      "mapped_lessons": ["content/intake/lessons/12-organic-chemistry.lesson.intake.md", "content/intake/lessons/19-petroleum-fuels.lesson.intake.md"],
+      "status": "covered",
+      "sections": [
+        "22.1 บทนำเคมีอินทรีย์",
+        "22.2 การวาดโครงสร้างสารอินทรีย์",
+        "22.3 แอลเคน",
+        "22.4 ไครัลโมเลกุล",
+        "22.5 แอลคีนและแอลไคน์",
+        "22.6 สารประกอบอะโรมาติก",
+        "22.7 เคมีของหมู่ฟังก์ชัน",
+        "22.8 สมบัติทางกายภาพของหมู่ฟังก์ชัน",
+        "22.9 การกลั่นน้ำมันดิบ",
+        "22.10 สรุปหมู่ฟังก์ชัน",
+        "22.11 หัวข้ออินทรีย์เบ็ดเตล็ด"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 23,
+      "title": "พอลิเมอร์",
+      "reference_print_page": 339,
+      "mapped_units": ["polymers"],
+      "mapped_lessons": ["content/intake/lessons/13-polymers.lesson.intake.md"],
+      "status": "covered",
+      "sections": [
+        "23.1 ความหมายและหน่วยซ้ำของพอลิเมอร์",
+        "23.2 กลไกการเกิดและประเภทของพอลิเมอร์",
+        "23.3 โครงสร้างและสมบัติของพอลิเมอร์",
+        "23.4 พอลิเมอร์สำคัญและการใช้งาน"
+      ],
+      "gaps": []
+    },
+    {
+      "chapter": 24,
+      "title": "บทนำของชีวเคมี",
+      "reference_print_page": 345,
+      "mapped_units": ["biomolecules", "organic-chemistry", "biochemical-stereochemistry"],
+      "mapped_lessons": ["content/intake/lessons/20-biomolecules.lesson.intake.md", "content/intake/lessons/12-organic-chemistry.lesson.intake.md", "content/intake/lessons/29-biochemical-stereochemistry.lesson.intake.md"],
+      "status": "partial",
+      "sections": [
+        "24.1 บทนำชีวเคมี",
+        "24.2 การเขียนโครงสร้างสเตอริโอเคมี",
+        "24.3 คาร์โบไฮเดรต",
+        "24.4 โปรตีน",
+        "24.5 ลิพิด",
+        "24.6 กรดนิวคลีอิก"
+      ],
+      "gaps": ["คลังโจทย์สเตอริโอเคมีชีวโมเลกุลพร้อมเฉลยละเอียด", "ตรวจ proof ภาพ Fischer/Haworth และพันธะ glycosidic"]
+    }
+  ],
+  "appendices": [
+    {"id": "A", "title": "คณิตศาสตร์สำหรับเคมี", "status": "covered", "mapped_lesson": "content/intake/lessons/32-chemistry-toolkit-appendices.lesson.intake.md"},
+    {"id": "B", "title": "ฟิสิกส์เบื้องต้นสำหรับเคมี", "status": "covered", "mapped_lesson": "content/intake/lessons/32-chemistry-toolkit-appendices.lesson.intake.md"},
+    {"id": "C", "title": "ข้อมูลและค่าคงที่ที่ควรรู้", "status": "covered", "mapped_lesson": "content/intake/lessons/32-chemistry-toolkit-appendices.lesson.intake.md"},
+    {"id": "D", "title": "การคำนวณเกี่ยวกับการจัดเรียงอิเล็กตรอน", "status": "covered", "mapped_lesson": "content/intake/lessons/32-chemistry-toolkit-appendices.lesson.intake.md"},
+    {"id": "E", "title": "เทคนิคการใช้เครื่องคิดเลขวิทยาศาสตร์", "status": "covered", "mapped_lesson": "content/intake/lessons/32-chemistry-toolkit-appendices.lesson.intake.md"}
+  ]
+}

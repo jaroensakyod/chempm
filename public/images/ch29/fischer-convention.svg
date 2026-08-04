@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">กติกาทิศพันธะและการหมุน Fischer projection</title>
+  <desc id="desc">เส้นแนวนอนชี้ออกหาผู้ดู เส้นแนวตั้งชี้เข้า และการหมุนหนึ่งร้อยแปดสิบองศารักษาคอนฟิกูเรชัน</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">Fischer: แนวนอนออก แนวตั้งเข้า</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ติดตามพันธะสามมิติก่อนหมุนหรือสลับตำแหน่ง</text>
+  <g stroke="#203B4D" stroke-width="8"><path d="M300 200 L300 500"/><path d="M135 350 L465 350"/></g>
+  <circle cx="300" cy="350" r="19" fill="#C86543" stroke="#203B4D" stroke-width="4"/>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" font-size="27" font-weight="700" text-anchor="middle"><text x="300" y="165" fill="#203B4D">แนวตั้ง: ชี้เข้า</text><text x="300" y="555" fill="#203B4D">ห่างผู้ดู</text><text x="300" y="330" fill="#C86543">แนวนอน</text><text x="300" y="395" fill="#C86543">ชี้ออกหาผู้ดู</text></g>
+  <rect x="565" y="175" width="560" height="370" rx="12" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle"><text x="845" y="235" fill="#203B4D" font-size="29" font-weight="700">การเปลี่ยนภาพทั้งแผ่น</text><text x="715" y="335" fill="#203B4D" font-size="52" font-weight="700">180°</text><text x="715" y="385" fill="#2E776D" font-size="27" font-weight="700">configuration เดิม</text><text x="975" y="335" fill="#203B4D" font-size="52" font-weight="700">90°</text><text x="975" y="385" fill="#C86543" font-size="27" font-weight="700">configuration เปลี่ยน</text><text x="845" y="485" fill="#6D7478" font-size="23">สลับหนึ่งคู่ = กลับ • สลับสองคู่ = เดิม</text></g>
+  <path d="M650 280 A75 75 0 1 1 775 280" fill="none" stroke="#2E776D" stroke-width="8"/><path d="M775 280 L745 260 L750 300 Z" fill="#2E776D"/>
+</svg>

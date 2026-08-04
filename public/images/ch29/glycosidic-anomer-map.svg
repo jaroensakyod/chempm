@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">การอ่าน anomeric configuration และตำแหน่งพันธะ glycosidic</title>
+  <desc id="desc">พันธะแอลฟาหนึ่งไปสี่เชื่อมคาร์บอนแอโนเมอริกของหน่วยแรกกับคาร์บอนสี่ของหน่วยที่สอง โดยหน่วยที่สองยังมีแอโนเมอริกคาร์บอนอิสระ</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">อ่าน glycosidic bond ให้ครบ: anomer + ตำแหน่งคาร์บอน</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ตัวอย่าง maltose: α(1→4) และยังเหลือ anomeric carbon อิสระ</text>
+  <g fill="none" stroke="#203B4D" stroke-width="7"><path d="M120 335 L210 220 L355 250 L420 370 L315 465 L175 440 Z"/><path d="M775 335 L865 220 L1010 250 L1075 370 L970 465 L830 440 Z"/></g>
+  <g fill="#C86543" stroke="#203B4D" stroke-width="4"><circle cx="420" cy="370" r="30"/><circle cx="775" cy="335" r="30"/><circle cx="1075" cy="370" r="30"/></g>
+  <g fill="#FFFEFA" font-family="Cambria Math, serif" font-size="22" font-weight="700" text-anchor="middle"><text x="420" y="378">C1</text><text x="775" y="343">C4</text><text x="1075" y="378">C1</text></g>
+  <g stroke="#C86543" stroke-width="8"><path d="M450 370 L745 335"/></g>
+  <rect x="545" y="300" width="115" height="65" rx="8" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="602" y="343" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="31" font-weight="700">O</text>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle"><text x="600" y="190" fill="#C86543" font-size="33" font-weight="700">α(1→4)</text><text x="270" y="540" fill="#203B4D" font-size="25">หน่วยที่ 1: anomer ถูกล็อก</text><text x="930" y="540" fill="#203B4D" font-size="25">หน่วยที่ 2: C1 ยังเปิดวงได้</text><text x="930" y="585" fill="#2E776D" font-size="25" font-weight="700">reducing end</text></g>
+  <text x="600" y="645" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="22">ถ้า anomeric carbon ของทั้งสองหน่วยถูกใช้หมด → nonreducing sugar</text>
+</svg>

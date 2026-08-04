@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:29:09.447Z",
+  "pass": true,
+  "lesson_id": "22-advanced-bonding",
+  "summary": {
+    "sections": 16,
+    "concepts_passed": 12,
+    "concepts_total": 12,
+    "original_visuals": 4,
+    "independent_checks": 10,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "vbt",
+      "pass": true
+    },
+    {
+      "id": "hybridization",
+      "pass": true
+    },
+    {
+      "id": "sigma_pi",
+      "pass": true
+    },
+    {
+      "id": "mo_bonding_antibonding",
+      "pass": true
+    },
+    {
+      "id": "bond_order",
+      "pass": true
+    },
+    {
+      "id": "period2_ordering",
+      "pass": true
+    },
+    {
+      "id": "oxygen_paramagnetism",
+      "pass": true
+    },
+    {
+      "id": "oxygen_ions",
+      "pass": true
+    },
+    {
+      "id": "heteronuclear",
+      "pass": true
+    },
+    {
+      "id": "delocalized",
+      "pass": true
+    },
+    {
+      "id": "model_selection",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "calculations": {
+    "h2_bond_order": 1,
+    "he2_bond_order": 0,
+    "o2_bond_order": 2,
+    "o2_plus_bond_order": 2.5,
+    "o2_minus_bond_order": 1.5,
+    "peroxide_bond_order": 1,
+    "hcn_sigma_bonds": 2,
+    "hcn_pi_bonds": 2,
+    "ethene_sigma_bonds": 5,
+    "ethene_pi_bonds": 1
+  },
+  "errors": []
+}

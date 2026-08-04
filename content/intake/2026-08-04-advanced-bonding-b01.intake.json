@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-advanced-bonding-b01",
+    "title": "Advanced Bonding - Batch 01 ข้อ 001-020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Bonding 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางข้อมูล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลัก VBT, hybridization และ MO theory มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + model, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ADB-001",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ตาม Valence Bond Theory ข้อใดอธิบายการเกิดพันธะโคเวเลนต์ได้ตรงที่สุด",
+      "explanation": "VBT มองพันธะเป็นการซ้อนทับของออร์บิทัลอะตอมที่เหมาะสม ความหนาแน่นอิเล็กตรอนระหว่างนิวเคลียสเพิ่มขึ้นและอิเล็กตรอนสองตัวจับคู่สปินตรงข้าม จึงลดพลังงานของระบบ",
+      "misconception": "จำเพียงคำว่าใช้อิเล็กตรอนร่วมกันโดยไม่กล่าวถึงการซ้อนทับ ทิศทาง และการจับคู่สปิน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "ออร์บิทัลที่มีอิเล็กตรอนเดี่ยวซ้อนทับและอิเล็กตรอนจับคู่สปินตรงข้าม",
+        "นิวเคลียสสองอันรวมเป็นนิวเคลียสเดียว",
+        "อิเล็กตรอนทุกตัวถูกย้ายไปยังอะตอมที่มี EN สูงกว่า",
+        "เกิด antibonding MO เพียงชนิดเดียว"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ADB-002",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "การซ้อนทับแบบใดให้พันธะ σ",
+      "explanation": "พันธะ σ เกิดจากการซ้อนทับแบบ head-on ตามแกนนิวเคลียส ทำให้ความหนาแน่นอิเล็กตรอนมีสมมาตรรอบแกน ส่วนการซ้อนด้านข้างของ p orbital ให้พันธะ π",
+      "misconception": "สลับภาพการซ้อนทับตามแกนของ σ กับการซ้อนทับด้านข้างของ π",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "p orbital ซ้อนด้านข้างเหนือและใต้แกนนิวเคลียส",
+        "ออร์บิทัลซ้อนกันตามแนวแกนที่เชื่อมนิวเคลียส",
+        "ออร์บิทัลไม่ทับกันแต่มีพลังงานเท่ากัน",
+        "ต่างเฟสจนเกิดโหนดระหว่างนิวเคลียส"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-003",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เหตุใดการซ้อนทับของออร์บิทัลมากขึ้นจึงมักทำให้พันธะแข็งแรงขึ้น",
+      "explanation": "การซ้อนทับที่มีประสิทธิภาพเพิ่มความหนาแน่นอิเล็กตรอนในบริเวณยึดเหนี่ยวระหว่างนิวเคลียส จึงลดพลังงาน แต่ความแข็งแรงจริงยังขึ้นกับขนาด ระยะ และพลังงานของออร์บิทัลด้วย",
+      "misconception": "สรุปว่าปริมาตรออร์บิทัลใหญ่เพียงอย่างเดียวทำให้พันธะแข็งแรงโดยไม่ดูสมมาตรและพลังงาน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "ทำให้อิเล็กตรอนหายไปจากระบบ",
+        "ทำให้นิวเคลียสมีประจุน้อยลง",
+        "เพิ่มความหนาแน่นอิเล็กตรอนในบริเวณระหว่างนิวเคลียสและลดพลังงาน",
+        "บังคับให้อิเล็กตรอนทุกตัวมีสปินเดียวกัน"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-004",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "ข้อใดเป็นข้อจำกัดสำคัญของภาพลิวอิสที่ทำให้ต้องใช้ MO theory เพิ่มเติม",
+      "explanation": "ภาพลิวอิสเหมาะกับการนับอิเล็กตรอน พันธะ และประจุฟอร์มัล แต่การกระจายอิเล็กตรอนใน π* MO สองออร์บิทัลของ O₂ อธิบายอิเล็กตรอนเดี่ยวและพาราแมกเนติกได้ตรงกว่า",
+      "misconception": "ปฏิเสธประโยชน์ของ Lewis structure ทั้งหมดแทนที่จะระบุคำถามที่แบบจำลองนั้นตอบไม่พอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "ภาพลิวอิสเขียนอิเล็กตรอนเวเลนซ์ไม่ได้",
+        "ภาพลิวอิสหาประจุฟอร์มัลไม่ได้",
+        "ภาพลิวอิสใช้กับโมเลกุลโคเวเลนต์ไม่ได้",
+        "ภาพลิวอิสพื้นฐานอธิบายพาราแมกเนติกของ O₂ ไม่ได้โดยตรง"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ADB-005",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "นำ ออร์บิทัล 1s ของ H สองอะตอม มาสร้างออร์บิทัลโมเลกุล โดยมี AO ที่เข้าร่วมจากด้านซ้าย 1 ออร์บิทัลและด้านขวา 1 ออร์บิทัล จะได้ MO ทั้งหมดกี่ออร์บิทัล",
+      "explanation": "หลักอนุรักษ์จำนวนออร์บิทัลกำหนดว่า จำนวน MO ที่ได้เท่ากับจำนวน AO ที่นำมารวม ดังนั้น 1+1=2 ออร์บิทัล โดยแต่ละคู่สมมาตรให้ทั้ง bonding และ antibonding combination ไม่ได้สูญเสียออร์บิทัลไประหว่างการรวม",
+      "misconception": "นับเฉพาะ bonding MO แล้วลืม antibonding MO หรือคิดว่า AO สองออร์บิทัลรวมแล้วเหลือเพียง MO เดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "ออร์บิทัล",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "ao_to_mo_count",
+        "left_ao": 1,
+        "right_ao": 1
+      }
+    },
+    {
+      "id": "ADB-006",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "นำ ออร์บิทัล p ที่มีสมมาตรเข้าคู่กันสองชุดจากแต่ละอะตอม มาสร้างออร์บิทัลโมเลกุล โดยมี AO ที่เข้าร่วมจากด้านซ้าย 2 ออร์บิทัลและด้านขวา 2 ออร์บิทัล จะได้ MO ทั้งหมดกี่ออร์บิทัล",
+      "explanation": "หลักอนุรักษ์จำนวนออร์บิทัลกำหนดว่า จำนวน MO ที่ได้เท่ากับจำนวน AO ที่นำมารวม ดังนั้น 2+2=4 ออร์บิทัล โดยแต่ละคู่สมมาตรให้ทั้ง bonding และ antibonding combination ไม่ได้สูญเสียออร์บิทัลไประหว่างการรวม",
+      "misconception": "นับเฉพาะ bonding MO แล้วลืม antibonding MO หรือคิดว่า AO สองออร์บิทัลรวมแล้วเหลือเพียง MO เดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "ออร์บิทัล",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "ao_to_mo_count",
+        "left_ao": 2,
+        "right_ao": 2
+      }
+    },
+    {
+      "id": "ADB-007",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "นำ ออร์บิทัล p ทั้งสามแกนจากอะตอมสองอะตอม มาสร้างออร์บิทัลโมเลกุล โดยมี AO ที่เข้าร่วมจากด้านซ้าย 3 ออร์บิทัลและด้านขวา 3 ออร์บิทัล จะได้ MO ทั้งหมดกี่ออร์บิทัล",
+      "explanation": "หลักอนุรักษ์จำนวนออร์บิทัลกำหนดว่า จำนวน MO ที่ได้เท่ากับจำนวน AO ที่นำมารวม ดังนั้น 3+3=6 ออร์บิทัล โดยแต่ละคู่สมมาตรให้ทั้ง bonding และ antibonding combination ไม่ได้สูญเสียออร์บิทัลไประหว่างการรวม",
+      "misconception": "นับเฉพาะ bonding MO แล้วลืม antibonding MO หรือคิดว่า AO สองออร์บิทัลรวมแล้วเหลือเพียง MO เดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "ออร์บิทัล",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "ao_to_mo_count",
+        "left_ao": 3,
+        "right_ao": 3
+      }
+    },
+    {
+      "id": "ADB-008",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "นำ ชุด AO เวเลนซ์ s และ p รวมสี่ออร์บิทัลจากแต่ละอะตอม มาสร้างออร์บิทัลโมเลกุล โดยมี AO ที่เข้าร่วมจากด้านซ้าย 4 ออร์บิทัลและด้านขวา 4 ออร์บิทัล จะได้ MO ทั้งหมดกี่ออร์บิทัล",
+      "explanation": "หลักอนุรักษ์จำนวนออร์บิทัลกำหนดว่า จำนวน MO ที่ได้เท่ากับจำนวน AO ที่นำมารวม ดังนั้น 4+4=8 ออร์บิทัล โดยแต่ละคู่สมมาตรให้ทั้ง bonding และ antibonding combination ไม่ได้สูญเสียออร์บิทัลไประหว่างการรวม",
+      "misconception": "นับเฉพาะ bonding MO แล้วลืม antibonding MO หรือคิดว่า AO สองออร์บิทัลรวมแล้วเหลือเพียง MO เดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 8,
+        "unit": "ออร์บิทัล",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "ao_to_mo_count",
+        "left_ao": 4,
+        "right_ao": 4
+      }
+    },
+    {
+      "id": "ADB-009",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายความต่างระหว่าง bonding combination กับ antibonding combination เมื่อ AO สองออร์บิทัลรวมกัน",
+      "explanation": "bonding combination เกิดจากการรวมเฟสเดียวกัน ทำให้ความหนาแน่นอิเล็กตรอนระหว่างนิวเคลียสเพิ่มและพลังงานต่ำลง ส่วน antibonding combination เกิดจากการรวมต่างเฟส มีโหนดระหว่างนิวเคลียส พลังงานสูงขึ้น และเขียนเครื่องหมายดาว\n\nเกณฑ์ตรวจคำตอบ: คำตอบต้องเชื่อมเฟส โหนด ความหนาแน่นระหว่างนิวเคลียส และทิศการเปลี่ยนพลังงาน ไม่ใช่บอกเพียงชื่อออร์บิทัล",
+      "misconception": "บอกว่า antibonding MO ไม่มีอิเล็กตรอนได้เสมอ ทั้งที่มันสามารถถูกเติมได้ตามจำนวนอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "bonding combination เกิดจากการรวมเฟสเดียวกัน ทำให้ความหนาแน่นอิเล็กตรอนระหว่างนิวเคลียสเพิ่มและพลังงานต่ำลง ส่วน antibonding combination เกิดจากการรวมต่างเฟส มีโหนดระหว่างนิวเคลียส พลังงานสูงขึ้น และเขียนเครื่องหมายดาว",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-010",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดการใช้แบบจำลองมากกว่าหนึ่งแบบจึงไม่ถือว่าขัดแย้งกันในการอธิบายพันธะเคมี",
+      "explanation": "แต่ละแบบจำลองตอบคำถามคนละระดับ: Lewis ใช้นับอิเล็กตรอนและประจุ VSEPR ใช้รูปร่าง VBT ใช้พันธะเฉพาะที่และทิศทาง ส่วน MO ใช้อันดับพันธะ สมบัติแม่เหล็ก และอิเล็กตรอนดีโลคัลไลซ์ จึงเลือกใช้ตามข้อมูลที่ต้องการ\n\nเกณฑ์ตรวจคำตอบ: แบบจำลองเป็นเครื่องมือที่มีขอบเขต ไม่จำเป็นต้องมีแบบเดียวที่ง่ายและตอบทุกสมบัติพร้อมกัน",
+      "misconception": "คิดว่าแบบจำลองที่ซับซ้อนกว่าจะทำให้แบบจำลองพื้นฐานผิดและใช้ไม่ได้ทั้งหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "แต่ละแบบจำลองตอบคำถามคนละระดับ: Lewis ใช้นับอิเล็กตรอนและประจุ VSEPR ใช้รูปร่าง VBT ใช้พันธะเฉพาะที่และทิศทาง ส่วน MO ใช้อันดับพันธะ สมบัติแม่เหล็ก และอิเล็กตรอนดีโลคัลไลซ์ จึงเลือกใช้ตามข้อมูลที่ต้องการ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-011",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "เขียนลำดับเหตุผลเพื่ออธิบายการเกิดพันธะ H-H ด้วย VBT และเชื่อมกับภาพ MO โดยไม่สับสนสองแบบจำลอง",
+      "explanation": "ใน VBT ออร์บิทัล 1s ที่มีอิเล็กตรอนเดี่ยวของ H สองอะตอมซ้อนตามแกนและอิเล็กตรอนจับคู่สปินตรงข้าม เกิดพันธะ σ ในภาพ MO ออร์บิทัล 1s สองอันรวมเป็น σ1s และ σ*1s แล้วอิเล็กตรอนสองตัวเติม σ1s ทำให้อันดับพันธะ (2-0)/2=1 ทั้งสองภาพจึงทำนายพันธะเดี่ยวเหมือนกันแต่ใช้ภาษาต่างกัน\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนจากการระบุ AO เริ่มต้น การซ้อนทับ σ การจับคู่สปิน จำนวน MO สองออร์บิทัล การเติมอิเล็กตรอน และอันดับพันธะ พร้อมแยกว่า localized VBT กับ delocalized MO เป็นคนละกรอบ",
+      "misconception": "ผสมคำว่า hybrid orbital กับ σ1s โดยไม่แยก AO, hybrid AO และ MO",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "ใน VBT ออร์บิทัล 1s ที่มีอิเล็กตรอนเดี่ยวของ H สองอะตอมซ้อนตามแกนและอิเล็กตรอนจับคู่สปินตรงข้าม เกิดพันธะ σ ในภาพ MO ออร์บิทัล 1s สองอันรวมเป็น σ1s และ σ*1s แล้วอิเล็กตรอนสองตัวเติม σ1s ทำให้อันดับพันธะ (2-0)/2=1 ทั้งสองภาพจึงทำนายพันธะเดี่ยวเหมือนกันแต่ใช้ภาษาต่างกัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-012",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "vbt-overlap",
+      "subtopic": "ทฤษฎีพันธะเวเลนซ์และการซ้อนทับของออร์บิทัล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์ปัจจัยอย่างน้อยสามข้อที่ทำให้การซ้อนทับของออร์บิทัลมีประสิทธิภาพต่างกัน และทำนายผลต่อความแข็งแรงพันธะ",
+      "explanation": "พิจารณาสมมาตรและทิศทางว่ากลีบหันเข้าหากันหรือไม่ พลังงานของ AO ต้องใกล้กันพอ ขนาดและการแผ่รัศมีต้องสอดคล้อง และระยะนิวเคลียสต้องไม่ไกลเกินไป เมื่อปัจจัยเหล่านี้เหมาะ การซ้อนทับมาก ความหนาแน่นยึดเหนี่ยวสูง และโดยทั่วไปพันธะแข็งแรงขึ้น แต่ระยะสั้นเกินไปทำให้แรงผลักนิวเคลียสสูง\n\nเกณฑ์ตรวจคำตอบ: ต้องมีอย่างน้อยสามปัจจัย พร้อมกลไกเชื่อม overlap กับพลังงาน และกล่าวถึงข้อจำกัดของข้อความว่า overlap มากดีกว่าเสมอ",
+      "misconception": "กล่าวเพียงว่าอะตอมใหญ่ทำให้พันธะแข็งแรง โดยไม่ตรวจการจับคู่ขนาด สมมาตร หรือระยะพันธะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "พิจารณาสมมาตรและทิศทางว่ากลีบหันเข้าหากันหรือไม่ พลังงานของ AO ต้องใกล้กันพอ ขนาดและการแผ่รัศมีต้องสอดคล้อง และระยะนิวเคลียสต้องไม่ไกลเกินไป เมื่อปัจจัยเหล่านี้เหมาะ การซ้อนทับมาก ความหนาแน่นยึดเหนี่ยวสูง และโดยทั่วไปพันธะแข็งแรงขึ้น แต่ระยะสั้นเกินไปทำให้แรงผลักนิวเคลียสสูง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-013",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "คาร์บอนกลางใน CO₂ มีไฮบริไดเซชันใดตามแบบจำลอง VBT",
+      "explanation": "คาร์บอนกลางมีบริเวณอิเล็กตรอนสองบริเวณ เพราะพันธะคู่แต่ละด้านนับเป็นหนึ่งทิศทาง จึงมีเรขาคณิตเส้นตรงและระบุป้าย sp โดยเหลือ p orbital สองชุดสร้างพันธะ π",
+      "misconception": "นับเส้นในพันธะคู่สองเส้นต่อด้านจนได้สี่บริเวณและตอบ sp³",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "sp³",
+        "sp²",
+        "sp",
+        "sp³d"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-014",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "อะตอมกลางใน BF₃ ใช้ป้ายไฮบริไดเซชันใด",
+      "explanation": "โบรอนมีพันธะ σ สามทิศทางและไม่มีคู่โดดเดี่ยว จึงมีสามบริเวณอิเล็กตรอน เรขาคณิตสามเหลี่ยมแบนราบและป้าย sp²",
+      "misconception": "ใช้กฎออกเตตบังคับให้เติมคู่โดดเดี่ยวบน B แล้วเปลี่ยนจำนวนบริเวณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "sp²",
+        "sp",
+        "sp³",
+        "sp³d²"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ADB-015",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เหตุใด NH₃ จึงระบุ N เป็น sp³ แม้รูปร่างโมเลกุลเป็นพีระมิดฐานสามเหลี่ยม",
+      "explanation": "ไฮบริไดเซชันเชื่อมกับเรขาคณิตของบริเวณอิเล็กตรอน ไม่ใช่เฉพาะตำแหน่งอะตอม NH₃ มีสามบริเวณพันธะและหนึ่งคู่โดดเดี่ยว รวมสี่บริเวณ จึงใช้ป้าย sp³",
+      "misconception": "ไม่นับคู่โดดเดี่ยวเพราะไม่เห็นเป็นพันธะในสูตรโครงสร้าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "มีพันธะ N-H สี่พันธะ",
+        "มีสามพันธะและหนึ่งคู่โดดเดี่ยว รวมสี่บริเวณอิเล็กตรอน",
+        "ไนโตรเจนใช้ d orbital",
+        "มุมพันธะเท่ากับ 120°"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-016",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "ข้อใดเป็นคำอธิบายที่ระมัดระวังที่สุดสำหรับป้าย sp³d และ sp³d² ของโมเลกุล hypervalent",
+      "explanation": "ป้าย sp³d และ sp³d² ยังช่วยจัดหมวดเรขาคณิตห้าและหกบริเวณได้ แต่คำอธิบายพันธะของสาร hypervalent สมัยใหม่ไม่จำเป็นต้องอาศัย d orbital participation มากอย่างที่แบบจำลองดั้งเดิมเสนอ",
+      "misconception": "ใช้ป้ายไฮบริไดเซชันเป็นหลักฐานเชิงทดลองโดยตรงว่ามี d orbital ผสมในสัดส่วนแน่นอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "พิสูจน์ว่า d orbital ผสมมากและเท่ากันเสมอ",
+        "ใช้ไม่ได้แม้ในการจำเรขาคณิต",
+        "หมายความว่าอะตอมกลางไม่มีอิเล็กตรอนเวเลนซ์",
+        "เป็นป้ายเชื่อมกับจำนวนบริเวณและ VSEPR แต่ไม่ควรตีความว่าพันธะจริงต้องมี d mixing มากตามภาพเก่า"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ADB-017",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "คาร์บอนกลางใน CO₂ มีบริเวณพันธะ 2 บริเวณและคู่โดดเดี่ยว 0 คู่ จงหาจำนวนบริเวณอิเล็กตรอนรอบอะตอมที่ใช้เลือกไฮบริไดเซชัน",
+      "explanation": "พันธะเดี่ยว คู่ หรือสามที่เชื่อมกับอะตอมกลางนับเป็นหนึ่งบริเวณต่อคู่ของอะตอม และคู่โดดเดี่ยวแต่ละคู่นับอีกหนึ่งบริเวณ จึงได้ 2+0=2 บริเวณ สอดคล้องกับป้าย sp ในแบบจำลองไฮบริไดเซชัน",
+      "misconception": "นับจำนวนเส้นในพันธะพหุคูณแทนจำนวนทิศทางพันธะ หรือไม่นับคู่โดดเดี่ยวเป็นบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "บริเวณ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "steric_number",
+        "bonded_regions": 2,
+        "lone_pairs": 0
+      }
+    },
+    {
+      "id": "ADB-018",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "โบรอนกลางใน BF₃ มีบริเวณพันธะ 3 บริเวณและคู่โดดเดี่ยว 0 คู่ จงหาจำนวนบริเวณอิเล็กตรอนรอบอะตอมที่ใช้เลือกไฮบริไดเซชัน",
+      "explanation": "พันธะเดี่ยว คู่ หรือสามที่เชื่อมกับอะตอมกลางนับเป็นหนึ่งบริเวณต่อคู่ของอะตอม และคู่โดดเดี่ยวแต่ละคู่นับอีกหนึ่งบริเวณ จึงได้ 3+0=3 บริเวณ สอดคล้องกับป้าย sp² ในแบบจำลองไฮบริไดเซชัน",
+      "misconception": "นับจำนวนเส้นในพันธะพหุคูณแทนจำนวนทิศทางพันธะ หรือไม่นับคู่โดดเดี่ยวเป็นบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "บริเวณ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "steric_number",
+        "bonded_regions": 3,
+        "lone_pairs": 0
+      }
+    },
+    {
+      "id": "ADB-019",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ไนโตรเจนใน NH₃ มีบริเวณพันธะ 3 บริเวณและคู่โดดเดี่ยว 1 คู่ จงหาจำนวนบริเวณอิเล็กตรอนรอบอะตอมที่ใช้เลือกไฮบริไดเซชัน",
+      "explanation": "พันธะเดี่ยว คู่ หรือสามที่เชื่อมกับอะตอมกลางนับเป็นหนึ่งบริเวณต่อคู่ของอะตอม และคู่โดดเดี่ยวแต่ละคู่นับอีกหนึ่งบริเวณ จึงได้ 3+1=4 บริเวณ สอดคล้องกับป้าย sp³ ในแบบจำลองไฮบริไดเซชัน",
+      "misconception": "นับจำนวนเส้นในพันธะพหุคูณแทนจำนวนทิศทางพันธะ หรือไม่นับคู่โดดเดี่ยวเป็นบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "บริเวณ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "steric_number",
+        "bonded_regions": 3,
+        "lone_pairs": 1
+      }
+    },
+    {
+      "id": "ADB-020",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "ซีนอนใน XeF₄ มีบริเวณพันธะ 4 บริเวณและคู่โดดเดี่ยว 2 คู่ จงหาจำนวนบริเวณอิเล็กตรอนรอบอะตอมที่ใช้เลือกไฮบริไดเซชัน",
+      "explanation": "พันธะเดี่ยว คู่ หรือสามที่เชื่อมกับอะตอมกลางนับเป็นหนึ่งบริเวณต่อคู่ของอะตอม และคู่โดดเดี่ยวแต่ละคู่นับอีกหนึ่งบริเวณ จึงได้ 4+2=6 บริเวณ สอดคล้องกับป้าย sp³d² ในแบบจำลองไฮบริไดเซชัน",
+      "misconception": "นับจำนวนเส้นในพันธะพหุคูณแทนจำนวนทิศทางพันธะ หรือไม่นับคู่โดดเดี่ยวเป็นบริเวณอิเล็กตรอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "บริเวณ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "steric_number",
+        "bonded_regions": 4,
+        "lone_pairs": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">แผนตัดสินการละลายของสารประกอบไอออนิก</title>
+  <desc id="desc">ลำดับตรวจไอออนที่ละลายเสมอ กลุ่มที่มีข้อยกเว้น และกลุ่มที่มักไม่ละลาย</desc>
+  <rect width="1200" height="760" fill="#FFFEFA"/>
+  <text x="60" y="67" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="40" font-weight="700">กฎการละลายใช้เป็นแผนตัดสิน</text>
+  <text x="60" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">เริ่มจากกลุ่มที่ละลายเกือบแน่นอน แล้วตรวจข้อยกเว้นเฉพาะ</text>
+
+  <rect x="420" y="145" width="360" height="82" rx="5" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="600" y="195" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="27" font-weight="700">ระบุไอออนบวกและไอออนลบ</text>
+
+  <path d="M600 227 V285" stroke="#C86543" stroke-width="6"/><path d="M600 285 L582 258 H618 Z" fill="#C86543"/>
+  <rect x="85" y="300" width="310" height="155" rx="5" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <text x="240" y="340" text-anchor="middle" fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="26" font-weight="700">ละลายเป็นหลัก</text>
+  <text x="240" y="380" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="23">Group 1, NH₄⁺</text>
+  <text x="240" y="415" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="23">NO₃⁻, ClO₄⁻, CH₃COO⁻</text>
+
+  <rect x="445" y="300" width="310" height="155" rx="5" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <text x="600" y="340" text-anchor="middle" fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="26" font-weight="700">ละลายแต่มีข้อยกเว้น</text>
+  <text x="600" y="380" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="23">Cl⁻, Br⁻, I⁻</text>
+  <text x="600" y="415" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="23">SO₄²⁻</text>
+
+  <rect x="805" y="300" width="310" height="155" rx="5" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <text x="960" y="340" text-anchor="middle" fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="26" font-weight="700">มักไม่ละลาย</text>
+  <text x="960" y="380" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="23">CO₃²⁻, PO₄³⁻, CrO₄²⁻</text>
+  <text x="960" y="415" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="23">OH⁻ และ sulfides หลายชนิด</text>
+
+  <path d="M600 285 C470 270 330 280 240 300" stroke="#C86543" stroke-width="5" fill="none"/>
+  <path d="M600 285 V300" stroke="#C86543" stroke-width="5"/>
+  <path d="M600 285 C730 270 870 280 960 300" stroke="#C86543" stroke-width="5" fill="none"/>
+
+  <rect x="120" y="520" width="960" height="140" rx="5" fill="#F3E5BD"/>
+  <text x="600" y="562" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="27" font-weight="700">เมื่อโจทย์ให้ Ksp ให้คำนวณแทนการท่องจำ</text>
+  <text x="600" y="610" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="29">Qsp &gt; Ksp  →  เกิดตะกอน</text>
+  <text x="600" y="646" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="22">ใช้ความเข้มข้นหลังผสมและปริมาตรรวมเสมอ</text>
+</svg>

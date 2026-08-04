@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
-<rect width="960" height="440" rx="28" fill="#F8F6F0"/>
-<path d="M330 90H630L590 350H370Z" fill="#FFFFFF" stroke="#123C46" stroke-width="5"/>
-<path d="M378 205H582L560 330H400Z" fill="#DDF1EC"/>
-<path d="M520 65V265" stroke="#D96848" stroke-width="8"/><circle cx="520" cy="275" r="19" fill="#D96848"/>
-<circle cx="460" cy="260" r="26" fill="#176B5B"/><circle cx="520" cy="310" r="25" fill="#E8B44D"/><circle cx="555" cy="245" r="22" fill="#176B5B"/>
-<path d="M190 160H330" stroke="#D96848" stroke-width="6" marker-end="url(#a)"/><text x="75" y="150" font-family="Arial,sans-serif" font-size="23" fill="#D96848">q_rxn</text>
-<path d="M630 180H790" stroke="#176B5B" stroke-width="6" marker-end="url(#b)"/><text x="704" y="160" font-family="Arial,sans-serif" font-size="23" fill="#176B5B">q_solution</text>
-<text x="480" y="400" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#123C46">q_rxn + q_solution + q_cal = 0</text>
-<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#D96848"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#176B5B"/></marker></defs>
+<rect width="960" height="440" rx="28" fill="#F8F5EE"/>
+<path d="M330 90H630L590 350H370Z" fill="#FFFEFA" stroke="#203B4D" stroke-width="5"/>
+<path d="M378 205H582L560 330H400Z" fill="#F3E5BD"/>
+<path d="M520 65V265" stroke="#C86543" stroke-width="8"/><circle cx="520" cy="275" r="19" fill="#C86543"/>
+<circle cx="460" cy="260" r="26" fill="#203B4D"/><circle cx="520" cy="310" r="25" fill="#DDB75F"/><circle cx="555" cy="245" r="22" fill="#203B4D"/>
+<path d="M190 160H330" stroke="#C86543" stroke-width="6" marker-end="url(#a)"/><text x="75" y="150" font-family="Arial,sans-serif" font-size="23" fill="#C86543">q_rxn</text>
+<path d="M630 180H790" stroke="#203B4D" stroke-width="6" marker-end="url(#b)"/><text x="704" y="160" font-family="Arial,sans-serif" font-size="23" fill="#203B4D">q_solution</text>
+<text x="480" y="400" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#203B4D">q_rxn + q_solution + q_cal = 0</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#C86543"/></marker><marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#203B4D"/></marker></defs>
 </svg>

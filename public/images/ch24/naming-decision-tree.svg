@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">แผนตัดสินชนิดสารก่อนเรียกชื่อ</title>
+  <desc id="desc">จำแนกสารประกอบไอออนิก โมเลกุล กรด และไฮเดรตก่อนใช้กฎการตั้งชื่อ</desc>
+  <rect width="1200" height="720" fill="#FFFEFA"/>
+  <text x="60" y="68" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="40" font-weight="700">จำแนกชนิดก่อนตั้งชื่อ</text>
+  <text x="60" y="108" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">กฎการตั้งชื่อเปลี่ยนตามชนิดพันธะ สถานะ และองค์ประกอบ</text>
+
+  <rect x="420" y="145" width="360" height="88" rx="5" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="600" y="199" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, serif" font-size="30" font-weight="700">Chemical formula</text>
+
+  <g stroke="#C86543" stroke-width="5" fill="none">
+    <path d="M600 233 V285"/><path d="M600 285 C430 270 300 290 240 325"/><path d="M600 285 C520 290 485 300 465 325"/>
+    <path d="M600 285 C680 290 715 300 735 325"/><path d="M600 285 C770 270 900 290 960 325"/>
+  </g>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif">
+    <rect x="80" y="325" width="300" height="185" rx="5" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+    <text x="230" y="370" text-anchor="middle" fill="#C86543" font-size="27" font-weight="700">มีโลหะหรือ NH₄⁺</text>
+    <text x="230" y="414" text-anchor="middle" fill="#203B4D" font-size="25" font-weight="700">สารประกอบไอออนิก</text>
+    <text x="230" y="455" text-anchor="middle" fill="#6D7478" font-size="21">ชื่อ cation + anion</text>
+    <text x="230" y="486" text-anchor="middle" fill="#6D7478" font-size="21">ตรวจเลขโรมันและประจุ</text>
+
+    <rect x="405" y="325" width="300" height="185" rx="5" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+    <text x="555" y="370" text-anchor="middle" fill="#C86543" font-size="27" font-weight="700">มีเฉพาะอโลหะ</text>
+    <text x="555" y="414" text-anchor="middle" fill="#203B4D" font-size="25" font-weight="700">สารประกอบโมเลกุล</text>
+    <text x="555" y="455" text-anchor="middle" fill="#6D7478" font-size="21">ใช้ mono, di, tri...</text>
+    <text x="555" y="486" text-anchor="middle" fill="#6D7478" font-size="21">ธาตุที่สองลงท้าย -ide</text>
+
+    <rect x="730" y="325" width="300" height="185" rx="5" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+    <text x="880" y="370" text-anchor="middle" fill="#C86543" font-size="27" font-weight="700">ขึ้นต้น H และเป็น aq</text>
+    <text x="880" y="414" text-anchor="middle" fill="#203B4D" font-size="25" font-weight="700">กรด</text>
+    <text x="880" y="455" text-anchor="middle" fill="#6D7478" font-size="21">binary: hydro...ic</text>
+    <text x="880" y="486" text-anchor="middle" fill="#6D7478" font-size="21">oxyacid: -ate/-ic, -ite/-ous</text>
+
+    <rect x="405" y="565" width="390" height="105" rx="5" fill="#F3E5BD"/>
+    <text x="600" y="610" text-anchor="middle" fill="#203B4D" font-size="27" font-weight="700">มี ·nH₂O → เติม prefix + hydrate</text>
+    <text x="600" y="647" text-anchor="middle" fill="#6D7478" font-size="21">ตั้งชื่อเกลือก่อน แล้วจึงระบุจำนวนน้ำผลึก</text>
+  </g>
+</svg>

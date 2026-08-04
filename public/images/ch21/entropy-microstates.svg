@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">การกระจายอนุภาคและจำนวนไมโครสเตต</title>
+  <desc id="desc">เปรียบเทียบระบบที่อนุภาครวมอยู่ด้านเดียวกับระบบที่อนุภาคกระจายทั่วภาชนะ</desc>
+  <rect width="1200" height="650" fill="#FFFEFA"/>
+  <text x="70" y="72" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="40" font-weight="700">เอนโทรปีมองผ่านจำนวนวิธีจัดเรียง</text>
+  <text x="70" y="112" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="24">สถานะมหภาคเดียวกันเกิดจากไมโครสเตตได้หลายแบบ</text>
+
+  <rect x="80" y="165" width="410" height="320" rx="4" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <line x1="285" y1="165" x2="285" y2="485" stroke="#DDB75F" stroke-width="3" stroke-dasharray="10 10"/>
+  <g fill="#C86543">
+    <circle cx="145" cy="235" r="18"/><circle cx="205" cy="275" r="18"/><circle cx="245" cy="350" r="18"/>
+    <circle cx="160" cy="410" r="18"/><circle cx="225" cy="440" r="18"/><circle cx="120" cy="330" r="18"/>
+  </g>
+  <text x="285" y="535" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="30" font-weight="700">กระจุกตัว</text>
+  <text x="285" y="575" text-anchor="middle" fill="#6D7478" font-family="Cambria Math, serif" font-size="28">W น้อย  →  S ต่ำ</text>
+
+  <path d="M520 325 H650" stroke="#C86543" stroke-width="8" fill="none"/>
+  <path d="M650 325 L615 302 L615 348 Z" fill="#C86543"/>
+  <text x="585" y="286" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="24">ขยายหรือผสม</text>
+
+  <rect x="700" y="165" width="410" height="320" rx="4" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <line x1="905" y1="165" x2="905" y2="485" stroke="#DDB75F" stroke-width="3" stroke-dasharray="10 10"/>
+  <g fill="#C86543">
+    <circle cx="765" cy="235" r="18"/><circle cx="860" cy="420" r="18"/><circle cx="945" cy="280" r="18"/>
+    <circle cx="1025" cy="405" r="18"/><circle cx="815" cy="330" r="18"/><circle cx="1050" cy="210" r="18"/>
+  </g>
+  <text x="905" y="535" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="30" font-weight="700">กระจายทั่ว</text>
+  <text x="905" y="575" text-anchor="middle" fill="#6D7478" font-family="Cambria Math, serif" font-size="28">W มาก  →  S สูง</text>
+  <text x="600" y="625" text-anchor="middle" fill="#C86543" font-family="Cambria Math, serif" font-size="27" font-weight="700">S = k<tspan baseline-shift="sub" font-size="19">B</tspan> ln W</text>
+</svg>

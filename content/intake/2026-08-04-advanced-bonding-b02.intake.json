@@ -1,0 +1,728 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-04-advanced-bonding-b02",
+    "title": "Advanced Bonding - Batch 02 ข้อ 021-040",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-04",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Bonding 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางข้อมูล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลัก VBT, hybridization และ MO theory มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-04",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + model, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ADB-021",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียนขั้นตอนเลือกไฮบริไดเซชันของอะตอมกลางอย่างปลอดภัย",
+      "explanation": "วาด Lewis structure ให้ถูกก่อน นับพันธะที่เชื่อมกับอะตอมกลางเป็นหนึ่งบริเวณต่อคู่ของอะตอมไม่ว่าพันธะเดี่ยว คู่ หรือสาม แล้วบวกคู่โดดเดี่ยว จากจำนวนบริเวณจึงหาเรขาคณิตอิเล็กตรอนและป้าย sp, sp², sp³ หรือป้ายสำหรับห้าและหกบริเวณ\n\nเกณฑ์ตรวจคำตอบ: ต้องเริ่มจาก Lewis และ steric number ก่อน ไม่เดาจากสูตรโมเลกุลหรือมุมเพียงค่าเดียว",
+      "misconception": "นับเส้นพันธะเป็นจำนวนบริเวณ หรือระบุไฮบริไดเซชันจากจำนวนอะตอมรอบข้างโดยไม่ตรวจ lone pair",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "วาด Lewis structure ให้ถูกก่อน นับพันธะที่เชื่อมกับอะตอมกลางเป็นหนึ่งบริเวณต่อคู่ของอะตอมไม่ว่าพันธะเดี่ยว คู่ หรือสาม แล้วบวกคู่โดดเดี่ยว จากจำนวนบริเวณจึงหาเรขาคณิตอิเล็กตรอนและป้าย sp, sp², sp³ หรือป้ายสำหรับห้าและหกบริเวณ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-022",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายว่าเหตุใดคาร์บอนในเอทีนจึงต้องเหลือ p orbital ที่ไม่ไฮบริไดซ์",
+      "explanation": "คาร์บอนแต่ละอะตอมเป็น sp² ใช้ hybrid orbitals สามอันสร้างกรอบพันธะ σ ในระนาบ จึงเหลือ p orbital หนึ่งอันตั้งฉากกับระนาบ p orbital ของคาร์บอนสองอะตอมซ้อนด้านข้างกันเป็นพันธะ π ของ C=C\n\nเกณฑ์ตรวจคำตอบ: คำตอบต้องเชื่อมจำนวน hybrid orbitals ทิศทาง p ที่เหลือ และการเกิด π bond",
+      "misconception": "ตอบว่า sp² สร้างทั้ง σ และ π โดย hybrid orbital ชุดเดียวทั้งหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "คาร์บอนแต่ละอะตอมเป็น sp² ใช้ hybrid orbitals สามอันสร้างกรอบพันธะ σ ในระนาบ จึงเหลือ p orbital หนึ่งอันตั้งฉากกับระนาบ p orbital ของคาร์บอนสองอะตอมซ้อนด้านข้างกันเป็นพันธะ π ของ C=C",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-023",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "เปรียบเทียบ CO₂, BF₃, NH₃ และ XeF₄ ตั้งแต่ Lewis structure ถึงไฮบริไดเซชันและรูปร่างโมเลกุล",
+      "explanation": "CO₂ มี 2 บริเวณบน C จึง sp และเส้นตรง; BF₃ มี 3 บริเวณบน B จึง sp² และสามเหลี่ยมแบนราบ; NH₃ มี 3 พันธะกับ 1 คู่โดดเดี่ยว รวม 4 บริเวณ จึง sp³ แต่รูปร่างโมเลกุลเป็นพีระมิดฐานสามเหลี่ยม; XeF₄ มี 4 พันธะกับ 2 คู่โดดเดี่ยว รวม 6 บริเวณ ป้าย sp³d² เรขาคณิตอิเล็กตรอนทรงแปดหน้าและรูปร่างโมเลกุลสี่เหลี่ยมจัตุรัสแบนราบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการนับบริเวณ ป้ายไฮบริไดเซชัน การแยก electron geometry จาก molecular geometry และการจัด lone pair ของ XeF₄ ตรงข้ามกัน",
+      "misconception": "ใช้จำนวนพันธะเพียงอย่างเดียวกับ NH₃ และ XeF₄ จนละเลยคู่โดดเดี่ยว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "CO₂ มี 2 บริเวณบน C จึง sp และเส้นตรง; BF₃ มี 3 บริเวณบน B จึง sp² และสามเหลี่ยมแบนราบ; NH₃ มี 3 พันธะกับ 1 คู่โดดเดี่ยว รวม 4 บริเวณ จึง sp³ แต่รูปร่างโมเลกุลเป็นพีระมิดฐานสามเหลี่ยม; XeF₄ มี 4 พันธะกับ 2 คู่โดดเดี่ยว รวม 6 บริเวณ ป้าย sp³d² เรขาคณิตอิเล็กตรอนทรงแปดหน้าและรูปร่างโมเลกุลสี่เหลี่ยมจัตุรัสแบนราบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-024",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "hybridization-geometry",
+      "subtopic": "ไฮบริไดเซชันและเรขาคณิตของบริเวณอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์ข้อจำกัดของการอนุมานไฮบริไดเซชันจากมุมพันธะที่วัดได้เพียงค่าเดียว",
+      "explanation": "มุมจริงเบี่ยงจากค่าอุดมคติได้เพราะแรงผลักของคู่โดดเดี่ยว ความแตกต่างของหมู่แทนที่ พันธะพหุคูณ และความเครียดของวง จึงต้องใช้ Lewis structure จำนวนบริเวณ สมมาตร และข้อมูลสเปกโทรสโกปีร่วมกัน ป้ายไฮบริไดเซชันเป็นแบบจำลองต่อเนื่อง ไม่ใช่สถานะที่วัดตรงได้เป็นจำนวนเต็มเสมอ\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุปัจจัยอย่างน้อยสามข้อและเสนอข้อมูลประกอบ ไม่ให้สรุปจากมุมเดียว",
+      "misconception": "เห็นมุมใกล้ 109.5° แล้วประกาศ sp³ โดยไม่ตรวจโครงสร้างหรือความไม่แน่นอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "มุมจริงเบี่ยงจากค่าอุดมคติได้เพราะแรงผลักของคู่โดดเดี่ยว ความแตกต่างของหมู่แทนที่ พันธะพหุคูณ และความเครียดของวง จึงต้องใช้ Lewis structure จำนวนบริเวณ สมมาตร และข้อมูลสเปกโทรสโกปีร่วมกัน ป้ายไฮบริไดเซชันเป็นแบบจำลองต่อเนื่อง ไม่ใช่สถานะที่วัดตรงได้เป็นจำนวนเต็มเสมอ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-025",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "พันธะเดี่ยวหนึ่งพันธะประกอบด้วยอะไร",
+      "explanation": "พันธะเดี่ยวเกิดจากการซ้อนทับตามแกนเพียงชุดเดียว จึงเป็น 1σ ไม่มีพันธะ π เพิ่มเติม และโดยทั่วไปหมุนรอบแกนได้มากกว่าพันธะคู่",
+      "misconception": "จำว่าทุกเส้นใน Lewis structure เป็น π bond",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "1σ",
+        "1π",
+        "1σ+1π",
+        "2π"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ADB-026",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "พันธะสามหนึ่งพันธะประกอบด้วยอะไร",
+      "explanation": "อะตอมคู่หนึ่งต้องมีแกนยึดเหนี่ยว σ หนึ่งชุดก่อน แล้ว p orbital สองคู่ที่ตั้งฉากกันซ้อนด้านข้างเป็น π อีกสองชุด จึงรวม 1σ+2π",
+      "misconception": "นับสามเส้นเป็นสามพันธะชนิดเดียวกันโดยไม่แยกแกนการซ้อนทับ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "3σ",
+        "2σ+1π",
+        "1σ+2π",
+        "3π"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-027",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "เหตุใดการหมุนรอบ C=C จึงถูกจำกัด",
+      "explanation": "พันธะ π อาศัย p orbital สองด้านที่ขนานกัน การหมุนรอบแกน C-C จะลดและทำลายการซ้อนทับด้านข้าง ต้องใช้พลังงานมาก จึงเกิดไอโซเมอร์เชิงเรขาคณิตได้",
+      "misconception": "อธิบายข้อจำกัดการหมุนด้วยความแข็งของพันธะ σ เพียงอย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "พันธะ σ ห้ามหมุนทุกกรณี",
+        "การหมุนทำให้ p orbital ที่ต้องขนานกันสูญเสียการซ้อนทับ π",
+        "คาร์บอนเปลี่ยนเป็นไอออนทันที",
+        "คู่โดดเดี่ยวบนคาร์บอนผลักกัน"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-028",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "โมเลกุลใดมี 2σ และ 2π",
+      "explanation": "HCN มี H-C หนึ่ง σ และ C≡N ซึ่งมีหนึ่ง σ กับสอง π รวมทั้งโมเลกุลเป็น 2σ+2π ส่วนตัวเลือกอื่นมีแต่พันธะเดี่ยว",
+      "misconception": "นับพันธะสามเป็นสาม π จนได้จำนวนผิด เพราะลืมกันหนึ่งเส้นไว้เป็นแกนพันธะ σ ก่อน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "H₂O",
+        "NH₃",
+        "CH₄",
+        "HCN"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ADB-029",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "จากโครงสร้าง เอทีน H₂C=CH₂ ซึ่งมีพันธะเดี่ยว 4 พันธะ พันธะคู่ 1 พันธะ และพันธะสาม 0 พันธะ จงหาพันธะ σทั้งหมด",
+      "explanation": "ทุกคู่ของอะตอมที่เชื่อมกันมีพันธะ σ หนึ่งพันธะ จึงได้ σ=4+1+0=5 ส่วนพันธะคู่เพิ่ม π หนึ่งและพันธะสามเพิ่ม π สอง จึงได้ π=1+2(0)=1 ดังนั้นค่าที่ถามคือ 5 พันธะ",
+      "misconception": "นับเส้นทั้งหมดในพันธะคู่หรือพันธะสามเป็นพันธะ π และลืมว่าต้องมีพันธะ σ หนึ่งพันธะก่อนเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "พันธะ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "bond_component",
+        "single_bonds": 4,
+        "double_bonds": 1,
+        "triple_bonds": 0,
+        "component": "sigma"
+      }
+    },
+    {
+      "id": "ADB-030",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "จากโครงสร้าง อีไทน์ HC≡CH ซึ่งมีพันธะเดี่ยว 2 พันธะ พันธะคู่ 0 พันธะ และพันธะสาม 1 พันธะ จงหาพันธะ πทั้งหมด",
+      "explanation": "ทุกคู่ของอะตอมที่เชื่อมกันมีพันธะ σ หนึ่งพันธะ จึงได้ σ=2+0+1=3 ส่วนพันธะคู่เพิ่ม π หนึ่งและพันธะสามเพิ่ม π สอง จึงได้ π=0+2(1)=2 ดังนั้นค่าที่ถามคือ 2 พันธะ",
+      "misconception": "นับเส้นทั้งหมดในพันธะคู่หรือพันธะสามเป็นพันธะ π และลืมว่าต้องมีพันธะ σ หนึ่งพันธะก่อนเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "พันธะ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "bond_component",
+        "single_bonds": 2,
+        "double_bonds": 0,
+        "triple_bonds": 1,
+        "component": "pi"
+      }
+    },
+    {
+      "id": "ADB-031",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "จากโครงสร้าง อะซีโตไนไตรล์ CH₃-C≡N ซึ่งมีพันธะเดี่ยว 4 พันธะ พันธะคู่ 0 พันธะ และพันธะสาม 1 พันธะ จงหาพันธะ σทั้งหมด",
+      "explanation": "ทุกคู่ของอะตอมที่เชื่อมกันมีพันธะ σ หนึ่งพันธะ จึงได้ σ=4+0+1=5 ส่วนพันธะคู่เพิ่ม π หนึ่งและพันธะสามเพิ่ม π สอง จึงได้ π=0+2(1)=2 ดังนั้นค่าที่ถามคือ 5 พันธะ",
+      "misconception": "นับเส้นทั้งหมดในพันธะคู่หรือพันธะสามเป็นพันธะ π และลืมว่าต้องมีพันธะ σ หนึ่งพันธะก่อนเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "พันธะ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "bond_component",
+        "single_bonds": 4,
+        "double_bonds": 0,
+        "triple_bonds": 1,
+        "component": "sigma"
+      }
+    },
+    {
+      "id": "ADB-032",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "จากโครงสร้าง แอลลีน H₂C=C=CH₂ ซึ่งมีพันธะเดี่ยว 4 พันธะ พันธะคู่ 2 พันธะ และพันธะสาม 0 พันธะ จงหาพันธะ πทั้งหมด",
+      "explanation": "ทุกคู่ของอะตอมที่เชื่อมกันมีพันธะ σ หนึ่งพันธะ จึงได้ σ=4+2+0=6 ส่วนพันธะคู่เพิ่ม π หนึ่งและพันธะสามเพิ่ม π สอง จึงได้ π=2+2(0)=2 ดังนั้นค่าที่ถามคือ 2 พันธะ",
+      "misconception": "นับเส้นทั้งหมดในพันธะคู่หรือพันธะสามเป็นพันธะ π และลืมว่าต้องมีพันธะ σ หนึ่งพันธะก่อนเสมอ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "พันธะ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "bond_component",
+        "single_bonds": 4,
+        "double_bonds": 2,
+        "triple_bonds": 0,
+        "component": "pi"
+      }
+    },
+    {
+      "id": "ADB-033",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายกฎนับ σ และ π จากสูตรโครงสร้างแบบเส้นให้ไม่พลาด",
+      "explanation": "เริ่มนับคู่ของอะตอมที่เชื่อมกันทุกคู่เป็น σ หนึ่งพันธะ จากนั้นพันธะคู่แต่ละตำแหน่งเพิ่ม π หนึ่ง และพันธะสามแต่ละตำแหน่งเพิ่ม π สอง พันธะกับ H เป็น σ เท่านั้นตามปกติ แล้วตรวจผลรวมกับจำนวนเส้นพันธะ\n\nเกณฑ์ตรวจคำตอบ: วิธีที่ปลอดภัยคือนับโครง σ ก่อน แล้วจึงนับเส้นส่วนเกินเป็น π",
+      "misconception": "เริ่มนับ π จากจำนวนเส้นทั้งหมดโดยไม่ได้กัน σ หนึ่งเส้นต่อคู่ของอะตอม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "เริ่มนับคู่ของอะตอมที่เชื่อมกันทุกคู่เป็น σ หนึ่งพันธะ จากนั้นพันธะคู่แต่ละตำแหน่งเพิ่ม π หนึ่ง และพันธะสามแต่ละตำแหน่งเพิ่ม π สอง พันธะกับ H เป็น σ เท่านั้นตามปกติ แล้วตรวจผลรวมกับจำนวนเส้นพันธะ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-034",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เชื่อมความต่างของสมมาตร σ/π กับการมีหรือไม่มีระนาบโหนดตามแกนนิวเคลียส",
+      "explanation": "σ มีความหนาแน่นสมมาตรรอบแกนนิวเคลียสและไม่มีระนาบโหนดที่ผ่านแกนนั้นจากลักษณะการซ้อนทับ ส่วน π มีการเปลี่ยนเฟสข้ามระนาบที่ผ่านแกนนิวเคลียส จึงมีระนาบโหนดและความหนาแน่นอยู่เหนือ-ใต้หรือสองข้างของแกน\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าวถึงตำแหน่งความหนาแน่นและระนาบโหนด ไม่ใช่ดูเพียงรูปร่างกลีบ",
+      "misconception": "บอกว่า π ไม่มีโหนดเพราะมีความหนาแน่นสองด้านของแกน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "σ มีความหนาแน่นสมมาตรรอบแกนนิวเคลียสและไม่มีระนาบโหนดที่ผ่านแกนนั้นจากลักษณะการซ้อนทับ ส่วน π มีการเปลี่ยนเฟสข้ามระนาบที่ผ่านแกนนิวเคลียส จึงมีระนาบโหนดและความหนาแน่นอยู่เหนือ-ใต้หรือสองข้างของแกน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-035",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "นับและอธิบายพันธะ σ/π ของ CH₃-C≡N และ H₂C=C=CH₂ พร้อมระบุ hybridization ของคาร์บอน",
+      "explanation": "CH₃-C≡N มี σ จาก C-H สาม C-C หนึ่ง และแกน C≡N หนึ่ง รวม 5σ กับ 2π; คาร์บอน CH₃ เป็น sp³ ส่วนคาร์บอนไนไตรล์เป็น sp และ N ในพันธะสามใช้ sp โดยประมาณ แอลลีนมี C-H สี่และแกน C-C สอง รวม 6σ กับ 2π คาร์บอนกลางเป็น sp ส่วนคาร์บอนปลายเป็น sp² และ π สองชุดตั้งฉากกัน\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการนับทีละคู่ การแยก π ของพันธะสาม/พันธะคู่ และไฮบริไดเซชัน โดยแอลลีนต้องกล่าวถึง p สองชุดตั้งฉาก",
+      "misconception": "ตอบว่าคาร์บอนทุกอะตอมในโมเลกุลเดียวกันมีไฮบริไดเซชันเหมือนกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "CH₃-C≡N มี σ จาก C-H สาม C-C หนึ่ง และแกน C≡N หนึ่ง รวม 5σ กับ 2π; คาร์บอน CH₃ เป็น sp³ ส่วนคาร์บอนไนไตรล์เป็น sp และ N ในพันธะสามใช้ sp โดยประมาณ แอลลีนมี C-H สี่และแกน C-C สอง รวม 6σ กับ 2π คาร์บอนกลางเป็น sp ส่วนคาร์บอนปลายเป็น sp² และ π สองชุดตั้งฉากกัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-036",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "sigma-pi-counting",
+      "subtopic": "พันธะซิกมา พันธะไพ และการนับพันธะ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายเชิงออร์บิทัลว่าทำไมเอทีนมีโครงสร้างแบนราบและมี barrier ต่อการหมุน",
+      "explanation": "คาร์บอนแต่ละอะตอมเป็น sp² ทำให้ hybrid orbitals สามอันอยู่ในระนาบและสร้าง σ framework ส่วน p orbital ที่เหลือตั้งฉากกับระนาบและต้องขนานกันเพื่อซ้อนด้านข้างเป็น π bond การหมุนทำให้ overlap ลดลงจนต้องทำลายส่วน π ก่อน จึงมี barrier และทำให้หมู่แทนที่รักษาความสัมพันธ์ cis/trans\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม sp² plane, p orientation, π overlap, rotation barrier และผลเชิงสเตอริโอเคมี",
+      "misconception": "อธิบายความแบนราบจากแรงผลักของหมู่แทนที่อย่างเดียวโดยไม่กล่าวถึง p orbital",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "answer": {
+        "value": "คาร์บอนแต่ละอะตอมเป็น sp² ทำให้ hybrid orbitals สามอันอยู่ในระนาบและสร้าง σ framework ส่วน p orbital ที่เหลือตั้งฉากกับระนาบและต้องขนานกันเพื่อซ้อนด้านข้างเป็น π bond การหมุนทำให้ overlap ลดลงจนต้องทำลายส่วน π ก่อน จึงมี barrier และทำให้หมู่แทนที่รักษาความสัมพันธ์ cis/trans",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ADB-037",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.35,
+      "stem": "ข้อความใดอธิบาย resonance hybrid ได้ถูกต้อง",
+      "explanation": "ภาพเรโซแนนซ์เป็นวิธีบัญชีอิเล็กตรอนหลายแบบของโครงอะตอมเดิม โครงสร้างจริงมีความหนาแน่นอิเล็กตรอนกระจายและไม่ใช่การกระโดดสลับระหว่างภาพ",
+      "misconception": "ตีความลูกศรเรโซแนนซ์เป็นลูกศรสมดุลหรือการเปลี่ยนโครงสร้างตามเวลา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "โมเลกุลสลับภาพ Lewis ไปมาด้วยความถี่สูง",
+        "แต่ละภาพแยกเป็นไอโซเมอร์ที่เก็บได้",
+        "โครงสร้างจริงเป็นการกระจายอิเล็กตรอนที่ภาพ Lewis หลายภาพร่วมกันแทน",
+        "อะตอมย้ายตำแหน่งทุกครั้งที่วาดลูกศรเรโซแนนซ์"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ADB-038",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.7,
+      "stem": "เหตุใดพันธะ N-O ทั้งสามใน NO₃⁻ จึงมีความยาวใกล้กัน",
+      "explanation": "p orbitals ที่จัดแนวต่อเนื่องทำให้อิเล็กตรอน π กระจายเหนือกรอบ N-O ทั้งสามตำแหน่ง ภาพเรโซแนนซ์จึงให้ bond order เฉลี่ยเท่ากันและความยาวใกล้กัน",
+      "misconception": "เลือกภาพ Lewis หนึ่งภาพแล้วทำนายพันธะหนึ่งเส้นสั้นกว่าสองเส้นอย่างถาวร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "ไนโตรเจนหมุนเร็วมาก",
+        "อิเล็กตรอน π และประจุกระจายบนตำแหน่ง O ทั้งสามที่สมมูลกัน",
+        "มีพันธะเดี่ยวสามพันธะเท่านั้น",
+        "มีพันธะคู่สามพันธะพร้อมกันแบบ Lewis ปกติ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-039",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 3.05,
+      "stem": "อันดับพันธะเฉลี่ย N-O ใน NO₃⁻ เท่ากับเท่าใด",
+      "explanation": "ในแต่ละภาพ canonical มีผลรวมอันดับพันธะ N-O เท่ากับ 4 กระจายบนพันธะสมมูลสามตำแหน่ง จึงได้ 4/3 ซึ่งอยู่ระหว่างพันธะเดี่ยวกับพันธะคู่",
+      "misconception": "หารผลรวมอันดับพันธะด้วยจำนวนภาพเรโซแนนซ์โดยไม่ตรวจจำนวนพันธะสมมูล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "1",
+        "4/3",
+        "3/2",
+        "2"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ADB-040",
+      "unit_id": "advanced-bonding",
+      "topic": "พันธะเคมีขั้นสูง",
+      "blueprint_subtopic_id": "resonance-delocalization",
+      "subtopic": "เรโซแนนซ์และการกระจายอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.4,
+      "stem": "เงื่อนไขใดช่วยให้เกิด π delocalization บนหลายอะตอม",
+      "explanation": "การกระจายอิเล็กตรอน π ต้องมีชุด p orbitals ที่อยู่ติดกัน มีสมมาตรเข้ากัน และจัดแนวให้ซ้อนทับต่อเนื่อง การบิดจนตั้งฉากจะลดคอนจูเกชัน",
+      "misconception": "เห็นพันธะเดี่ยวคั่นแล้วสรุปว่าไม่มีคอนจูเกชันโดยไม่ตรวจ p orbital หรือคู่โดดเดี่ยว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-04",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-04",
+        "notes": "ตรวจแบบจำลอง การนับอิเล็กตรอน ลำดับ MO กฎ Hund อันดับพันธะ สมบัติแม่เหล็ก หน่วย และคำนวณย้อนกลับด้วย audit-advanced-bonding-bank.mjs"
+      },
+      "choices": [
+        "p orbitals ที่อยู่ติดกันและจัดแนวขนานพอให้ซ้อนทับต่อเนื่อง",
+        "อะตอมทุกตัวต้องเป็นโลหะ",
+        "ต้องมีพันธะสามเท่านั้น",
+        "p orbitals ต้องตั้งฉากกันทั้งหมด"
+      ],
+      "correct_index": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">ขั้นแปลง Fischer projection เป็น Haworth projection</title>
+  <desc id="desc">สำหรับดีชูการ์มาตรฐาน หมู่ด้านขวาในฟิชเชอร์ชี้ลงในฮาเวิร์ธ ด้านซ้ายชี้ขึ้น และซีเอชสองโอเอชชี้ขึ้น</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">Fischer → Haworth: วางวงก่อน แล้วค่อยกำหนด anomer</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">กฎ right-down / left-up ใช้กับ D-sugar ใน orientation มาตรฐาน</text>
+  <rect x="80" y="180" width="330" height="340" rx="10" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <text x="245" y="230" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="29" font-weight="700">Fischer</text>
+  <g stroke="#203B4D" stroke-width="6"><path d="M245 265 L245 465"/><path d="M155 320 L335 320"/><path d="M155 410 L335 410"/></g>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" font-size="24" font-weight="700"><text x="122" y="328" fill="#C86543">OH</text><text x="342" y="328" fill="#2E776D">H</text><text x="122" y="418" fill="#2E776D">H</text><text x="342" y="418" fill="#C86543">OH</text></g>
+  <g stroke="#C86543" stroke-width="8" fill="#C86543"><path d="M430 350 L585 350"/><path d="M570 330 L605 350 L570 370 Z"/></g>
+  <rect x="625" y="180" width="495" height="340" rx="10" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <text x="872" y="218" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="27" font-weight="700">Haworth ของ D-sugar</text>
+  <path d="M735 380 L805 285 L930 315 L1000 405 L880 465 Z" fill="none" stroke="#203B4D" stroke-width="7"/>
+  <text x="956" y="350" fill="#203B4D" font-family="Cambria Math, serif" font-size="30" font-weight="700">O</text>
+  <g stroke="#C86543" stroke-width="6"><path d="M805 285 L805 245"/><path d="M735 380 L735 435"/><path d="M880 465 L880 510"/></g>
+  <g fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23" font-weight="700" text-anchor="middle"><text x="770" y="272">CH₂OH ขึ้น</text><text x="735" y="465">ซ้าย → ขึ้น</text><text x="880" y="545">ขวา → ลง</text></g>
+  <text x="600" y="615" text-anchor="middle" fill="#C86543" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="26" font-weight="700">ขั้นสุดท้าย: α = trans • β = cis ต่อ CH₂OH อ้างอิง</text>
+</svg>

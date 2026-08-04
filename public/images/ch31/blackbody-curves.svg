@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">กราฟการแผ่รังสีวัตถุดำเมื่ออุณหภูมิเพิ่ม</title>
+  <desc id="desc">อุณหภูมิสูงขึ้นทำให้กราฟสูงขึ้น พื้นที่เพิ่ม และตำแหน่งสูงสุดเลื่อนไปความยาวคลื่นสั้นลง</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">วัตถุดำร้อนขึ้น: สูงขึ้น และ peak ไปซ้าย</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">พื้นที่ใต้กราฟแทนกำลังแผ่รวมต่อพื้นที่</text>
+  <path d="M120 560 L1110 560" stroke="#203B4D" stroke-width="5"/><path d="M120 560 L120 145" stroke="#203B4D" stroke-width="5"/>
+  <path d="M130 555 C175 545 220 240 325 185 C430 145 505 225 605 300 C760 400 925 450 1080 478" fill="none" stroke="#C86543" stroke-width="9"/>
+  <path d="M130 557 C245 550 325 385 470 305 C590 270 680 350 780 430 C890 500 985 520 1080 535" fill="none" stroke="#2E776D" stroke-width="8"/>
+  <path d="M130 559 C350 558 520 520 650 455 C800 455 930 540 1080 558" fill="none" stroke="#6D7478" stroke-width="8"/>
+  <g stroke-width="4" stroke-dasharray="9 7"><path d="M325 185 L325 560" stroke="#C86543"/><path d="M470 305 L470 560" stroke="#2E776D"/><path d="M650 455 L650 560" stroke="#6D7478"/></g>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" font-size="24" font-weight="700"><text x="845" y="392" fill="#C86543">T₃ สูง</text><text x="875" y="470" fill="#2E776D">T₂</text><text x="920" y="535" fill="#6D7478">T₁ ต่ำ</text></g>
+  <text x="620" y="635" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="27" font-weight="700">wavelength λ →</text>
+  <text x="45" y="390" transform="rotate(-90 45 390)" text-anchor="middle" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="27" font-weight="700">spectral radiance</text>
+  <text x="480" y="150" fill="#C86543" font-family="Cambria Math, serif" font-size="27" font-weight="700">λmaxT = b</text>
+</svg>

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "unit_id": "thermochemistry",
+  "pass": true,
+  "expected": {
+    "pages_per_edition": 114,
+    "question_ids": 120,
+    "page_size_points": [
+      594.96,
+      841.92
+    ]
+  },
+  "results": [
+    {
+      "label": "student",
+      "path": "output/pdf/CHEM-PM-Thermochemistry-Complete-Student.pdf",
+      "bytes": 1205610,
+      "sha256": "7157f4343ad6d1ab2fb0eb1941874c27ef320e2eaf08cd244546097502047527",
+      "pages": 114,
+      "page_sizes": [
+        [
+          594.96,
+          841.92
+        ]
+      ],
+      "unique_question_ids": 120,
+      "question_ids_complete": true,
+      "question_id_mentions": 120,
+      "brand_mentions": 227,
+      "student_solution_leaks": {
+        "เฉลยและแนวตรวจ": 0,
+        "คำตอบสรุป": 0,
+        "แนวคำตอบ": 0
+      },
+      "tutor_solution_markers": null,
+      "placeholder_hits": {
+        "lorem": 0,
+        "todo": 0,
+        "undefined": 0,
+        "nan": 0
+      },
+      "text_chars": 51767
+    },
+    {
+      "label": "tutor",
+      "path": "output/pdf/CHEM-PM-Thermochemistry-Complete-Tutor.pdf",
+      "bytes": 1683884,
+      "sha256": "65c53f305a43e87cfa721957b208dd23014e2aa9081057a134b96a200118978d",
+      "pages": 114,
+      "page_sizes": [
+        [
+          594.96,
+          841.92
+        ]
+      ],
+      "unique_question_ids": 120,
+      "question_ids_complete": true,
+      "question_id_mentions": 123,
+      "brand_mentions": 227,
+      "student_solution_leaks": null,
+      "tutor_solution_markers": {
+        "เฉลยและแนวตรวจ": 120,
+        "คำตอบสรุป": 0,
+        "แนวคำตอบ": 0
+      },
+      "placeholder_hits": {
+        "lorem": 0,
+        "todo": 0,
+        "undefined": 0,
+        "nan": 0
+      },
+      "text_chars": 94001
+    }
+  ],
+  "visual_qa": {
+    "student_pages_inspected": 114,
+    "tutor_pages_inspected": 114,
+    "method": "Poppler full-page render at 150 dpi plus 2x2 contact-sheet inspection; high-risk advanced lesson and solution pages inspected at original render resolution",
+    "issues_after_final_render": []
+  },
+  "errors": []
+}

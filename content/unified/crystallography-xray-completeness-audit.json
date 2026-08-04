@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-04T10:10:51.312Z",
+  "pass": true,
+  "lesson_id": "28-crystallography-xray",
+  "summary": {
+    "sections": 16,
+    "concepts_passed": 16,
+    "concepts_total": 16,
+    "original_visuals": 4,
+    "numeric_examples_recomputed": 5,
+    "owner_rights_confirmed": true
+  },
+  "concept_checks": [
+    {
+      "id": "lattice_basis_cell",
+      "pass": true
+    },
+    {
+      "id": "shared_positions",
+      "pass": true
+    },
+    {
+      "id": "cubic_cells",
+      "pass": true
+    },
+    {
+      "id": "radius_edge",
+      "pass": true
+    },
+    {
+      "id": "holes",
+      "pass": true
+    },
+    {
+      "id": "density",
+      "pass": true
+    },
+    {
+      "id": "density_example",
+      "pass": true
+    },
+    {
+      "id": "miller_indices",
+      "pass": true
+    },
+    {
+      "id": "xrd_principle",
+      "pass": true
+    },
+    {
+      "id": "bragg",
+      "pass": true
+    },
+    {
+      "id": "two_theta_warning",
+      "pass": true
+    },
+    {
+      "id": "powder_indexing",
+      "pass": true
+    },
+    {
+      "id": "systematic_absence",
+      "pass": true
+    },
+    {
+      "id": "data_quality",
+      "pass": true
+    },
+    {
+      "id": "workflow",
+      "pass": true
+    },
+    {
+      "id": "error_log",
+      "pass": true
+    }
+  ],
+  "calculations": {
+    "copper_fcc_density_g_cm3": 8.934753055205707,
+    "bragg_d_pm": 225.22065294456263,
+    "sc_atoms": 1,
+    "bcc_atoms": 2,
+    "fcc_atoms": 4
+  },
+  "errors": []
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">สัดส่วนอะตอมที่เป็นของหนึ่ง unit cell</title>
+  <desc id="desc">อะตอมที่มุม ขอบ หน้า และกลางเซลล์ถูกแชร์ด้วยสัดส่วนหนึ่งส่วนแปด หนึ่งส่วนสี่ หนึ่งส่วนสอง และหนึ่ง</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">นับจากการแชร์ตำแหน่ง ไม่ใช่นับวงกลมในภาพ</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ตำแหน่งเดียวอาจเป็นของ unit cell ข้างเคียงหลายเซลล์</text>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle">
+    <g fill="#F8F5EE" stroke="#203B4D" stroke-width="4"><rect x="55" y="180" width="250" height="320" rx="10"/><rect x="335" y="180" width="250" height="320" rx="10"/><rect x="615" y="180" width="250" height="320" rx="10"/><rect x="895" y="180" width="250" height="320" rx="10"/></g>
+    <g fill="#203B4D" font-size="29" font-weight="700"><text x="180" y="235">มุม</text><text x="460" y="235">ขอบ</text><text x="740" y="235">หน้า</text><text x="1020" y="235">กลาง cell</text></g>
+    <g fill="#C86543" stroke="#203B4D" stroke-width="4"><circle cx="180" cy="340" r="62"/><circle cx="460" cy="340" r="62"/><circle cx="740" cy="340" r="62"/><circle cx="1020" cy="340" r="62"/></g>
+    <g fill="#FFFEFA" font-family="Cambria Math, serif" font-size="38" font-weight="700"><text x="180" y="353">⅛</text><text x="460" y="353">¼</text><text x="740" y="353">½</text><text x="1020" y="353">1</text></g>
+    <g fill="#6D7478" font-size="23"><text x="180" y="455">แชร์ 8 cell</text><text x="460" y="455">แชร์ 4 cell</text><text x="740" y="455">แชร์ 2 cell</text><text x="1020" y="455">ไม่แชร์</text></g>
+  </g>
+  <rect x="170" y="545" width="860" height="75" rx="8" fill="#F3E5BD" stroke="#203B4D" stroke-width="4"/>
+  <text x="600" y="592" text-anchor="middle" fill="#203B4D" font-family="Cambria Math, Leelawadee UI, sans-serif" font-size="29" font-weight="700">Z = ⅛(corner) + ¼(edge) + ½(face) + 1(body)</text>
+</svg>

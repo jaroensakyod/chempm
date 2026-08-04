@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "lesson_id": "26-main-group-chemistry",
+  "unit_id": "main-group-chemistry",
+  "title": "ปฏิกิริยาของธาตุ Main Group",
+  "tracks": ["alevel", "nine_subject_chem", "posn_selection", "posn_camp"],
+  "status": "approved",
+  "markdown_file": "26-main-group-chemistry.lesson.intake.md",
+  "created_at": "2026-08-04",
+  "created_by": "CHEM P'M content pipeline",
+  "visual_policy": "required",
+  "source": {
+    "kind": "original",
+    "label": "เรียบเรียงใหม่จากหลักเคมี Main Group มาตรฐาน โดยใช้ PDF อ้างอิงเพื่อกำหนดขอบเขตหัวข้อเท่านั้น",
+    "license": "owner_confirmed_commercial_use",
+    "commercial_use_confirmed": true,
+    "evidence_note": "ข้อความ ตัวอย่าง ตาราง และภาพ SVG ของบทนี้สร้างใหม่สำหรับ CHEM P'M ไม่คัดลอกข้อความ ตาราง หรือภาพจาก PDF อ้างอิง"
+  },
+  "ai_review": {
+    "status": "passed_first_review",
+    "reviewed_by": "Codex chemistry first-pass QA",
+    "reviewed_at": "2026-08-04",
+    "final_owner_approval_required": true
+  },
+  "review": {
+    "chemistry_status": "approved",
+    "reviewer": "Codex chemistry second-pass QA",
+    "reviewed_at": "2026-08-04",
+    "notes": "ตรวจโครงบท 16 หัวข้อ แนวคิด Main Group 16 กลุ่ม สมการตัวแทน 6 สมการ และภาพเวกเตอร์ต้นฉบับ 4 ภาพผ่าน audit-main-group-chemistry-completeness.mjs; แก้ทิศลูกศร oxidizing strength ให้ชี้ไปทาง F₂ หลังตรวจ render"
+  }
+}

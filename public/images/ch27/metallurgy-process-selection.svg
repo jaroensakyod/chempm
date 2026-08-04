@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">แผนเลือกกระบวนการโลหะวิทยา</title>
+  <desc id="desc">ลำดับแต่งแร่ เตรียมสารประกอบ เลือกวิธีรีดิวซ์ และทำโลหะให้บริสุทธิ์</desc>
+  <rect width="1200" height="690" fill="#FFFEFA"/>
+  <text x="60" y="70" fill="#203B4D" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="39" font-weight="700">โลหะวิทยา = เลือกเส้นทางจากความเสถียรและพลังงาน</text>
+  <text x="60" y="110" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="23">ไม่ใช่โลหะทุกชนิดจะรีดิวซ์ด้วยคาร์บอนได้</text>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" text-anchor="middle">
+    <g fill="#F3E5BD" stroke="#203B4D" stroke-width="4">
+      <rect x="65" y="200" width="205" height="105" rx="8"/><rect x="345" y="200" width="205" height="105" rx="8"/><rect x="625" y="200" width="205" height="105" rx="8"/><rect x="905" y="200" width="230" height="105" rx="8"/>
+    </g>
+    <g fill="#203B4D" font-size="27" font-weight="700">
+      <text x="167" y="245">แต่งแร่</text><text x="167" y="280" font-size="21" font-weight="400">แยก gangue</text>
+      <text x="447" y="245">เตรียมสาร</text><text x="447" y="280" font-size="21" font-weight="400">calcine / roast</text>
+      <text x="727" y="245">แยกโลหะ</text><text x="727" y="280" font-size="21" font-weight="400">reduce / leach</text>
+      <text x="1020" y="245">ทำให้บริสุทธิ์</text><text x="1020" y="280" font-size="21" font-weight="400">refine / electrorefine</text>
+    </g>
+  </g>
+  <g stroke="#C86543" stroke-width="7" fill="#C86543"><path d="M270 252 L345 252"/><path d="M335 235 L365 252 L335 269 Z"/><path d="M550 252 L625 252"/><path d="M615 235 L645 252 L615 269 Z"/><path d="M830 252 L905 252"/><path d="M895 235 L925 252 L895 269 Z"/></g>
+  <rect x="110" y="405" width="980" height="165" rx="10" fill="#F8F5EE" stroke="#203B4D" stroke-width="4"/>
+  <g font-family="Leelawadee UI, Tahoma, sans-serif" font-size="21" fill="#203B4D">
+    <text x="145" y="447" font-size="24" font-weight="700" fill="#C86543">เลือกขั้นแยกโลหะ</text>
+    <text x="145" y="488">ออกไซด์ลดง่าย → C / CO / H₂ + ความร้อน</text>
+    <text x="145" y="525">ออกไซด์เสถียรมาก → electrolysis</text>
+    <text x="145" y="555">หรือเปลี่ยนเป็น halide แล้วรีดิวซ์</text>
+    <text x="650" y="488">แร่เกรดต่ำ → leaching + extraction</text>
+    <text x="650" y="525">ต้องการบริสุทธิ์สูง → electrorefining</text>
+    <text x="650" y="555">สารกึ่งตัวนำ → zone refining</text>
+  </g>
+  <text x="600" y="635" text-anchor="middle" fill="#6D7478" font-family="Leelawadee UI, Tahoma, sans-serif" font-size="22">ตรวจพร้อมกัน: ΔG° • อัตรา • พลังงาน • ความบริสุทธิ์ • ของเสีย</text>
+</svg>
