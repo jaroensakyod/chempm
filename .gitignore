@@ -15,6 +15,7 @@ build/
 *.tsbuildinfo
 next-env.d.ts
 .DS_Store
+.codex-dev.*.log
 
 # ข้อสอบจริง (ลิขสิทธิ์) — เก็บไว้ในเครื่องเท่านั้น ห้าม push
 # ใช้เป็นแพตเทิร์นอ้างอิงผ่าน content/exam-analysis.json + content/archetypes/ ที่แปลงแล้ว

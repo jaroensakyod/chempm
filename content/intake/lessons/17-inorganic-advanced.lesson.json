@@ -3,8 +3,10 @@
   "lesson_id": "17-inorganic-advanced",
   "unit_id": "inorganic-advanced",
   "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน",
-  "tracks": ["posn_camp"],
-  "status": "ai_reviewed_pending_owner",
+  "tracks": [
+    "posn_camp"
+  ],
+  "status": "chemistry_approved_rights_pending",
   "markdown_file": "17-inorganic-advanced.lesson.intake.md",
   "created_at": "2026-08-03",
   "created_by": "CHEM P'M content pipeline",
@@ -23,9 +25,9 @@
     "final_owner_approval_required": true
   },
   "review": {
-    "chemistry_status": "pending",
-    "reviewer": "",
-    "reviewed_at": "",
-    "notes": "Codex ตรวจแนวโน้มธาตุ Born–Haber coordination chemistry, CFT, spin, magnetism, color, equilibria, kinetics, organometallic และ qualitative analysis รอบแรกแล้ว; รอเจ้าของอนุมัติ"
+    "chemistry_status": "approved",
+    "reviewer": "Codex chemistry second-pass QA",
+    "reviewed_at": "2026-08-04",
+    "notes": "ตรวจโครงบท สูตร ตัวอย่าง การใช้หน่วย และ Error log แล้ว; การอนุมัตินี้ไม่รวมสิทธิ์เชิงพาณิชย์"
   }
 }

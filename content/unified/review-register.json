@@ -1,10 +1,4305 @@
 {
   "schema_version": 1,
   "policy": "การผ่านตัวตรวจอัตโนมัติไม่เท่ากับผ่านการตรวจเคมี",
-  "reviewers": [],
-  "approved_question_fingerprints": [],
-  "question_reviews": {},
-  "approved_lesson_ids": [],
+  "reviewers": [
+    {
+      "id": "codex-chemistry-second-pass",
+      "label": "Codex chemistry second-pass QA"
+    }
+  ],
+  "approved_question_fingerprints": [
+    "0014b7b16c48bdbf3676",
+    "015a0614c3a999df5989",
+    "01c6619749bca48ebe56",
+    "01e9e5f3f359c9e2ddb8",
+    "0236961f67c93f1f98ac",
+    "02e5f34bce4f50a37600",
+    "0334625c55884b74c0f0",
+    "0373ee626b8a5156665a",
+    "0387e5392fdde7aa6100",
+    "03f7f0a2ed72f03129e5",
+    "042bab2fb36e41f509ae",
+    "04b6084b6606e22d1b91",
+    "0543bb9e7feb993c0ac3",
+    "06863eee09bfb0355f0c",
+    "0774356bc30b1a55aee5",
+    "07fda0aa31efb94a2cf8",
+    "08ad913e0750f799631e",
+    "08bda81fd1b8742ecbe7",
+    "08ec2b366abde002a1b0",
+    "0917ae0a8df1e1ded58f",
+    "09e1d8d56b0d2c2afa69",
+    "0a17050fbdcedaf67f65",
+    "0a7b2f534ea9d746b8eb",
+    "0aa763cba13707e45bde",
+    "0ac947f5aeec85154a7a",
+    "0b50273e71ee7d39d99e",
+    "0b65b083c96e198a38b9",
+    "0b82f7315242fce33131",
+    "0b93b3579e2492914322",
+    "0c51946be19dc0ef2058",
+    "0c998e1cf34cf8ba3c99",
+    "0d34599af68f145ee30d",
+    "0e2e49115b546fc63522",
+    "0e3a21d17fa857c804b8",
+    "0e5c96962ab4fb509ed7",
+    "0ebd4ccdefdfe69b5dab",
+    "0f0b3d7924dae66ec0a3",
+    "0f4c86e31aa439594f42",
+    "0fd3ef033cc7dd018c9e",
+    "103d214f8e223705da15",
+    "105cc4a0346387480b2c",
+    "112eca49b387a7347622",
+    "116bf7e7fdbd20d37cdc",
+    "11fd75c0ac6791a910d5",
+    "1277af39edd50a76b237",
+    "1287d136cab7c899568e",
+    "137e08f623cfbe1c84c5",
+    "13def01bd1d428380262",
+    "146a0307ec8b933afb45",
+    "154adfe716c5f799af34",
+    "1721aed048714a327068",
+    "1787f682d118e2cf320e",
+    "182c82a5078e542a653c",
+    "189a63e5edc5c6e9d9d9",
+    "18e2688e2e8c994eddfb",
+    "190a9a41e8c966f999e9",
+    "196ab925d4f0a2c3474d",
+    "19e58f2922736cfa45c2",
+    "1a2cfb5234c5e82701d0",
+    "1ab70bf9e9a20c034ef0",
+    "1ac6e0e67cd80063d879",
+    "1af2221ee63c85d870f2",
+    "1b8bb0030ed3e6f046ab",
+    "1b990486c1422d4aa926",
+    "1be8c245ee172365f3d4",
+    "1bf7c08fad9e51731ade",
+    "1c3a6bb57866a3df7c9e",
+    "1c7b6772adef17db6b4e",
+    "1cd6bccb9b6400d7938c",
+    "1d4c8e1d18335cb995db",
+    "1d4e13e978600799ec47",
+    "1d960f0051bd2fbb9804",
+    "1e504d6874a37d5c0235",
+    "1e8d6268c24620233fc2",
+    "1f23b5108137397977ec",
+    "203e97f2b9ee14f5e2a5",
+    "20d60d393e0911476f37",
+    "21c2b0da71c02b98adf3",
+    "223adab1c99687e2243a",
+    "226e95a24184345858c0",
+    "2342593c405a6a44bb19",
+    "239f0dc9e57d19f4add7",
+    "23aed2cffcb645ce0d0c",
+    "23d2fd0ad3aba2708f2d",
+    "244dc3b1bead1780a774",
+    "25ce7d314fc321bd3487",
+    "25edfddebc5bf95ccdec",
+    "280ea9baa6cc5ed4c7ea",
+    "2841aba1d37bd4c97ba2",
+    "286ecdc855996a6e28b8",
+    "287e6513ea2c49acf84d",
+    "28918e9e5be1b6a519c4",
+    "29c56ed9cbd8bcd407ed",
+    "2a0aeb647b4d4fdb07ba",
+    "2a6a0e57d85043fb3d8a",
+    "2b328b197d6592ed6b7e",
+    "2b5aa1b0c83f1abcd75a",
+    "2c3e894e4457738d7e7c",
+    "2cbe51078e6387ad5955",
+    "2ccca12220817a0cf2c5",
+    "2d2dc9ccdc9cadce1beb",
+    "2dd66c7f5f807a3d3f6b",
+    "2de0238fcf710776321b",
+    "2f0f50732c17b343b152",
+    "304983fbfa9e6f831781",
+    "309ea9ccc0dafeb86425",
+    "30cc3f6802dc1eb838e5",
+    "3277b7f68665b48f0a3a",
+    "332b9886545ff0c96b7b",
+    "34724a71916a77940b98",
+    "34eb8bb7d82619c89e59",
+    "35f38a6c28a9293120cf",
+    "3694b5e26c0bc0990590",
+    "3695e1d064c439478994",
+    "36ba63ec0ee1d007e178",
+    "37042ce8f41e9b0f54de",
+    "3774a01b686992a347dc",
+    "3790d52880e0d0570e6c",
+    "379d1109ef93e9a259b0",
+    "38235f0a0eefccd92f2b",
+    "387568841a6fe95bc1e7",
+    "38a7cf4d32d8b554e9bd",
+    "39ba7f9d4e047feae232",
+    "39c437699fbf25cf3401",
+    "3a7ce4bcfaf68a1b1923",
+    "3af13665d7bf348a0e5d",
+    "3b8f803f82dec1433280",
+    "3bf46f755df434f4f0cd",
+    "3c095100b7e94c6fbfba",
+    "3c76515b103d1f9cb5eb",
+    "3c793f96e3e273e292be",
+    "3d240afe58996e04e1e2",
+    "3da1a83c3e672d6c6281",
+    "3f0f16b16c833b7def92",
+    "3f3b8ada661fe287671c",
+    "3f3efb735a6f824d8c90",
+    "409d8598add628986a24",
+    "40b3362746e8580c1ada",
+    "40fb4298d864cdbbf710",
+    "4122f42359c1279faca3",
+    "42085ed0ecdc273beebe",
+    "42e54e26887ade59c001",
+    "445a8afdfb952539cff9",
+    "451661cd18414d6f2aae",
+    "46169fc53c7c3742d703",
+    "4696015c6a455d27b8b2",
+    "478c9502ae5334a8f4a1",
+    "487828994d0bd9c6cfa5",
+    "48b4de5998535d9e44d5",
+    "494236c81f6a29de762b",
+    "4979fd56508f437160c5",
+    "49c2b9e019a7d24a9f38",
+    "4a66d3b0eb864fd824d3",
+    "4ac135f4c3ef427197f1",
+    "4acad50e3590fca2ea49",
+    "4ae036be21f65a4698a9",
+    "4b1e1458a5d5e4347591",
+    "4b9eab5d1104f031e7a2",
+    "4c004e19347a2753d6f2",
+    "4c0ff647face05d0cfe7",
+    "4cc511be3c5d82709da2",
+    "4d4e6af69062e67f8a5e",
+    "4eaf45d47be487259416",
+    "4ee390d948d2c132091c",
+    "4f1e6d4c66dd3b746a7e",
+    "4fba4f81e5eb1805be51",
+    "4fc678f42189f2cecf5f",
+    "507a8184637aac21ee6f",
+    "5091643175e8abdcfafa",
+    "511dd10281dd41c7c588",
+    "5180eee79235e44decdd",
+    "5299f8421266f97ac28b",
+    "53061c532827acfaa412",
+    "53a40f31a5661bf7efb5",
+    "53a99cd24b029beeb8db",
+    "53c80f10d31926d4a666",
+    "53ea9fb72d70d89ca7f4",
+    "540e4090f7a30e9373e9",
+    "547e89130b291d8035b3",
+    "54a35a123db5b9693d78",
+    "54db961755ab2cf8b3f7",
+    "5582e926e2a4ed8ed27b",
+    "5599c115ff665578c5eb",
+    "55b74fa1b931b5df795b",
+    "55f560b407f2b2c47fb5",
+    "5608c703405af7e0ceb0",
+    "5635b0a995c00b0faf11",
+    "564986a911a1a9498c23",
+    "56a4ac0d057115d9d13a",
+    "56d4b58dc73127b75eaa",
+    "57b55b84993a5b1ec301",
+    "57c276d1e44c56e64e91",
+    "57c5b8956bd055642964",
+    "582209b19473c20e90dc",
+    "5882bcb084f21f9663d7",
+    "598d8b0e944aafb5cd6c",
+    "59ea432c035327ff2f7f",
+    "5a7d6d6805737e48d5ac",
+    "5ab004723c23098c921f",
+    "5b16d4b1ca921b7aa7e3",
+    "5b9b821739b3b98fe6c3",
+    "5c59041b67132a0f1eef",
+    "5c64a441786def7d7a00",
+    "5ce0cd3bbd4210fadbe4",
+    "5e07aa189edf2b94326b",
+    "5e15df7086442dd1a974",
+    "5eee066c2b55f0117149",
+    "6082fa94cbef3c52c5cf",
+    "614aba456de738f8f558",
+    "623a884c7c5487469e5f",
+    "63ff87fb720e4ec4a225",
+    "64d11895e63dccf8015a",
+    "655da1cc513df923eb9f",
+    "65664f87ab8f2084419f",
+    "6636424a5948adf56ef2",
+    "668e64a455c192422356",
+    "66c4460aea40b1812000",
+    "678f923785f9fc754d3a",
+    "69c023193223826121d5",
+    "6a23a030534e49cfb205",
+    "6a80f62399a4ac126781",
+    "6a8a51a9d37094befda0",
+    "6af840483caa655663b3",
+    "6b8a07760bc88b88f507",
+    "6b96d567418ef528a8e4",
+    "6c43b90318618e5e6397",
+    "6d07570479f8548a4f60",
+    "6d8120498cf7b80ab586",
+    "6da9907470d0c7249868",
+    "6df749adbdee7e51d7ce",
+    "6e0dfc40c8b0f944bc9b",
+    "6e79a8baa7c845debb9c",
+    "6f1d59082b2b03426dcd",
+    "6f540ece734045a5fe20",
+    "70b9d92c39d93919dcc3",
+    "71688b5e351bbef47619",
+    "717f8a22556f54a2a2a2",
+    "72bc7ff7eb62578c9da6",
+    "73b0b6d31be83e010267",
+    "7543d362c8740049558c",
+    "75b8c3027e140c33fbc1",
+    "770d386a5dfe46a4109c",
+    "77104aefcf45c3a8f1c9",
+    "774f556f362bcc9e7d22",
+    "775aaf5f5ff5ababb989",
+    "7900ae2f8ff9e725e40b",
+    "799306c9585e77b56db7",
+    "7a3bd903b33f2a89745f",
+    "7a75f5215e7eaf36d9c3",
+    "7b236d95b40befcc017d",
+    "7bfeffe91a5ed20b2cea",
+    "7cc4617845fbcfa538bb",
+    "7ccfb53082d4a225b8ae",
+    "7ce86d23391b42c3f332",
+    "7cebacb503dc95946050",
+    "7d3ca97dc9eda339b322",
+    "7d6e18dd0f5231203d8b",
+    "7dffcdec5912770c531b",
+    "7e9883f88fb0a43bd903",
+    "808b63bd08153c744c4a",
+    "808fd551883d918093d9",
+    "81bbd169730fda886b7b",
+    "81e602215c434b4dd55c",
+    "82d95f05f4a0bc428635",
+    "84595c37c776c1326dce",
+    "845c7a9396a7d0cacfa4",
+    "8479f6917d29976a8f87",
+    "85964fcb910ec76c6d4c",
+    "85c7f4a0de2ec492ba31",
+    "865d57fbe1194b86df7b",
+    "86e60f73603af00fa27d",
+    "86fb57cf4ff72f80c94f",
+    "876aff4c814f32e3380d",
+    "8931c23274bfb4b3d93d",
+    "8990830cb37aa98b5a01",
+    "8b4b6dbd582d5b576c75",
+    "8b6ee8cec6c0dd39a5e7",
+    "8bbec85ce3ba1bec4a41",
+    "8bf139b982c952c1579b",
+    "8c20e204cbd9e197424d",
+    "8c41974c3a6afa8dadcc",
+    "8cad7e0ed74d3849059c",
+    "8cfcbdeaffdb1066b62e",
+    "8d9dc4f938bdf47a700d",
+    "8e8d38dfe86a8f06b956",
+    "8f1538ed46246a03f3ed",
+    "9085413759350320c143",
+    "90c19d027117df30453a",
+    "90ee8b69c1542fa432dd",
+    "911ea29d3ed370f9aacd",
+    "915cc9dc13f93e4c7c94",
+    "91662b3b96ba7c23b0dc",
+    "919be3cd36b13bf2c0d3",
+    "921e5d2748777ca42e4c",
+    "937143c6ba818eeb8e35",
+    "939abc697204f47d3310",
+    "94f8922c4ec237821b7a",
+    "95718d787cb8828edc88",
+    "9712d05c97a77bc54a3a",
+    "972ca07b7ed777a360ae",
+    "98663080d49e52368e2a",
+    "998505560bb82e41d24f",
+    "99f6273231fae9a9c9e7",
+    "9ac6f1ed5eacc4935991",
+    "9ae703219d989ba9dd9f",
+    "9b19612d7cace47e2218",
+    "9be0f103b0ff68a56d76",
+    "9c4c77b936a09f42838b",
+    "9cb6db57550ebb304443",
+    "9cf21e786681d4c4bfd5",
+    "9d5b788adedbe0189d64",
+    "9df2f2d7ef771ed65e2e",
+    "9df729ad3e2f1f5e606f",
+    "9e22cf8fce137646b59e",
+    "9e9aaee40190cd378790",
+    "9ea759850d88c3d08b21",
+    "9eeeb2f6ccb9f9865c13",
+    "9f39b1fcfc0a1d4de04f",
+    "9fd6b4cc6cea257775b8",
+    "a06298785d57661a5c56",
+    "a1323ad3b1d645f316f6",
+    "a17aa4a04df67938345e",
+    "a1a080131e9a0cd20f75",
+    "a1f69125e7da18b6bd4e",
+    "a1fabeaf0f1a674dd477",
+    "a23cb3676422b47212bf",
+    "a2c039a15921244ac15b",
+    "a36abcbdaa8c4857ccaf",
+    "a37cdf470500728ed366",
+    "a4b9bc1e361f70e6e80f",
+    "a6118a3b86d3a67128f6",
+    "a674e6bfbcbef57921c4",
+    "a70ef0076dbbf93a2e8d",
+    "a74812867a175e14fff9",
+    "a83540e4d3d519df1c24",
+    "a9323fc1f84b1b754ac3",
+    "a94f41c07597d7a7fecf",
+    "a9deeda4bb40d5ac0e2b",
+    "aa57edcea51f8e87af55",
+    "aaffa75cd271dbdb936f",
+    "ab0ce0fc034c8820b51f",
+    "ab8695f0b0c6e17f2ae4",
+    "ac891bb7eb324daddb98",
+    "acabe08f10efb0813d5f",
+    "ad8a3ea6023c2f45875b",
+    "adafd242107fca25d097",
+    "af8d096992afbe81bf95",
+    "b02c01f946a7b8ddfd6b",
+    "b0c472e935d1895be672",
+    "b0cf5af9fd5cb5aea383",
+    "b0f819e9453ca0b05915",
+    "b191ad442de8fb6d50b8",
+    "b1d58e74193093cf655c",
+    "b2119603f177c9429b67",
+    "b221af59bcdb3c3ee034",
+    "b25f47b3a63b5d52584d",
+    "b335c8bf0a1ed1db93d7",
+    "b38cf9729961981cd9d8",
+    "b3c6eb579f6571dc118d",
+    "b3cbf29ecf0d668d390b",
+    "b4aeae34c1a49869bc01",
+    "b4cb7046a926e5a04086",
+    "b4d60c93bb8cb067e857",
+    "b4e6a1f7de95106e2df8",
+    "b5154046e121253ea1ce",
+    "b55ecfbdfa7c3c22bfdf",
+    "b66260412444171f9dc7",
+    "b69a5049e4aec6a6b89c",
+    "b6bfd81d704c2ec9bed3",
+    "b715070c876e307d7264",
+    "b79c9f5477e4a7f3a3cf",
+    "b9182850533645a26451",
+    "b942415de6afacdfcee8",
+    "b94766039e89c46c610b",
+    "b9d680c3057e8742b80f",
+    "ba046f1a40162ad96530",
+    "ba0ca43f1bb65b6203e8",
+    "ba9ee8bf9eb990bfb1da",
+    "bac22087ef825af55f94",
+    "baf85127351614e4619c",
+    "baf88776a0c796d8d666",
+    "bb0e34d8ecd69188ef83",
+    "bb3d19130c176b3274c4",
+    "bbb6e0fcc978752cad4c",
+    "bc33b58ffcfc6160aa42",
+    "bc6318de76bbacf107ab",
+    "bc6ab8faa9e0f6d15f02",
+    "bc934e6f7a5f56dc5317",
+    "bc9a67ae458c8d4a4f81",
+    "bcbc53e01ea6a55afcdb",
+    "bcdd4f9d66c75efe998f",
+    "bd546225a4d4bfe1747b",
+    "bdb3ba42fe5c8f21ac36",
+    "be7e06a74021cead3ed1",
+    "bf10e32cd1ed0da27c78",
+    "bf31e030296ce0a4e43b",
+    "bf56173e0689c2884586",
+    "c08600810d79750f088d",
+    "c0b135cc41d06544394f",
+    "c1343e94879ac2fc392e",
+    "c220067476ea07659dc2",
+    "c227046140661d79232f",
+    "c279f3eb5f215dd48296",
+    "c3076de45e4980d90481",
+    "c33b14a24d2adcfeba6f",
+    "c35454c224f10048dc5f",
+    "c3a2bffe64fc8591033f",
+    "c43ab47e5cf22fd56a8f",
+    "c4dab606b386a2a8f85e",
+    "c4e71b509ea21ff08109",
+    "c51bb2298a5b0403ab56",
+    "c5f8fcfd587841055baa",
+    "c6814320b1dc4c0cca76",
+    "c85cd5d55c8d635d0354",
+    "c870f6021abae7964c3b",
+    "c8eb70ad3e0144a0735b",
+    "c928133ed19baa9db477",
+    "c98446fd89563de4613d",
+    "c98af3b0f5824c4a51a1",
+    "c9a0612220d288f04610",
+    "c9e6a4397acc3d895c6e",
+    "ca183b69197814060b2d",
+    "cabf5ce6eb12fabf2bae",
+    "cb7885cd7dbb291abf89",
+    "cbaebb4b3ec230226b2f",
+    "cbff4b7af8266d511bac",
+    "cc122b59d8880c4acfd3",
+    "ccef1b6f1b2075859bc9",
+    "cd0eb1fb561bdd783adc",
+    "cd17ce94bf0162c47f34",
+    "cd341a984b21e0cc4d0a",
+    "cd5f31647d769266ff1a",
+    "ce063ab5d8b3ef827fba",
+    "cf4e5c2377210dc0e897",
+    "cfded185e0e670222543",
+    "d00ac931f81b964ac7a4",
+    "d0ba39adcc2bb6fac118",
+    "d232053dd54890d73e12",
+    "d2978af69586d980ed08",
+    "d2fab82e4f7ee6ebd8d8",
+    "d329375ac9019c7c6943",
+    "d46c7a822cde36392f14",
+    "d4c2600c1c53db19cbe0",
+    "d520542191c92da2e27c",
+    "d5476a306ce1d2e88966",
+    "d595445c2835d96ee1b9",
+    "d5ac7c418db5c557b4f9",
+    "d762f656f33bf64790bd",
+    "d7ad04200f5378d03c93",
+    "d7af790425658eaeabfd",
+    "d7cf538aef9d556e9fe9",
+    "d832dde0f17e2fb53bf6",
+    "d8c04437060fe3875c86",
+    "d8fbfdf002886ecda8b6",
+    "d93600629f16063217bb",
+    "d95d5767e4b4886cf062",
+    "d9cf9a53e1a0b20960ae",
+    "da5f345e2cbc6223d969",
+    "dac5005c3d39a3920b73",
+    "daee611aa829c4aabf83",
+    "db6716b11cedc57d4a2b",
+    "db957c54fab40ef3289d",
+    "dbd21816ffed2389ef2b",
+    "dbe317fb7a8f7f5714c7",
+    "dc11bdfd39665a0aedb9",
+    "dc16c5841b72e069a655",
+    "dc889de13d4952f9db7f",
+    "dc97b5fcd2820413f177",
+    "dcb7fd8c03c7d7d08f63",
+    "dd4b074c3bb98232544b",
+    "de7cf7e6cfcd5e7cb009",
+    "def15056ee25ad7f7b41",
+    "df639643cb8c859abb84",
+    "df6ce132105f54333db0",
+    "e01372a19ce99eff7944",
+    "e03e42b53dd62f855dba",
+    "e0b6047f0c65735f04cc",
+    "e11935a3270d60176951",
+    "e1ea5cbb9e4da4d2635d",
+    "e3d6a5d8d39253a23acd",
+    "e3f23d93bc3cd8e72712",
+    "e4cc1ebf8816d767822f",
+    "e54b35cb7d782e6fa89a",
+    "e54f61975cb51405136b",
+    "e58d6d1aaa0eacb6b4d2",
+    "e696f5e06c4d5d67ec50",
+    "e6e4f29a731e8460d27f",
+    "e71fbb1f9040f6df3067",
+    "e77e77b537fa3cc98ae2",
+    "e7a2436c02133a59b7d9",
+    "e7f7d714af3082220063",
+    "e9919a6db6e6a48477ff",
+    "e9e76fa91c122f4d29a9",
+    "ea03346b44e1456bad13",
+    "eb0f4230037cc6e80841",
+    "eb4714d0ee22a91407c6",
+    "eb9fd17207681ec7dcf2",
+    "eba8f8691d3efa1cfb6f",
+    "ebb3cca86d2b5babf249",
+    "ec2472fb4b564224b808",
+    "ec2a7ec481cd779558b4",
+    "ec5131b65486ef15c1ec",
+    "ed6dae0399540ded75bd",
+    "ed7ce924cb4557de2514",
+    "ee8977ef0b0e75a7b163",
+    "ef3fb7b065d4d0e57ed3",
+    "f09e93bbc360a12b03e0",
+    "f0d9c01ea4ca04518fb9",
+    "f1c42c6ba2507537e008",
+    "f1e91eaeea85703b7cec",
+    "f293926fa39a9b58a64b",
+    "f2dd1e7abf2b4e12f437",
+    "f2fe16d6b79c33fe60eb",
+    "f57d6dca0518e263ca4d",
+    "f5a34b8e7bd262c3d37a",
+    "f73566e44554b6c9f59c",
+    "f7fcc4403426603b086a",
+    "f8c629f80c95d7c6c844",
+    "fa5c904d1085c9d6b641",
+    "faa70669e01e5390306a",
+    "fafe41824e4822e2c00f",
+    "fb458705acfd5fb2843e",
+    "fbedae04a683e383ce15",
+    "fbf5a9399da28faaa615",
+    "fc56617ea4b272763df3",
+    "fcc25e2e3bbbde32beb6",
+    "fd0be2a41088aa6ba7e2",
+    "fd33953a2758ecc30616",
+    "fdd8859a7c81ec4d47b3",
+    "ff3325860b7c8372868a",
+    "ff34ba754649fde2f1ae",
+    "ffdfb67dab34753721b7",
+    "ffea8e9e5893c2036630"
+  ],
+  "question_reviews": {
+    "ab8695f0b0c6e17f2ae4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-add.json",
+      "source_index": 0
+    },
+    "189a63e5edc5c6e9d9d9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-add.json",
+      "source_index": 1
+    },
+    "e9e76fa91c122f4d29a9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-add.json",
+      "source_index": 2
+    },
+    "2cbe51078e6387ad5955": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-add.json",
+      "source_index": 3
+    },
+    "b3cbf29ecf0d668d390b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-add.json",
+      "source_index": 4
+    },
+    "2f0f50732c17b343b152": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-add.json",
+      "source_index": 5
+    },
+    "a4b9bc1e361f70e6e80f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 0
+    },
+    "3f3efb735a6f824d8c90": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 1
+    },
+    "1f23b5108137397977ec": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 2
+    },
+    "116bf7e7fdbd20d37cdc": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 3
+    },
+    "915cc9dc13f93e4c7c94": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 4
+    },
+    "8c20e204cbd9e197424d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 5
+    },
+    "8d9dc4f938bdf47a700d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 6
+    },
+    "ee8977ef0b0e75a7b163": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 7
+    },
+    "38a7cf4d32d8b554e9bd": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 8
+    },
+    "1b8bb0030ed3e6f046ab": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 9
+    },
+    "0b50273e71ee7d39d99e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 10
+    },
+    "ba0ca43f1bb65b6203e8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 11
+    },
+    "1c7b6772adef17db6b4e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 12
+    },
+    "5ab004723c23098c921f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 13
+    },
+    "939abc697204f47d3310": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 14
+    },
+    "f1e91eaeea85703b7cec": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 15
+    },
+    "1bf7c08fad9e51731ade": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 16
+    },
+    "b335c8bf0a1ed1db93d7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 17
+    },
+    "def15056ee25ad7f7b41": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 18
+    },
+    "0fd3ef033cc7dd018c9e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 19
+    },
+    "2342593c405a6a44bb19": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 20
+    },
+    "eb4714d0ee22a91407c6": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 21
+    },
+    "0c998e1cf34cf8ba3c99": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 22
+    },
+    "42085ed0ecdc273beebe": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 23
+    },
+    "e9919a6db6e6a48477ff": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 24
+    },
+    "c8eb70ad3e0144a0735b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 25
+    },
+    "972ca07b7ed777a360ae": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 26
+    },
+    "c51bb2298a5b0403ab56": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 27
+    },
+    "0aa763cba13707e45bde": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 28
+    },
+    "ffea8e9e5893c2036630": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 29
+    },
+    "90ee8b69c1542fa432dd": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 30
+    },
+    "b55ecfbdfa7c3c22bfdf": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 31
+    },
+    "0c51946be19dc0ef2058": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 32
+    },
+    "95718d787cb8828edc88": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 33
+    },
+    "d95d5767e4b4886cf062": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-extra2.json",
+      "source_index": 34
+    },
+    "244dc3b1bead1780a774": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 0
+    },
+    "9fd6b4cc6cea257775b8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 1
+    },
+    "3774a01b686992a347dc": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 2
+    },
+    "b94766039e89c46c610b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 3
+    },
+    "72bc7ff7eb62578c9da6": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 4
+    },
+    "487828994d0bd9c6cfa5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 5
+    },
+    "4696015c6a455d27b8b2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 6
+    },
+    "b942415de6afacdfcee8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 7
+    },
+    "b0cf5af9fd5cb5aea383": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 8
+    },
+    "5eee066c2b55f0117149": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 9
+    },
+    "511dd10281dd41c7c588": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 10
+    },
+    "0ac947f5aeec85154a7a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 11
+    },
+    "e77e77b537fa3cc98ae2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 12
+    },
+    "5299f8421266f97ac28b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-ladder.json",
+      "source_index": 13
+    },
+    "57c276d1e44c56e64e91": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-styled.json",
+      "source_index": 0
+    },
+    "4ae036be21f65a4698a9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-styled.json",
+      "source_index": 1
+    },
+    "bc6318de76bbacf107ab": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-styled.json",
+      "source_index": 2
+    },
+    "c6814320b1dc4c0cca76": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics-styled.json",
+      "source_index": 3
+    },
+    "9d5b788adedbe0189d64": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics.json",
+      "source_index": 0
+    },
+    "4fba4f81e5eb1805be51": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics.json",
+      "source_index": 1
+    },
+    "af8d096992afbe81bf95": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics.json",
+      "source_index": 2
+    },
+    "1b990486c1422d4aa926": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics.json",
+      "source_index": 3
+    },
+    "37042ce8f41e9b0f54de": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics.json",
+      "source_index": 4
+    },
+    "6082fa94cbef3c52c5cf": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics.json",
+      "source_index": 5
+    },
+    "d595445c2835d96ee1b9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics.json",
+      "source_index": 6
+    },
+    "2a6a0e57d85043fb3d8a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics.json",
+      "source_index": 7
+    },
+    "f7fcc4403426603b086a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics.json",
+      "source_index": 8
+    },
+    "3790d52880e0d0570e6c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "01-lab-basics.json",
+      "source_index": 9
+    },
+    "2ccca12220817a0cf2c5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-add.json",
+      "source_index": 0
+    },
+    "6df749adbdee7e51d7ce": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-add.json",
+      "source_index": 1
+    },
+    "dcb7fd8c03c7d7d08f63": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-add.json",
+      "source_index": 2
+    },
+    "5180eee79235e44decdd": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-add.json",
+      "source_index": 3
+    },
+    "5635b0a995c00b0faf11": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-add.json",
+      "source_index": 4
+    },
+    "91662b3b96ba7c23b0dc": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-add.json",
+      "source_index": 5
+    },
+    "f2fe16d6b79c33fe60eb": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-add.json",
+      "source_index": 6
+    },
+    "86e60f73603af00fa27d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-add.json",
+      "source_index": 7
+    },
+    "494236c81f6a29de762b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra.json",
+      "source_index": 0
+    },
+    "770d386a5dfe46a4109c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra.json",
+      "source_index": 1
+    },
+    "0e5c96962ab4fb509ed7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra.json",
+      "source_index": 2
+    },
+    "94f8922c4ec237821b7a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra.json",
+      "source_index": 3
+    },
+    "e1ea5cbb9e4da4d2635d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra.json",
+      "source_index": 4
+    },
+    "baf85127351614e4619c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra.json",
+      "source_index": 5
+    },
+    "808b63bd08153c744c4a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra.json",
+      "source_index": 6
+    },
+    "64d11895e63dccf8015a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra.json",
+      "source_index": 7
+    },
+    "03f7f0a2ed72f03129e5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra.json",
+      "source_index": 8
+    },
+    "b6bfd81d704c2ec9bed3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra2.json",
+      "source_index": 0
+    },
+    "36ba63ec0ee1d007e178": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra2.json",
+      "source_index": 1
+    },
+    "6e0dfc40c8b0f944bc9b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra2.json",
+      "source_index": 2
+    },
+    "4c004e19347a2753d6f2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra2.json",
+      "source_index": 3
+    },
+    "cb7885cd7dbb291abf89": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra2.json",
+      "source_index": 4
+    },
+    "3695e1d064c439478994": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra2.json",
+      "source_index": 5
+    },
+    "cd0eb1fb561bdd783adc": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra2.json",
+      "source_index": 6
+    },
+    "286ecdc855996a6e28b8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra2.json",
+      "source_index": 7
+    },
+    "dc889de13d4952f9db7f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-extra2.json",
+      "source_index": 8
+    },
+    "9eeeb2f6ccb9f9865c13": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-hard.json",
+      "source_index": 0
+    },
+    "5599c115ff665578c5eb": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-hard.json",
+      "source_index": 1
+    },
+    "a83540e4d3d519df1c24": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-hard.json",
+      "source_index": 2
+    },
+    "304983fbfa9e6f831781": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-hard.json",
+      "source_index": 3
+    },
+    "7b236d95b40befcc017d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-hard.json",
+      "source_index": 4
+    },
+    "9df729ad3e2f1f5e606f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-hard.json",
+      "source_index": 5
+    },
+    "1c3a6bb57866a3df7c9e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 0
+    },
+    "db957c54fab40ef3289d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 1
+    },
+    "3b8f803f82dec1433280": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 2
+    },
+    "38235f0a0eefccd92f2b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 3
+    },
+    "8cad7e0ed74d3849059c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 4
+    },
+    "b2119603f177c9429b67": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 5
+    },
+    "cd5f31647d769266ff1a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 6
+    },
+    "b79c9f5477e4a7f3a3cf": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 7
+    },
+    "7ce86d23391b42c3f332": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 8
+    },
+    "b221af59bcdb3c3ee034": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 9
+    },
+    "d4c2600c1c53db19cbe0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 10
+    },
+    "b1d58e74193093cf655c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 11
+    },
+    "9e9aaee40190cd378790": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 12
+    },
+    "0543bb9e7feb993c0ac3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 13
+    },
+    "a36abcbdaa8c4857ccaf": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 14
+    },
+    "b3c6eb579f6571dc118d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 15
+    },
+    "1d4c8e1d18335cb995db": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-ladder.json",
+      "source_index": 16
+    },
+    "d762f656f33bf64790bd": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 0
+    },
+    "4fc678f42189f2cecf5f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 1
+    },
+    "5b16d4b1ca921b7aa7e3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 2
+    },
+    "1277af39edd50a76b237": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 3
+    },
+    "775aaf5f5ff5ababb989": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 4
+    },
+    "bc6ab8faa9e0f6d15f02": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 5
+    },
+    "2841aba1d37bd4c97ba2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 6
+    },
+    "fbf5a9399da28faaa615": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 7
+    },
+    "21c2b0da71c02b98adf3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 8
+    },
+    "0a17050fbdcedaf67f65": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 9
+    },
+    "6a8a51a9d37094befda0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 10
+    },
+    "09e1d8d56b0d2c2afa69": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 11
+    },
+    "3f3b8ada661fe287671c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 12
+    },
+    "08ec2b366abde002a1b0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 13
+    },
+    "6a23a030534e49cfb205": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 14
+    },
+    "0a7b2f534ea9d746b8eb": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 15
+    },
+    "6af840483caa655663b3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 16
+    },
+    "bac22087ef825af55f94": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 17
+    },
+    "f09e93bbc360a12b03e0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 18
+    },
+    "678f923785f9fc754d3a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 19
+    },
+    "57c5b8956bd055642964": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 20
+    },
+    "ec2a7ec481cd779558b4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 21
+    },
+    "08bda81fd1b8742ecbe7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 22
+    },
+    "6d07570479f8548a4f60": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 23
+    },
+    "7d6e18dd0f5231203d8b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 24
+    },
+    "d93600629f16063217bb": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 25
+    },
+    "c35454c224f10048dc5f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-quantum-nuclear.json",
+      "source_index": 26
+    },
+    "c1343e94879ac2fc392e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-styled.json",
+      "source_index": 0
+    },
+    "112eca49b387a7347622": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-styled.json",
+      "source_index": 1
+    },
+    "e01372a19ce99eff7944": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-styled.json",
+      "source_index": 2
+    },
+    "23d2fd0ad3aba2708f2d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure-styled.json",
+      "source_index": 3
+    },
+    "c33b14a24d2adcfeba6f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 0
+    },
+    "ef3fb7b065d4d0e57ed3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 1
+    },
+    "d5476a306ce1d2e88966": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 2
+    },
+    "bcbc53e01ea6a55afcdb": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 3
+    },
+    "e03e42b53dd62f855dba": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 4
+    },
+    "29c56ed9cbd8bcd407ed": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 5
+    },
+    "59ea432c035327ff2f7f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 6
+    },
+    "a74812867a175e14fff9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 7
+    },
+    "623a884c7c5487469e5f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 8
+    },
+    "dc16c5841b72e069a655": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 9
+    },
+    "f0d9c01ea4ca04518fb9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 10
+    },
+    "4f1e6d4c66dd3b746a7e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "02-atomic-structure.json",
+      "source_index": 11
+    },
+    "a9deeda4bb40d5ac0e2b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-add.json",
+      "source_index": 0
+    },
+    "3c793f96e3e273e292be": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-add.json",
+      "source_index": 1
+    },
+    "53061c532827acfaa412": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-add.json",
+      "source_index": 2
+    },
+    "b4d60c93bb8cb067e857": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-add.json",
+      "source_index": 3
+    },
+    "4acad50e3590fca2ea49": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-add.json",
+      "source_index": 4
+    },
+    "4d4e6af69062e67f8a5e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-add.json",
+      "source_index": 5
+    },
+    "ba9ee8bf9eb990bfb1da": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-add.json",
+      "source_index": 6
+    },
+    "f5a34b8e7bd262c3d37a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-add.json",
+      "source_index": 7
+    },
+    "bf31e030296ce0a4e43b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-add.json",
+      "source_index": 8
+    },
+    "3c095100b7e94c6fbfba": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-add.json",
+      "source_index": 9
+    },
+    "d5ac7c418db5c557b4f9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-diagonal-oxides.json",
+      "source_index": 0
+    },
+    "ebb3cca86d2b5babf249": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-diagonal-oxides.json",
+      "source_index": 1
+    },
+    "8b6ee8cec6c0dd39a5e7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-diagonal-oxides.json",
+      "source_index": 2
+    },
+    "ffdfb67dab34753721b7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-diagonal-oxides.json",
+      "source_index": 3
+    },
+    "d7ad04200f5378d03c93": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-diagonal-oxides.json",
+      "source_index": 4
+    },
+    "c220067476ea07659dc2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-diagonal-oxides.json",
+      "source_index": 5
+    },
+    "1287d136cab7c899568e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-diagonal-oxides.json",
+      "source_index": 6
+    },
+    "8bbec85ce3ba1bec4a41": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-diagonal-oxides.json",
+      "source_index": 7
+    },
+    "2d2dc9ccdc9cadce1beb": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-diagonal-oxides.json",
+      "source_index": 8
+    },
+    "06863eee09bfb0355f0c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-extra2.json",
+      "source_index": 0
+    },
+    "e6e4f29a731e8460d27f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-extra2.json",
+      "source_index": 1
+    },
+    "c870f6021abae7964c3b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-extra2.json",
+      "source_index": 2
+    },
+    "451661cd18414d6f2aae": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-extra2.json",
+      "source_index": 3
+    },
+    "e4cc1ebf8816d767822f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-extra2.json",
+      "source_index": 4
+    },
+    "a6118a3b86d3a67128f6": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-extra2.json",
+      "source_index": 5
+    },
+    "1787f682d118e2cf320e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-extra2.json",
+      "source_index": 6
+    },
+    "f2dd1e7abf2b4e12f437": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-extra2.json",
+      "source_index": 7
+    },
+    "bc33b58ffcfc6160aa42": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-extra2.json",
+      "source_index": 8
+    },
+    "eba8f8691d3efa1cfb6f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-extra2.json",
+      "source_index": 9
+    },
+    "b0f819e9453ca0b05915": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 0
+    },
+    "7cc4617845fbcfa538bb": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 1
+    },
+    "73b0b6d31be83e010267": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 2
+    },
+    "dbd21816ffed2389ef2b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 3
+    },
+    "3bf46f755df434f4f0cd": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 4
+    },
+    "5e15df7086442dd1a974": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 5
+    },
+    "5882bcb084f21f9663d7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 6
+    },
+    "182c82a5078e542a653c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 7
+    },
+    "85c7f4a0de2ec492ba31": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 8
+    },
+    "9be0f103b0ff68a56d76": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 9
+    },
+    "7a75f5215e7eaf36d9c3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 10
+    },
+    "84595c37c776c1326dce": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 11
+    },
+    "e71fbb1f9040f6df3067": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 12
+    },
+    "d329375ac9019c7c6943": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 13
+    },
+    "8bf139b982c952c1579b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-ladder.json",
+      "source_index": 14
+    },
+    "540e4090f7a30e9373e9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-replacements.json",
+      "source_index": 0
+    },
+    "4eaf45d47be487259416": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-replacements.json",
+      "source_index": 1
+    },
+    "9ac6f1ed5eacc4935991": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-replacements.json",
+      "source_index": 2
+    },
+    "8cfcbdeaffdb1066b62e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-replacements.json",
+      "source_index": 3
+    },
+    "cf4e5c2377210dc0e897": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-replacements.json",
+      "source_index": 4
+    },
+    "655da1cc513df923eb9f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-replacements.json",
+      "source_index": 5
+    },
+    "196ab925d4f0a2c3474d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-styled.json",
+      "source_index": 0
+    },
+    "8931c23274bfb4b3d93d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-styled.json",
+      "source_index": 1
+    },
+    "042bab2fb36e41f509ae": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-styled.json",
+      "source_index": 2
+    },
+    "5e07aa189edf2b94326b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table-styled.json",
+      "source_index": 3
+    },
+    "d8c04437060fe3875c86": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 0
+    },
+    "fd33953a2758ecc30616": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 1
+    },
+    "9085413759350320c143": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 2
+    },
+    "d520542191c92da2e27c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 3
+    },
+    "4122f42359c1279faca3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 4
+    },
+    "ca183b69197814060b2d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 5
+    },
+    "5b9b821739b3b98fe6c3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 6
+    },
+    "bbb6e0fcc978752cad4c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 7
+    },
+    "adafd242107fca25d097": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 8
+    },
+    "54db961755ab2cf8b3f7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 9
+    },
+    "6da9907470d0c7249868": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 10
+    },
+    "6b96d567418ef528a8e4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "03-periodic-table.json",
+      "source_index": 11
+    },
+    "bb0e34d8ecd69188ef83": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 0
+    },
+    "ed6dae0399540ded75bd": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 1
+    },
+    "0ebd4ccdefdfe69b5dab": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 2
+    },
+    "9df2f2d7ef771ed65e2e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 3
+    },
+    "5091643175e8abdcfafa": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 4
+    },
+    "8990830cb37aa98b5a01": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 5
+    },
+    "46169fc53c7c3742d703": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 6
+    },
+    "998505560bb82e41d24f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 7
+    },
+    "c5f8fcfd587841055baa": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 8
+    },
+    "0b93b3579e2492914322": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 9
+    },
+    "a23cb3676422b47212bf": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 10
+    },
+    "1af2221ee63c85d870f2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 11
+    },
+    "239f0dc9e57d19f4add7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 12
+    },
+    "ba046f1a40162ad96530": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-add.json",
+      "source_index": 13
+    },
+    "20d60d393e0911476f37": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 0
+    },
+    "1ac6e0e67cd80063d879": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 1
+    },
+    "105cc4a0346387480b2c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 2
+    },
+    "bb3d19130c176b3274c4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 3
+    },
+    "dbe317fb7a8f7f5714c7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 4
+    },
+    "c279f3eb5f215dd48296": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 5
+    },
+    "1d960f0051bd2fbb9804": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 6
+    },
+    "ec2472fb4b564224b808": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 7
+    },
+    "7d3ca97dc9eda339b322": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 8
+    },
+    "717f8a22556f54a2a2a2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 9
+    },
+    "4979fd56508f437160c5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 10
+    },
+    "90c19d027117df30453a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 11
+    },
+    "a94f41c07597d7a7fecf": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 12
+    },
+    "ed7ce924cb4557de2514": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra.json",
+      "source_index": 13
+    },
+    "99f6273231fae9a9c9e7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-extra2.json",
+      "source_index": 0
+    },
+    "d2978af69586d980ed08": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 0
+    },
+    "acabe08f10efb0813d5f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 1
+    },
+    "0e3a21d17fa857c804b8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 2
+    },
+    "e7a2436c02133a59b7d9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 3
+    },
+    "faa70669e01e5390306a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 4
+    },
+    "f293926fa39a9b58a64b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 5
+    },
+    "cc122b59d8880c4acfd3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 6
+    },
+    "547e89130b291d8035b3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 7
+    },
+    "146a0307ec8b933afb45": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 8
+    },
+    "2c3e894e4457738d7e7c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 9
+    },
+    "445a8afdfb952539cff9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 10
+    },
+    "c43ab47e5cf22fd56a8f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 11
+    },
+    "cfded185e0e670222543": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 12
+    },
+    "bc9a67ae458c8d4a4f81": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 13
+    },
+    "1cd6bccb9b6400d7938c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-ladder.json",
+      "source_index": 14
+    },
+    "2a0aeb647b4d4fdb07ba": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-styled.json",
+      "source_index": 0
+    },
+    "b66260412444171f9dc7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-styled.json",
+      "source_index": 1
+    },
+    "cbaebb4b3ec230226b2f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-styled.json",
+      "source_index": 2
+    },
+    "34724a71916a77940b98": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding-styled.json",
+      "source_index": 3
+    },
+    "c227046140661d79232f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 0
+    },
+    "23aed2cffcb645ce0d0c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 1
+    },
+    "56a4ac0d057115d9d13a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 2
+    },
+    "66c4460aea40b1812000": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 3
+    },
+    "cd17ce94bf0162c47f34": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 4
+    },
+    "d832dde0f17e2fb53bf6": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 5
+    },
+    "8e8d38dfe86a8f06b956": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 6
+    },
+    "df639643cb8c859abb84": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 7
+    },
+    "fd0be2a41088aa6ba7e2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 8
+    },
+    "0236961f67c93f1f98ac": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 9
+    },
+    "e54f61975cb51405136b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 10
+    },
+    "0387e5392fdde7aa6100": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "04-chemical-bonding.json",
+      "source_index": 11
+    },
+    "e0b6047f0c65735f04cc": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-foundation-supplement.json",
+      "source_index": 0
+    },
+    "bdb3ba42fe5c8f21ac36": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-foundation-supplement.json",
+      "source_index": 1
+    },
+    "34eb8bb7d82619c89e59": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-foundation-supplement.json",
+      "source_index": 2
+    },
+    "82d95f05f4a0bc428635": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-foundation-supplement.json",
+      "source_index": 3
+    },
+    "08ad913e0750f799631e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 0
+    },
+    "d8fbfdf002886ecda8b6": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 1
+    },
+    "01c6619749bca48ebe56": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 2
+    },
+    "53ea9fb72d70d89ca7f4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 3
+    },
+    "103d214f8e223705da15": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 4
+    },
+    "30cc3f6802dc1eb838e5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 5
+    },
+    "b4aeae34c1a49869bc01": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 6
+    },
+    "0b82f7315242fce33131": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 7
+    },
+    "8479f6917d29976a8f87": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 8
+    },
+    "808fd551883d918093d9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 9
+    },
+    "1be8c245ee172365f3d4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 10
+    },
+    "57b55b84993a5b1ec301": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 11
+    },
+    "d46c7a822cde36392f14": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 12
+    },
+    "015a0614c3a999df5989": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-add.json",
+      "source_index": 13
+    },
+    "dac5005c3d39a3920b73": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra.json",
+      "source_index": 0
+    },
+    "1a2cfb5234c5e82701d0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra.json",
+      "source_index": 1
+    },
+    "9ea759850d88c3d08b21": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra.json",
+      "source_index": 2
+    },
+    "fa5c904d1085c9d6b641": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra2.json",
+      "source_index": 0
+    },
+    "42e54e26887ade59c001": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra2.json",
+      "source_index": 1
+    },
+    "4ac135f4c3ef427197f1": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra2.json",
+      "source_index": 2
+    },
+    "154adfe716c5f799af34": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra2.json",
+      "source_index": 3
+    },
+    "921e5d2748777ca42e4c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra2.json",
+      "source_index": 4
+    },
+    "d232053dd54890d73e12": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra2.json",
+      "source_index": 5
+    },
+    "d00ac931f81b964ac7a4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra2.json",
+      "source_index": 6
+    },
+    "d9cf9a53e1a0b20960ae": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra2.json",
+      "source_index": 7
+    },
+    "332b9886545ff0c96b7b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra2.json",
+      "source_index": 8
+    },
+    "49c2b9e019a7d24a9f38": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-extra2.json",
+      "source_index": 9
+    },
+    "409d8598add628986a24": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 0
+    },
+    "13def01bd1d428380262": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 1
+    },
+    "86fb57cf4ff72f80c94f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 2
+    },
+    "e3f23d93bc3cd8e72712": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 3
+    },
+    "0e2e49115b546fc63522": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 4
+    },
+    "0373ee626b8a5156665a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 5
+    },
+    "81e602215c434b4dd55c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 6
+    },
+    "fdd8859a7c81ec4d47b3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 7
+    },
+    "b0c472e935d1895be672": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 8
+    },
+    "aaffa75cd271dbdb936f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 9
+    },
+    "6a80f62399a4ac126781": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 10
+    },
+    "2de0238fcf710776321b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 11
+    },
+    "53c80f10d31926d4a666": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 12
+    },
+    "fcc25e2e3bbbde32beb6": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 13
+    },
+    "190a9a41e8c966f999e9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 14
+    },
+    "b02c01f946a7b8ddfd6b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 15
+    },
+    "da5f345e2cbc6223d969": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry-ladder.json",
+      "source_index": 16
+    },
+    "5582e926e2a4ed8ed27b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 0
+    },
+    "7ccfb53082d4a225b8ae": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 1
+    },
+    "c0b135cc41d06544394f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 2
+    },
+    "bcdd4f9d66c75efe998f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 3
+    },
+    "0b65b083c96e198a38b9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 4
+    },
+    "bf56173e0689c2884586": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 5
+    },
+    "55b74fa1b931b5df795b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 6
+    },
+    "2b328b197d6592ed6b7e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 7
+    },
+    "28918e9e5be1b6a519c4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 8
+    },
+    "aa57edcea51f8e87af55": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 9
+    },
+    "1e504d6874a37d5c0235": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 10
+    },
+    "6d8120498cf7b80ab586": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 11
+    },
+    "7a3bd903b33f2a89745f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 12
+    },
+    "876aff4c814f32e3380d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 13
+    },
+    "0f4c86e31aa439594f42": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 14
+    },
+    "70b9d92c39d93919dcc3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "05-mole-stoichiometry.json",
+      "source_index": 15
+    },
+    "3f0f16b16c833b7def92": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-add.json",
+      "source_index": 0
+    },
+    "478c9502ae5334a8f4a1": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-add.json",
+      "source_index": 1
+    },
+    "a1fabeaf0f1a674dd477": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-add.json",
+      "source_index": 2
+    },
+    "5608c703405af7e0ceb0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-add.json",
+      "source_index": 3
+    },
+    "b9182850533645a26451": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-add.json",
+      "source_index": 4
+    },
+    "ce063ab5d8b3ef827fba": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-add.json",
+      "source_index": 5
+    },
+    "0f0b3d7924dae66ec0a3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-add.json",
+      "source_index": 6
+    },
+    "1d4e13e978600799ec47": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-add.json",
+      "source_index": 7
+    },
+    "39ba7f9d4e047feae232": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 0
+    },
+    "db6716b11cedc57d4a2b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 1
+    },
+    "3a7ce4bcfaf68a1b1923": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 2
+    },
+    "fb458705acfd5fb2843e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 3
+    },
+    "d2fab82e4f7ee6ebd8d8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 4
+    },
+    "9712d05c97a77bc54a3a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 5
+    },
+    "ad8a3ea6023c2f45875b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 6
+    },
+    "dc11bdfd39665a0aedb9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 7
+    },
+    "223adab1c99687e2243a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 8
+    },
+    "614aba456de738f8f558": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 9
+    },
+    "919be3cd36b13bf2c0d3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 10
+    },
+    "8f1538ed46246a03f3ed": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 11
+    },
+    "9cf21e786681d4c4bfd5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 12
+    },
+    "799306c9585e77b56db7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 13
+    },
+    "c85cd5d55c8d635d0354": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 14
+    },
+    "6636424a5948adf56ef2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 15
+    },
+    "cd341a984b21e0cc4d0a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 16
+    },
+    "ea03346b44e1456bad13": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 17
+    },
+    "df6ce132105f54333db0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 18
+    },
+    "ab0ce0fc034c8820b51f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 19
+    },
+    "507a8184637aac21ee6f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 20
+    },
+    "287e6513ea2c49acf84d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 21
+    },
+    "a37cdf470500728ed366": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 22
+    },
+    "845c7a9396a7d0cacfa4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 23
+    },
+    "2b5aa1b0c83f1abcd75a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-extra2.json",
+      "source_index": 24
+    },
+    "8b4b6dbd582d5b576c75": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 0
+    },
+    "b25f47b3a63b5d52584d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 1
+    },
+    "6c43b90318618e5e6397": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 2
+    },
+    "b5154046e121253ea1ce": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 3
+    },
+    "bf10e32cd1ed0da27c78": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 4
+    },
+    "d0ba39adcc2bb6fac118": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 5
+    },
+    "f57d6dca0518e263ca4d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 6
+    },
+    "598d8b0e944aafb5cd6c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 7
+    },
+    "3694b5e26c0bc0990590": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 8
+    },
+    "e54b35cb7d782e6fa89a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 9
+    },
+    "ff3325860b7c8372868a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 10
+    },
+    "226e95a24184345858c0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 11
+    },
+    "8c41974c3a6afa8dadcc": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 12
+    },
+    "e58d6d1aaa0eacb6b4d2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 13
+    },
+    "c4dab606b386a2a8f85e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases-ladder.json",
+      "source_index": 14
+    },
+    "53a99cd24b029beeb8db": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 0
+    },
+    "564986a911a1a9498c23": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 1
+    },
+    "3c76515b103d1f9cb5eb": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 2
+    },
+    "bc934e6f7a5f56dc5317": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 3
+    },
+    "b9d680c3057e8742b80f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 4
+    },
+    "daee611aa829c4aabf83": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 5
+    },
+    "6e79a8baa7c845debb9c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 6
+    },
+    "fafe41824e4822e2c00f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 7
+    },
+    "fbedae04a683e383ce15": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 8
+    },
+    "d7cf538aef9d556e9fe9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 9
+    },
+    "cabf5ce6eb12fabf2bae": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 10
+    },
+    "e3d6a5d8d39253a23acd": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "06-gases.json",
+      "source_index": 11
+    },
+    "56d4b58dc73127b75eaa": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-henry-supplement.json",
+      "source_index": 0
+    },
+    "fc56617ea4b272763df3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-henry-supplement.json",
+      "source_index": 1
+    },
+    "ac891bb7eb324daddb98": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 0
+    },
+    "3af13665d7bf348a0e5d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 1
+    },
+    "55f560b407f2b2c47fb5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 2
+    },
+    "de7cf7e6cfcd5e7cb009": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 3
+    },
+    "6f540ece734045a5fe20": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 4
+    },
+    "bd546225a4d4bfe1747b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 5
+    },
+    "c9e6a4397acc3d895c6e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 6
+    },
+    "4c0ff647face05d0cfe7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 7
+    },
+    "a674e6bfbcbef57921c4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 8
+    },
+    "7cebacb503dc95946050": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 9
+    },
+    "9e22cf8fce137646b59e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 10
+    },
+    "18e2688e2e8c994eddfb": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 11
+    },
+    "0334625c55884b74c0f0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 12
+    },
+    "a1a080131e9a0cd20f75": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 13
+    },
+    "dd4b074c3bb98232544b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 14
+    },
+    "865d57fbe1194b86df7b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 15
+    },
+    "b38cf9729961981cd9d8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 16
+    },
+    "7e9883f88fb0a43bd903": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 17
+    },
+    "98663080d49e52368e2a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 18
+    },
+    "c98446fd89563de4613d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 19
+    },
+    "e11935a3270d60176951": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 20
+    },
+    "379d1109ef93e9a259b0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 21
+    },
+    "911ea29d3ed370f9aacd": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 22
+    },
+    "f73566e44554b6c9f59c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-extra.json",
+      "source_index": 23
+    },
+    "e7f7d714af3082220063": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 0
+    },
+    "0917ae0a8df1e1ded58f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 1
+    },
+    "9f39b1fcfc0a1d4de04f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 2
+    },
+    "3277b7f68665b48f0a3a": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 3
+    },
+    "ccef1b6f1b2075859bc9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 4
+    },
+    "baf88776a0c796d8d666": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 5
+    },
+    "3d240afe58996e04e1e2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 6
+    },
+    "2dd66c7f5f807a3d3f6b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 7
+    },
+    "a17aa4a04df67938345e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 8
+    },
+    "69c023193223826121d5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 9
+    },
+    "9cb6db57550ebb304443": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 10
+    },
+    "582209b19473c20e90dc": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 11
+    },
+    "e696f5e06c4d5d67ec50": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 12
+    },
+    "280ea9baa6cc5ed4c7ea": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions-ladder.json",
+      "source_index": 13
+    },
+    "a2c039a15921244ac15b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 0
+    },
+    "1721aed048714a327068": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 1
+    },
+    "4ee390d948d2c132091c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 2
+    },
+    "75b8c3027e140c33fbc1": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 3
+    },
+    "b191ad442de8fb6d50b8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 4
+    },
+    "eb0f4230037cc6e80841": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 5
+    },
+    "5c59041b67132a0f1eef": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 6
+    },
+    "4a66d3b0eb864fd824d3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 7
+    },
+    "a70ef0076dbbf93a2e8d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 8
+    },
+    "6b8a07760bc88b88f507": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 9
+    },
+    "b4cb7046a926e5a04086": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 10
+    },
+    "48b4de5998535d9e44d5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 11
+    },
+    "4cc511be3c5d82709da2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 12
+    },
+    "4b9eab5d1104f031e7a2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 13
+    },
+    "7900ae2f8ff9e725e40b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 14
+    },
+    "07fda0aa31efb94a2cf8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 15
+    },
+    "77104aefcf45c3a8f1c9": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 16
+    },
+    "387568841a6fe95bc1e7": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 17
+    },
+    "7dffcdec5912770c531b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 18
+    },
+    "11fd75c0ac6791a910d5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 19
+    },
+    "0014b7b16c48bdbf3676": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 20
+    },
+    "c928133ed19baa9db477": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "07-solutions.json",
+      "source_index": 21
+    },
+    "774f556f362bcc9e7d22": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 0
+    },
+    "203e97f2b9ee14f5e2a5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 1
+    },
+    "39c437699fbf25cf3401": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 2
+    },
+    "54a35a123db5b9693d78": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 3
+    },
+    "c3076de45e4980d90481": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 4
+    },
+    "9ae703219d989ba9dd9f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 5
+    },
+    "137e08f623cfbe1c84c5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 6
+    },
+    "63ff87fb720e4ec4a225": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 7
+    },
+    "01e9e5f3f359c9e2ddb8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 8
+    },
+    "c98af3b0f5824c4a51a1": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 9
+    },
+    "a9323fc1f84b1b754ac3": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 10
+    },
+    "c4e71b509ea21ff08109": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 11
+    },
+    "5c64a441786def7d7a00": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 12
+    },
+    "71688b5e351bbef47619": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 13
+    },
+    "7543d362c8740049558c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 14
+    },
+    "9c4c77b936a09f42838b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 15
+    },
+    "25ce7d314fc321bd3487": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 16
+    },
+    "668e64a455c192422356": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 17
+    },
+    "9b19612d7cace47e2218": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 18
+    },
+    "40fb4298d864cdbbf710": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 19
+    },
+    "4b1e1458a5d5e4347591": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 20
+    },
+    "02e5f34bce4f50a37600": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 21
+    },
+    "0d34599af68f145ee30d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 22
+    },
+    "7bfeffe91a5ed20b2cea": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 23
+    },
+    "53a40f31a5661bf7efb5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 24
+    },
+    "c08600810d79750f088d": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 25
+    },
+    "85964fcb910ec76c6d4c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 26
+    },
+    "f8c629f80c95d7c6c844": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 27
+    },
+    "f1c42c6ba2507537e008": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 28
+    },
+    "3da1a83c3e672d6c6281": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 29
+    },
+    "65664f87ab8f2084419f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 30
+    },
+    "04b6084b6606e22d1b91": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 31
+    },
+    "b4e6a1f7de95106e2df8": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 32
+    },
+    "35f38a6c28a9293120cf": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 33
+    },
+    "eb9fd17207681ec7dcf2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 34
+    },
+    "a1323ad3b1d645f316f6": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 35
+    },
+    "b69a5049e4aec6a6b89c": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 36
+    },
+    "ec5131b65486ef15c1ec": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 37
+    },
+    "1ab70bf9e9a20c034ef0": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 38
+    },
+    "c3a2bffe64fc8591033f": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 39
+    },
+    "0774356bc30b1a55aee5": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-extra.json",
+      "source_index": 40
+    },
+    "19e58f2922736cfa45c2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-ladder.json",
+      "source_index": 0
+    },
+    "b715070c876e307d7264": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-ladder.json",
+      "source_index": 1
+    },
+    "dc97b5fcd2820413f177": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-ladder.json",
+      "source_index": 2
+    },
+    "a06298785d57661a5c56": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-ladder.json",
+      "source_index": 3
+    },
+    "d7af790425658eaeabfd": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-ladder.json",
+      "source_index": 4
+    },
+    "be7e06a74021cead3ed1": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-ladder.json",
+      "source_index": 5
+    },
+    "c9a0612220d288f04610": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids-ladder.json",
+      "source_index": 6
+    },
+    "5ce0cd3bbd4210fadbe4": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 0
+    },
+    "937143c6ba818eeb8e35": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 1
+    },
+    "25edfddebc5bf95ccdec": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 2
+    },
+    "81bbd169730fda886b7b": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 3
+    },
+    "1e8d6268c24620233fc2": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 4
+    },
+    "6f1d59082b2b03426dcd": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 5
+    },
+    "a1f69125e7da18b6bd4e": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 6
+    },
+    "309ea9ccc0dafeb86425": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 7
+    },
+    "40b3362746e8580c1ada": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 8
+    },
+    "cbff4b7af8266d511bac": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 9
+    },
+    "5a7d6d6805737e48d5ac": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 10
+    },
+    "ff34ba754649fde2f1ae": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-04",
+      "source_file": "08-solids-liquids.json",
+      "source_index": 11
+    }
+  },
+  "approved_lesson_ids": [
+    "09-chemical-equilibrium",
+    "10-acid-base",
+    "11-electrochemistry",
+    "12-organic-chemistry",
+    "13-polymers",
+    "14-kinetics",
+    "15-thermochemistry",
+    "16-analytical-chemistry",
+    "17-inorganic-advanced",
+    "18-industrial-chemistry",
+    "19-petroleum-fuels",
+    "20-biomolecules"
+  ],
   "render_qa_products": [],
-  "history": []
+  "history": [
+    {
+      "id": "2026-08-04-unified-chemistry-audit",
+      "reviewed_at": "2026-08-04",
+      "reviewer": "Codex chemistry second-pass QA",
+      "questions": 533,
+      "lessons": 12,
+      "question_sha256": "0de442089e5d454b89473bb3d1f549545a67b7782da705b15e6fabfbef9b70a8",
+      "lesson_sha256": "3b6e4cb552fbab162cd334a7ab791dc342ba429ad77628eca34e8b6ae44e4703",
+      "rights_approved": false
+    }
+  ]
 }
