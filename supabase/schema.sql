@@ -511,3 +511,47 @@ values ('generated-docs', 'generated-docs', false)
 on conflict (id) do nothing;
 -- ไม่สร้าง select policy ให้ authenticated ตรง — เอกสารดาวน์โหลดผ่าน signed URL
 -- ที่ Next.js API route mint ให้ (เช็ค requester_id = auth.uid() ก่อน) เท่านั้น
+
+-- ============================================================
+-- Migration: ซิงก์ mastery ข้ามอุปกรณ์ — 2026-08-04
+-- เก็บ attempt จาก diagnostic, practice, mock และ spaced review
+-- localStorage ยังเป็น offline-first cache; ตารางนี้เป็นสำเนาของผู้ใช้ที่ล็อกอิน
+-- ============================================================
+
+create table if not exists public.mastery_attempts (
+  user_id       uuid not null references auth.users (id) on delete cascade,
+  attempt_key   text not null,
+  attempted_at  timestamptz not null,
+  source        text not null check (source in ('diagnostic', 'practice', 'mock', 'review')),
+  unit_id       text not null,
+  question_id   text not null,
+  subtopic      text not null,
+  difficulty    smallint not null check (difficulty between 1 and 5),
+  correct       boolean not null,
+  created_at    timestamptz not null default now(),
+  primary key (user_id, attempt_key)
+);
+
+create index if not exists idx_mastery_attempts_user_time
+  on public.mastery_attempts (user_id, attempted_at desc);
+
+alter table public.mastery_attempts enable row level security;
+
+drop policy if exists "mastery attempts: read own" on public.mastery_attempts;
+create policy "mastery attempts: read own"
+  on public.mastery_attempts for select to authenticated
+  using (auth.uid() = user_id);
+
+drop policy if exists "mastery attempts: insert own" on public.mastery_attempts;
+create policy "mastery attempts: insert own"
+  on public.mastery_attempts for insert to authenticated
+  with check (auth.uid() = user_id);
+
+drop policy if exists "mastery attempts: update own" on public.mastery_attempts;
+create policy "mastery attempts: update own"
+  on public.mastery_attempts for update to authenticated
+  using (auth.uid() = user_id)
+  with check (auth.uid() = user_id);
+
+revoke all on public.mastery_attempts from anon;
+grant select, insert, update on public.mastery_attempts to authenticated;

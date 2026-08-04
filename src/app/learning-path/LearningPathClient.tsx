@@ -2,16 +2,27 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { loadMastery, type MasteryStore } from "@/lib/local-mastery";
+import { loadMastery, syncMastery, type MasteryStore, type MasterySyncStatus } from "@/lib/local-mastery";
 
 type Unit = { id: string; title: string; order: number; lessonId: string; prerequisites: string[]; repair: string };
 
 export default function LearningPathClient({ units, threshold, minimumAttempts }: { units: Unit[]; threshold: number; minimumAttempts: number }) {
   const [store, setStore] = useState<MasteryStore>({ schemaVersion: 1, attempts: [] });
+  const [syncStatus, setSyncStatus] = useState<MasterySyncStatus>("local");
+  const [syncMessage, setSyncMessage] = useState("กำลังตรวจการเชื่อมต่อบัญชี");
   useEffect(() => {
     const refresh = () => setStore(loadMastery());
-    refresh(); window.addEventListener("storage", refresh); window.addEventListener("chem-pm-mastery-updated", refresh);
-    return () => { window.removeEventListener("storage", refresh); window.removeEventListener("chem-pm-mastery-updated", refresh); };
+    const updateSyncStatus = (event: Event) => setSyncStatus((event as CustomEvent<MasterySyncStatus>).detail);
+    refresh();
+    window.addEventListener("storage", refresh);
+    window.addEventListener("chem-pm-mastery-updated", refresh);
+    window.addEventListener("chem-pm-mastery-sync", updateSyncStatus);
+    void syncMastery().then((result) => { setStore(result.store); setSyncStatus(result.status); setSyncMessage(result.message); });
+    return () => {
+      window.removeEventListener("storage", refresh);
+      window.removeEventListener("chem-pm-mastery-updated", refresh);
+      window.removeEventListener("chem-pm-mastery-sync", updateSyncStatus);
+    };
   }, []);
   const rows = useMemo(() => units.map((unit) => {
     const attempts = store.attempts.filter((attempt) => attempt.unitId === unit.id).slice(-50);
@@ -28,7 +39,7 @@ export default function LearningPathClient({ units, threshold, minimumAttempts }
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:py-14">
       <header className="grid gap-8 lg:grid-cols-[1fr_280px] lg:items-end">
-        <div><p className="text-xs font-bold tracking-[0.2em] text-[#c86543]">PERSONAL LEARNING PATH</p><h1 className="mt-3 text-4xl font-extrabold text-[#203b4d] sm:text-5xl">แผนเรียนที่เริ่มจากจุดอ่อนจริง</h1><p className="mt-4 max-w-3xl leading-7 text-[#6d7478]">เกณฑ์ผ่านบทคืออย่างน้อย {threshold}% จาก {minimumAttempts} ครั้ง ระบบใช้ผลวัดระดับและการฝึกซ่อมบนเครื่องนี้เพื่อจัดลำดับใหม่</p></div>
+        <div><p className="text-xs font-bold tracking-[0.2em] text-[#c86543]">PERSONAL LEARNING PATH</p><h1 className="mt-3 text-4xl font-extrabold text-[#203b4d] sm:text-5xl">แผนเรียนที่เริ่มจากจุดอ่อนจริง</h1><p className="mt-4 max-w-3xl leading-7 text-[#6d7478]">เกณฑ์ผ่านบทคืออย่างน้อย {threshold}% จาก {minimumAttempts} ครั้ง ระบบใช้ผลวัดระดับและการฝึกซ่อมเพื่อจัดลำดับใหม่</p><p className={`mt-2 text-xs font-bold ${syncStatus === "synced" ? "text-[#276653]" : syncStatus === "error" ? "text-[#9a3f2f]" : "text-[#6d7478]"}`}>{syncStatus === "syncing" ? "กำลังซิงก์ความคืบหน้า…" : syncMessage}</p></div>
         <div className="border-l-4 border-[#c86543] bg-[#f8f5ee] p-5"><p className="text-xs text-[#6d7478]">ผ่านเกณฑ์แล้ว</p><p className="mt-1 text-4xl font-extrabold text-[#203b4d]">{masteredCount}<span className="text-base font-normal text-[#6d7478]"> / {rows.length} บท</span></p></div>
       </header>
 

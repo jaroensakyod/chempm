@@ -7,6 +7,9 @@ const readJson = (file) => JSON.parse(fs.readFileSync(path.join(ROOT, file), "ut
 const master = readJson("content/unified/master-chemistry-map.json");
 const coverage = readJson("content/unified/coverage-report.json");
 const quality = readJson("content/unified/quality-gate-report.json");
+const masterySource = fs.readFileSync(path.join(ROOT, "src", "lib", "local-mastery.ts"), "utf8");
+const databaseSchema = fs.readFileSync(path.join(ROOT, "supabase", "schema.sql"), "utf8");
+const cloudProgressImplemented = masterySource.includes("function syncMastery") && databaseSchema.includes("public.mastery_attempts");
 const topicToUnit = new Map(master.units.flatMap((unit) => unit.question_topics.map((topic) => [topic, unit.id])));
 
 const questions = [];
@@ -75,7 +78,7 @@ const capabilities = [
   { id: "mock", group: "ผู้เรียน", label: "สนามสอบจำลองจับเวลา", status: "complete", evidence: "A-Level 35 ข้อ และ 9 วิชาสามัญ 50 ข้อ · 90 นาที" },
   { id: "review_book", group: "ผู้เรียน", label: "สมุดข้อผิด", status: "complete", evidence: "รวมข้อที่เคยผิดจาก Diagnostic, ชุดฝึก, Mock และรอบทบทวน" },
   { id: "spaced", group: "ผู้เรียน", label: "Spaced repetition", status: "complete", evidence: "เรียกทบทวนซ้ำหลัง 1, 3, 7, 14 และ 30 วัน" },
-  { id: "cloud_progress", group: "บัญชี", label: "ความคืบหน้าข้ามอุปกรณ์", status: "partial", evidence: "Supabase มี schema แล้ว แต่ flow หลักยังใช้ local storage" },
+  { id: "cloud_progress", group: "บัญชี", label: "ความคืบหน้าข้ามอุปกรณ์", status: cloudProgressImplemented ? "complete" : "partial", evidence: cloudProgressImplemented ? "Offline-first และซิงก์ attempt กับบัญชี Supabase อัตโนมัติ" : "Supabase มี schema แล้ว แต่ flow หลักยังใช้ local storage" },
   { id: "teacher_analytics", group: "ผู้สอน", label: "Teacher analytics", status: "missing", evidence: "ยังไม่มี dashboard รายห้อง/รายนักเรียน" },
   { id: "visuals", group: "ภาพ", label: "ภาพประกอบครบทุกบท", status: units.every((unit) => unit.visual_assets > 0) ? "complete" : "partial", evidence: `${units.filter((unit) => unit.visual_assets > 0).length}/${units.length} บทมีคลังภาพ` },
   { id: "rights", group: "การเผยแพร่", label: "สิทธิ์เชิงพาณิชย์", status: quality.summary.rights_ready_for_commercial_use ? "complete" : "blocked", evidence: quality.summary.rights_ready_for_commercial_use ? "ทะเบียนสิทธิ์ผ่าน" : "รอเจ้าของยืนยันทะเบียนสิทธิ์" },
@@ -84,6 +87,18 @@ const capabilities = [
 const completeCapabilities = capabilities.filter((row) => row.status === "complete").length;
 const strongUnits = units.filter((row) => row.status === "strong").length;
 const visualUnits = units.filter((row) => row.visual_assets > 0).length;
+const lowVisualUnits = units.filter((row) => row.visual_assets < 3);
+const needsDepthUnits = units.filter((row) => row.status !== "strong");
+const priorities = [];
+if (lowVisualUnits.length) priorities.push({
+  priority: "P0",
+  title: `เพิ่มความลึกภาพ ${lowVisualUnits.length} บท`,
+  reason: `${lowVisualUnits.map((unit) => unit.title).join(" · ")} มีภาพน้อยกว่า 3 ชิ้น แม้ไม่ใช่ศูนย์`,
+});
+if (!cloudProgressImplemented) priorities.push({ priority: "P1", title: "Progress ข้ามอุปกรณ์", reason: "รวม local mastery เข้ากับบัญชี Supabase" });
+priorities.push({ priority: "P1", title: "Teacher analytics", reason: "จำเป็นเมื่อเริ่มใช้กับกลุ่มเรียนหรือคอร์สสด" });
+if (needsDepthUnits.length) priorities.push({ priority: "P1", title: `เติมความลึกโจทย์ ${needsDepthUnits.length} บท`, reason: "เพิ่มบันไดระดับ 1–5 และความหนาแน่นรายหัวข้อย่อยตามช่องว่างจริง" });
+priorities.push({ priority: "ก่อนขาย", title: "ปิดทะเบียนสิทธิ์", reason: "เป็น publication blocker แม้เนื้อหาและระบบจะพร้อม" });
 const report = {
   schema_version: 1,
   generated_at: new Date().toISOString(),
@@ -100,12 +115,7 @@ const report = {
   response_types: responseTypes,
   capabilities,
   units,
-  priorities: [
-    { priority: "P0", title: "ภาพบทสารละลายและของแข็ง–ของเหลว", reason: "เป็น 2 บทที่ยังไม่มี visual asset ในคลัง" },
-    { priority: "P1", title: "Progress ข้ามอุปกรณ์", reason: "รวม local mastery เข้ากับบัญชี Supabase" },
-    { priority: "P1", title: "Teacher analytics", reason: "จำเป็นเมื่อเริ่มใช้กับกลุ่มเรียนหรือคอร์สสด" },
-    { priority: "ก่อนขาย", title: "ปิดทะเบียนสิทธิ์", reason: "เป็น publication blocker แม้เนื้อหาและระบบจะพร้อม" },
-  ],
+  priorities,
 };
 
 fs.writeFileSync(path.join(ROOT, "content", "unified", "system-readiness-report.json"), `${JSON.stringify(report, null, 2)}\n`, "utf8");

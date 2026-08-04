@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { MathMarkdown } from "@/components/MathMarkdown";
-import { appendAttempts, loadMastery, type MasteryAttempt } from "@/lib/local-mastery";
+import { appendAttempts, loadMastery, syncMastery, type MasteryAttempt } from "@/lib/local-mastery";
 import type { LocalQuestion } from "@/lib/local-question-bank";
 
 const labels = ["ก", "ข", "ค", "ง", "จ"];
@@ -45,7 +45,10 @@ export default function ReviewClient() {
   const queue = useMemo(() => buildQueue(attempts), [attempts]);
   const current = questions[index];
 
-  useEffect(() => { setAttempts(loadMastery().attempts); }, []);
+  useEffect(() => {
+    setAttempts(loadMastery().attempts);
+    void syncMastery().then((result) => setAttempts(result.store.attempts));
+  }, []);
   useEffect(() => {
     const ids = queue.due.slice(0, 30).map((row) => row.id);
     if (!ids.length) { setQuestions([]); return; }

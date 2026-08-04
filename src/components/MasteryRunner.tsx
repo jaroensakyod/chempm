@@ -57,7 +57,7 @@ export default function MasteryRunner({ questions, source, title }: { questions:
         <div className="mx-auto max-w-4xl">
           <p className="text-xs font-bold tracking-[0.18em] text-[#c86543]">RESULT & REPAIR PLAN</p>
           <h1 className="mt-3 text-4xl font-extrabold text-[#203b4d]">ผลของคุณ {overall}%</h1>
-          <p className="mt-3 text-[#6d7478]">ข้อมูลถูกเก็บในเครื่องนี้เพื่อสร้างแผนเรียน ไม่ส่งออกไปภายนอก</p>
+          <p className="mt-3 text-[#6d7478]">ข้อมูลถูกเก็บในเครื่องทันที และซิงก์กับบัญชี Supabase อัตโนมัติเมื่อเชื่อมต่อไว้</p>
           <div className="mt-8 border-t border-[#8c8c86]">
             {unitResults.map((row, rowIndex) => (
               <article key={row.id} className="grid gap-3 border-b border-[#d6d0c5] py-5 sm:grid-cols-[42px_1fr_100px_150px] sm:items-center">

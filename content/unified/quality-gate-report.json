@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-04T00:43:16.284Z",
+  "generated_at": "2026-08-04T04:18:47.364Z",
   "policy": {
     "publication_requires": [
       "automatic_qa_passed",
@@ -449,7 +449,7 @@
     {
       "file": "07-solutions.md",
       "id": "07-solutions",
-      "characters": 19303,
+      "characters": 19731,
       "sections": 11,
       "chemistry_reviewed": false,
       "blocking_issues": 0
@@ -457,7 +457,7 @@
     {
       "file": "08-solids-liquids.md",
       "id": "08-solids-liquids",
-      "characters": 18912,
+      "characters": 19331,
       "sections": 12,
       "chemistry_reviewed": false,
       "blocking_issues": 0
@@ -1000,7 +1000,7 @@
       "unit_id": "equilibrium",
       "title": "สมดุลเคมีและสมดุลการละลาย",
       "status": "chemistry_approved_rights_pending",
-      "characters": 10469,
+      "characters": 10191,
       "sections": 13,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1011,7 +1011,7 @@
       "unit_id": "acid-base",
       "title": "กรด–เบส บัฟเฟอร์ และการไทเทรต",
       "status": "chemistry_approved_rights_pending",
-      "characters": 8923,
+      "characters": 8716,
       "sections": 13,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1022,7 +1022,7 @@
       "unit_id": "electrochemistry",
       "title": "เคมีไฟฟ้า เซลล์ไฟฟ้า และอิเล็กโทรลิซิส",
       "status": "chemistry_approved_rights_pending",
-      "characters": 7095,
+      "characters": 6896,
       "sections": 13,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1033,7 +1033,7 @@
       "unit_id": "organic-chemistry",
       "title": "เคมีอินทรีย์ โครงสร้าง สมบัติ และปฏิกิริยา",
       "status": "chemistry_approved_rights_pending",
-      "characters": 12338,
+      "characters": 12132,
       "sections": 13,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1044,7 +1044,7 @@
       "unit_id": "polymers",
       "title": "พอลิเมอร์ โครงสร้าง สมบัติ และการเลือกใช้",
       "status": "chemistry_approved_rights_pending",
-      "characters": 9283,
+      "characters": 9114,
       "sections": 13,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1055,7 +1055,7 @@
       "unit_id": "kinetics",
       "title": "อัตราการเกิดปฏิกิริยาเคมี",
       "status": "chemistry_approved_rights_pending",
-      "characters": 7894,
+      "characters": 7633,
       "sections": 13,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1066,7 +1066,7 @@
       "unit_id": "thermochemistry",
       "title": "เทอร์โมเคมีและการถ่ายเทพลังงาน",
       "status": "chemistry_approved_rights_pending",
-      "characters": 5712,
+      "characters": 5543,
       "sections": 13,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1077,7 +1077,7 @@
       "unit_id": "analytical-chemistry",
       "title": "เคมีวิเคราะห์เชิงปริมาณ",
       "status": "chemistry_approved_rights_pending",
-      "characters": 7497,
+      "characters": 7291,
       "sections": 13,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1088,7 +1088,7 @@
       "unit_id": "inorganic-advanced",
       "title": "เคมีอนินทรีย์และสารประกอบเชิงซ้อน",
       "status": "chemistry_approved_rights_pending",
-      "characters": 6966,
+      "characters": 6816,
       "sections": 13,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1099,7 +1099,7 @@
       "unit_id": "industrial-chemistry",
       "title": "ธาตุ สารประกอบ และเคมีอุตสาหกรรม",
       "status": "chemistry_approved_rights_pending",
-      "characters": 5504,
+      "characters": 5429,
       "sections": 10,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1110,7 +1110,7 @@
       "unit_id": "petroleum-fuels",
       "title": "เชื้อเพลิงซากดึกดำบรรพ์และผลิตภัณฑ์",
       "status": "chemistry_approved_rights_pending",
-      "characters": 5241,
+      "characters": 5167,
       "sections": 10,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false
@@ -1121,7 +1121,7 @@
       "unit_id": "biomolecules",
       "title": "สารชีวโมเลกุล",
       "status": "chemistry_approved_rights_pending",
-      "characters": 5283,
+      "characters": 5210,
       "sections": 10,
       "chemistry_reviewed": true,
       "commercial_use_confirmed": false

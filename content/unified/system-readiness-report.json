@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-04T01:31:09.307Z",
+  "generated_at": "2026-08-04T04:20:01.075Z",
   "summary": {
     "questions": 2362,
     "units": 20,
-    "complete_capabilities": 9,
+    "complete_capabilities": 10,
     "total_capabilities": 12,
     "strong_units": 6,
     "visual_units": 20,
@@ -78,8 +78,8 @@
       "id": "cloud_progress",
       "group": "บัญชี",
       "label": "ความคืบหน้าข้ามอุปกรณ์",
-      "status": "partial",
-      "evidence": "Supabase มี schema แล้ว แต่ flow หลักยังใช้ local storage"
+      "status": "complete",
+      "evidence": "Offline-first และซิงก์ attempt กับบัญชี Supabase อัตโนมัติ"
     },
     {
       "id": "teacher_analytics",
@@ -613,18 +613,18 @@
   "priorities": [
     {
       "priority": "P0",
-      "title": "ภาพบทสารละลายและของแข็ง–ของเหลว",
-      "reason": "เป็น 2 บทที่ยังไม่มี visual asset ในคลัง"
-    },
-    {
-      "priority": "P1",
-      "title": "Progress ข้ามอุปกรณ์",
-      "reason": "รวม local mastery เข้ากับบัญชี Supabase"
+      "title": "เพิ่มความลึกภาพ 2 บท",
+      "reason": "สารละลายและสมบัติคอลลิเกทีฟ · ของแข็ง ของเหลว และแผนภาพวัฏภาค มีภาพน้อยกว่า 3 ชิ้น แม้ไม่ใช่ศูนย์"
     },
     {
       "priority": "P1",
       "title": "Teacher analytics",
       "reason": "จำเป็นเมื่อเริ่มใช้กับกลุ่มเรียนหรือคอร์สสด"
+    },
+    {
+      "priority": "P1",
+      "title": "เติมความลึกโจทย์ 14 บท",
+      "reason": "เพิ่มบันไดระดับ 1–5 และความหนาแน่นรายหัวข้อย่อยตามช่องว่างจริง"
     },
     {
       "priority": "ก่อนขาย",
