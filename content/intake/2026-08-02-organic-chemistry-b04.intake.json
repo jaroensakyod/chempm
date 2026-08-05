@@ -42,7 +42,7 @@
       "difficulty": 2,
       "estimated_minutes": 3.4,
       "stem": "ใน ethane $\\mathrm{C_2H_6}$ มีพันธะ $\\sigma$ รวมกี่พันธะ",
-      "explanation": "มี C–C หนึ่งพันธะและ C–H หกพันธะ รวมเป็น $7\\sigma$",
+      "explanation": "ethane มีโครงสร้าง $\\mathrm{H_3C-CH_3}$ พันธะเดี่ยวทุกพันธะเป็นพันธะ $\\sigma$ จึงนับได้ C–C หนึ่งพันธะและ C–H หกพันธะ รวมเป็น $1+6=7$ พันธะ $\\sigma$ ตรวจได้จากเวเลนซ์ของคาร์บอนสองอะตอมซึ่งสร้างพันธะรวมครบอะตอมละสี่พันธะ",
       "misconception": "นับเฉพาะพันธะระหว่างคาร์บอน",
       "ai_review": {
         "status": "passed_first_review",

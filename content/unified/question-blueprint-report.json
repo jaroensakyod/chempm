@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-04T10:29:10.067Z",
+  "generated_at": "2026-08-05T07:02:32.207Z",
   "policy": "verified คือโจทย์ในคลังหลักที่ผ่านกระบวนการแล้ว; staged คือโจทย์ในห้องพักที่ยังต้องให้ครูตรวจ จึงไม่นับแทนกัน",
   "summary": {
-    "blueprint_count": 11,
-    "target_questions": 1270,
+    "blueprint_count": 21,
+    "target_questions": 2470,
     "verified_questions": 0,
-    "staged_questions": 1404,
+    "staged_questions": 2604,
     "remaining_to_target": 0
   },
   "blueprints": [
@@ -670,6 +670,260 @@
     },
     {
       "schema_version": 1,
+      "unit_id": "advanced-solution-equilibria",
+      "title": "Blueprint คลังโจทย์สมดุลการละลายและไอออนเชิงซ้อนขั้นสูง",
+      "target_questions": 120,
+      "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด ใช้หลักสมดุลสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจากเอกสารอ้างอิง",
+      "subtopic_quotas": [
+        {
+          "id": "ksp-solubility-meaning",
+          "label": "ความหมายของ Ksp และ molar solubility",
+          "target": 12
+        },
+        {
+          "id": "ksp-s-conversion",
+          "label": "การแปลงระหว่าง Ksp กับ molar solubility",
+          "target": 12
+        },
+        {
+          "id": "common-ion-approximation",
+          "label": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+          "target": 12
+        },
+        {
+          "id": "qsp-precipitation",
+          "label": "Qsp และสมดุลหลังตกตะกอน",
+          "target": 12
+        },
+        {
+          "id": "selective-precipitation",
+          "label": "การตกตะกอนแบบเลือกและช่วงแยก",
+          "target": 12
+        },
+        {
+          "id": "ph-solubility",
+          "label": "ผลของ pH ต่อการละลาย",
+          "target": 12
+        },
+        {
+          "id": "hydroxide-onset-ph",
+          "label": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+          "target": 12
+        },
+        {
+          "id": "complex-formation-free-total",
+          "label": "การเกิดสารเชิงซ้อนและ free/total metal",
+          "target": 12
+        },
+        {
+          "id": "ksp-kf-conditional",
+          "label": "การรวม Ksp, Kf และ conditional formation constant",
+          "target": 12
+        },
+        {
+          "id": "amphoteric-multiequilibrium",
+          "label": "สมดุล amphoteric และโจทย์หลายสมดุล",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "สมดุลการละลายและไอออนเชิงซ้อนขั้นสูง",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "การเกิดสารเชิงซ้อนและ free/total metal": 12,
+          "การตกตะกอนแบบเลือกและช่วงแยก": 12,
+          "การแปลงระหว่าง Ksp กับ molar solubility": 12,
+          "การรวม Ksp, Kf และ conditional formation constant": 12,
+          "ความหมายของ Ksp และ molar solubility": 12,
+          "ผลของ pH ต่อการละลาย": 12,
+          "ผลไอออนร่วมและการตรวจค่าประมาณ": 12,
+          "สมดุล amphoteric และโจทย์หลายสมดุล": 12,
+          "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์": 12,
+          "Qsp และสมดุลหลังตกตะกอน": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "amphoteric-multiequilibrium": 12,
+          "common-ion-approximation": 12,
+          "complex-formation-free-total": 12,
+          "hydroxide-onset-ph": 12,
+          "ksp-kf-conditional": 12,
+          "ksp-s-conversion": 12,
+          "ksp-solubility-meaning": 12,
+          "ph-solubility": 12,
+          "qsp-precipitation": 12,
+          "selective-precipitation": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "ksp-solubility-meaning",
+          "label": "ความหมายของ Ksp และ molar solubility",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "ksp-s-conversion",
+          "label": "การแปลงระหว่าง Ksp กับ molar solubility",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "common-ion-approximation",
+          "label": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "qsp-precipitation",
+          "label": "Qsp และสมดุลหลังตกตะกอน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "selective-precipitation",
+          "label": "การตกตะกอนแบบเลือกและช่วงแยก",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "ph-solubility",
+          "label": "ผลของ pH ต่อการละลาย",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "hydroxide-onset-ph",
+          "label": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "complex-formation-free-total",
+          "label": "การเกิดสารเชิงซ้อนและ free/total metal",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "ksp-kf-conditional",
+          "label": "การรวม Ksp, Kf และ conditional formation constant",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "amphoteric-multiequilibrium",
+          "label": "สมดุล amphoteric และโจทย์หลายสมดุล",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
       "unit_id": "analytical-chemistry",
       "title": "Blueprint คลังโจทย์เคมีวิเคราะห์เชิงปริมาณ",
       "target_questions": 120,
@@ -951,6 +1205,1022 @@
           "label": "validation, blank, recovery, LOD/LOQ และ quality control",
           "target": 10,
           "actual": 10,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "aqueous-reactions",
+      "title": "Blueprint คลังโจทย์ปฏิกิริยาในสารละลายน้ำ",
+      "target_questions": 120,
+      "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด ใช้หลักเคมีสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจากเอกสารอ้างอิง",
+      "subtopic_quotas": [
+        {
+          "id": "electrolytes-species",
+          "label": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+          "target": 12
+        },
+        {
+          "id": "solubility-rules",
+          "label": "กฎการละลายและข้อยกเว้น",
+          "target": 12
+        },
+        {
+          "id": "reaction-drivers",
+          "label": "แรงขับของปฏิกิริยาในสารละลาย",
+          "target": 12
+        },
+        {
+          "id": "net-ionic-equations",
+          "label": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+          "target": 12
+        },
+        {
+          "id": "precipitation-qsp",
+          "label": "การทำนายตะกอนด้วย Qsp และ Ksp",
+          "target": 12
+        },
+        {
+          "id": "acid-base-ionic",
+          "label": "กรด-เบสและสมการไอออนิก",
+          "target": 12
+        },
+        {
+          "id": "gas-evolution",
+          "label": "ปฏิกิริยาเกิดแก๊ส",
+          "target": 12
+        },
+        {
+          "id": "aqueous-redox",
+          "label": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+          "target": 12
+        },
+        {
+          "id": "solution-stoichiometry-titration",
+          "label": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+          "target": 12
+        },
+        {
+          "id": "selective-precipitation-analysis",
+          "label": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "ปฏิกิริยาในสารละลายน้ำ",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กฎการละลายและข้อยกเว้น": 12,
+          "กรด-เบสและสมการไอออนิก": 12,
+          "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ": 12,
+          "การทำนายตะกอนด้วย Qsp และ Ksp": 12,
+          "ปฏิกิริยาเกิดแก๊ส": 12,
+          "ปริมาณสัมพันธ์หลังผสมและการไทเทรต": 12,
+          "รีดอกซ์และการดุลครึ่งปฏิกิริยา": 12,
+          "แรงขับของปฏิกิริยาในสารละลาย": 12,
+          "สมการไอออนิกสุทธิและไอออนผู้ชม": 12,
+          "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "acid-base-ionic": 12,
+          "aqueous-redox": 12,
+          "electrolytes-species": 12,
+          "gas-evolution": 12,
+          "net-ionic-equations": 12,
+          "precipitation-qsp": 12,
+          "reaction-drivers": 12,
+          "selective-precipitation-analysis": 12,
+          "solubility-rules": 12,
+          "solution-stoichiometry-titration": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "electrolytes-species",
+          "label": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "solubility-rules",
+          "label": "กฎการละลายและข้อยกเว้น",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "reaction-drivers",
+          "label": "แรงขับของปฏิกิริยาในสารละลาย",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "net-ionic-equations",
+          "label": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "precipitation-qsp",
+          "label": "การทำนายตะกอนด้วย Qsp และ Ksp",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "acid-base-ionic",
+          "label": "กรด-เบสและสมการไอออนิก",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "gas-evolution",
+          "label": "ปฏิกิริยาเกิดแก๊ส",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "aqueous-redox",
+          "label": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "solution-stoichiometry-titration",
+          "label": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "selective-precipitation-analysis",
+          "label": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "biochemical-stereochemistry",
+      "title": "Blueprint คลังโจทย์สเตอริโอเคมีของชีวโมเลกุล",
+      "target_questions": 120,
+      "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+      "subtopic_quotas": [
+        {
+          "id": "chirality-relations",
+          "label": "chirality, enantiomer และ diastereomer",
+          "target": 12
+        },
+        {
+          "id": "fischer-rules",
+          "label": "กติกา Fischer projection",
+          "target": 12
+        },
+        {
+          "id": "dl-sugars",
+          "label": "D/L ของน้ำตาล",
+          "target": 12
+        },
+        {
+          "id": "aldose-ketose",
+          "label": "aldose, ketose และจำนวน stereocenter",
+          "target": 12
+        },
+        {
+          "id": "epimer",
+          "label": "epimer และความสัมพันธ์ของน้ำตาล",
+          "target": 12
+        },
+        {
+          "id": "anomer-haworth",
+          "label": "การปิดวง Haworth และ anomer",
+          "target": 12
+        },
+        {
+          "id": "mutarotation",
+          "label": "mutarotation และน้ำตาลรีดิวซ์",
+          "target": 12
+        },
+        {
+          "id": "glycosidic-bond",
+          "label": "glycosidic bond",
+          "target": 12
+        },
+        {
+          "id": "amino-peptide",
+          "label": "กรดอะมิโนและพันธะเพปไทด์",
+          "target": 12
+        },
+        {
+          "id": "biomolecule-integration",
+          "label": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "สเตอริโอเคมีของชีวโมเลกุล",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กติกา Fischer projection": 12,
+          "กรดอะมิโนและพันธะเพปไทด์": 12,
+          "การปิดวง Haworth และ anomer": 12,
+          "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก": 12,
+          "aldose, ketose และจำนวน stereocenter": 12,
+          "chirality, enantiomer และ diastereomer": 12,
+          "D/L ของน้ำตาล": 12,
+          "epimer และความสัมพันธ์ของน้ำตาล": 12,
+          "glycosidic bond": 12,
+          "mutarotation และน้ำตาลรีดิวซ์": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "aldose-ketose": 12,
+          "amino-peptide": 12,
+          "anomer-haworth": 12,
+          "biomolecule-integration": 12,
+          "chirality-relations": 12,
+          "dl-sugars": 12,
+          "epimer": 12,
+          "fischer-rules": 12,
+          "glycosidic-bond": 12,
+          "mutarotation": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "chirality-relations",
+          "label": "chirality, enantiomer และ diastereomer",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "fischer-rules",
+          "label": "กติกา Fischer projection",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "dl-sugars",
+          "label": "D/L ของน้ำตาล",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "aldose-ketose",
+          "label": "aldose, ketose และจำนวน stereocenter",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "epimer",
+          "label": "epimer และความสัมพันธ์ของน้ำตาล",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "anomer-haworth",
+          "label": "การปิดวง Haworth และ anomer",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "mutarotation",
+          "label": "mutarotation และน้ำตาลรีดิวซ์",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "glycosidic-bond",
+          "label": "glycosidic bond",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "amino-peptide",
+          "label": "กรดอะมิโนและพันธะเพปไทด์",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "biomolecule-integration",
+          "label": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "chemistry-toolkit-appendices",
+      "title": "Blueprint คลังโจทย์ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย",
+      "target_questions": 120,
+      "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+      "subtopic_quotas": [
+        {
+          "id": "scientific-notation",
+          "label": "สัญกรณ์วิทยาศาสตร์และเลขยกกำลัง",
+          "target": 12
+        },
+        {
+          "id": "log-exp",
+          "label": "logarithm และ exponential",
+          "target": 12
+        },
+        {
+          "id": "algebra-graph",
+          "label": "พีชคณิต กราฟ และการตรวจราก",
+          "target": 12
+        },
+        {
+          "id": "dimensional-analysis",
+          "label": "หน่วยและ dimensional analysis",
+          "target": 12
+        },
+        {
+          "id": "pressure-energy",
+          "label": "ความดัน งาน และพลังงาน",
+          "target": 12
+        },
+        {
+          "id": "electric-wave",
+          "label": "ไฟฟ้า คลื่น และพลังงาน",
+          "target": 12
+        },
+        {
+          "id": "constants",
+          "label": "ค่าคงที่พื้นฐาน",
+          "target": 12
+        },
+        {
+          "id": "unit-conversions",
+          "label": "การแปลงหน่วยสำคัญ",
+          "target": 12
+        },
+        {
+          "id": "electron-orbitals",
+          "label": "การนับออร์บิทัลและอิเล็กตรอน",
+          "target": 12
+        },
+        {
+          "id": "calculator-check",
+          "label": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "การนับออร์บิทัลและอิเล็กตรอน": 12,
+          "การแปลงหน่วยสำคัญ": 12,
+          "ความดัน งาน และพลังงาน": 12,
+          "ค่าคงที่พื้นฐาน": 12,
+          "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ": 12,
+          "พีชคณิต กราฟ และการตรวจราก": 12,
+          "ไฟฟ้า คลื่น และพลังงาน": 12,
+          "สัญกรณ์วิทยาศาสตร์และเลขยกกำลัง": 12,
+          "หน่วยและ dimensional analysis": 12,
+          "logarithm และ exponential": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "algebra-graph": 12,
+          "calculator-check": 12,
+          "constants": 12,
+          "dimensional-analysis": 12,
+          "electric-wave": 12,
+          "electron-orbitals": 12,
+          "log-exp": 12,
+          "pressure-energy": 12,
+          "scientific-notation": 12,
+          "unit-conversions": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "scientific-notation",
+          "label": "สัญกรณ์วิทยาศาสตร์และเลขยกกำลัง",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "log-exp",
+          "label": "logarithm และ exponential",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "algebra-graph",
+          "label": "พีชคณิต กราฟ และการตรวจราก",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "dimensional-analysis",
+          "label": "หน่วยและ dimensional analysis",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "pressure-energy",
+          "label": "ความดัน งาน และพลังงาน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "electric-wave",
+          "label": "ไฟฟ้า คลื่น และพลังงาน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "constants",
+          "label": "ค่าคงที่พื้นฐาน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "unit-conversions",
+          "label": "การแปลงหน่วยสำคัญ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "electron-orbitals",
+          "label": "การนับออร์บิทัลและอิเล็กตรอน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "calculator-check",
+          "label": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "crystallography-xray",
+      "title": "Blueprint คลังโจทย์ผลึกศาสตร์ Unit Cell และการเลี้ยวเบนรังสีเอกซ์",
+      "target_questions": 120,
+      "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+      "subtopic_quotas": [
+        {
+          "id": "lattice-basis",
+          "label": "lattice, basis และ unit cell",
+          "target": 12
+        },
+        {
+          "id": "atom-counting",
+          "label": "การนับอนุภาคที่มุม ขอบ หน้า และกลางเซลล์",
+          "target": 12
+        },
+        {
+          "id": "sc-bcc-fcc",
+          "label": "SC, BCC และ FCC",
+          "target": 12
+        },
+        {
+          "id": "radius-edge",
+          "label": "ความสัมพันธ์รัศมีกับความยาวขอบ",
+          "target": 12
+        },
+        {
+          "id": "coordination-holes",
+          "label": "coordination และช่องว่างใน close packing",
+          "target": 12
+        },
+        {
+          "id": "crystal-density",
+          "label": "ความหนาแน่นผลึก",
+          "target": 12
+        },
+        {
+          "id": "miller-indices",
+          "label": "Miller indices และระยะระหว่างระนาบ",
+          "target": 12
+        },
+        {
+          "id": "bragg-law",
+          "label": "กฎของ Bragg",
+          "target": 12
+        },
+        {
+          "id": "powder-indexing",
+          "label": "การ index powder pattern",
+          "target": 12
+        },
+        {
+          "id": "systematic-absence",
+          "label": "systematic absences และคุณภาพข้อมูล",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "ผลึกศาสตร์ Unit Cell และการเลี้ยวเบนรังสีเอกซ์",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กฎของ Bragg": 12,
+          "การนับอนุภาคที่มุม ขอบ หน้า และกลางเซลล์": 12,
+          "การ index powder pattern": 12,
+          "ความสัมพันธ์รัศมีกับความยาวขอบ": 12,
+          "ความหนาแน่นผลึก": 12,
+          "coordination และช่องว่างใน close packing": 12,
+          "lattice, basis และ unit cell": 12,
+          "Miller indices และระยะระหว่างระนาบ": 12,
+          "SC, BCC และ FCC": 12,
+          "systematic absences และคุณภาพข้อมูล": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "atom-counting": 12,
+          "bragg-law": 12,
+          "coordination-holes": 12,
+          "crystal-density": 12,
+          "lattice-basis": 12,
+          "miller-indices": 12,
+          "powder-indexing": 12,
+          "radius-edge": 12,
+          "sc-bcc-fcc": 12,
+          "systematic-absence": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "lattice-basis",
+          "label": "lattice, basis และ unit cell",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "atom-counting",
+          "label": "การนับอนุภาคที่มุม ขอบ หน้า และกลางเซลล์",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "sc-bcc-fcc",
+          "label": "SC, BCC และ FCC",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "radius-edge",
+          "label": "ความสัมพันธ์รัศมีกับความยาวขอบ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "coordination-holes",
+          "label": "coordination และช่องว่างใน close packing",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "crystal-density",
+          "label": "ความหนาแน่นผลึก",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "miller-indices",
+          "label": "Miller indices และระยะระหว่างระนาบ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "bragg-law",
+          "label": "กฎของ Bragg",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "powder-indexing",
+          "label": "การ index powder pattern",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "systematic-absence",
+          "label": "systematic absences และคุณภาพข้อมูล",
+          "target": 12,
+          "actual": 12,
           "remaining": 0
         }
       ],
@@ -1975,6 +3245,260 @@
     },
     {
       "schema_version": 1,
+      "unit_id": "inorganic-nomenclature",
+      "title": "Blueprint คลังโจทย์การเรียกชื่อและเขียนสูตรสารอนินทรีย์",
+      "target_questions": 120,
+      "copyright_policy": "เขียนโจทย์ ตัวเลือก สูตร และเฉลยใหม่ทั้งหมด ใช้กฎการเรียกชื่อมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์หรือหน้าตารางจากเอกสารอ้างอิง",
+      "subtopic_quotas": [
+        {
+          "id": "compound-classification",
+          "label": "จำแนกชนิดสารก่อนเรียกชื่อ",
+          "target": 12
+        },
+        {
+          "id": "fixed-charge-ionic",
+          "label": "สารประกอบไอออนิกประจุคงที่",
+          "target": 12
+        },
+        {
+          "id": "variable-charge-metals",
+          "label": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+          "target": 12
+        },
+        {
+          "id": "polyatomic-ions",
+          "label": "ไอออนหลายอะตอมและตระกูลชื่อ",
+          "target": 12
+        },
+        {
+          "id": "ionic-formula-writing",
+          "label": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+          "target": 12
+        },
+        {
+          "id": "molecular-prefixes",
+          "label": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+          "target": 12
+        },
+        {
+          "id": "binary-acids",
+          "label": "กรดไบนารีและบทบาทของสถานะสาร",
+          "target": 12
+        },
+        {
+          "id": "oxyacids",
+          "label": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+          "target": 12
+        },
+        {
+          "id": "hydroxides-hydrates",
+          "label": "เบส ไฮดรอกไซด์ และไฮเดรต",
+          "target": 12
+        },
+        {
+          "id": "reverse-check-integration",
+          "label": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "การเรียกชื่อและเขียนสูตรสารอนินทรีย์",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กรดไบนารีและบทบาทของสถานะสาร": 12,
+          "กรดออกซีและคู่ -ate/-ic, -ite/-ous": 12,
+          "เขียนสูตรสารประกอบไอออนิกจากชื่อ": 12,
+          "จำแนกชนิดสารก่อนเรียกชื่อ": 12,
+          "เบส ไฮดรอกไซด์ และไฮเดรต": 12,
+          "โลหะหลายเลขออกซิเดชันและเลขโรมัน": 12,
+          "สารประกอบโมเลกุลและคำนำหน้าจำนวน": 12,
+          "สารประกอบไอออนิกประจุคงที่": 12,
+          "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ": 12,
+          "ไอออนหลายอะตอมและตระกูลชื่อ": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "binary-acids": 12,
+          "compound-classification": 12,
+          "fixed-charge-ionic": 12,
+          "hydroxides-hydrates": 12,
+          "ionic-formula-writing": 12,
+          "molecular-prefixes": 12,
+          "oxyacids": 12,
+          "polyatomic-ions": 12,
+          "reverse-check-integration": 12,
+          "variable-charge-metals": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "compound-classification",
+          "label": "จำแนกชนิดสารก่อนเรียกชื่อ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "fixed-charge-ionic",
+          "label": "สารประกอบไอออนิกประจุคงที่",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "variable-charge-metals",
+          "label": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "polyatomic-ions",
+          "label": "ไอออนหลายอะตอมและตระกูลชื่อ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "ionic-formula-writing",
+          "label": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "molecular-prefixes",
+          "label": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "binary-acids",
+          "label": "กรดไบนารีและบทบาทของสถานะสาร",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "oxyacids",
+          "label": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "hydroxides-hydrates",
+          "label": "เบส ไฮดรอกไซด์ และไฮเดรต",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "reverse-check-integration",
+          "label": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
       "unit_id": "kinetics",
       "title": "Blueprint คลังโจทย์อัตราการเกิดปฏิกิริยาเคมี",
       "target_questions": 100,
@@ -2228,6 +3752,514 @@
           "label": "โจทย์สังเคราะห์และการตัดสินใจเชิงจลน์",
           "target": 10,
           "actual": 10,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "main-group-chemistry",
+      "title": "Blueprint คลังโจทย์ปฏิกิริยาของธาตุ Main Group",
+      "target_questions": 120,
+      "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยใหม่ทั้งหมด ใช้แนวโน้มธาตุหมู่หลักมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจากเอกสารอ้างอิง",
+      "subtopic_quotas": [
+        {
+          "id": "main-group-valence-map",
+          "label": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+          "target": 12
+        },
+        {
+          "id": "group1-hydrogen",
+          "label": "ไฮโดรเจนและธาตุหมู่ 1",
+          "target": 12
+        },
+        {
+          "id": "group2-trends",
+          "label": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+          "target": 12
+        },
+        {
+          "id": "groups13-14",
+          "label": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+          "target": 12
+        },
+        {
+          "id": "group15",
+          "label": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+          "target": 12
+        },
+        {
+          "id": "group16",
+          "label": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+          "target": 12
+        },
+        {
+          "id": "group17-halogen",
+          "label": "หมู่ 17 การแทนที่ halide และ disproportionation",
+          "target": 12
+        },
+        {
+          "id": "group18-hydrides",
+          "label": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+          "target": 12
+        },
+        {
+          "id": "oxide-acid-base",
+          "label": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+          "target": 12
+        },
+        {
+          "id": "industrial-integration",
+          "label": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "ปฏิกิริยาของธาตุ Main Group",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "ธาตุหมู่ 2 และเสถียรภาพความร้อน": 12,
+          "แนวโน้มกรด-เบสของออกไซด์ Main Group": 12,
+          "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ": 12,
+          "หมู่ 13-14, amphoteric behavior และ inert pair effect": 12,
+          "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส": 12,
+          "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์": 12,
+          "หมู่ 17 การแทนที่ halide และ disproportionation": 12,
+          "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride": 12,
+          "ไฮโดรเจนและธาตุหมู่ 1": 12,
+          "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "group1-hydrogen": 12,
+          "group2-trends": 12,
+          "group15": 12,
+          "group16": 12,
+          "group17-halogen": 12,
+          "group18-hydrides": 12,
+          "groups13-14": 12,
+          "industrial-integration": 12,
+          "main-group-valence-map": 12,
+          "oxide-acid-base": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "main-group-valence-map",
+          "label": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "group1-hydrogen",
+          "label": "ไฮโดรเจนและธาตุหมู่ 1",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "group2-trends",
+          "label": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "groups13-14",
+          "label": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "group15",
+          "label": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "group16",
+          "label": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "group17-halogen",
+          "label": "หมู่ 17 การแทนที่ halide และ disproportionation",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "group18-hydrides",
+          "label": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "oxide-acid-base",
+          "label": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "industrial-integration",
+          "label": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "matter-classification-properties",
+      "title": "Blueprint คลังโจทย์การจำแนกสสารและสมบัติของสาร",
+      "target_questions": 120,
+      "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+      "subtopic_quotas": [
+        {
+          "id": "system-sample",
+          "label": "ระบบ สิ่งแวดล้อม และตัวอย่าง",
+          "target": 12
+        },
+        {
+          "id": "pure-mixture",
+          "label": "สารบริสุทธิ์และสารผสม",
+          "target": 12
+        },
+        {
+          "id": "element-compound",
+          "label": "ธาตุและสารประกอบ",
+          "target": 12
+        },
+        {
+          "id": "homogeneous-heterogeneous",
+          "label": "สารผสมเนื้อเดียวและเนื้อผสม",
+          "target": 12
+        },
+        {
+          "id": "solution-colloid-suspension",
+          "label": "solution, colloid และ suspension",
+          "target": 12
+        },
+        {
+          "id": "physical-chemical",
+          "label": "สมบัติกายภาพและสมบัติเคมี",
+          "target": 12
+        },
+        {
+          "id": "extensive-intensive",
+          "label": "สมบัติ extensive และ intensive",
+          "target": 12
+        },
+        {
+          "id": "separation",
+          "label": "การเลือกวิธีแยกสาร",
+          "target": 12
+        },
+        {
+          "id": "phase-component",
+          "label": "phase และ component",
+          "target": 12
+        },
+        {
+          "id": "density-evidence",
+          "label": "ความหนาแน่น ความบริสุทธิ์ และหลักฐาน",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "การจำแนกสสารและสมบัติของสาร",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "การเลือกวิธีแยกสาร": 12,
+          "ความหนาแน่น ความบริสุทธิ์ และหลักฐาน": 12,
+          "ธาตุและสารประกอบ": 12,
+          "ระบบ สิ่งแวดล้อม และตัวอย่าง": 12,
+          "สมบัติกายภาพและสมบัติเคมี": 12,
+          "สมบัติ extensive และ intensive": 12,
+          "สารบริสุทธิ์และสารผสม": 12,
+          "สารผสมเนื้อเดียวและเนื้อผสม": 12,
+          "phase และ component": 12,
+          "solution, colloid และ suspension": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "density-evidence": 12,
+          "element-compound": 12,
+          "extensive-intensive": 12,
+          "homogeneous-heterogeneous": 12,
+          "phase-component": 12,
+          "physical-chemical": 12,
+          "pure-mixture": 12,
+          "separation": 12,
+          "solution-colloid-suspension": 12,
+          "system-sample": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "system-sample",
+          "label": "ระบบ สิ่งแวดล้อม และตัวอย่าง",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "pure-mixture",
+          "label": "สารบริสุทธิ์และสารผสม",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "element-compound",
+          "label": "ธาตุและสารประกอบ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "homogeneous-heterogeneous",
+          "label": "สารผสมเนื้อเดียวและเนื้อผสม",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "solution-colloid-suspension",
+          "label": "solution, colloid และ suspension",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "physical-chemical",
+          "label": "สมบัติกายภาพและสมบัติเคมี",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "extensive-intensive",
+          "label": "สมบัติ extensive และ intensive",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "separation",
+          "label": "การเลือกวิธีแยกสาร",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "phase-component",
+          "label": "phase และ component",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "density-evidence",
+          "label": "ความหนาแน่น ความบริสุทธิ์ และหลักฐาน",
+          "target": 12,
+          "actual": 12,
           "remaining": 0
         }
       ],
@@ -3342,6 +5374,514 @@
         {
           "id": "thermo-integration",
           "label": "โจทย์บูรณาการ การทดลอง และเคมีไฟฟ้า",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "transition-metallurgy-band-theory",
+      "title": "Blueprint คลังโจทย์โลหะแทรนซิชัน โลหะวิทยา และทฤษฎีแถบพลังงาน",
+      "target_questions": 120,
+      "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+      "subtopic_quotas": [
+        {
+          "id": "transition-electrons",
+          "label": "การจัดเรียงอิเล็กตรอนและ d count",
+          "target": 12
+        },
+        {
+          "id": "magnetism",
+          "label": "อิเล็กตรอนไม่จับคู่และสมบัติแม่เหล็ก",
+          "target": 12
+        },
+        {
+          "id": "oxidation-states",
+          "label": "เลขออกซิเดชันหลายค่า",
+          "target": 12
+        },
+        {
+          "id": "complex-color",
+          "label": "สีและการดูดกลืนของสารเชิงซ้อน",
+          "target": 12
+        },
+        {
+          "id": "redox-catalysis",
+          "label": "รีดอกซ์และการเร่งปฏิกิริยา",
+          "target": 12
+        },
+        {
+          "id": "ore-concentration",
+          "label": "การแต่งแร่และสมดุลมวล",
+          "target": 12
+        },
+        {
+          "id": "extraction-reduction",
+          "label": "การสกัดและตัวรีดิวซ์",
+          "target": 12
+        },
+        {
+          "id": "electrometallurgy",
+          "label": "electrowinning และ electrorefining",
+          "target": 12
+        },
+        {
+          "id": "alloys-corrosion",
+          "label": "โลหะผสม การกัดกร่อน และ passivation",
+          "target": 12
+        },
+        {
+          "id": "band-theory",
+          "label": "แถบพลังงานและสารกึ่งตัวนำ",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "โลหะแทรนซิชัน โลหะวิทยา และทฤษฎีแถบพลังงาน",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "การจัดเรียงอิเล็กตรอนและ d count": 12,
+          "การแต่งแร่และสมดุลมวล": 12,
+          "การสกัดและตัวรีดิวซ์": 12,
+          "แถบพลังงานและสารกึ่งตัวนำ": 12,
+          "รีดอกซ์และการเร่งปฏิกิริยา": 12,
+          "เลขออกซิเดชันหลายค่า": 12,
+          "โลหะผสม การกัดกร่อน และ passivation": 12,
+          "สีและการดูดกลืนของสารเชิงซ้อน": 12,
+          "อิเล็กตรอนไม่จับคู่และสมบัติแม่เหล็ก": 12,
+          "electrowinning และ electrorefining": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "alloys-corrosion": 12,
+          "band-theory": 12,
+          "complex-color": 12,
+          "electrometallurgy": 12,
+          "extraction-reduction": 12,
+          "magnetism": 12,
+          "ore-concentration": 12,
+          "oxidation-states": 12,
+          "redox-catalysis": 12,
+          "transition-electrons": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "transition-electrons",
+          "label": "การจัดเรียงอิเล็กตรอนและ d count",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "magnetism",
+          "label": "อิเล็กตรอนไม่จับคู่และสมบัติแม่เหล็ก",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "oxidation-states",
+          "label": "เลขออกซิเดชันหลายค่า",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "complex-color",
+          "label": "สีและการดูดกลืนของสารเชิงซ้อน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "redox-catalysis",
+          "label": "รีดอกซ์และการเร่งปฏิกิริยา",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "ore-concentration",
+          "label": "การแต่งแร่และสมดุลมวล",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "extraction-reduction",
+          "label": "การสกัดและตัวรีดิวซ์",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "electrometallurgy",
+          "label": "electrowinning และ electrorefining",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "alloys-corrosion",
+          "label": "โลหะผสม การกัดกร่อน และ passivation",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "band-theory",
+          "label": "แถบพลังงานและสารกึ่งตัวนำ",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        }
+      ],
+      "self_review_summary": null
+    },
+    {
+      "schema_version": 1,
+      "unit_id": "wave-quantum-blackbody",
+      "title": "Blueprint คลังโจทย์สมบัติของคลื่น ควอนตัม และการแผ่รังสีวัตถุดำ",
+      "target_questions": 120,
+      "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+      "subtopic_quotas": [
+        {
+          "id": "wave-parameters",
+          "label": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+          "target": 12
+        },
+        {
+          "id": "phase-superposition",
+          "label": "เฟส superposition และ interference",
+          "target": 12
+        },
+        {
+          "id": "em-intensity",
+          "label": "คลื่นแม่เหล็กไฟฟ้าและกฎกำลังสองผกผัน",
+          "target": 12
+        },
+        {
+          "id": "standing-quantization",
+          "label": "standing wave และการควอนไทซ์เชิงขอบเขต",
+          "target": 12
+        },
+        {
+          "id": "blackbody-wien",
+          "label": "วัตถุดำและกฎ Wien",
+          "target": 12
+        },
+        {
+          "id": "stefan-boltzmann",
+          "label": "กำลังแผ่รังสีและกฎ Stefan–Boltzmann",
+          "target": 12
+        },
+        {
+          "id": "photon-planck",
+          "label": "พลังงานโฟตอนและสมมติฐาน Planck",
+          "target": 12
+        },
+        {
+          "id": "photoelectric",
+          "label": "photoelectric effect",
+          "target": 12
+        },
+        {
+          "id": "hydrogen-spectrum",
+          "label": "สเปกตรัมเส้นและระดับพลังงานไฮโดรเจน",
+          "target": 12
+        },
+        {
+          "id": "matter-wave",
+          "label": "คลื่นสสารและความไม่แน่นอน",
+          "target": 12
+        }
+      ],
+      "difficulty_quotas": [
+        {
+          "difficulty": 1,
+          "target": 10
+        },
+        {
+          "difficulty": 2,
+          "target": 20
+        },
+        {
+          "difficulty": 3,
+          "target": 30
+        },
+        {
+          "difficulty": 4,
+          "target": 40
+        },
+        {
+          "difficulty": 5,
+          "target": 20
+        }
+      ],
+      "response_type_quotas": [
+        {
+          "response_type": "multiple_choice",
+          "target": 40
+        },
+        {
+          "response_type": "numeric",
+          "target": 40
+        },
+        {
+          "response_type": "short_answer",
+          "target": 20
+        },
+        {
+          "response_type": "written_solution",
+          "target": 20
+        }
+      ],
+      "batch_plan": [
+        {
+          "batch": 1,
+          "range": "001-020",
+          "status": "created"
+        },
+        {
+          "batch": 2,
+          "range": "021-040",
+          "status": "created"
+        },
+        {
+          "batch": 3,
+          "range": "041-060",
+          "status": "created"
+        },
+        {
+          "batch": 4,
+          "range": "061-080",
+          "status": "created"
+        },
+        {
+          "batch": 5,
+          "range": "081-100",
+          "status": "created"
+        },
+        {
+          "batch": 6,
+          "range": "101-120",
+          "status": "created"
+        }
+      ],
+      "unit_title": "สมบัติของคลื่น ควอนตัม และการแผ่รังสีวัตถุดำ",
+      "progress": {
+        "verified_questions": 0,
+        "staged_questions": 120,
+        "pipeline_questions": 120,
+        "remaining_to_target": 0,
+        "pipeline_percent": 100
+      },
+      "actual": {
+        "verified_subtopics": {},
+        "staged_subtopics": {
+          "กำลังแผ่รังสีและกฎ Stefan–Boltzmann": 12,
+          "คลื่นแม่เหล็กไฟฟ้าและกฎกำลังสองผกผัน": 12,
+          "คลื่นสสารและความไม่แน่นอน": 12,
+          "ความยาวคลื่น ความถี่ และอัตราเร็ว": 12,
+          "พลังงานโฟตอนและสมมติฐาน Planck": 12,
+          "เฟส superposition และ interference": 12,
+          "วัตถุดำและกฎ Wien": 12,
+          "สเปกตรัมเส้นและระดับพลังงานไฮโดรเจน": 12,
+          "photoelectric effect": 12,
+          "standing wave และการควอนไทซ์เชิงขอบเขต": 12
+        },
+        "verified_difficulties": {},
+        "staged_difficulties": {
+          "1": 10,
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 20
+        },
+        "verified_response_types": {},
+        "staged_response_types": {
+          "multiple_choice": 40,
+          "numeric": 40,
+          "short_answer": 20,
+          "written_solution": 20
+        },
+        "quota_counts": {
+          "blackbody-wien": 12,
+          "em-intensity": 12,
+          "hydrogen-spectrum": 12,
+          "matter-wave": 12,
+          "phase-superposition": 12,
+          "photoelectric": 12,
+          "photon-planck": 12,
+          "standing-quantization": 12,
+          "stefan-boltzmann": 12,
+          "wave-parameters": 12
+        }
+      },
+      "quota_progress": [
+        {
+          "id": "wave-parameters",
+          "label": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "phase-superposition",
+          "label": "เฟส superposition และ interference",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "em-intensity",
+          "label": "คลื่นแม่เหล็กไฟฟ้าและกฎกำลังสองผกผัน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "standing-quantization",
+          "label": "standing wave และการควอนไทซ์เชิงขอบเขต",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "blackbody-wien",
+          "label": "วัตถุดำและกฎ Wien",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "stefan-boltzmann",
+          "label": "กำลังแผ่รังสีและกฎ Stefan–Boltzmann",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "photon-planck",
+          "label": "พลังงานโฟตอนและสมมติฐาน Planck",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "photoelectric",
+          "label": "photoelectric effect",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "hydrogen-spectrum",
+          "label": "สเปกตรัมเส้นและระดับพลังงานไฮโดรเจน",
+          "target": 12,
+          "actual": 12,
+          "remaining": 0
+        },
+        {
+          "id": "matter-wave",
+          "label": "คลื่นสสารและความไม่แน่นอน",
           "target": 12,
           "actual": 12,
           "remaining": 0

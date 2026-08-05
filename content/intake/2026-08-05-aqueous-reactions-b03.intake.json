@@ -1,0 +1,786 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-aqueous-reactions-b03",
+    "title": "Aqueous Reactions - Batch 03 ข้อ 041-060",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Aqueous Reactions 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equation, charge, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "AQR-041",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "สำหรับสมการไอออนิกสุทธิที่ดุลแล้ว Ag⁺ + Cl⁻ → AgCl(s) จงหาผลรวมสัมประสิทธิ์จำนวนเต็มน้อยที่สุดของสารทุกชนิด",
+      "explanation": "สัมประสิทธิ์จำนวนเต็มน้อยที่สุดคือ [1, 1, 1] ผลรวมจึงเท่ากับ 1+1+1=3 การตรวจต้องยืนยันทั้งจำนวนอะตอมและประจุรวมสองข้างก่อนรวมเลข",
+      "misconception": "รวมเฉพาะสัมประสิทธิ์ทางซ้าย หรือเติม spectator ions กลับเข้าไปในสมการไอออนิกสุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "coefficient_sum",
+        "coefficients": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "AQR-042",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "สำหรับสมการไอออนิกสุทธิที่ดุลแล้ว Ba²⁺ + SO₄²⁻ → BaSO₄(s) จงหาผลรวมสัมประสิทธิ์จำนวนเต็มน้อยที่สุดของสารทุกชนิด",
+      "explanation": "สัมประสิทธิ์จำนวนเต็มน้อยที่สุดคือ [1, 1, 1] ผลรวมจึงเท่ากับ 1+1+1=3 การตรวจต้องยืนยันทั้งจำนวนอะตอมและประจุรวมสองข้างก่อนรวมเลข",
+      "misconception": "รวมเฉพาะสัมประสิทธิ์ทางซ้าย หรือเติม spectator ions กลับเข้าไปในสมการไอออนิกสุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "coefficient_sum",
+        "coefficients": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "AQR-043",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "สำหรับสมการไอออนิกสุทธิที่ดุลแล้ว 2H⁺ + CO₃²⁻ → CO₂(g) + H₂O(l) จงหาผลรวมสัมประสิทธิ์จำนวนเต็มน้อยที่สุดของสารทุกชนิด",
+      "explanation": "สัมประสิทธิ์จำนวนเต็มน้อยที่สุดคือ [2, 1, 1, 1] ผลรวมจึงเท่ากับ 2+1+1+1=5 การตรวจต้องยืนยันทั้งจำนวนอะตอมและประจุรวมสองข้างก่อนรวมเลข",
+      "misconception": "รวมเฉพาะสัมประสิทธิ์ทางซ้าย หรือเติม spectator ions กลับเข้าไปในสมการไอออนิกสุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "coefficient_sum",
+        "coefficients": [
+          2,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "AQR-044",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "สำหรับสมการไอออนิกสุทธิที่ดุลแล้ว NH₄⁺ + OH⁻ → NH₃(g) + H₂O(l) จงหาผลรวมสัมประสิทธิ์จำนวนเต็มน้อยที่สุดของสารทุกชนิด",
+      "explanation": "สัมประสิทธิ์จำนวนเต็มน้อยที่สุดคือ [1, 1, 1, 1] ผลรวมจึงเท่ากับ 1+1+1+1=4 การตรวจต้องยืนยันทั้งจำนวนอะตอมและประจุรวมสองข้างก่อนรวมเลข",
+      "misconception": "รวมเฉพาะสัมประสิทธิ์ทางซ้าย หรือเติม spectator ions กลับเข้าไปในสมการไอออนิกสุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "coefficient_sum",
+        "coefficients": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "AQR-045",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียนขั้นแปลง molecular equation เป็น net ionic equation",
+      "explanation": "ดุลสมการโมเลกุล ใส่สถานะ แยก strong electrolyte ที่เป็น aq เขียน complete ionic ตัดชนิดที่เหมือนกันทั้งสูตร สถานะ และสัมประสิทธิ์ แล้วตรวจอะตอมกับประจุ\n\nเกณฑ์ตรวจคำตอบ: ต้องดุลก่อนแตกและตรวจหลังตัด",
+      "misconception": "แตกสมการที่ยังไม่ดุลแล้วตัดไอออน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "ดุลสมการโมเลกุล ใส่สถานะ แยก strong electrolyte ที่เป็น aq เขียน complete ionic ตัดชนิดที่เหมือนกันทั้งสูตร สถานะ และสัมประสิทธิ์ แล้วตรวจอะตอมกับประจุ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-046",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดของแข็งและ weak electrolyte จึงต้องคงสูตร",
+      "explanation": "ของแข็งไม่ได้อยู่เป็นไอออนอิสระในสารละลาย ส่วน weak electrolyte มีโมเลกุลเป็นชนิดหลัก การแยกหมดจะบิดเบือนอนุภาคจริงและอาจตัดแรงขับของปฏิกิริยา\n\nเกณฑ์ตรวจคำตอบ: ต้องอ้าง species จริง",
+      "misconception": "ใช้กฎจากชื่อสารโดยไม่อธิบายอนุภาค",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "ของแข็งไม่ได้อยู่เป็นไอออนอิสระในสารละลาย ส่วน weak electrolyte มีโมเลกุลเป็นชนิดหลัก การแยกหมดจะบิดเบือนอนุภาคจริงและอาจตัดแรงขับของปฏิกิริยา",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-047",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "หา net ionic equation ของ CH₃COOH+NaOH และ Na₂CO₃+HCl",
+      "explanation": "CH₃COOH+OH⁻→CH₃COO⁻+H₂O โดยคงกรดอ่อน; CO₃²⁻+2H⁺→CO₂+H₂O โดย Na⁺/Cl⁻ เป็น spectator ต้องตรวจประจุและอะตอม\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการคง weak acid การตัด spectator และสัมประสิทธิ์ 2H⁺",
+      "misconception": "แยก CH₃COOH เป็น H⁺ ตั้งแต่ต้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "CH₃COOH+OH⁻→CH₃COO⁻+H₂O โดยคงกรดอ่อน; CO₃²⁻+2H⁺→CO₂+H₂O โดย Na⁺/Cl⁻ เป็น spectator ต้องตรวจประจุและอะตอม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-048",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ตรวจและแก้สมการ Fe³⁺+OH⁻→Fe(OH)₃(s)",
+      "explanation": "ต้องใส่ 3 หน้า OH⁻: Fe³⁺+3OH⁻→Fe(OH)₃(s) ด้านซ้ายประจุ +3-3=0 เท่าด้านขวา และมี Fe 1 O 3 H 3 เท่ากัน\n\nเกณฑ์ตรวจคำตอบ: ต้องแสดงทั้ง balance atoms และ charge",
+      "misconception": "ดุลสูตรผลิตภัณฑ์โดยเปลี่ยนเลขใต้สูตรแทนสัมประสิทธิ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "ต้องใส่ 3 หน้า OH⁻: Fe³⁺+3OH⁻→Fe(OH)₃(s) ด้านซ้ายประจุ +3-3=0 เท่าด้านขวา และมี Fe 1 O 3 H 3 เท่ากัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-049",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.3,
+      "stem": "ถ้า Qsp>Ksp จะเกิดอะไร",
+      "explanation": "Qsp สูงกว่าค่าสมดุลแปลว่าไอออนมีมากเกินสำหรับสารละลายอิ่มตัว จึงตกตะกอนจนกลับสู่สมดุล",
+      "misconception": "คิดว่า Ksp เปลี่ยนตามความเข้มข้นเริ่มต้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ตกตะกอนจน Qsp ลดสู่ Ksp",
+        "ละลายของแข็งเพิ่ม",
+        "ไม่เปลี่ยนแปลง",
+        "Ksp เพิ่มตาม Qsp"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "AQR-050",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.6,
+      "stem": "ความเข้มข้นใดใช้สร้าง Qsp หลังผสม",
+      "explanation": "การผสมทำให้เจือจาง ต้องคำนวณ mol ของแต่ละไอออนแล้วหารด้วยปริมาตรรวมก่อนสร้าง ion product",
+      "misconception": "นำ M เดิมคูณกันโดยไม่คิด dilution",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "จากขวดเดิม",
+        "หลังคำนวณ mol และหารปริมาตรรวม",
+        "ความเข้มข้นของตะกอน",
+        "ค่าเฉลี่ยเลขคณิตของสองขวด"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "AQR-051",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.9,
+      "stem": "ถ้า Qsp<Ksp สรุปอย่างไร",
+      "explanation": "ion product ต่ำกว่าค่าอิ่มตัว จึงยังไม่มีแรงขับให้ตกตะกอนจากสารละลายนี้และสามารถละลายของแข็งเพิ่มได้",
+      "misconception": "ตีความ Qsp ต่ำว่าไอออนต้องหายไปเป็นตะกอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ต้องตกตะกอนทั้งหมด",
+        "ระบบอิ่มตัว",
+        "ยังไม่ตกตะกอนและยังละลายเพิ่มได้",
+        "Ksp เป็นศูนย์"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "AQR-052",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.2,
+      "stem": "นิพจน์ Ksp ของ CaF₂ คือข้อใด",
+      "explanation": "CaF₂(s)⇌Ca²⁺+2F⁻ สัมประสิทธิ์เป็นเลขชี้กำลัง จึง Ksp=[Ca²⁺][F⁻]² และไม่ใส่ของแข็งในนิพจน์",
+      "misconception": "ใช้สัมประสิทธิ์ 2 เป็นตัวคูณแทนเลขชี้กำลัง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "[Ca²⁺][F⁻]",
+        "2[Ca²⁺][F⁻]",
+        "[Ca²⁺]²[F⁻]",
+        "[Ca²⁺][F⁻]²"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "AQR-053",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "หลังผสมแล้ว ระบบของ AgCl มีความเข้มข้นไอออน [0.01, 0.02] M และเลขชี้กำลังในนิพจน์ Qsp เป็น [1, 1] จงคำนวณ Qsp",
+      "explanation": "สร้าง ion product จากความเข้มข้นหลังเจือจาง: Qsp=(0.01)^1×(0.02)^1=0.0002 จากนั้นจึงนำไปเทียบ Ksp; Qsp>Ksp ตกตะกอน, เท่ากันอิ่มตัว, และต่ำกว่ายังไม่ตก",
+      "misconception": "ใช้ความเข้มข้นก่อนผสมหรือใช้สัมประสิทธิ์เป็นตัวคูณแทนเลขชี้กำลังในนิพจน์ Qsp",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0002,
+        "unit": "",
+        "tolerance": 8.000000000000001e-7
+      },
+      "verification": {
+        "kind": "ion_product",
+        "concentrations": [
+          0.01,
+          0.02
+        ],
+        "powers": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "AQR-054",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "หลังผสมแล้ว ระบบของ CaF₂ มีความเข้มข้นไอออน [0.004, 0.012] M และเลขชี้กำลังในนิพจน์ Qsp เป็น [1, 2] จงคำนวณ Qsp",
+      "explanation": "สร้าง ion product จากความเข้มข้นหลังเจือจาง: Qsp=(0.004)^1×(0.012)^2=5.76e-7 จากนั้นจึงนำไปเทียบ Ksp; Qsp>Ksp ตกตะกอน, เท่ากันอิ่มตัว, และต่ำกว่ายังไม่ตก",
+      "misconception": "ใช้ความเข้มข้นก่อนผสมหรือใช้สัมประสิทธิ์เป็นตัวคูณแทนเลขชี้กำลังในนิพจน์ Qsp",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 5.76e-7,
+        "unit": "",
+        "tolerance": 2.3040000000000003e-9
+      },
+      "verification": {
+        "kind": "ion_product",
+        "concentrations": [
+          0.004,
+          0.012
+        ],
+        "powers": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "AQR-055",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "หลังผสมแล้ว ระบบของ Ag₂CrO₄ มีความเข้มข้นไอออน [0.006, 0.002] M และเลขชี้กำลังในนิพจน์ Qsp เป็น [2, 1] จงคำนวณ Qsp",
+      "explanation": "สร้าง ion product จากความเข้มข้นหลังเจือจาง: Qsp=(0.006)^2×(0.002)^1=7.2e-8 จากนั้นจึงนำไปเทียบ Ksp; Qsp>Ksp ตกตะกอน, เท่ากันอิ่มตัว, และต่ำกว่ายังไม่ตก",
+      "misconception": "ใช้ความเข้มข้นก่อนผสมหรือใช้สัมประสิทธิ์เป็นตัวคูณแทนเลขชี้กำลังในนิพจน์ Qsp",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 7.2e-8,
+        "unit": "",
+        "tolerance": 2.8800000000000004e-10
+      },
+      "verification": {
+        "kind": "ion_product",
+        "concentrations": [
+          0.006,
+          0.002
+        ],
+        "powers": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "AQR-056",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "หลังผสมแล้ว ระบบของ Al(OH)₃ มีความเข้มข้นไอออน [0.001, 0.003] M และเลขชี้กำลังในนิพจน์ Qsp เป็น [1, 3] จงคำนวณ Qsp",
+      "explanation": "สร้าง ion product จากความเข้มข้นหลังเจือจาง: Qsp=(0.001)^1×(0.003)^3=2.7e-11 จากนั้นจึงนำไปเทียบ Ksp; Qsp>Ksp ตกตะกอน, เท่ากันอิ่มตัว, และต่ำกว่ายังไม่ตก",
+      "misconception": "ใช้ความเข้มข้นก่อนผสมหรือใช้สัมประสิทธิ์เป็นตัวคูณแทนเลขชี้กำลังในนิพจน์ Qsp",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 2.7e-11,
+        "unit": "",
+        "tolerance": 1e-12
+      },
+      "verification": {
+        "kind": "ion_product",
+        "concentrations": [
+          0.001,
+          0.003
+        ],
+        "powers": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "AQR-057",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "อธิบายความต่าง Qsp กับ Ksp",
+      "explanation": "Ksp เป็นค่าคงที่สมดุลการละลายที่อุณหภูมิหนึ่ง ส่วน Qsp คำนวณจากความเข้มข้น ณ ขณะใดก็ได้ การเปรียบเทียบ Qsp กับ Ksp บอกทิศทางตกหรือละลาย\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก constant จาก current state",
+      "misconception": "เรียก Qsp เป็นค่าคงที่อีกตัวหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "Ksp เป็นค่าคงที่สมดุลการละลายที่อุณหภูมิหนึ่ง ส่วน Qsp คำนวณจากความเข้มข้น ณ ขณะใดก็ได้ การเปรียบเทียบ Qsp กับ Ksp บอกทิศทางตกหรือละลาย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-058",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เขียนขั้นคำนวณ Qsp หลังผสมสารละลาย",
+      "explanation": "หา mol ไอออนจากแต่ละขวด รวมปริมาตร คำนวณความเข้มข้นหลังผสม สร้างนิพจน์ตามสมการละลาย แล้วเทียบ Ksp พร้อมระบุคำตัดสิน\n\nเกณฑ์ตรวจคำตอบ: ต้องมี dilution และ powers",
+      "misconception": "คูณความเข้มข้นจากขวดเดิมทันทีโดยไม่คำนวณการเจือจางหลังรวมปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "หา mol ไอออนจากแต่ละขวด รวมปริมาตร คำนวณความเข้มข้นหลังผสม สร้างนิพจน์ตามสมการละลาย แล้วเทียบ Ksp พร้อมระบุคำตัดสิน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-059",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์การเริ่มตกตะกอนของ CaF₂ เมื่อผสม Ca²⁺ กับ F⁻",
+      "explanation": "คำนวณ [Ca²⁺] และ [F⁻] หลังผสม สร้าง Qsp=[Ca²⁺][F⁻]² เทียบ Ksp หากมากกว่าตก เท่ากันอิ่มตัว ต่ำกว่ายังไม่ตก ต้องไม่ใส่ CaF₂(s) ใน expression\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน dilution, expression, comparison และ conclusion",
+      "misconception": "ใช้ [F⁻] กำลังหนึ่งและทำให้ Qsp ต่ำกว่าค่าที่ถูกต้องหลายเท่า",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "คำนวณ [Ca²⁺] และ [F⁻] หลังผสม สร้าง Qsp=[Ca²⁺][F⁻]² เทียบ Ksp หากมากกว่าตก เท่ากันอิ่มตัว ต่ำกว่ายังไม่ตก ต้องไม่ใส่ CaF₂(s) ใน expression",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-060",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "precipitation-qsp",
+      "subtopic": "การทำนายตะกอนด้วย Qsp และ Ksp",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายเหตุใดการตกตะกอนหลัง Qsp>Ksp ไม่ได้หมายความว่าไอออนหายหมด",
+      "explanation": "ตะกอนเกิดจนสารละลายกลับสู่อิ่มตัวที่ Qsp=Ksp จึงยังมีไอออนเหลือตามสมดุล ปริมาณตะกอนหาได้จาก mass balance ร่วมกับ Ksp ไม่ใช่สมมติ complete removal เสมอ\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าวถึง equilibrium residual ions",
+      "misconception": "ถือว่าสารไม่ละลายมี solubility ศูนย์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "ตะกอนเกิดจนสารละลายกลับสู่อิ่มตัวที่ Qsp=Ksp จึงยังมีไอออนเหลือตามสมดุล ปริมาณตะกอนหาได้จาก mass balance ร่วมกับ Ksp ไม่ใช่สมมติ complete removal เสมอ",
+        "unit": ""
+      }
+    }
+  ]
+}

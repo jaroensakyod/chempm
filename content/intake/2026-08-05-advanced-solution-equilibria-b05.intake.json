@@ -1,0 +1,740 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-advanced-solution-equilibria-b05",
+    "title": "Advanced Solution Equilibria - Batch 05 ข้อ 081-100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Solution Equilibria 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมดุล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักสมดุลสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equilibrium, approximation, free-total, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ASE-081",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "เขียนขั้นหา pH เริ่มตก",
+      "explanation": "เขียน Ksp ของ hydroxide แทน [M]≈initial แก้ [OH] ถอดรากตาม n หา pOH และ pH ด้วย pKw ที่ถูกอุณหภูมิ แล้วตรวจ complexation ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องครบ algebra-log-condition",
+      "misconception": "ใช้ pH จาก Ksp โดยตรง วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "เขียน Ksp ของ hydroxide แทน [M]≈initial แก้ [OH] ถอดรากตาม n หา pOH และ pH ด้วย pKw ที่ถูกอุณหภูมิ แล้วตรวจ complexation ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-082",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย onset กับ completion pH",
+      "explanation": "onset ใช้ metal ใกล้ initial ส่วน completion criterion ใช้ residual fraction เช่น 0.001 initial จึงต้องการ [OH] สูงกว่าและ pH สูงกว่า ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก concentrations",
+      "misconception": "ใช้ค่า onset เป็นค่าตกหมด วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "onset ใช้ metal ใกล้ initial ส่วน completion criterion ใช้ residual fraction เช่น 0.001 initial จึงต้องการ [OH] สูงกว่าและ pH สูงกว่า ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-083",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ pH onset ของ M(OH)₂ สองชนิด",
+      "explanation": "คำนวณ OHstart=(Ksp/[M])^1/2 ของแต่ละชนิดภายใต้ concentrations จริง แล้วแปลง pH ค่าที่ต่ำกว่าจะตกก่อน แต่ต้องตรวจ completion before second onset ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน formula logs selectivity",
+      "misconception": "เรียง Ksp อย่างเดียว วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "คำนวณ OHstart=(Ksp/[M])^1/2 ของแต่ละชนิดภายใต้ concentrations จริง แล้วแปลง pH ค่าที่ต่ำกว่าจะตกก่อน แต่ต้องตรวจ completion before second onset ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-084",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์ผล ligand ต่อ pH onset",
+      "explanation": "ligand ลด free [M] ด้วย complexation ดังนั้นต้องใช้ free metal ใน Ksp และ onset OH อาจสูงขึ้น คำนวณด้วย conditional/side-reaction coefficient พร้อม mass balance ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก total/free",
+      "misconception": "แทน total metal วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "ligand ลด free [M] ด้วย complexation ดังนั้นต้องใช้ free metal ใน Ksp และ onset OH อาจสูงขึ้น คำนวณด้วย conditional/side-reaction coefficient พร้อม mass balance ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-085",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "นิพจน์ Kf ของ MLp คือข้อใด",
+      "explanation": "formation constant ใช้ product complex หาร reactant free metal และ free ligand ตาม powers ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ total ligand/metal โดยไม่ระบุ approximation วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "[MLp]/([M][L]^p)",
+        "[M][L]/[MLp]",
+        "[MLp]/[M]",
+        "Ksp[L]"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ASE-086",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "Kf สูงมีผลทั่วไปอย่างไร",
+      "explanation": "complex เสถียรดึง free metal ลง แม้ total dissolved metal อาจสูง จึงช่วยละลาย precipitate ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คิดว่า Kf เปลี่ยน Ksp วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "เพิ่ม free metal",
+        "ลด free metalโดยจับเป็น complex",
+        "ทำ Ksp ศูนย์",
+        "ทำ ligand หายจาก mass balance"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ASE-087",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "Ksp ต้องใช้ metal concentration ใด",
+      "explanation": "Ksp expression ถูกนิยามด้วย species อิสระตามสมการละลาย complexed metal ไม่แทนตรง ๆ ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "แทน total metal ใน ion product วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "solid metal",
+        "total analytical metal",
+        "free metal ion",
+        "metal mass"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ASE-088",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "mass balance โลหะอย่างง่ายคือข้อใด",
+      "explanation": "analytical total metal กระจายอยู่ใน free ion และ complexes ทุกชนิด ต้องรวมทุก species ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "นับ complex เพิ่มโดยไม่หัก free วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "Mtotal=Mfree-ML",
+        "Mtotal=Kf",
+        "Mtotal=Ltotal",
+        "Mtotal=Mfree+Σcomplexes"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ASE-089",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.5,
+      "stem": "ระบบ ML มี M_total=0.001 M, Kf=1.00e+5, [L]=0.1 M คงที่ และใช้ M_total=[M](1+Kf[L]^1) จงหา free [M]",
+      "explanation": "side-reaction coefficient α=1+100000(0.1)^1=10000 ดังนั้น [M]_free=0.001/α=9.999e-8 M ค่า Ksp ต้องใช้ free metal ไม่ใช่ total metal ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "แทน M_total ลงใน Ksp โดยไม่หักส่วนที่จับเป็น complex หรือไม่ยกกำลัง ligand วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 9.999e-8,
+        "unit": "mol L^-1",
+        "tolerance": 7.999200079992001e-10
+      },
+      "verification": {
+        "kind": "free_metal_complex",
+        "total_metal": 0.001,
+        "kf": 100000,
+        "ligand": 0.1,
+        "ligand_power": 1
+      }
+    },
+    {
+      "id": "ASE-090",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.5,
+      "stem": "ระบบ ML₂ มี M_total=0.002 M, Kf=5.00e+6, [L]=0.2 M คงที่ และใช้ M_total=[M](1+Kf[L]^2) จงหา free [M]",
+      "explanation": "side-reaction coefficient α=1+5000000(0.2)^2=200000 ดังนั้น [M]_free=0.002/α=1e-8 M ค่า Ksp ต้องใช้ free metal ไม่ใช่ total metal ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "แทน M_total ลงใน Ksp โดยไม่หักส่วนที่จับเป็น complex หรือไม่ยกกำลัง ligand วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 1e-8,
+        "unit": "mol L^-1",
+        "tolerance": 7.999960000199999e-11
+      },
+      "verification": {
+        "kind": "free_metal_complex",
+        "total_metal": 0.002,
+        "kf": 5000000,
+        "ligand": 0.2,
+        "ligand_power": 2
+      }
+    },
+    {
+      "id": "ASE-091",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "ระบบ ML₃ มี M_total=0.0005 M, Kf=2.00e+8, [L]=0.05 M คงที่ และใช้ M_total=[M](1+Kf[L]^3) จงหา free [M]",
+      "explanation": "side-reaction coefficient α=1+200000000(0.05)^3=25000 ดังนั้น [M]_free=0.0005/α=2e-8 M ค่า Ksp ต้องใช้ free metal ไม่ใช่ total metal ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "แทน M_total ลงใน Ksp โดยไม่หักส่วนที่จับเป็น complex หรือไม่ยกกำลัง ligand วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 2e-8,
+        "unit": "mol L^-1",
+        "tolerance": 1.5999360025598972e-10
+      },
+      "verification": {
+        "kind": "free_metal_complex",
+        "total_metal": 0.0005,
+        "kf": 200000000,
+        "ligand": 0.05,
+        "ligand_power": 3
+      }
+    },
+    {
+      "id": "ASE-092",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4.5,
+      "stem": "ระบบ ML₄ มี M_total=0.0015 M, Kf=3.00e+7, [L]=0.1 M คงที่ และใช้ M_total=[M](1+Kf[L]^4) จงหา free [M]",
+      "explanation": "side-reaction coefficient α=1+30000000(0.1)^4=3001 ดังนั้น [M]_free=0.0015/α=4.998e-7 M ค่า Ksp ต้องใช้ free metal ไม่ใช่ total metal ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "แทน M_total ลงใน Ksp โดยไม่หักส่วนที่จับเป็น complex หรือไม่ยกกำลัง ligand วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 4.998e-7,
+        "unit": "mol L^-1",
+        "tolerance": 3.998667110963012e-9
+      },
+      "verification": {
+        "kind": "free_metal_complex",
+        "total_metal": 0.0015,
+        "kf": 30000000,
+        "ligand": 0.1,
+        "ligand_power": 4
+      }
+    },
+    {
+      "id": "ASE-093",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "แยก free metal กับ total metal",
+      "explanation": "free metal คือชนิด Mⁿ⁺ ที่เข้าสู่ Ksp/Kf โดยตรง ส่วน total metal รวม free และ complexes/รูปละลายทั้งหมด เชื่อมด้วย mass balance ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุ equations",
+      "misconception": "ใช้คำสองคำแทนกัน วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "free metal คือชนิด Mⁿ⁺ ที่เข้าสู่ Ksp/Kf โดยตรง ส่วน total metal รวม free และ complexes/รูปละลายทั้งหมด เชื่อมด้วย mass balance ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-094",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย ligand excess approximation",
+      "explanation": "หาก Ltotal มากกว่า metal มากและ binding ไม่กิน ligand เป็นสัดส่วนสำคัญ ใช้ [L]≈Ltotal ได้ แต่ต้องตรวจ ligand depletion หลังคำนวณ ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องมี posterior check",
+      "misconception": "สมมติ ligand คงที่ทุกกรณี วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "หาก Ltotal มากกว่า metal มากและ binding ไม่กิน ligand เป็นสัดส่วนสำคัญ ใช้ [L]≈Ltotal ได้ แต่ต้องตรวจ ligand depletion หลังคำนวณ ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-095",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "สร้าง mass balance สำหรับ M กับ L ที่เกิด ML และ ML₂",
+      "explanation": "Mtot=[M]+[ML]+[ML₂]; Ltot=[L]+[ML]+2[ML₂] พร้อม K1/K2 หรือ cumulative betas แล้วแก้ร่วม charge balance หากจำเป็น ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน coefficients ใน ligand balance",
+      "misconception": "เขียน Ltot=[L]+complex concentrations โดยไม่คูณ 2 วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "Mtot=[M]+[ML]+[ML₂]; Ltot=[L]+[ML]+2[ML₂] พร้อม K1/K2 หรือ cumulative betas แล้วแก้ร่วม charge balance หากจำเป็น ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-096",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "complex-formation-free-total",
+      "subtopic": "การเกิดสารเชิงซ้อนและ free/total metal",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์เหตุใด ligand ช่วยละลาย AgCl",
+      "explanation": "ligand จับ Ag⁺ ลด free [Ag⁺] ใน Ksp ทำให้ dissolution shift right total dissolved Ag เพิ่ม ขณะที่ free Ag ยังคงต่ำ ต้องรวม Ksp กับ Kf และ ligand mass balance ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม thermodynamic cycle",
+      "misconception": "บอก ligand เพิ่ม Ksp วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "ligand จับ Ag⁺ ลด free [Ag⁺] ใน Ksp ทำให้ dissolution shift right total dissolved Ag เพิ่ม ขณะที่ free Ag ยังคงต่ำ ต้องรวม Ksp กับ Kf และ ligand mass balance ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-097",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-kf-conditional",
+      "subtopic": "การรวม Ksp, Kf และ conditional formation constant",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "เมื่อบวกสมการเคมีสองสมการ ค่าคงที่รวมเป็นอย่างไร",
+      "explanation": "ΔG° บวกกันทำให้ lnK บวกและ K คูณกัน จึง Koverall=K1K2 ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "บวกตัวเลข K ตามการบวกสมการ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "คูณ K",
+        "บวก K",
+        "ลบ K",
+        "เฉลี่ย K"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ASE-098",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-kf-conditional",
+      "subtopic": "การรวม Ksp, Kf และ conditional formation constant",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ถ้ากลับสมการ ค่าคงที่เป็นอะไร",
+      "explanation": "การกลับทิศเปลี่ยนเครื่องหมาย ΔG° และทำให้ equilibrium constant เป็น reciprocal ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใส่เครื่องหมายลบให้ K วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "-K",
+        "1/K",
+        "K²",
+        "sqrt K"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ASE-099",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-kf-conditional",
+      "subtopic": "การรวม Ksp, Kf และ conditional formation constant",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "conditional Kf'=αLKf มี αL หมายถึงอะไร",
+      "explanation": "αL บอกสัดส่วน ligand analytical total ที่อยู่ใน protonation state/reactive form จึงขึ้นกับ pH ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ α เป็น fraction metal complexed วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "activity solid",
+        "metal fraction",
+        "fraction ligand total ในรูปจับได้",
+        "ionic strength เท่านั้น"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ASE-100",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-kf-conditional",
+      "subtopic": "การรวม Ksp, Kf และ conditional formation constant",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "Koverall<1 แต่ dissolution อาจเกิดมากเมื่อใด",
+      "explanation": "reaction quotient มี ligand ใน denominator การมี ligand เข้มข้นสูงผลัก net dissolution แม้ standard K ต่ำกว่า 1 ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ตัดสิน extent จาก K อย่างเดียวโดยไม่ดู concentrations วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "Ksp เป็นศูนย์",
+        "ไม่มี ligand",
+        "solid concentration สูง",
+        "ligand activity สูงและถูกยกกำลัง"
+      ],
+      "correct_index": 3
+    }
+  ]
+}

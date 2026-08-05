@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-08-04T10:29:10.174Z",
+  "generated_at": "2026-08-05T07:02:32.317Z",
   "pass": true,
   "scope_locked": true,
   "summary": {
@@ -20,7 +20,7 @@
       "missing": 0
     },
     "mapped_lesson_files": 31,
-    "actionable_gap_groups": 20,
+    "actionable_gap_groups": 16,
     "reference_asset_direct_reuse_allowed": false
   },
   "priority_queue": [

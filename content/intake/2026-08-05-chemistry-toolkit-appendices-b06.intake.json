@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-chemistry-toolkit-appendices-b06",
+    "title": "ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย - Batch 06 ข้อ 101-120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางคำถาม และเฉลยสร้างใหม่สำหรับ CHEM P'M ทั้งหมด ใช้ขอบเขตเคมีมาตรฐานและบทเรียนภายในเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families; independent recomputation of all 40 numeric items; distributions, uniqueness, solution depth, misconceptions, topic mapping, and commercial-rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "TKT-101",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "การนับออร์บิทัลและอิเล็กตรอน — subshell มี l=0 จงหาจำนวนอิเล็กตรอนสูงสุด",
+      "explanation": "วิธีทำ: จำนวน orbitals=2l+1 และความจุ=2(2l+1) จึงได้คำตอบ 2 อิเล็กตรอน จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "orbital_capacity",
+        "l": 0
+      }
+    },
+    {
+      "id": "TKT-102",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "การนับออร์บิทัลและอิเล็กตรอน — subshell มี l=1 จงหาจำนวนอิเล็กตรอนสูงสุด",
+      "explanation": "วิธีทำ: จำนวน orbitals=2l+1 และความจุ=2(2l+1) จึงได้คำตอบ 6 อิเล็กตรอน จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "orbital_capacity",
+        "l": 1
+      }
+    },
+    {
+      "id": "TKT-103",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "การนับออร์บิทัลและอิเล็กตรอน — subshell มี l=2 จงหาจำนวนอิเล็กตรอนสูงสุด",
+      "explanation": "วิธีทำ: จำนวน orbitals=2l+1 และความจุ=2(2l+1) จึงได้คำตอบ 10 อิเล็กตรอน จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 10,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "orbital_capacity",
+        "l": 2
+      }
+    },
+    {
+      "id": "TKT-104",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "การนับออร์บิทัลและอิเล็กตรอน — subshell มี l=3 จงหาจำนวนอิเล็กตรอนสูงสุด",
+      "explanation": "วิธีทำ: จำนวน orbitals=2l+1 และความจุ=2(2l+1) จึงได้คำตอบ 14 อิเล็กตรอน จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 14,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0.07
+      },
+      "verification": {
+        "kind": "orbital_capacity",
+        "l": 3
+      }
+    },
+    {
+      "id": "TKT-105",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “การนับออร์บิทัลและอิเล็กตรอน” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons ขั้นตรวจที่ต้องเขียนให้เห็นคือ ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons ขั้นตรวจที่ต้องเขียนให้เห็นคือ ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-106",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “การนับออร์บิทัลและอิเล็กตรอน” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเริ่มจาก subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons แล้วใช้ขั้น ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเริ่มจาก subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons แล้วใช้ขั้น ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-107",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “การนับออร์บิทัลและอิเล็กตรอน” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-108",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “การนับออร์บิทัลและอิเล็กตรอน” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ การนับออร์บิทัลและอิเล็กตรอน อย่างเจาะจง สาเหตุที่ต้องจับคือ คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals การซ่อมครั้งถัดไปคือเขียน subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons จากความเข้าใจ แล้วทำ ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ การนับออร์บิทัลและอิเล็กตรอน อย่างเจาะจง สาเหตุที่ต้องจับคือ คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals การซ่อมครั้งถัดไปคือเขียน subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons จากความเข้าใจ แล้วทำ ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-109",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "คำอธิบายใดเหมาะใช้ตรวจความเข้าใจ “เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ” มากที่สุด",
+      "explanation": "ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "สัญกรณ์มาตรฐานมีสัมประสิทธิ์ตั้งแต่ 1 ถึงน้อยกว่า 10 และต้องติดตามเลขชี้กำลังเมื่อคูณหรือหาร",
+        "การจัดรูปสมการต้องทำเหมือนกันทั้งสองข้าง และรากที่ได้ต้องแทนกลับโดยเฉพาะสมการที่ยกกำลังหรือมี log",
+        "ประจุ Q=It พลังงานไฟฟ้า E=QV และความสัมพันธ์คลื่น v=fλ ต้องใช้หน่วย SI ที่สอดคล้อง",
+        "ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "TKT-110",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ก่อนวงคำตอบสุดท้ายของ “เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ” ควรทำข้อใด",
+      "explanation": "คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "แยกตัวแปร ตรวจหน่วยของ slope/intercept แล้วแทนรากย้อนกลับ",
+        "เลือกสมการจากหน่วยของข้อมูลและตรวจขนาดคำตอบ",
+        "คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ",
+        "แยก mantissa กับ exponent และประมาณ order of magnitude ก่อนกดเครื่อง"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "TKT-111",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "การลัดขั้นแบบใดอันตรายที่สุดใน “เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ”",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด” จึงต้องย้อนใช้หลัก ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "นำค่าโวลต์คูณเวลาโดยตรงแล้วเรียกว่า energy",
+        "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด",
+        "เลื่อนจุดทศนิยมแล้วไม่ชดเชยเลขชี้กำลัง",
+        "รับรากทุกค่าโดยไม่ตรวจโดเมนหรือเงื่อนไขทางเคมี"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "TKT-112",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "วิธีใดให้หลักฐานตรวจสอบได้มากกว่าการจำคำตอบใน “เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ”",
+      "explanation": "คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ",
+        "เลือกสมการจากหน่วยของข้อมูลและตรวจขนาดคำตอบ",
+        "แยกตัวแปร ตรวจหน่วยของ slope/intercept แล้วแทนรากย้อนกลับ",
+        "แยก mantissa กับ exponent และประมาณ order of magnitude ก่อนกดเครื่อง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TKT-113",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ — สมการ 1x²+(-5)x+(4)=0 จงหารากบวกแล้วแทนกลับเพื่อตรวจ",
+      "explanation": "วิธีทำ: x=[−b+√(b²−4ac)]/(2a) แล้วแทนใน ax²+bx+c จึงได้คำตอบ 4  จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0.02
+      },
+      "verification": {
+        "kind": "quadratic_check",
+        "a": 1,
+        "b": -5,
+        "c": 4
+      }
+    },
+    {
+      "id": "TKT-114",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ — สมการ 1x²+(-6)x+(5)=0 จงหารากบวกแล้วแทนกลับเพื่อตรวจ",
+      "explanation": "วิธีทำ: x=[−b+√(b²−4ac)]/(2a) แล้วแทนใน ax²+bx+c จึงได้คำตอบ 5  จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0.025
+      },
+      "verification": {
+        "kind": "quadratic_check",
+        "a": 1,
+        "b": -6,
+        "c": 5
+      }
+    },
+    {
+      "id": "TKT-115",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ — สมการ 1x²+(-7)x+(6)=0 จงหารากบวกแล้วแทนกลับเพื่อตรวจ",
+      "explanation": "วิธีทำ: x=[−b+√(b²−4ac)]/(2a) แล้วแทนใน ax²+bx+c จึงได้คำตอบ 6  จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "",
+        "tolerance": 0.03
+      },
+      "verification": {
+        "kind": "quadratic_check",
+        "a": 1,
+        "b": -7,
+        "c": 6
+      }
+    },
+    {
+      "id": "TKT-116",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ — สมการ 1x²+(-8)x+(7)=0 จงหารากบวกแล้วแทนกลับเพื่อตรวจ",
+      "explanation": "วิธีทำ: x=[−b+√(b²−4ac)]/(2a) แล้วแทนใน ax²+bx+c จึงได้คำตอบ 7  จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 7,
+        "unit": "",
+        "tolerance": 0.035
+      },
+      "verification": {
+        "kind": "quadratic_check",
+        "a": 1,
+        "b": -8,
+        "c": 7
+      }
+    },
+    {
+      "id": "TKT-117",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง ขั้นตรวจที่ต้องเขียนให้เห็นคือ คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง ขั้นตรวจที่ต้องเขียนให้เห็นคือ คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-118",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเริ่มจาก ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง แล้วใช้ขั้น คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเริ่มจาก ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง แล้วใช้ขั้น คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-119",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-120",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "calculator-check",
+      "subtopic": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ อย่างเจาะจง สาเหตุที่ต้องจับคือ เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด การซ่อมครั้งถัดไปคือเขียน ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง จากความเข้าใจ แล้วทำ คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ อย่างเจาะจง สาเหตุที่ต้องจับคือ เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด การซ่อมครั้งถัดไปคือเขียน ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง จากความเข้าใจ แล้วทำ คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    }
+  ]
+}

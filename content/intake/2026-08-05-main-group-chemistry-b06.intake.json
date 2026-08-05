@@ -1,0 +1,752 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-main-group-chemistry-b06",
+    "title": "Main Group Chemistry - Batch 06 ข้อ 101-120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Main Group Chemistry 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีธาตุหมู่หลักมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + oxidation-state, stoichiometry, trend, condition, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "MGR-101",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "Na₂O จำนวน 0.1 mol ทำปฏิกิริยาสะเทินสมบูรณ์ โดยใช้ H⁺ 2 mol ต่อ oxide 1 mol จงหา mol H⁺",
+      "explanation": "ใช้อัตราส่วนสมการ acid-base 2:1 จึงต้องใช้ 0.1(2)=0.2 mol H⁺ สมบัติ basic/acidic oxide กำหนดชนิดรีเอเจนต์ที่สะเทิน ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ตัดสินกรด-เบสจากตำแหน่งคาบอย่างเดียวแล้วไม่ดุลสมการสะเทิน วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.2,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.1,
+        "limiting_coefficient": 1,
+        "product_coefficient": 2
+      }
+    },
+    {
+      "id": "MGR-102",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "MgO จำนวน 0.08 mol ทำปฏิกิริยาสะเทินสมบูรณ์ โดยใช้ H⁺ 2 mol ต่อ oxide 1 mol จงหา mol H⁺",
+      "explanation": "ใช้อัตราส่วนสมการ acid-base 2:1 จึงต้องใช้ 0.08(2)=0.16 mol H⁺ สมบัติ basic/acidic oxide กำหนดชนิดรีเอเจนต์ที่สะเทิน ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ตัดสินกรด-เบสจากตำแหน่งคาบอย่างเดียวแล้วไม่ดุลสมการสะเทิน วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.16,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.08,
+        "limiting_coefficient": 1,
+        "product_coefficient": 2
+      }
+    },
+    {
+      "id": "MGR-103",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "Al₂O₃ จำนวน 0.025 mol ทำปฏิกิริยาสะเทินสมบูรณ์ โดยใช้ H⁺ 6 mol ต่อ oxide 1 mol จงหา mol H⁺",
+      "explanation": "ใช้อัตราส่วนสมการ acid-base 6:1 จึงต้องใช้ 0.025(6)=0.15 mol H⁺ สมบัติ basic/acidic oxide กำหนดชนิดรีเอเจนต์ที่สะเทิน ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ตัดสินกรด-เบสจากตำแหน่งคาบอย่างเดียวแล้วไม่ดุลสมการสะเทิน วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.15,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.025,
+        "limiting_coefficient": 1,
+        "product_coefficient": 6
+      }
+    },
+    {
+      "id": "MGR-104",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "SO₃ จำนวน 0.06 mol ทำปฏิกิริยาสะเทินสมบูรณ์ โดยใช้ OH⁻ 2 mol ต่อ oxide 1 mol จงหา mol OH⁻",
+      "explanation": "ใช้อัตราส่วนสมการ acid-base 2:1 จึงต้องใช้ 0.06(2)=0.12 mol OH⁻ สมบัติ basic/acidic oxide กำหนดชนิดรีเอเจนต์ที่สะเทิน ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ตัดสินกรด-เบสจากตำแหน่งคาบอย่างเดียวแล้วไม่ดุลสมการสะเทิน วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.12,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.06,
+        "limiting_coefficient": 1,
+        "product_coefficient": 2
+      }
+    },
+    {
+      "id": "MGR-105",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย period3 oxide trend",
+      "explanation": "Na₂O/MgO basic, Al₂O₃ amphoteric, SiO₂ onward increasingly acidic due ionic→covalent bonding and increasing EN/high oxidation states ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี examples/cause",
+      "misconception": "จำ order without explanation วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "Na₂O/MgO basic, Al₂O₃ amphoteric, SiO₂ onward increasingly acidic due ionic→covalent bonding and increasing EN/high oxidation states ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-106",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "เชื่อม oxidation state กับ oxide acidity",
+      "explanation": "for same element higher oxidation state withdraws electron density and often yields more acidic oxide; lower states often basic/amphoteric, with structural exceptions ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี conditional wording",
+      "misconception": "ทำเป็นกฎไม่มีข้อยกเว้น วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "for same element higher oxidation state withdraws electron density and often yields more acidic oxide; lower states often basic/amphoteric, with structural exceptions ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-107",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียน reactions ยืนยัน Al₂O₃ amphoteric",
+      "explanation": "Al₂O₃+6H⁺→2Al³⁺+3H₂O; in base forms aluminate/hydroxo species e.g. Al₂O₃+2OH⁻+3H₂O→2[Al(OH)₄]⁻ ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน balance/species conditions",
+      "misconception": "เขียน AlO2- without context and unbalanced วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "Al₂O₃+6H⁺→2Al³⁺+3H₂O; in base forms aluminate/hydroxo species e.g. Al₂O₃+2OH⁻+3H₂O→2[Al(OH)₄]⁻ ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-108",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ CO₂/SiO₂/SO₃",
+      "explanation": "all acidic oxides but CO₂ molecular gas reacts with water/base; SiO₂ network reacts with base under stronger conditions; SO₃ strong acid anhydride reacts vigorously, structure controls kinetics ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก thermodynamic type/structure/reactivity",
+      "misconception": "เรียก acidic แล้วสมบัติเหมือนกัน วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "all acidic oxides but CO₂ molecular gas reacts with water/base; SiO₂ network reacts with base under stronger conditions; SO₃ strong acid anhydride reacts vigorously, structure controls kinetics ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-109",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "catalyst ใน Haber มีผลใด",
+      "explanation": "catalyst lowers activation barriers both directions and reaches equilibrium faster, not shift equilibrium ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "บอก catalyst shifts right วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "เพิ่มอัตราไป-กลับแต่ไม่เปลี่ยน K",
+        "เพิ่ม K",
+        "เปลี่ยน ΔH",
+        "เพิ่ม equilibrium yield เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "MGR-110",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "chlor-alkali electrolysis ให้ผลิตภัณฑ์หลักใด",
+      "explanation": "brine electrolysis produces Cl₂ at anode, H₂ and OH⁻ at cathode, NaOH solution after separation ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ignore membrane/separation วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "NH₃/SO₃",
+        "Cl₂/H₂/NaOH",
+        "Na metal/O₂ only",
+        "HCl only"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "MGR-111",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "Contact process ผลิตสารกลางใดก่อน H₂SO₄",
+      "explanation": "SO₂ oxidation gives SO₃, then absorption/oleum route produces sulfuric acid ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "สับสน Haber วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "NH₃",
+        "NaHCO₃",
+        "SO₃",
+        "ClO⁻"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "MGR-112",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "Solvay process ใช้ NH₃ อย่างไร",
+      "explanation": "NH₃/CO₂ chemistry creates bicarbonate under conditions and ammonia is regenerated, central to economy ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "นับ NH3 as consumed stoichiometrically without recycle วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "ถูกเผาเป็น N₂ ทั้งหมด",
+        "เป็น final product",
+        "เป็น metal catalyst",
+        "ช่วย precipitate NaHCO₃ และถูก recycle"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "MGR-113",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "Haber: N₂+3H₂→2NH₃; มีสารตั้งต้นอ้างอิง 0.5 mol และสารอื่นส่วนเกิน จงหา theoretical mol NH₃",
+      "explanation": "จากสัมประสิทธิ์ 2/1 ได้ 1 mol NH₃ ค่านี้เป็น theoretical maximum; กระบวนการจริงยังถูกจำกัดด้วย equilibrium, current efficiency, kinetics หรือ recovery ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ผลได้เชิงทฤษฎีเป็นผลได้โรงงานโดยไม่พิจารณา conversion และ separation วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 1,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.5,
+        "limiting_coefficient": 1,
+        "product_coefficient": 2
+      }
+    },
+    {
+      "id": "MGR-114",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "Contact: 2SO₂+O₂→2SO₃; มีสารตั้งต้นอ้างอิง 0.4 mol และสารอื่นส่วนเกิน จงหา theoretical mol SO₃",
+      "explanation": "จากสัมประสิทธิ์ 2/2 ได้ 0.4 mol SO₃ ค่านี้เป็น theoretical maximum; กระบวนการจริงยังถูกจำกัดด้วย equilibrium, current efficiency, kinetics หรือ recovery ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ผลได้เชิงทฤษฎีเป็นผลได้โรงงานโดยไม่พิจารณา conversion และ separation วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.4,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.4,
+        "limiting_coefficient": 2,
+        "product_coefficient": 2
+      }
+    },
+    {
+      "id": "MGR-115",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "chlor-alkali: 2Cl⁻→Cl₂+2e⁻; มีสารตั้งต้นอ้างอิง 0.3 mol และสารอื่นส่วนเกิน จงหา theoretical mol Cl₂",
+      "explanation": "จากสัมประสิทธิ์ 1/2 ได้ 0.15 mol Cl₂ ค่านี้เป็น theoretical maximum; กระบวนการจริงยังถูกจำกัดด้วย equilibrium, current efficiency, kinetics หรือ recovery ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ผลได้เชิงทฤษฎีเป็นผลได้โรงงานโดยไม่พิจารณา conversion และ separation วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.15,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.3,
+        "limiting_coefficient": 2,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-116",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "Solvay precipitation: Na⁺+HCO₃⁻→NaHCO₃(s); มีสารตั้งต้นอ้างอิง 0.2 mol และสารอื่นส่วนเกิน จงหา theoretical mol NaHCO₃",
+      "explanation": "จากสัมประสิทธิ์ 1/1 ได้ 0.2 mol NaHCO₃ ค่านี้เป็น theoretical maximum; กระบวนการจริงยังถูกจำกัดด้วย equilibrium, current efficiency, kinetics หรือ recovery ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ผลได้เชิงทฤษฎีเป็นผลได้โรงงานโดยไม่พิจารณา conversion และ separation วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.2,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.2,
+        "limiting_coefficient": 1,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-117",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "แยก equilibrium, kinetics, separation ในโรงงาน",
+      "explanation": "equilibrium sets maximum composition, kinetics determines approach rate, and separation/removal/recycle changes operating conversion; catalyst affects rate, pressure/T affect equilibrium and energy cost ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องแยกสาม layers",
+      "misconception": "ตอบด้วย Le Chatelier only วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "equilibrium sets maximum composition, kinetics determines approach rate, and separation/removal/recycle changes operating conversion; catalyst affects rate, pressure/T affect equilibrium and energy cost ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-118",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "เขียน atom/electron check chlor-alkali",
+      "explanation": "anode 2Cl⁻→Cl₂+2e⁻; cathode 2H₂O+2e⁻→H₂+2OH⁻; combine with Na⁺ spectator to yield Cl₂,H₂,NaOH and check charge/electrons ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี half-reactions",
+      "misconception": "เขียน Na metal in aqueous brine วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "anode 2Cl⁻→Cl₂+2e⁻; cathode 2H₂O+2e⁻→H₂+2OH⁻; combine with Na⁺ spectator to yield Cl₂,H₂,NaOH and check charge/electrons ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-119",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ Haber กับ Contact",
+      "explanation": "both exothermic equilibria with catalyst/temperature compromise and recycle; Haber reduces gas moles strongly so pressure important, Contact has different stoichiometry/catalyst and SO₃ absorption constraints ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน equilibrium/kinetics/process-specific",
+      "misconception": "กล่าว conditions identical วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "both exothermic equilibria with catalyst/temperature compromise and recycle; Haber reduces gas moles strongly so pressure important, Contact has different stoichiometry/catalyst and SO₃ absorption constraints ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-120",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "industrial-integration",
+      "subtopic": "Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log Main Group",
+      "explanation": "ระบุข้อผิด เช่น oxide product group1, reversed group2 solubility, wrong inert-pair state, halogen displacement, disproportionation; for each write cause and exact repair using trend arrow/electron balance/new practice ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องครบ failed item-cause-action",
+      "misconception": "เขียนเพียงทบทวนบท วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "ระบุข้อผิด เช่น oxide product group1, reversed group2 solubility, wrong inert-pair state, halogen displacement, disproportionation; for each write cause and exact repair using trend arrow/electron balance/new practice ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    }
+  ]
+}

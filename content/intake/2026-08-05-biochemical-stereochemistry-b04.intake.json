@@ -1,0 +1,751 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-biochemical-stereochemistry-b04",
+    "title": "สเตอริโอเคมีของชีวโมเลกุล - Batch 04 ข้อ 061-080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint สเตอริโอเคมีของชีวโมเลกุล 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางคำถาม และเฉลยสร้างใหม่สำหรับ CHEM P'M ทั้งหมด ใช้ขอบเขตเคมีมาตรฐานและบทเรียนภายในเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families; independent recomputation of all 40 numeric items; distributions, uniqueness, solution depth, misconceptions, topic mapping, and commercial-rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "BST-061",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "เมื่อเทียบคำอธิบายสี่แบบ ข้อใดตรงกับ “การปิดวง Haworth และ anomer”",
+      "explanation": "anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้",
+        "กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral",
+        "เส้นแนวนอนใน Fischer projection ชี้ออกจากระนาบหาเรา ส่วนเส้นแนวตั้งชี้ไปด้านหลัง และการหมุน 180° รักษา configuration",
+        "anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "BST-062",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "วิธีใดทำให้คำตอบเรื่อง “การปิดวง Haworth และ anomer” ตรวจย้อนกลับได้",
+      "explanation": "ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S",
+        "จัดอันดับ CIP แล้วกลับผลเมื่อกลุ่มอันดับต่ำสุดชี้ออกมาด้านหน้า",
+        "ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β",
+        "ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "BST-063",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "ข้อสันนิษฐานใดไม่ควรใช้กับ “การปิดวง Haworth และ anomer”",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง” จึงต้องย้อนใช้หลัก anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "หมุน Fischer 90° แล้วถือว่าเป็นโมเลกุลเดิม",
+        "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง",
+        "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้",
+        "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "BST-064",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "หลักฐานใดเชื่อมข้อมูลกับข้อสรุป “การปิดวง Haworth และ anomer” โดยไม่ข้ามขั้น",
+      "explanation": "ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β",
+        "จัดอันดับ CIP แล้วกลับผลเมื่อกลุ่มอันดับต่ำสุดชี้ออกมาด้านหน้า",
+        "วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S",
+        "ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "BST-065",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "การปิดวง Haworth และ anomer — ส่วนผสมมี enantiomer หลัก 60% และรอง 40% จงหา enantiomeric excess",
+      "explanation": "วิธีทำ: ee=|60−40| จึงได้คำตอบ 20 % ee จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 20,
+        "unit": "% ee",
+        "tolerance": 0.1
+      },
+      "verification": {
+        "kind": "ee",
+        "major": 60,
+        "minor": 40
+      }
+    },
+    {
+      "id": "BST-066",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "การปิดวง Haworth และ anomer — ส่วนผสมมี enantiomer หลัก 65% และรอง 35% จงหา enantiomeric excess",
+      "explanation": "วิธีทำ: ee=|65−35| จึงได้คำตอบ 30 % ee จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 30,
+        "unit": "% ee",
+        "tolerance": 0.15
+      },
+      "verification": {
+        "kind": "ee",
+        "major": 65,
+        "minor": 35
+      }
+    },
+    {
+      "id": "BST-067",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "การปิดวง Haworth และ anomer — ส่วนผสมมี enantiomer หลัก 70% และรอง 30% จงหา enantiomeric excess",
+      "explanation": "วิธีทำ: ee=|70−30| จึงได้คำตอบ 40 % ee จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 40,
+        "unit": "% ee",
+        "tolerance": 0.2
+      },
+      "verification": {
+        "kind": "ee",
+        "major": 70,
+        "minor": 30
+      }
+    },
+    {
+      "id": "BST-068",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "การปิดวง Haworth และ anomer — ส่วนผสมมี enantiomer หลัก 75% และรอง 25% จงหา enantiomeric excess",
+      "explanation": "วิธีทำ: ee=|75−25| จึงได้คำตอบ 50 % ee จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 50,
+        "unit": "% ee",
+        "tolerance": 0.25
+      },
+      "verification": {
+        "kind": "ee",
+        "major": 75,
+        "minor": 25
+      }
+    },
+    {
+      "id": "BST-069",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “การปิดวง Haworth และ anomer” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว ขั้นตรวจที่ต้องเขียนให้เห็นคือ ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว ขั้นตรวจที่ต้องเขียนให้เห็นคือ ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-070",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “การปิดวง Haworth และ anomer” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเริ่มจาก anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว แล้วใช้ขั้น ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเริ่มจาก anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว แล้วใช้ขั้น ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-071",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “การปิดวง Haworth และ anomer” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-072",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "anomer-haworth",
+      "subtopic": "การปิดวง Haworth และ anomer",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “การปิดวง Haworth และ anomer” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ การปิดวง Haworth และ anomer อย่างเจาะจง สาเหตุที่ต้องจับคือ จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง การซ่อมครั้งถัดไปคือเขียน anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว จากความเข้าใจ แล้วทำ ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ การปิดวง Haworth และ anomer อย่างเจาะจง สาเหตุที่ต้องจับคือ จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง การซ่อมครั้งถัดไปคือเขียน anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว จากความเข้าใจ แล้วทำ ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-073",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "หลักการใดไม่ทำให้สรุปเกินข้อมูลในหัวข้อ “mutarotation และน้ำตาลรีดิวซ์”",
+      "explanation": "mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล",
+        "D/L กำหนดจาก OH ที่ stereocenter ไกล carbonyl ที่สุดใน Fischer ไม่ใช่เครื่องหมายการหมุนแสง",
+        "mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้",
+        "ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "BST-074",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "หากข้อมูลไม่ครบ ควรหยุดตรวจเงื่อนไขใดของ “mutarotation และน้ำตาลรีดิวซ์” ก่อน",
+      "explanation": "ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "หาคาร์บอนอ้างอิงก่อนดู OH ทางขวาหรือซ้าย",
+        "ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง",
+        "ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n)",
+        "ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "BST-075",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "ถ้าคำตอบผิดเพราะเลือกแบบจำลองผิด สาเหตุน่าจะเป็นข้อใดใน “mutarotation และน้ำตาลรีดิวซ์”",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้” จึงต้องย้อนใช้หลัก mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้",
+        "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน",
+        "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน",
+        "ตีความ D เป็นหมุนแสงขวาและ L เป็นหมุนแสงซ้ายเสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "BST-076",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "ตัวชี้วัดใดช่วยยืนยันแบบจำลองของ “mutarotation และน้ำตาลรีดิวซ์”",
+      "explanation": "ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "หาคาร์บอนอ้างอิงก่อนดู OH ทางขวาหรือซ้าย",
+        "ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ",
+        "ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n)",
+        "ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "BST-077",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "mutarotation และน้ำตาลรีดิวซ์ — โครงสร้างมี anomeric carbon ที่ยังไม่ถูกล็อก 0 ตำแหน่ง จงหาจำนวนตำแหน่งที่เปิดวงได้",
+      "explanation": "วิธีทำ: นับ anomeric hemiacetal/hemiketal ที่เป็นอิสระ = 0 จึงได้คำตอบ 0 ตำแหน่ง จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0,
+        "unit": "ตำแหน่ง",
+        "tolerance": 1e-9
+      },
+      "verification": {
+        "kind": "anomer_count",
+        "freeAnomeric": 0
+      }
+    },
+    {
+      "id": "BST-078",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "mutarotation และน้ำตาลรีดิวซ์ — โครงสร้างมี anomeric carbon ที่ยังไม่ถูกล็อก 1 ตำแหน่ง จงหาจำนวนตำแหน่งที่เปิดวงได้",
+      "explanation": "วิธีทำ: นับ anomeric hemiacetal/hemiketal ที่เป็นอิสระ = 1 จึงได้คำตอบ 1 ตำแหน่ง จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 1,
+        "unit": "ตำแหน่ง",
+        "tolerance": 0.005
+      },
+      "verification": {
+        "kind": "anomer_count",
+        "freeAnomeric": 1
+      }
+    },
+    {
+      "id": "BST-079",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "mutarotation และน้ำตาลรีดิวซ์ — โครงสร้างมี anomeric carbon ที่ยังไม่ถูกล็อก 2 ตำแหน่ง จงหาจำนวนตำแหน่งที่เปิดวงได้",
+      "explanation": "วิธีทำ: นับ anomeric hemiacetal/hemiketal ที่เป็นอิสระ = 2 จึงได้คำตอบ 2 ตำแหน่ง จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "ตำแหน่ง",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "anomer_count",
+        "freeAnomeric": 2
+      }
+    },
+    {
+      "id": "BST-080",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "mutarotation และน้ำตาลรีดิวซ์ — โครงสร้างมี anomeric carbon ที่ยังไม่ถูกล็อก 3 ตำแหน่ง จงหาจำนวนตำแหน่งที่เปิดวงได้",
+      "explanation": "วิธีทำ: นับ anomeric hemiacetal/hemiketal ที่เป็นอิสระ = 3 จึงได้คำตอบ 3 ตำแหน่ง จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "ตำแหน่ง",
+        "tolerance": 0.015
+      },
+      "verification": {
+        "kind": "anomer_count",
+        "freeAnomeric": 3
+      }
+    }
+  ]
+}

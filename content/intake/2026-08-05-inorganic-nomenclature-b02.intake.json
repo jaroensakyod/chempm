@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-inorganic-nomenclature-b02",
+    "title": "Inorganic Nomenclature - Batch 02 ข้อ 021-040",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Inorganic Nomenclature 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "โจทย์ สูตร ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้กฎ nomenclature มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์หรือหน้าตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + charge, formula, terminology, uniqueness, distribution, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "NOM-021",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สรุปกฎเรียกชื่อ binary ionic compound ประจุคงที่",
+      "explanation": "เรียกชื่อ cation ก่อน ตามด้วยรากชื่อ monatomic anion ลงท้าย -ide ไม่ใช้ prefix และไม่ใส่เลขโรมันเมื่อ cation มีประจุคงที่ เช่น NaCl sodium chloride ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องครบ order, -ide และข้อห้าม prefix",
+      "misconception": "สลับลำดับ anion-cation วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "เรียกชื่อ cation ก่อน ตามด้วยรากชื่อ monatomic anion ลงท้าย -ide ไม่ใช้ prefix และไม่ใส่เลขโรมันเมื่อ cation มีประจุคงที่ เช่น NaCl sodium chloride ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-022",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เขียนวิธีสร้างสูตรจาก Mg²⁺ และ N³⁻",
+      "explanation": "หา ค.ร.น. ของ 2 กับ 3 เป็น 6 ใช้ Mg สามหน่วยและ N สองหน่วย ได้ Mg₃N₂ แล้วตรวจ +6-6=0 ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องลดอัตราส่วนและตรวจประจุ",
+      "misconception": "เขียน Mg₂N₃ โดยวางดัชนีตามประจุของตัวเอง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "หา ค.ร.น. ของ 2 กับ 3 เป็น 6 ใช้ Mg สามหน่วยและ N สองหน่วย ได้ Mg₃N₂ แล้วตรวจ +6-6=0 ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-023",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "เขียนชื่อและตรวจประจุ Na₂O, Al₂S₃ และ Ca₃N₂",
+      "explanation": "sodium oxide: 2(+1)+(-2)=0; aluminium sulfide: 2(+3)+3(-2)=0; calcium nitride: 3(+2)+2(-3)=0 ทุกชื่อไม่ใช้ prefix/เลขโรมัน ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนชื่อ anion -ide และสมดุลประจุ",
+      "misconception": "อ่านดัชนีเป็น di-/tri- วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "sodium oxide: 2(+1)+(-2)=0; aluminium sulfide: 2(+3)+3(-2)=0; calcium nitride: 3(+2)+2(-3)=0 ทุกชื่อไม่ใช้ prefix/เลขโรมัน ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-024",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "อธิบายวิธีจับข้อผิดในสูตร ionic compound",
+      "explanation": "แยกสูตรเป็นไอออน ระบุประจุ คูณประจุด้วยดัชนี ตรวจผลรวมศูนย์และตรวจ gcd ของดัชนีเป็น 1 หาก polyatomic ต้องรักษากลุ่มและใส่วงเล็บเมื่อมากกว่าหนึ่ง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องมี neutrality และ lowest ratio",
+      "misconception": "ตรวจเพียงว่าจำนวนอะตอมสองชนิดเท่ากัน วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "แยกสูตรเป็นไอออน ระบุประจุ คูณประจุด้วยดัชนี ตรวจผลรวมศูนย์และตรวจ gcd ของดัชนีเป็น 1 หาก polyatomic ต้องรักษากลุ่มและใส่วงเล็บเมื่อมากกว่าหนึ่ง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-025",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2,
+      "stem": "FeCl₂ มีชื่อใด",
+      "explanation": "Cl⁻ สองหน่วยรวม -2 ทำให้ Fe เป็น +2 จึงใช้ Roman numeral II: iron(II) chloride ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ดัชนี Cl=2 เป็น prefix แทนเลขออกซิเดชัน วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "iron(II) chloride",
+        "iron(III) chloride",
+        "iron dichloride",
+        "diiron chloride"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "NOM-026",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "Cu₂O มีชื่อใด",
+      "explanation": "O เป็น -2 จึง Cu สองอะตอมรวม +2 หรือ Cu แต่ละอะตอม +1 ชื่อ copper(I) oxide ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "หารประจุรวมของ O ไม่ครบจำนวน Cu วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "copper(II) oxide",
+        "copper(I) oxide",
+        "dicopper oxide",
+        "copper oxide(I)"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "NOM-027",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "เลขโรมันใน iron(III) nitrate บอกอะไร",
+      "explanation": "Roman numeral ระบุ charge/oxidation state ของ cation โลหะหนึ่งอะตอม ไม่ได้บอกดัชนีโดยตรง สูตรต้องสมดุลกับ nitrate ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ตีความ III เป็น Fe₃ ในสูตร วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "จำนวน Fe",
+        "จำนวน nitrate",
+        "เลขออกซิเดชัน +3 ของ Fe หนึ่งอะตอม",
+        "ประจุรวมของสาร"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "NOM-028",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2,
+      "stem": "สูตรของ iron(III) oxide คือข้อใด",
+      "explanation": "Fe³⁺ กับ O²⁻ ใช้ ค.ร.น. 6 จึง Fe₂O₃ และตรวจ 2(+3)+3(-2)=0 ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "เขียน Fe₃O₂ โดยใส่เลขประจุเป็นดัชนีของตัวเอง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "FeO",
+        "Fe₃O₂",
+        "FeO₃",
+        "Fe₂O₃"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "NOM-029",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 3.5,
+      "stem": "ใน FeCl₂ มีโลหะ 1 อะตอมและแอนไอออน 2 อะตอมที่มีเลขออกซิเดชัน -1 จงหาเลขออกซิเดชันของโลหะหนึ่งอะตอม",
+      "explanation": "ตั้งสมการ 1x+2(-1)=0 จึงได้ x=2 เลขนี้เป็นค่าที่แปลงเป็นเลขโรมันในชื่อโลหะ ไม่ใช่จำนวนอะตอมในสูตร ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นำดัชนีของโลหะไปใช้เป็นเลขโรมันโดยไม่ตั้งสมการผลรวมเลขออกซิเดชัน วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          2
+        ],
+        "other_states": [
+          -1
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-030",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 3.5,
+      "stem": "ใน Fe₂O₃ มีโลหะ 2 อะตอมและแอนไอออน 3 อะตอมที่มีเลขออกซิเดชัน -2 จงหาเลขออกซิเดชันของโลหะหนึ่งอะตอม",
+      "explanation": "ตั้งสมการ 2x+3(-2)=0 จึงได้ x=3 เลขนี้เป็นค่าที่แปลงเป็นเลขโรมันในชื่อโลหะ ไม่ใช่จำนวนอะตอมในสูตร ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นำดัชนีของโลหะไปใช้เป็นเลขโรมันโดยไม่ตั้งสมการผลรวมเลขออกซิเดชัน วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 2,
+        "other_counts": [
+          3
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-031",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "ใน Cu₂O มีโลหะ 2 อะตอมและแอนไอออน 1 อะตอมที่มีเลขออกซิเดชัน -2 จงหาเลขออกซิเดชันของโลหะหนึ่งอะตอม",
+      "explanation": "ตั้งสมการ 2x+1(-2)=0 จึงได้ x=1 เลขนี้เป็นค่าที่แปลงเป็นเลขโรมันในชื่อโลหะ ไม่ใช่จำนวนอะตอมในสูตร ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นำดัชนีของโลหะไปใช้เป็นเลขโรมันโดยไม่ตั้งสมการผลรวมเลขออกซิเดชัน วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 1,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 2,
+        "other_counts": [
+          1
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-032",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "ใน MnO₂ มีโลหะ 1 อะตอมและแอนไอออน 2 อะตอมที่มีเลขออกซิเดชัน -2 จงหาเลขออกซิเดชันของโลหะหนึ่งอะตอม",
+      "explanation": "ตั้งสมการ 1x+2(-2)=0 จึงได้ x=4 เลขนี้เป็นค่าที่แปลงเป็นเลขโรมันในชื่อโลหะ ไม่ใช่จำนวนอะตอมในสูตร ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นำดัชนีของโลหะไปใช้เป็นเลขโรมันโดยไม่ตั้งสมการผลรวมเลขออกซิเดชัน วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          2
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-033",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียนขั้นหาเลขโรมันจากสูตรโลหะหลายประจุ",
+      "explanation": "ใช้ประจุที่ทราบของ anion คูณดัชนี หาผลรวมลบ แล้วหารประจุบวกที่ต้องชดเชยด้วยจำนวนอะตอมโลหะ ค่าต่อโลหะหนึ่งอะตอมจึงแปลงเป็น Roman numeral ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องหารด้วย metal count",
+      "misconception": "ใช้ดัชนีโลหะเป็นเลขโรมัน วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ใช้ประจุที่ทราบของ anion คูณดัชนี หาผลรวมลบ แล้วหารประจุบวกที่ต้องชดเชยด้วยจำนวนอะตอมโลหะ ค่าต่อโลหะหนึ่งอะตอมจึงแปลงเป็น Roman numeral ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-034",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เปรียบเทียบ FeCl₂ กับ FeCl₃",
+      "explanation": "FeCl₂ มี Fe +2 จึง iron(II) chloride ส่วน FeCl₃ มี Fe +3 จึง iron(III) chloride จำนวน chloride ใช้คำนวณ charge แต่ไม่อ่านเป็น dichloride/trichloride ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องได้ charge และชื่อทั้งคู่",
+      "misconception": "ใช้ prefix กับ ionic compound วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "FeCl₂ มี Fe +2 จึง iron(II) chloride ส่วน FeCl₃ มี Fe +3 จึง iron(III) chloride จำนวน chloride ใช้คำนวณ charge แต่ไม่อ่านเป็น dichloride/trichloride ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-035",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "ตั้งชื่อ Fe₂O₃, CuO, Cu₂O และ MnO₂ พร้อมคำนวณ",
+      "explanation": "Fe₂O₃ iron(III) oxide; CuO copper(II) oxide; Cu₂O copper(I) oxide; MnO₂ manganese(IV) oxide โดยตั้งผลรวมเลขออกซิเดชันเป็นศูนย์ทุกสูตร ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนสมการและ Roman numeral",
+      "misconception": "ใช้ oxidation state ของ O เป็น -1 ทุกสูตร วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "Fe₂O₃ iron(III) oxide; CuO copper(II) oxide; Cu₂O copper(I) oxide; MnO₂ manganese(IV) oxide โดยตั้งผลรวมเลขออกซิเดชันเป็นศูนย์ทุกสูตร ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-036",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "variable-charge-metals",
+      "subtopic": "โลหะหลายเลขออกซิเดชันและเลขโรมัน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "อธิบายความต่าง oxidation state กับจำนวนอะตอมในชื่อ Stock system",
+      "explanation": "oxidation state เป็นค่าบัญชีต่ออะตอมโลหะและเขียนด้วย Roman numeral ในวงเล็บ ส่วนจำนวนอะตอมอยู่ในดัชนีสูตร อัตราส่วนสูตรเกิดจาก neutrality จึงไม่สามารถคัดลอก Roman numeral เป็นดัชนีโลหะโดยตรง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องแยกสามแนวคิด: charge, Roman numeral, subscript",
+      "misconception": "คิดว่า iron(III) ต้องเริ่มสูตร Fe₃ เสมอ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "oxidation state เป็นค่าบัญชีต่ออะตอมโลหะและเขียนด้วย Roman numeral ในวงเล็บ ส่วนจำนวนอะตอมอยู่ในดัชนีสูตร อัตราส่วนสูตรเกิดจาก neutrality จึงไม่สามารถคัดลอก Roman numeral เป็นดัชนีโลหะโดยตรง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-037",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2,
+      "stem": "NO₃⁻ มีชื่อใด",
+      "explanation": "NO₃⁻ คือ nitrate ส่วน NO₂⁻ คือ nitrite จำนวน O มากกว่าในคู่เดียวกันใช้ -ate ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "สลับ -ate กับ -ite วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "nitrate",
+        "nitrite",
+        "nitride",
+        "pernitrate"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "NOM-038",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "สูตร sulfate คือข้อใด",
+      "explanation": "sulfate คือ SO₄²⁻ ขณะที่ sulfite คือ SO₃²⁻ ต้องจำทั้งสูตรและประจุเพื่อเขียนเกลือได้ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "จำจำนวน O แต่ลืมประจุ -2 วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "SO₃²⁻",
+        "SO₄²⁻",
+        "S²⁻",
+        "HSO₄⁻"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "NOM-039",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "ไอออนใดต้องใส่วงเล็บเมื่อมีมากกว่าหนึ่งหน่วย",
+      "explanation": "polyatomic ion NO₃⁻ ต้องรักษากลุ่ม เช่น Ca(NO₃)₂ วงเล็บทำให้ดัชนี 2 คูณทั้ง N และ O₃ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "เขียน CaNO₃₂ จนดัชนีคูณเฉพาะ O วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "Cl⁻",
+        "O²⁻",
+        "NO₃⁻",
+        "S²⁻"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "NOM-040",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2,
+      "stem": "Cr₂O₇²⁻ มีชื่อใด",
+      "explanation": "Cr₂O₇²⁻ คือ dichromate ส่วน CrO₄²⁻ คือ chromate ชื่อสะท้อนโครง polyatomic ion ที่ต่างกัน ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "คิดว่า di- ใน dichromate เป็น prefix molecular ปกติที่ตัดออกได้ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "chromate",
+        "perchromate",
+        "chromite",
+        "dichromate"
+      ],
+      "correct_index": 3
+    }
+  ]
+}

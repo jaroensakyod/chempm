@@ -1,0 +1,736 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-main-group-chemistry-b02",
+    "title": "Main Group Chemistry - Batch 02 ข้อ 021-040",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Main Group Chemistry 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีธาตุหมู่หลักมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + oxidation-state, stoichiometry, trend, condition, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "MGR-021",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย oxide/peroxide/superoxide trend ของหมู่1",
+      "explanation": "Li⁺ เล็กเสถียร O²⁻, Na⁺ เสถียร O₂²⁻ และ K/Rb/Cs ใหญ่เสถียร O₂⁻ มากขึ้นจาก lattice/size matching ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม ion size",
+      "misconception": "จำสามรายการแยก วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "Li⁺ เล็กเสถียร O²⁻, Na⁺ เสถียร O₂²⁻ และ K/Rb/Cs ใหญ่เสถียร O₂⁻ มากขึ้นจาก lattice/size matching ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-022",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "แยก H oxidation state +1/-1",
+      "explanation": "H เป็น +1 กับอโลหะที่ EN สูงกว่า และ -1 ใน ionic hydrides ของ electropositive metals ต้องดูคู่พันธะไม่ใช่สูตร H อย่างเดียว ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี examples",
+      "misconception": "ให้ H +1 เสมอ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "H เป็น +1 กับอโลหะที่ EN สูงกว่า และ -1 ใน ionic hydrides ของ electropositive metals ต้องดูคู่พันธะไม่ใช่สูตร H อย่างเดียว ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-023",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "ดุลและวิเคราะห์ Na กับน้ำ",
+      "explanation": "2Na+2H₂O→2NaOH+H₂; Na oxidized 0→+1, H in water reduced +1→0 ปฏิกิริยาคายความร้อนและเร็วขึ้นสำหรับโลหะหนักลงหมู่ ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน equation redox trend",
+      "misconception": "เขียน H₂O₂ product วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "2Na+2H₂O→2NaOH+H₂; Na oxidized 0→+1, H in water reduced +1→0 ปฏิกิริยาคายความร้อนและเร็วขึ้นสำหรับโลหะหนักลงหมู่ ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-024",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ Li, Na, K กับ O₂",
+      "explanation": "Li₂O, Na₂O₂, KO₂ เป็น products เด่นตามลำดับภายใต้เงื่อนไขเหมาะ อธิบายด้วย cation size/polarizing power และ stabilization ของ oxygen anions ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุ conditional nature",
+      "misconception": "กล่าวเป็นกฎไม่มีข้อยกเว้น วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "Li₂O, Na₂O₂, KO₂ เป็น products เด่นตามลำดับภายใต้เงื่อนไขเหมาะ อธิบายด้วย cation size/polarizing power และ stabilization ของ oxygen anions ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-025",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ความว่องไวกับน้ำของหมู่2 โดยทั่วไปเป็นอย่างไรลงหมู่",
+      "explanation": "electron loss ง่ายขึ้นและ hydration/lattice balance เปลี่ยน ทำให้ Ca/Sr/Ba ทำกับน้ำง่ายกว่า Mg/Be ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "คิดว่า Be ทำกับน้ำแรงที่สุดเพราะเล็ก วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "เพิ่มขึ้น",
+        "ลดลง",
+        "คงที่",
+        "เป็นศูนย์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "MGR-026",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "hydroxide solubility ของหมู่2 เปลี่ยนอย่างไรลงหมู่",
+      "explanation": "lattice energy ลดเร็วและ hydroxides โดยทั่วไปละลายมากขึ้นลงหมู่ เช่น Ba(OH)₂ มากกว่า Mg(OH)₂ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "สลับกับ sulfate trend วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "ลดลง",
+        "เพิ่มขึ้น",
+        "คงที่",
+        "ไม่มี hydroxide"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "MGR-027",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "sulfate solubility ของหมู่2 เปลี่ยนอย่างไรลงหมู่",
+      "explanation": "BaSO₄ ละลายน้อยมาก ขณะที่ sulfate ด้านบนละลายมากกว่า แนวโน้มตรงข้าม hydroxide ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "จำลูกศรเดียวให้ทุก anion วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "เพิ่ม",
+        "คงที่",
+        "ลดลง",
+        "เป็นศูนย์ทั้งหมด"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "MGR-028",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "carbonate thermal stability เปลี่ยนอย่างไรลงหมู่",
+      "explanation": "cation ใหญ่ polarizes carbonate น้อยลง จึง carbonate เสถียรต่อความร้อนมากขึ้นลงหมู่ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "คิดว่ามวลมากทำให้สลายง่าย วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "ลดลง",
+        "ไม่มี trend",
+        "สลายที่ห้องทุกตัว",
+        "เพิ่มขึ้น"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "MGR-029",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ปฏิกิริยา CaCO₃→CaO+CO₂ มีสารตั้งต้นหลัก 0.08 mol และสารอื่นส่วนเกิน จงหา mol CO₂",
+      "explanation": "อัตราส่วน CO₂/สารตั้งต้น=1/1 จึงได้ 0.08(1/1)=0.08 mol แนวโน้มความว่องไวหรือเสถียรภาพบอกเงื่อนไข แต่ปริมาณต้องยึดสมการดุล ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้แนวโน้มลงหมู่แทนการคำนวณอัตราส่วนสมการ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.08,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.08,
+        "limiting_coefficient": 1,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-030",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "ปฏิกิริยา MgCO₃→MgO+CO₂ มีสารตั้งต้นหลัก 0.12 mol และสารอื่นส่วนเกิน จงหา mol CO₂",
+      "explanation": "อัตราส่วน CO₂/สารตั้งต้น=1/1 จึงได้ 0.12(1/1)=0.12 mol แนวโน้มความว่องไวหรือเสถียรภาพบอกเงื่อนไข แต่ปริมาณต้องยึดสมการดุล ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้แนวโน้มลงหมู่แทนการคำนวณอัตราส่วนสมการ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.12,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.12,
+        "limiting_coefficient": 1,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-031",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "ปฏิกิริยา Ca+2H₂O→Ca(OH)₂+H₂ มีสารตั้งต้นหลัก 0.05 mol และสารอื่นส่วนเกิน จงหา mol H₂",
+      "explanation": "อัตราส่วน H₂/สารตั้งต้น=1/1 จึงได้ 0.05(1/1)=0.05 mol แนวโน้มความว่องไวหรือเสถียรภาพบอกเงื่อนไข แต่ปริมาณต้องยึดสมการดุล ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้แนวโน้มลงหมู่แทนการคำนวณอัตราส่วนสมการ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.05,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.05,
+        "limiting_coefficient": 1,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-032",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "ปฏิกิริยา Ba+2H₂O→Ba(OH)₂+H₂ มีสารตั้งต้นหลัก 0.035 mol และสารอื่นส่วนเกิน จงหา mol H₂",
+      "explanation": "อัตราส่วน H₂/สารตั้งต้น=1/1 จึงได้ 0.035(1/1)=0.035 mol แนวโน้มความว่องไวหรือเสถียรภาพบอกเงื่อนไข แต่ปริมาณต้องยึดสมการดุล ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้แนวโน้มลงหมู่แทนการคำนวณอัตราส่วนสมการ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.035,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.035,
+        "limiting_coefficient": 1,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-033",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย thermal stability ของ group2 carbonates",
+      "explanation": "cation เล็กมี charge density/polarizing power สูง บิดเบือน CO₃²⁻ มากและสลายเป็น MO+CO₂ ง่ายกว่า เมื่อ cation ใหญ่ลงหมู่ stability เพิ่ม ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องใช้ polarization",
+      "misconception": "จำ decomposition temperature อย่างเดียว วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "cation เล็กมี charge density/polarizing power สูง บิดเบือน CO₃²⁻ มากและสลายเป็น MO+CO₂ ง่ายกว่า เมื่อ cation ใหญ่ลงหมู่ stability เพิ่ม ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-034",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "สร้างคู่ลูกศร hydroxide/sulfate",
+      "explanation": "hydroxide solubility เพิ่มลงหมู่ แต่ sulfate solubility ลดลง ต้องยืนยันด้วย Mg(OH)₂/Ba(OH)₂ และ MgSO₄/BaSO₄ ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี examples",
+      "misconception": "สลับทิศสอง trend วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "hydroxide solubility เพิ่มลงหมู่ แต่ sulfate solubility ลดลง ต้องยืนยันด้วย Mg(OH)₂/Ba(OH)₂ และ MgSO₄/BaSO₄ ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-035",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ Be, Mg, Ca กับน้ำ",
+      "explanation": "Be ถูก passivation/แทบไม่ทำ Mg ช้ากับน้ำเย็นแต่ทำกับ steam Ca ทำกับน้ำให้ Ca(OH)₂+H₂ ง่ายขึ้น อธิบาย IE, oxide film และ lattice/hydration ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน conditions",
+      "misconception": "เรียงจาก radius อย่างเดียว วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "Be ถูก passivation/แทบไม่ทำ Mg ช้ากับน้ำเย็นแต่ทำกับ steam Ca ทำกับน้ำให้ Ca(OH)₂+H₂ ง่ายขึ้น อธิบาย IE, oxide film และ lattice/hydration ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-036",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group2-trends",
+      "subtopic": "ธาตุหมู่ 2 และเสถียรภาพความร้อน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์การทดสอบ sulfate ด้วย Ba²⁺",
+      "explanation": "Ba²⁺+SO₄²⁻→BaSO₄(s) ขาว เพราะ Ksp ต่ำ ต้อง acidify เหมาะสมเพื่อกำจัด carbonate interference และใช้ controls ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี net ionic/interference",
+      "misconception": "สรุป sulfate จากตะกอนขาวอย่างเดียว วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "Ba²⁺+SO₄²⁻→BaSO₄(s) ขาว เพราะ Ksp ต่ำ ต้อง acidify เหมาะสมเพื่อกำจัด carbonate interference และใช้ controls ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-037",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "BF₃ เป็น Lewis acid เพราะอะไร",
+      "explanation": "B มีเพียงหกอิเล็กตรอนรอบตัวในภาพ Lewis และมี orbital รับ electron pair จึงเป็น Lewis acid ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "คิดว่าทุก fluoride เป็น base วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "B ขาด octet และรับคู่ e⁻",
+        "F ไม่มี lone pair",
+        "BF₃ เป็น ionic hydride",
+        "B มี charge -3"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "MGR-038",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "Al(OH)₃ จัดเป็นอะไร",
+      "explanation": "ละลายได้ทั้งในกรดให้ Al³⁺ และในเบสส่วนเกินให้ [Al(OH)₄]⁻ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ reaction กับกรดอย่างเดียวตัดสิน basic วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "acid เท่านั้น",
+        "amphoteric",
+        "base แรงเท่านั้น",
+        "neutral oxide"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "MGR-039",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "สถานะ +2 ของ Pb เสถียรกว่า +4 ลงหมู่เพราะอะไร",
+      "explanation": "คู่ 6s² มีส่วนร่วมในพันธะน้อยลง ทำให้ Pb(II) เสถียรกว่า Pb(IV) หลายสภาวะ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "เลือก +4 เพราะ group14 วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "catenation",
+        "hydrogen bonding",
+        "inert pair effect",
+        "Fajans rule เท่านั้น"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "MGR-040",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "SiO₂ มีโครงสร้างใด",
+      "explanation": "Si-O สร้าง network ทำให้แข็งและ mp สูง ต่างจาก molecular CO₂ เพราะ Si ทำ π overlap ได้ไม่ดี ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "คัดลอกรูปร่าง CO₂ ไป SiO₂ bulk วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "monatomic gas",
+        "ionic lattice simple",
+        "molecular CO₂-like",
+        "giant covalent network"
+      ],
+      "correct_index": 3
+    }
+  ]
+}

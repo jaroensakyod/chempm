@@ -1,0 +1,784 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-main-group-chemistry-b03",
+    "title": "Main Group Chemistry - Batch 03 ข้อ 041-060",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Main Group Chemistry 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีธาตุหมู่หลักมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + oxidation-state, stoichiometry, trend, condition, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "MGR-041",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "จงหาเลขออกซิเดชันของธาตุ Main Group เป้าหมายใน Al₂O₃ โดยข้อมูลอื่นมีจำนวน [3] และเลขออกซิเดชัน [-2]",
+      "explanation": "ตั้งผลรวม 2x+(-6)=0 ได้ x=3 แล้วเชื่อมกับ inert pair effect หรือสมบัติ acid-base ของออกไซด์ตามชนิดธาตุ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "เลือกเลขออกซิเดชันสูงสุดของหมู่เสมอโดยไม่ตั้งสมการจากสูตรจริง วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 2,
+        "other_counts": [
+          3
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "MGR-042",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "จงหาเลขออกซิเดชันของธาตุ Main Group เป้าหมายใน BF₃ โดยข้อมูลอื่นมีจำนวน [3] และเลขออกซิเดชัน [-1]",
+      "explanation": "ตั้งผลรวม 1x+(-3)=0 ได้ x=3 แล้วเชื่อมกับ inert pair effect หรือสมบัติ acid-base ของออกไซด์ตามชนิดธาตุ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "เลือกเลขออกซิเดชันสูงสุดของหมู่เสมอโดยไม่ตั้งสมการจากสูตรจริง วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          3
+        ],
+        "other_states": [
+          -1
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "MGR-043",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "จงหาเลขออกซิเดชันของธาตุ Main Group เป้าหมายใน SnO โดยข้อมูลอื่นมีจำนวน [1] และเลขออกซิเดชัน [-2]",
+      "explanation": "ตั้งผลรวม 1x+(-2)=0 ได้ x=2 แล้วเชื่อมกับ inert pair effect หรือสมบัติ acid-base ของออกไซด์ตามชนิดธาตุ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "เลือกเลขออกซิเดชันสูงสุดของหมู่เสมอโดยไม่ตั้งสมการจากสูตรจริง วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          1
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "MGR-044",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "จงหาเลขออกซิเดชันของธาตุ Main Group เป้าหมายใน PbO₂ โดยข้อมูลอื่นมีจำนวน [2] และเลขออกซิเดชัน [-2]",
+      "explanation": "ตั้งผลรวม 1x+(-4)=0 ได้ x=4 แล้วเชื่อมกับ inert pair effect หรือสมบัติ acid-base ของออกไซด์ตามชนิดธาตุ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "เลือกเลขออกซิเดชันสูงสุดของหมู่เสมอโดยไม่ตั้งสมการจากสูตรจริง วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          2
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "MGR-045",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย amphoteric Al(OH)₃",
+      "explanation": "ในกรด Al(OH)₃+3H⁺→Al³⁺+3H₂O; ในเบส Al(OH)₃+OH⁻→[Al(OH)₄]⁻ จึงทำได้ทั้ง acid/base behavior ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมีสอง equations",
+      "misconception": "บอกละลายสองด้านโดยไม่ระบุ species วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "ในกรด Al(OH)₃+3H⁺→Al³⁺+3H₂O; ในเบส Al(OH)₃+OH⁻→[Al(OH)₄]⁻ จึงทำได้ทั้ง acid/base behavior ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-046",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "เปรียบเทียบ catenation C/Si",
+      "explanation": "C-C strong และ p overlap ดีจึง catenation/multiple bonds สูง ส่วน Si-Si/π overlap อ่อนกว่าและชอบ Si-O network ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องใช้ bond strength/orbital size",
+      "misconception": "บอกเพียง C เล็กกว่า วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "C-C strong และ p overlap ดีจึง catenation/multiple bonds สูง ส่วน Si-Si/π overlap อ่อนกว่าและชอบ Si-O network ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-047",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์ inert pair effect หมู่13/14",
+      "explanation": "Tl(I) เสถียรขึ้นเทียบ Tl(III), Pb(II) เสถียรขึ้นเทียบ Pb(IV) เพราะ ns² inert มากขึ้นจาก relativistic/shielding and bond-energy balance ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน examples and cause",
+      "misconception": "ใช้คำ inert pair โดยไม่บอก pair ไหน วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "Tl(I) เสถียรขึ้นเทียบ Tl(III), Pb(II) เสถียรขึ้นเทียบ Pb(IV) เพราะ ns² inert มากขึ้นจาก relativistic/shielding and bond-energy balance ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-048",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "groups13-14",
+      "subtopic": "หมู่ 13-14, amphoteric behavior และ inert pair effect",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ CO₂ กับ SiO₂",
+      "explanation": "CO₂ molecular linear มี C=O π bonds และเป็น gas; SiO₂ network tetrahedral แข็ง mp สูง ทั้งคู่ acidic oxides แต่ reactivity/structure ต่างจาก orbital overlap ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี structure/property/acid-base",
+      "misconception": "เรียก SiO₂ molecule linear วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "CO₂ molecular linear มี C=O π bonds และเป็น gas; SiO₂ network tetrahedral แข็ง mp สูง ทั้งคู่ acidic oxides แต่ reactivity/structure ต่างจาก orbital overlap ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-049",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "NH₃ เป็น Lewis base เพราะอะไร",
+      "explanation": "lone pair บน N รับ proton หรือบริจาคให้ Lewis acid ได้ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "คิดว่า base ต้องมี OH ในสูตร วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "N มี lone pair บริจาคได้",
+        "H เป็น hydride",
+        "N ไม่มี electron",
+        "NH₃ เป็น ionic"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "MGR-050",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "Haber reaction คือข้อใด",
+      "explanation": "Haber สังเคราะห์ NH₃ จาก N₂/H₂ เป็น exothermic equilibrium ใช้ pressure/catalyst trade-offs ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "สับสนกับ Contact process วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "2SO₂+O₂⇌2SO₃",
+        "N₂+3H₂⇌2NH₃",
+        "2NaCl→2Na+Cl₂",
+        "CaCO₃→CaO+CO₂"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "MGR-051",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "เลขออกซิเดชัน N ใน HNO₃ คืออะไร",
+      "explanation": "(+1)+x+3(-2)=0 จึง x=+5 และ HNO₃ เป็น oxidizing acid หลายสภาวะ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ group number 15 เป็น +3 วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "-3",
+        "+3",
+        "+5",
+        "+7"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "MGR-052",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "ผลิตภัณฑ์ hydrolysis ของ PCl₅ มากด้วยน้ำคืออะไรโดยรวม",
+      "explanation": "hydrolysis สมบูรณ์ให้ phosphoric acid และ HCl โดยต้องดุลน้ำ/คลอรีนตามเงื่อนไข ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "คิดว่า chloride ไม่ hydrolyze วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "PH₃",
+        "P metal",
+        "PCl₃ เท่านั้น",
+        "H₃PO₄ และ HCl"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "MGR-053",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "หาเลขออกซิเดชันของธาตุกลางใน NH₃",
+      "explanation": "ตั้ง 1x+(3)=0 ได้ x=-3 หมู่ 15 พบได้ตั้งแต่ -3 ถึง +5 จึงต้องอ้างสูตรไม่เดาจากหมู่ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้จำนวนอิเล็กตรอนเวเลนซ์เป็นเลขออกซิเดชันโดยตรง วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": -3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          3
+        ],
+        "other_states": [
+          1
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "MGR-054",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "หาเลขออกซิเดชันของธาตุกลางใน HNO₃",
+      "explanation": "ตั้ง 1x+(-5)=0 ได้ x=5 หมู่ 15 พบได้ตั้งแต่ -3 ถึง +5 จึงต้องอ้างสูตรไม่เดาจากหมู่ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้จำนวนอิเล็กตรอนเวเลนซ์เป็นเลขออกซิเดชันโดยตรง วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          1,
+          3
+        ],
+        "other_states": [
+          1,
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "MGR-055",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "ตามสมการ N₂+3H₂→2NH₃ มีสารตั้งต้นหลัก 0.4 mol และอีกสารส่วนเกิน จงหา mol NH₃",
+      "explanation": "ใช้อัตราส่วน NH₃/สารตั้งต้น=2/1 จึงได้ 0.8 mol สมดุลหรือ kinetic yield อาจลดผลจริง แต่ค่าที่ถามเป็น theoretical stoichiometric amount ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้สัมประสิทธิ์เป็นผลบวกหรือไม่แยก theoretical yield จาก equilibrium yield วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.8,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.4,
+        "limiting_coefficient": 1,
+        "product_coefficient": 2
+      }
+    },
+    {
+      "id": "MGR-056",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "ตามสมการ P₄+6Cl₂→4PCl₃ มีสารตั้งต้นหลัก 0.05 mol และอีกสารส่วนเกิน จงหา mol PCl₃",
+      "explanation": "ใช้อัตราส่วน PCl₃/สารตั้งต้น=4/1 จึงได้ 0.2 mol สมดุลหรือ kinetic yield อาจลดผลจริง แต่ค่าที่ถามเป็น theoretical stoichiometric amount ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้สัมประสิทธิ์เป็นผลบวกหรือไม่แยก theoretical yield จาก equilibrium yield วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.2,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.05,
+        "limiting_coefficient": 1,
+        "product_coefficient": 4
+      }
+    },
+    {
+      "id": "MGR-057",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "แยก Brønsted/Lewis basicity ของ NH₃",
+      "explanation": "NH₃ รับ H⁺ เป็น NH₄⁺ จึง Brønsted base และบริจาค lone pair ให้ BF₃/metal จึง Lewis base กลไกเดียวกันใช้คู่ e⁻ แต่คำนิยามต่าง scope ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี equations/examples",
+      "misconception": "บอก base เพราะ pH สูงเท่านั้น วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "NH₃ รับ H⁺ เป็น NH₄⁺ จึง Brønsted base และบริจาค lone pair ให้ BF₃/metal จึง Lewis base กลไกเดียวกันใช้คู่ e⁻ แต่คำนิยามต่าง scope ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-058",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย multiple-bond trend ลงหมู่15",
+      "explanation": "N 2p เล็ก overlap ดีจึง N≡N แข็ง/π bonds เด่น ธาตุหนัก p orbitals ใหญ่ diffuse overlap ด้านข้างแย่ จึง single bonds/catenation forms ต่าง ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องใช้ overlap",
+      "misconception": "บอกเพียง atomic mass วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "N 2p เล็ก overlap ดีจึง N≡N แข็ง/π bonds เด่น ธาตุหนัก p orbitals ใหญ่ diffuse overlap ด้านข้างแย่ จึง single bonds/catenation forms ต่าง ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-059",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์ Haber conditions",
+      "explanation": "high pressure favor fewer gas moles, lower T favors exothermic equilibrium but slows rate, compromise T with Fe catalyst increases rate not K, recycle unreacted gases/remove NH₃ ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน equilibrium/kinetics/separation",
+      "misconception": "บอก catalyst shifts equilibrium วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "high pressure favor fewer gas moles, lower T favors exothermic equilibrium but slows rate, compromise T with Fe catalyst increases rate not K, recycle unreacted gases/remove NH₃ ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-060",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group15",
+      "subtopic": "หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ N/P oxidation states and inert pair",
+      "explanation": "พบ -3,+3,+5 แต่ +3 เสถียรมากขึ้นลงหมู่จาก inert pair; N มี strong multiple bonds และ redox range, P forms PCl3/PCl5/oxoacids with expanded coordination descriptions ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี trend and examples",
+      "misconception": "เลือก +5 เสมอ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "พบ -3,+3,+5 แต่ +3 เสถียรมากขึ้นลงหมู่จาก inert pair; N มี strong multiple bonds และ redox range, P forms PCl3/PCl5/oxoacids with expanded coordination descriptions ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    }
+  ]
+}

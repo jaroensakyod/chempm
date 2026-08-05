@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "pass": true,
+  "summary": {
+    "pdfs": 8,
+    "student_pages": 578,
+    "tutor_pages": 578,
+    "rendered_pages": 1156,
+    "paired_volumes_with_matching_geometry": 4,
+    "near_blank_pages": 0
+  },
+  "reports": [
+    {
+      "volume": 1,
+      "student_tutor_geometry_match": true,
+      "editions": {
+        "Student": {
+          "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-1-Student.pdf",
+          "pages": 160,
+          "bytes": 2120531,
+          "rendered": 160,
+          "empty_text_pages": [],
+          "near_blank_pages": [],
+          "dense_pages": [
+            1
+          ],
+          "outer_edge_pages": [],
+          "ink_ratio_min": 0.01152,
+          "ink_ratio_max": 0.75973,
+          "sample_pages": [
+            1,
+            2,
+            3,
+            19,
+            36,
+            54,
+            72,
+            89,
+            107,
+            125,
+            142,
+            160
+          ],
+          "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-1-student-sample.jpg"
+        },
+        "Tutor": {
+          "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-1-Tutor.pdf",
+          "pages": 160,
+          "bytes": 2184774,
+          "rendered": 160,
+          "empty_text_pages": [],
+          "near_blank_pages": [],
+          "dense_pages": [
+            1
+          ],
+          "outer_edge_pages": [],
+          "ink_ratio_min": 0.01148,
+          "ink_ratio_max": 0.75968,
+          "sample_pages": [
+            1,
+            2,
+            3,
+            19,
+            36,
+            54,
+            72,
+            89,
+            107,
+            125,
+            142,
+            160
+          ],
+          "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-1-tutor-sample.jpg"
+        }
+      }
+    },
+    {
+      "volume": 2,
+      "student_tutor_geometry_match": true,
+      "editions": {
+        "Student": {
+          "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-2-Student.pdf",
+          "pages": 150,
+          "bytes": 1812384,
+          "rendered": 150,
+          "empty_text_pages": [],
+          "near_blank_pages": [],
+          "dense_pages": [
+            1
+          ],
+          "outer_edge_pages": [],
+          "ink_ratio_min": 0.00757,
+          "ink_ratio_max": 0.75977,
+          "sample_pages": [
+            1,
+            2,
+            3,
+            18,
+            34,
+            51,
+            67,
+            84,
+            100,
+            117,
+            133,
+            150
+          ],
+          "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-2-student-sample.jpg"
+        },
+        "Tutor": {
+          "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-2-Tutor.pdf",
+          "pages": 150,
+          "bytes": 1877404,
+          "rendered": 150,
+          "empty_text_pages": [],
+          "near_blank_pages": [],
+          "dense_pages": [
+            1
+          ],
+          "outer_edge_pages": [],
+          "ink_ratio_min": 0.00752,
+          "ink_ratio_max": 0.75972,
+          "sample_pages": [
+            1,
+            2,
+            3,
+            18,
+            34,
+            51,
+            67,
+            84,
+            100,
+            117,
+            133,
+            150
+          ],
+          "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-2-tutor-sample.jpg"
+        }
+      }
+    },
+    {
+      "volume": 3,
+      "student_tutor_geometry_match": true,
+      "editions": {
+        "Student": {
+          "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-3-Student.pdf",
+          "pages": 144,
+          "bytes": 1448341,
+          "rendered": 144,
+          "empty_text_pages": [],
+          "near_blank_pages": [],
+          "dense_pages": [
+            1
+          ],
+          "outer_edge_pages": [],
+          "ink_ratio_min": 0.00981,
+          "ink_ratio_max": 0.75975,
+          "sample_pages": [
+            1,
+            2,
+            3,
+            17,
+            33,
+            49,
+            65,
+            80,
+            96,
+            112,
+            128,
+            144
+          ],
+          "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-3-student-sample.jpg"
+        },
+        "Tutor": {
+          "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-3-Tutor.pdf",
+          "pages": 144,
+          "bytes": 1510308,
+          "rendered": 144,
+          "empty_text_pages": [],
+          "near_blank_pages": [],
+          "dense_pages": [
+            1
+          ],
+          "outer_edge_pages": [],
+          "ink_ratio_min": 0.01152,
+          "ink_ratio_max": 0.75972,
+          "sample_pages": [
+            1,
+            2,
+            3,
+            17,
+            33,
+            49,
+            65,
+            80,
+            96,
+            112,
+            128,
+            144
+          ],
+          "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-3-tutor-sample.jpg"
+        }
+      }
+    },
+    {
+      "volume": 4,
+      "student_tutor_geometry_match": true,
+      "editions": {
+        "Student": {
+          "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-4-Student.pdf",
+          "pages": 124,
+          "bytes": 1232279,
+          "rendered": 124,
+          "empty_text_pages": [],
+          "near_blank_pages": [],
+          "dense_pages": [
+            1
+          ],
+          "outer_edge_pages": [],
+          "ink_ratio_min": 0.00975,
+          "ink_ratio_max": 0.75974,
+          "sample_pages": [
+            1,
+            2,
+            3,
+            15,
+            28,
+            42,
+            56,
+            69,
+            83,
+            97,
+            110,
+            124
+          ],
+          "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-4-student-sample.jpg"
+        },
+        "Tutor": {
+          "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-4-Tutor.pdf",
+          "pages": 124,
+          "bytes": 1288022,
+          "rendered": 124,
+          "empty_text_pages": [],
+          "near_blank_pages": [],
+          "dense_pages": [
+            1
+          ],
+          "outer_edge_pages": [],
+          "ink_ratio_min": 0.00971,
+          "ink_ratio_max": 0.75971,
+          "sample_pages": [
+            1,
+            2,
+            3,
+            15,
+            28,
+            42,
+            56,
+            69,
+            83,
+            97,
+            110,
+            124
+          ],
+          "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-4-tutor-sample.jpg"
+        }
+      }
+    }
+  ],
+  "warnings": [
+    "CHEM-PM-High-School-Chemistry-Vol-1-Student.pdf: unusually dense pages [1]",
+    "CHEM-PM-High-School-Chemistry-Vol-1-Tutor.pdf: unusually dense pages [1]",
+    "CHEM-PM-High-School-Chemistry-Vol-2-Student.pdf: unusually dense pages [1]",
+    "CHEM-PM-High-School-Chemistry-Vol-2-Tutor.pdf: unusually dense pages [1]",
+    "CHEM-PM-High-School-Chemistry-Vol-3-Student.pdf: unusually dense pages [1]",
+    "CHEM-PM-High-School-Chemistry-Vol-3-Tutor.pdf: unusually dense pages [1]",
+    "CHEM-PM-High-School-Chemistry-Vol-4-Student.pdf: unusually dense pages [1]",
+    "CHEM-PM-High-School-Chemistry-Vol-4-Tutor.pdf: unusually dense pages [1]"
+  ],
+  "errors": []
+}

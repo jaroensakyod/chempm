@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "unit_id": "advanced-solution-equilibria",
+  "title": "Blueprint คลังโจทย์สมดุลการละลายและไอออนเชิงซ้อนขั้นสูง",
+  "target_questions": 120,
+  "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด ใช้หลักสมดุลสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจากเอกสารอ้างอิง",
+  "subtopic_quotas": [
+    {"id":"ksp-solubility-meaning","label":"ความหมายของ Ksp และ molar solubility","target":12},
+    {"id":"ksp-s-conversion","label":"การแปลงระหว่าง Ksp กับ molar solubility","target":12},
+    {"id":"common-ion-approximation","label":"ผลไอออนร่วมและการตรวจค่าประมาณ","target":12},
+    {"id":"qsp-precipitation","label":"Qsp และสมดุลหลังตกตะกอน","target":12},
+    {"id":"selective-precipitation","label":"การตกตะกอนแบบเลือกและช่วงแยก","target":12},
+    {"id":"ph-solubility","label":"ผลของ pH ต่อการละลาย","target":12},
+    {"id":"hydroxide-onset-ph","label":"pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์","target":12},
+    {"id":"complex-formation-free-total","label":"การเกิดสารเชิงซ้อนและ free/total metal","target":12},
+    {"id":"ksp-kf-conditional","label":"การรวม Ksp, Kf และ conditional formation constant","target":12},
+    {"id":"amphoteric-multiequilibrium","label":"สมดุล amphoteric และโจทย์หลายสมดุล","target":12}
+  ],
+  "difficulty_quotas": [
+    {"difficulty":1,"target":10},{"difficulty":2,"target":20},{"difficulty":3,"target":30},{"difficulty":4,"target":40},{"difficulty":5,"target":20}
+  ],
+  "response_type_quotas": [
+    {"response_type":"multiple_choice","target":40},{"response_type":"numeric","target":40},{"response_type":"short_answer","target":20},{"response_type":"written_solution","target":20}
+  ],
+  "batch_plan": [
+    {"batch":1,"range":"001-020","status":"created"},{"batch":2,"range":"021-040","status":"created"},{"batch":3,"range":"041-060","status":"created"},{"batch":4,"range":"061-080","status":"created"},{"batch":5,"range":"081-100","status":"created"},{"batch":6,"range":"101-120","status":"created"}
+  ]
+}

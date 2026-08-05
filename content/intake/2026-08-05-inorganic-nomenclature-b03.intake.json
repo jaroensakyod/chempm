@@ -1,0 +1,772 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-inorganic-nomenclature-b03",
+    "title": "Inorganic Nomenclature - Batch 03 ข้อ 041-060",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Inorganic Nomenclature 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "โจทย์ สูตร ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้กฎ nomenclature มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์หรือหน้าตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + charge, formula, terminology, uniqueness, distribution, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "NOM-041",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 3.5,
+      "stem": "ในไอออน NO₃⁻ จงหาเลขออกซิเดชันของ N โดย O=-2 และผลรวมเท่ากับประจุไอออน -1",
+      "explanation": "ตั้งสมการ 1x+(-6)=-1 จึงได้ x=5 การตรวจนี้ช่วยแยกคู่ชื่อ -ate/-ite และยืนยันสูตร แต่เลขออกซิเดชันไม่ใช่ประจุจริงบนอะตอมเสมอ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ตั้งผลรวมเลขออกซิเดชันเป็นศูนย์ทั้งที่ชนิดนี้เป็นไอออนมีประจุ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          3
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": -1
+      }
+    },
+    {
+      "id": "NOM-042",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 3.5,
+      "stem": "ในไอออน NO₂⁻ จงหาเลขออกซิเดชันของ N โดย O=-2 และผลรวมเท่ากับประจุไอออน -1",
+      "explanation": "ตั้งสมการ 1x+(-4)=-1 จึงได้ x=3 การตรวจนี้ช่วยแยกคู่ชื่อ -ate/-ite และยืนยันสูตร แต่เลขออกซิเดชันไม่ใช่ประจุจริงบนอะตอมเสมอ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ตั้งผลรวมเลขออกซิเดชันเป็นศูนย์ทั้งที่ชนิดนี้เป็นไอออนมีประจุ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          2
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": -1
+      }
+    },
+    {
+      "id": "NOM-043",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "ในไอออน SO₄²⁻ จงหาเลขออกซิเดชันของ S โดย O=-2 และผลรวมเท่ากับประจุไอออน -2",
+      "explanation": "ตั้งสมการ 1x+(-8)=-2 จึงได้ x=6 การตรวจนี้ช่วยแยกคู่ชื่อ -ate/-ite และยืนยันสูตร แต่เลขออกซิเดชันไม่ใช่ประจุจริงบนอะตอมเสมอ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ตั้งผลรวมเลขออกซิเดชันเป็นศูนย์ทั้งที่ชนิดนี้เป็นไอออนมีประจุ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          4
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": -2
+      }
+    },
+    {
+      "id": "NOM-044",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "ในไอออน SO₃²⁻ จงหาเลขออกซิเดชันของ S โดย O=-2 และผลรวมเท่ากับประจุไอออน -2",
+      "explanation": "ตั้งสมการ 1x+(-6)=-2 จึงได้ x=4 การตรวจนี้ช่วยแยกคู่ชื่อ -ate/-ite และยืนยันสูตร แต่เลขออกซิเดชันไม่ใช่ประจุจริงบนอะตอมเสมอ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ตั้งผลรวมเลขออกซิเดชันเป็นศูนย์ทั้งที่ชนิดนี้เป็นไอออนมีประจุ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          3
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": -2
+      }
+    },
+    {
+      "id": "NOM-045",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สรุปคู่ nitrate/nitrite และ sulfate/sulfite",
+      "explanation": "nitrate NO₃⁻ มี O มากกว่า nitrite NO₂⁻ หนึ่งตัว; sulfate SO₄²⁻ มี O มากกว่า sulfite SO₃²⁻ หนึ่งตัว โดยประจุของแต่ละคู่คงเดิม ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องให้สูตรและประจุครบ",
+      "misconception": "จำเฉพาะคำลงท้ายโดยไม่รู้สูตร วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "nitrate NO₃⁻ มี O มากกว่า nitrite NO₂⁻ หนึ่งตัว; sulfate SO₄²⁻ มี O มากกว่า sulfite SO₃²⁻ หนึ่งตัว โดยประจุของแต่ละคู่คงเดิม ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-046",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายหน้าที่วงเล็บใน Ca(NO₃)₂",
+      "explanation": "วงเล็บรักษา nitrate เป็นหน่วยไอออนเดียวและดัชนี 2 คูณทั้ง NO₃ ทำให้มี N 2 และ O 6 พร้อมประจุลบรวม -2 สมดุล Ca²⁺ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม atom count กับ charge",
+      "misconception": "ตีความว่ามี O เพียง 3 หรือ 5 วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "วงเล็บรักษา nitrate เป็นหน่วยไอออนเดียวและดัชนี 2 คูณทั้ง NO₃ ทำให้มี N 2 และ O 6 พร้อมประจุลบรวม -2 สมดุล Ca²⁺ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-047",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "สร้างตารางชื่อ-สูตร-ประจุของ polyatomic ions แปดชนิดหลัก",
+      "explanation": "อย่างน้อย NH₄⁺ ammonium, OH⁻ hydroxide, NO₃⁻ nitrate, NO₂⁻ nitrite, SO₄²⁻ sulfate, SO₃²⁻ sulfite, CO₃²⁻ carbonate, PO₄³⁻ phosphate และตรวจทุกประจุ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนสูตร ชื่อ และประจุ ไม่ยอมรับสูตรอย่างเดียว",
+      "misconception": "ละเครื่องหมายประจุจนใช้เขียนสูตรต่อไม่ได้ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "อย่างน้อย NH₄⁺ ammonium, OH⁻ hydroxide, NO₃⁻ nitrate, NO₂⁻ nitrite, SO₄²⁻ sulfate, SO₃²⁻ sulfite, CO₃²⁻ carbonate, PO₄³⁻ phosphate และตรวจทุกประจุ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-048",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "polyatomic-ions",
+      "subtopic": "ไอออนหลายอะตอมและตระกูลชื่อ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "วิเคราะห์ความสัมพันธ์ chromate/dichromate และเงื่อนไขการใช้ชื่อ",
+      "explanation": "CrO₄²⁻ คือ chromate และ Cr₂O₇²⁻ คือ dichromate ทั้งสองมี Cr +6 แต่จำนวน Cr/O และโครงสร้างต่างกัน การเปลี่ยนสมดุลขึ้นกับ pH จึงห้ามใช้ชื่อแทนกัน ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องให้สูตร charge oxidation state และความต่าง",
+      "misconception": "คิดว่า dichromate คือ chromate สองไอออนแยกกัน วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "CrO₄²⁻ คือ chromate และ Cr₂O₇²⁻ คือ dichromate ทั้งสองมี Cr +6 แต่จำนวน Cr/O และโครงสร้างต่างกัน การเปลี่ยนสมดุลขึ้นกับ pH จึงห้ามใช้ชื่อแทนกัน ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-049",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2,
+      "stem": "สูตร aluminium sulfate คือข้อใด",
+      "explanation": "Al³⁺ กับ SO₄²⁻ ต้องใช้ประจุรวม 6 จึง Al₂(SO₄)₃ และวงเล็บ sulfate เพราะมีสามหน่วย ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไขว้ประจุแต่ไม่ใส่วงเล็บ polyatomic ion วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "Al₂(SO₄)₃",
+        "AlSO₄",
+        "Al₃SO₄₂",
+        "Al(SO₄)₂"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "NOM-050",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "สูตร ammonium phosphate คือข้อใด",
+      "explanation": "NH₄⁺ สามหน่วยสมดุล PO₄³⁻ หนึ่งหน่วย จึง (NH₄)₃PO₄ วงเล็บครอบ ammonium ทั้งกลุ่ม ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ดัชนี 3 กับ H อย่างเดียว วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "NH₄PO₄",
+        "(NH₄)₃PO₄",
+        "NH₄(PO₄)₃",
+        "(NH₄PO₄)₃"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "NOM-051",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "หลังไขว้ประจุแล้วต้องทำอะไร",
+      "explanation": "สูตร empirical ionic compound ต้องเป็นอัตราส่วนจำนวนเต็มต่ำสุดและประจุรวมศูนย์ จึงต้องลด gcd และตรวจซ้ำ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "หยุดหลัง criss-cross แม้ดัชนีมีตัวประกอบร่วม วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "เติมประจุในสูตร",
+        "เติม prefix",
+        "ลดดัชนีเป็นอัตราส่วนต่ำสุดและตรวจ neutrality",
+        "สลับ cation ไปท้าย"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "NOM-052",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2,
+      "stem": "สูตร calcium nitrate คือข้อใด",
+      "explanation": "Ca²⁺ ต้องใช้ nitrate -1 สองหน่วย วงเล็บจึงจำเป็น: Ca(NO₃)₂ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "เขียนเลข 2 ต่อท้าย O₃ โดยไม่ครอบทั้ง nitrate วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "CaNO₃",
+        "Ca₂NO₃",
+        "CaNO₃₂",
+        "Ca(NO₃)₂"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "NOM-053",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 3.5,
+      "stem": "เขียนอัตราส่วนอย่างต่ำของไอออนใน aluminium sulfate เมื่อขนาดประจุ cation=3 และ anion=2 แล้วหาผลรวมดัชนีในสูตร",
+      "explanation": "ค.ร.น. ของ 3 กับ 2 คือ 6 จึงต้องใช้ cation 2 หน่วยและ anion 3 หน่วย ผลรวมดัชนี=5 หาก polyatomic ion มีดัชนีมากกว่า 1 ต้องใส่วงเล็บรอบทั้งกลุ่ม ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไขว้ประจุแต่ลืมวงเล็บ polyatomic ion หรือไม่ลดดัชนีให้เป็นอัตราส่วนต่ำที่สุด วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "neutral_formula_index_sum",
+        "cation_charge": 3,
+        "anion_charge": 2
+      }
+    },
+    {
+      "id": "NOM-054",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 3.5,
+      "stem": "เขียนอัตราส่วนอย่างต่ำของไอออนใน ammonium phosphate เมื่อขนาดประจุ cation=1 และ anion=3 แล้วหาผลรวมดัชนีในสูตร",
+      "explanation": "ค.ร.น. ของ 1 กับ 3 คือ 3 จึงต้องใช้ cation 3 หน่วยและ anion 1 หน่วย ผลรวมดัชนี=4 หาก polyatomic ion มีดัชนีมากกว่า 1 ต้องใส่วงเล็บรอบทั้งกลุ่ม ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไขว้ประจุแต่ลืมวงเล็บ polyatomic ion หรือไม่ลดดัชนีให้เป็นอัตราส่วนต่ำที่สุด วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "neutral_formula_index_sum",
+        "cation_charge": 1,
+        "anion_charge": 3
+      }
+    },
+    {
+      "id": "NOM-055",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "เขียนอัตราส่วนอย่างต่ำของไอออนใน calcium nitrate เมื่อขนาดประจุ cation=2 และ anion=1 แล้วหาผลรวมดัชนีในสูตร",
+      "explanation": "ค.ร.น. ของ 2 กับ 1 คือ 2 จึงต้องใช้ cation 1 หน่วยและ anion 2 หน่วย ผลรวมดัชนี=3 หาก polyatomic ion มีดัชนีมากกว่า 1 ต้องใส่วงเล็บรอบทั้งกลุ่ม ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไขว้ประจุแต่ลืมวงเล็บ polyatomic ion หรือไม่ลดดัชนีให้เป็นอัตราส่วนต่ำที่สุด วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "neutral_formula_index_sum",
+        "cation_charge": 2,
+        "anion_charge": 1
+      }
+    },
+    {
+      "id": "NOM-056",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "เขียนอัตราส่วนอย่างต่ำของไอออนใน iron(III) hydroxide เมื่อขนาดประจุ cation=3 และ anion=1 แล้วหาผลรวมดัชนีในสูตร",
+      "explanation": "ค.ร.น. ของ 3 กับ 1 คือ 3 จึงต้องใช้ cation 1 หน่วยและ anion 3 หน่วย ผลรวมดัชนี=4 หาก polyatomic ion มีดัชนีมากกว่า 1 ต้องใส่วงเล็บรอบทั้งกลุ่ม ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไขว้ประจุแต่ลืมวงเล็บ polyatomic ion หรือไม่ลดดัชนีให้เป็นอัตราส่วนต่ำที่สุด วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "neutral_formula_index_sum",
+        "cation_charge": 3,
+        "anion_charge": 1
+      }
+    },
+    {
+      "id": "NOM-057",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียน workflow จากชื่อ ionic compound ไปสูตร",
+      "explanation": "แยกชื่อ cation/anion เขียนสูตรและประจุ หา LCM เพื่อกำหนดจำนวนหน่วย ลดอัตราส่วน ใส่วงเล็บ polyatomic ที่มีดัชนีมากกว่าหนึ่ง และตรวจผลรวมประจุศูนย์ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องมีวงเล็บและ final check",
+      "misconception": "ไขว้เลขโดยไม่รู้สูตรไอออน วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "แยกชื่อ cation/anion เขียนสูตรและประจุ หา LCM เพื่อกำหนดจำนวนหน่วย ลดอัตราส่วน ใส่วงเล็บ polyatomic ที่มีดัชนีมากกว่าหนึ่ง และตรวจผลรวมประจุศูนย์ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-058",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใด Al₂(SO₄)₃ ห้ามเขียน Al₂SO₄₃",
+      "explanation": "ดัชนี 3 ต้องคูณ sulfate ทั้งกลุ่ม ทำให้ S 3 และ O 12 การไม่ใส่วงเล็บทำให้สูตรคลุมเครือหรือเปลี่ยนจำนวนอะตอม และไม่สื่อสาม sulfate ions ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องอธิบาย distribution ของ subscript",
+      "misconception": "คิดว่าวงเล็บเป็นเพียงรูปแบบการพิมพ์ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ดัชนี 3 ต้องคูณ sulfate ทั้งกลุ่ม ทำให้ S 3 และ O 12 การไม่ใส่วงเล็บทำให้สูตรคลุมเครือหรือเปลี่ยนจำนวนอะตอม และไม่สื่อสาม sulfate ions ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-059",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "เขียนสูตร iron(III) hydroxide, copper(II) nitrate และ ammonium carbonate",
+      "explanation": "Fe(OH)₃ จาก Fe³⁺/OH⁻; Cu(NO₃)₂ จาก Cu²⁺/NO₃⁻; (NH₄)₂CO₃ จาก NH₄⁺/CO₃²⁻ ทุกสูตรใช้วงเล็บและประจุรวมศูนย์ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนไอออน charge ratio และ parentheses",
+      "misconception": "ใช้ Roman numeral เป็นดัชนีโลหะ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "Fe(OH)₃ จาก Fe³⁺/OH⁻; Cu(NO₃)₂ จาก Cu²⁺/NO₃⁻; (NH₄)₂CO₃ จาก NH₄⁺/CO₃²⁻ ทุกสูตรใช้วงเล็บและประจุรวมศูนย์ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-060",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "ionic-formula-writing",
+      "subtopic": "เขียนสูตรสารประกอบไอออนิกจากชื่อ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "ตรวจสูตรที่นักเรียนเสนอว่า Ca₂(SO₄)₂",
+      "explanation": "ประจุสมดุลแต่ดัชนี 2:2 ยังไม่ต่ำสุด ต้องหารสองเป็น CaSO₄ วงเล็บไม่จำเป็นเมื่อ sulfate หนึ่งหน่วย สูตร ionic empirical ต้องใช้ whole-number ratio ต่ำสุด ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก neutrality จาก simplest ratio",
+      "misconception": "เห็นประจุศูนย์แล้วถือว่าถูกโดยไม่ลด วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ประจุสมดุลแต่ดัชนี 2:2 ยังไม่ต่ำสุด ต้องหารสองเป็น CaSO₄ วงเล็บไม่จำเป็นเมื่อ sulfate หนึ่งหน่วย สูตร ionic empirical ต้องใช้ whole-number ratio ต่ำสุด ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    }
+  ]
+}

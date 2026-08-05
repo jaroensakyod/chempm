@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "unit_id": "main-group-chemistry",
+  "title": "Blueprint คลังโจทย์ปฏิกิริยาของธาตุ Main Group",
+  "target_questions": 120,
+  "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยใหม่ทั้งหมด ใช้แนวโน้มธาตุหมู่หลักมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจากเอกสารอ้างอิง",
+  "subtopic_quotas": [
+    {"id":"main-group-valence-map","label":"แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ","target":12},
+    {"id":"group1-hydrogen","label":"ไฮโดรเจนและธาตุหมู่ 1","target":12},
+    {"id":"group2-trends","label":"ธาตุหมู่ 2 และเสถียรภาพความร้อน","target":12},
+    {"id":"groups13-14","label":"หมู่ 13-14, amphoteric behavior และ inert pair effect","target":12},
+    {"id":"group15","label":"หมู่ 15 แอมโมเนีย ไนโตรเจน และฟอสฟอรัส","target":12},
+    {"id":"group16","label":"หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์","target":12},
+    {"id":"group17-halogen","label":"หมู่ 17 การแทนที่ halide และ disproportionation","target":12},
+    {"id":"group18-hydrides","label":"หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride","target":12},
+    {"id":"oxide-acid-base","label":"แนวโน้มกรด-เบสของออกไซด์ Main Group","target":12},
+    {"id":"industrial-integration","label":"Haber, Contact, chlor-alkali, Solvay และโจทย์บูรณาการ","target":12}
+  ],
+  "difficulty_quotas": [
+    {"difficulty":1,"target":10},{"difficulty":2,"target":20},{"difficulty":3,"target":30},{"difficulty":4,"target":40},{"difficulty":5,"target":20}
+  ],
+  "response_type_quotas": [
+    {"response_type":"multiple_choice","target":40},{"response_type":"numeric","target":40},{"response_type":"short_answer","target":20},{"response_type":"written_solution","target":20}
+  ],
+  "batch_plan": [
+    {"batch":1,"range":"001-020","status":"created"},{"batch":2,"range":"021-040","status":"created"},{"batch":3,"range":"041-060","status":"created"},{"batch":4,"range":"061-080","status":"created"},{"batch":5,"range":"081-100","status":"created"},{"batch":6,"range":"101-120","status":"created"}
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-inorganic-nomenclature-b06",
+    "title": "Inorganic Nomenclature - Batch 06 ข้อ 101-120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Inorganic Nomenclature 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "โจทย์ สูตร ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้กฎ nomenclature มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์หรือหน้าตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + charge, formula, terminology, uniqueness, distribution, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "NOM-101",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 3.5,
+      "stem": "สาร CuSO₄·5H₂O มีคำลงท้าย pentahydrate จงหาจำนวนโมเลกุลน้ำผลึกต่อหนึ่งหน่วยสูตร",
+      "explanation": "เลขหลังจุดกลางคืออัตราส่วนน้ำผลึกโดยตรง จึงมี 5 H₂O ต่อหนึ่งหน่วยสูตรเกลือ จุดกลางไม่ใช่เครื่องหมายคูณที่ต้องกระจายดัชนีเข้าในสูตรเกลือ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นำจำนวนอะตอม H และ O ในน้ำมารวมแทนจำนวนโมเลกุลน้ำผลึก วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "โมเลกุลน้ำ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 5
+      }
+    },
+    {
+      "id": "NOM-102",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 3.5,
+      "stem": "สาร BaCl₂·2H₂O มีคำลงท้าย dihydrate จงหาจำนวนโมเลกุลน้ำผลึกต่อหนึ่งหน่วยสูตร",
+      "explanation": "เลขหลังจุดกลางคืออัตราส่วนน้ำผลึกโดยตรง จึงมี 2 H₂O ต่อหนึ่งหน่วยสูตรเกลือ จุดกลางไม่ใช่เครื่องหมายคูณที่ต้องกระจายดัชนีเข้าในสูตรเกลือ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นำจำนวนอะตอม H และ O ในน้ำมารวมแทนจำนวนโมเลกุลน้ำผลึก วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "โมเลกุลน้ำ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 2
+      }
+    },
+    {
+      "id": "NOM-103",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "สาร CoCl₂·6H₂O มีคำลงท้าย hexahydrate จงหาจำนวนโมเลกุลน้ำผลึกต่อหนึ่งหน่วยสูตร",
+      "explanation": "เลขหลังจุดกลางคืออัตราส่วนน้ำผลึกโดยตรง จึงมี 6 H₂O ต่อหนึ่งหน่วยสูตรเกลือ จุดกลางไม่ใช่เครื่องหมายคูณที่ต้องกระจายดัชนีเข้าในสูตรเกลือ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นำจำนวนอะตอม H และ O ในน้ำมารวมแทนจำนวนโมเลกุลน้ำผลึก วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "โมเลกุลน้ำ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 6
+      }
+    },
+    {
+      "id": "NOM-104",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "สาร Na₂CO₃·10H₂O มีคำลงท้าย decahydrate จงหาจำนวนโมเลกุลน้ำผลึกต่อหนึ่งหน่วยสูตร",
+      "explanation": "เลขหลังจุดกลางคืออัตราส่วนน้ำผลึกโดยตรง จึงมี 10 H₂O ต่อหนึ่งหน่วยสูตรเกลือ จุดกลางไม่ใช่เครื่องหมายคูณที่ต้องกระจายดัชนีเข้าในสูตรเกลือ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นำจำนวนอะตอม H และ O ในน้ำมารวมแทนจำนวนโมเลกุลน้ำผลึก วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 10,
+        "unit": "โมเลกุลน้ำ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "literal",
+        "value": 10
+      }
+    },
+    {
+      "id": "NOM-105",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียนขั้นตั้งชื่อ metal hydroxide ที่โลหะหลายประจุ",
+      "explanation": "ใช้ OH⁻ แต่ละกลุ่ม -1 คูณดัชนี หาประจุโลหะ แปลงเป็น Roman numeral แล้วเรียก metal(Roman) hydroxide โดยไม่ใช้ prefix ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องรักษา OH เป็นกลุ่ม",
+      "misconception": "ใช้เลขนอกวงเล็บเป็นจำนวน O เท่านั้น วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ใช้ OH⁻ แต่ละกลุ่ม -1 คูณดัชนี หาประจุโลหะ แปลงเป็น Roman numeral แล้วเรียก metal(Roman) hydroxide โดยไม่ใช้ prefix ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-106",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบาย anhydrous salt กับ hydrate",
+      "explanation": "hydrate มีน้ำผลึก nH₂O ในอัตราส่วนคงที่และชื่อ prefix+hydrate ส่วน anhydrous salt ไม่มีน้ำผลึก การให้ความร้อนอาจลดมวลจากน้ำแต่ไม่ควรนับเป็น OH ในเกลือ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก water of crystallization จาก hydroxide",
+      "misconception": "คิดว่าน้ำผลึกเป็นน้ำที่เกาะผิวแบบไม่กำหนด วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "hydrate มีน้ำผลึก nH₂O ในอัตราส่วนคงที่และชื่อ prefix+hydrate ส่วน anhydrous salt ไม่มีน้ำผลึก การให้ความร้อนอาจลดมวลจากน้ำแต่ไม่ควรนับเป็น OH ในเกลือ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-107",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "ตั้งชื่อ NaOH, Fe(OH)₂, Fe(OH)₃ และ CuSO₄·5H₂O",
+      "explanation": "sodium hydroxide, iron(II) hydroxide, iron(III) hydroxide และ copper(II) sulfate pentahydrate โดยใช้ประจุ OH⁻/SO₄²⁻ และจำนวน H₂O แยกกัน ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน Roman numeral, anion และ hydrate prefix",
+      "misconception": "ใช้ di-/tri- แทน Stock nomenclature วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "sodium hydroxide, iron(II) hydroxide, iron(III) hydroxide และ copper(II) sulfate pentahydrate โดยใช้ประจุ OH⁻/SO₄²⁻ และจำนวน H₂O แยกกัน ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-108",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "วิเคราะห์ข้อมูลให้ความร้อน hydrate เพื่อหาค่า n",
+      "explanation": "ชั่งมวล hydrate ก่อนและ anhydrous salt หลังให้ความร้อนจนมวลคงที่ หามวลน้ำ แปลงทั้งเกลือ/น้ำเป็น mol แล้วหารด้วยค่าน้อยเพื่อหา n จำนวนเต็ม พร้อมทำซ้ำและป้องกันดูดความชื้นกลับ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องมี constant mass, mole ratio และ error control",
+      "misconception": "ใช้สัดส่วนมวลตรง ๆ เป็น n วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ชั่งมวล hydrate ก่อนและ anhydrous salt หลังให้ความร้อนจนมวลคงที่ หามวลน้ำ แปลงทั้งเกลือ/น้ำเป็น mol แล้วหารด้วยค่าน้อยเพื่อหา n จำนวนเต็ม พร้อมทำซ้ำและป้องกันดูดความชื้นกลับ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-109",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2,
+      "stem": "Cu(NO₃)₂ มีชื่อใด",
+      "explanation": "nitrate สองหน่วยรวม -2 จึง Cu +2 และชื่อ copper(II) nitrate ไม่ใช้ prefix ionic ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ดัชนี nitrate เป็น prefix วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "copper(II) nitrate",
+        "copper(I) nitrate",
+        "copper dinitrate",
+        "dicopper nitrate"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "NOM-110",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "PCl₅ มีชื่อใด",
+      "explanation": "P/Cl เป็นอโลหะทั้งคู่ จึงใช้ molecular prefixes: P หนึ่งไม่ใช้ mono และ Cl ห้าใช้ penta ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "เห็น P มี +5 แล้วบังคับใช้ Stock system แทนกฎโจทย์ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "phosphorus chloride",
+        "phosphorus pentachloride",
+        "phosphorus(V) chloride เท่านั้น",
+        "phosphate chloride"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "NOM-111",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "NaHCO₃ มีชื่อระบบใด",
+      "explanation": "anion HCO₃⁻ คือ hydrogen carbonate จึง sodium hydrogen carbonate; sodium bicarbonate เป็นชื่อสามัญที่ยอมรับได้ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ตัด H ออกจากชื่อ polyatomic ion วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "sodium carbonate",
+        "sodium hydride carbonate",
+        "sodium hydrogen carbonate",
+        "sodium carbonite"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "NOM-112",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2,
+      "stem": "เลขออกซิเดชัน O ใน H₂O₂ คือเท่าใด",
+      "explanation": "peroxide เป็นข้อยกเว้น O=-1: 2(+1)+2x=0 จึง x=-1 การตรวจสูตรต้องรู้ข้อยกเว้น ไม่ใช้ O=-2 แบบอัตโนมัติ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้กฎ O=-2 โดยไม่ตรวจ peroxide วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "-2",
+        "0",
+        "+1",
+        "-1"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "NOM-113",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 3.5,
+      "stem": "ใช้ผลรวมเลขออกซิเดชันตรวจสูตร Cr₂O₇²⁻ จงหาเลขออกซิเดชันของ Cr",
+      "explanation": "ตั้ง 2x+(-14)=-2 จึงได้ x=6 ต้องใช้กฎข้อยกเว้นเมื่อเป็น peroxide และเข้าใจว่าค่าเฉลี่ยใน thiosulfate ไม่ได้หมายความว่า S ทุกอะตอมเท่ากันจริง ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ค่า O=-2 กับ peroxide โดยไม่ตรวจข้อยกเว้น หรือมองค่าเฉลี่ยเป็นประจุอะตอมจริง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 2,
+        "other_counts": [
+          7
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": -2
+      }
+    },
+    {
+      "id": "NOM-114",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 3.5,
+      "stem": "ใช้ผลรวมเลขออกซิเดชันตรวจสูตร KMnO₄ จงหาเลขออกซิเดชันของ Mn",
+      "explanation": "ตั้ง 1x+(-7)=0 จึงได้ x=7 ต้องใช้กฎข้อยกเว้นเมื่อเป็น peroxide และเข้าใจว่าค่าเฉลี่ยใน thiosulfate ไม่ได้หมายความว่า S ทุกอะตอมเท่ากันจริง ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ค่า O=-2 กับ peroxide โดยไม่ตรวจข้อยกเว้น หรือมองค่าเฉลี่ยเป็นประจุอะตอมจริง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 7,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          1,
+          4
+        ],
+        "other_states": [
+          1,
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-115",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "ใช้ผลรวมเลขออกซิเดชันตรวจสูตร Na₂S₂O₃ จงหาเลขออกซิเดชันของ S เฉลี่ย",
+      "explanation": "ตั้ง 2x+(-4)=0 จึงได้ x=2 ต้องใช้กฎข้อยกเว้นเมื่อเป็น peroxide และเข้าใจว่าค่าเฉลี่ยใน thiosulfate ไม่ได้หมายความว่า S ทุกอะตอมเท่ากันจริง ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ค่า O=-2 กับ peroxide โดยไม่ตรวจข้อยกเว้น หรือมองค่าเฉลี่ยเป็นประจุอะตอมจริง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 2,
+        "other_counts": [
+          2,
+          3
+        ],
+        "other_states": [
+          1,
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-116",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "ใช้ผลรวมเลขออกซิเดชันตรวจสูตร H₂O₂ จงหาเลขออกซิเดชันของ O",
+      "explanation": "ตั้ง 2x+(2)=0 จึงได้ x=-1 ต้องใช้กฎข้อยกเว้นเมื่อเป็น peroxide และเข้าใจว่าค่าเฉลี่ยใน thiosulfate ไม่ได้หมายความว่า S ทุกอะตอมเท่ากันจริง ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ค่า O=-2 กับ peroxide โดยไม่ตรวจข้อยกเว้น หรือมองค่าเฉลี่ยเป็นประจุอะตอมจริง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": -1,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 2,
+        "other_counts": [
+          2
+        ],
+        "other_states": [
+          1
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-117",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียนวิธีตรวจคำตอบชื่อ↔สูตรแบบย้อนกลับ",
+      "explanation": "หลังตั้งชื่อจากสูตร ให้เขียนประจุจากชื่อและสร้างสูตรใหม่ หรือหลังเขียนสูตรจากชื่อ ให้ตั้งชื่อย้อนกลับ ตรวจ classification, Roman numeral/prefix, parentheses, lowest ratio และผลรวมประจุ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องเป็น independent reverse check",
+      "misconception": "อ่านคำตอบเดิมซ้ำโดยไม่สร้างกลับ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "หลังตั้งชื่อจากสูตร ให้เขียนประจุจากชื่อและสร้างสูตรใหม่ หรือหลังเขียนสูตรจากชื่อ ให้ตั้งชื่อย้อนกลับ ตรวจ classification, Roman numeral/prefix, parentheses, lowest ratio และผลรวมประจุ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-118",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายข้อจำกัดของเลขออกซิเดชัน",
+      "explanation": "เลขออกซิเดชันเป็นเครื่องมือบัญชีอิเล็กตรอนเพื่อเรียกชื่อและดุลรีดอกซ์ ไม่จำเป็นต้องเท่ากับ partial charge จริง โดยเฉพาะพันธะโคเวเลนต์ และมีข้อยกเว้นเช่น peroxide ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก formal bookkeeping จาก charge distribution",
+      "misconception": "ถือว่าเลขออกซิเดชันเป็นประจุไอออนจริงทุกอะตอม วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "เลขออกซิเดชันเป็นเครื่องมือบัญชีอิเล็กตรอนเพื่อเรียกชื่อและดุลรีดอกซ์ ไม่จำเป็นต้องเท่ากับ partial charge จริง โดยเฉพาะพันธะโคเวเลนต์ และมีข้อยกเว้นเช่น peroxide ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-119",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "วิเคราะห์ชื่อ สูตร ประจุ และบริบทของ KMnO₄, Na₂S₂O₃, H₂O₂ และ NH₃",
+      "explanation": "potassium permanganate มี Mn +7 และเป็น oxidant; sodium thiosulfate มี S เฉลี่ย +2 และใช้ iodometry; hydrogen peroxide มี O -1; ammonia เป็นโมเลกุลเบสอ่อน ชื่อและสมบัติต้องไม่อนุมานจากดัชนีอย่างเดียว ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนชื่อ oxidation states และบริบทใช้งาน",
+      "misconception": "เรียก polyatomic ions ด้วย prefix molecular วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "potassium permanganate มี Mn +7 และเป็น oxidant; sodium thiosulfate มี S เฉลี่ย +2 และใช้ iodometry; hydrogen peroxide มี O -1; ammonia เป็นโมเลกุลเบสอ่อน ชื่อและสมบัติต้องไม่อนุมานจากดัชนีอย่างเดียว ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-120",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "reverse-check-integration",
+      "subtopic": "อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "สร้าง error log สำหรับข้อผิดสามชนิดในการเรียกชื่อ",
+      "explanation": "ตัวอย่าง: ใช้ Roman numeral เป็น atom count→ซ่อมด้วย neutrality equation; ลืมวงเล็บ polyatomic→วงกลุ่มก่อนใส่ subscript; สลับ -ate/-ite→เขียนคู่สูตรและ O count แล้วทดสอบย้อนกลับ แต่ละรายการต้องระบุข้อ/ทักษะ misconception และ action ที่ตรวจได้ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องครบ failed item, cause, repair ตามมาตรฐาน CHEM P'M",
+      "misconception": "เขียนเพียง 'จำผิด' และ 'ทบทวนใหม่' วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ตัวอย่าง: ใช้ Roman numeral เป็น atom count→ซ่อมด้วย neutrality equation; ลืมวงเล็บ polyatomic→วงกลุ่มก่อนใส่ subscript; สลับ -ate/-ite→เขียนคู่สูตรและ O count แล้วทดสอบย้อนกลับ แต่ละรายการต้องระบุข้อ/ทักษะ misconception และ action ที่ตรวจได้ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-main-group-chemistry-b05",
+    "title": "Main Group Chemistry - Batch 05 ข้อ 081-100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Main Group Chemistry 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีธาตุหมู่หลักมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + oxidation-state, stoichiometry, trend, condition, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "MGR-081",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "เขียนกฎ displacement halogen",
+      "explanation": "halogen ที่ oxidizing strength สูงกว่าสามารถ oxidize halide ของธาตุด้านล่าง เช่น Cl₂ oxidizes Br⁻/I⁻ แต่ Br₂ ไม่ oxidize Cl⁻ under standard conditions ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องใช้ order/examples",
+      "misconception": "ดูสีอย่างเดียว วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "halogen ที่ oxidizing strength สูงกว่าสามารถ oxidize halide ของธาตุด้านล่าง เช่น Cl₂ oxidizes Br⁻/I⁻ แต่ Br₂ ไม่ oxidize Cl⁻ under standard conditions ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-082",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย chlorine disproportionation",
+      "explanation": "Cl 0 ไป -1 และ +1 ใน cold dilute base หรือ -1/+5 ใน hot concentrated base ธาตุเดียวถูก oxidized/reduced พร้อมกันและสมการต้องดุล electron balance ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี states/conditions",
+      "misconception": "ดุล atoms อย่างเดียว วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "Cl 0 ไป -1 และ +1 ใน cold dilute base หรือ -1/+5 ใน hot concentrated base ธาตุเดียวถูก oxidized/reduced พร้อมกันและสมการต้องดุล electron balance ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-083",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "ดุล disproportionation สองสภาวะ",
+      "explanation": "cold: Cl₂+2OH⁻→Cl⁻+ClO⁻+H₂O; hot:3Cl₂+6OH⁻→5Cl⁻+ClO₃⁻+3H₂O พร้อมตรวจ Cl oxidation states/electron balance ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน equations/conditions",
+      "misconception": "ใช้สมการเดียวทุกอุณหภูมิ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "cold: Cl₂+2OH⁻→Cl⁻+ClO⁻+H₂O; hot:3Cl₂+6OH⁻→5Cl⁻+ClO₃⁻+3H₂O พร้อมตรวจ Cl oxidation states/electron balance ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-084",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบการทดสอบแยก Cl⁻, Br⁻, I⁻ ด้วย displacement/extraction",
+      "explanation": "ใช้ oxidant carefully and organic layer colors/confirmatory precipitation with Ag⁺, include controls and account for multiple oxidations; write net redox for each positive result ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี controls/safety",
+      "misconception": "สรุปจากสี aqueous เดียว วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "ใช้ oxidant carefully and organic layer colors/confirmatory precipitation with Ag⁺, include controls and account for multiple oxidations; write net redox for each positive result ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-085",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "เหตุใด Xe สร้างสารประกอบได้มากกว่า Ne",
+      "explanation": "down group electron cloud larger/polarizable and IE lower, allowing strong F/O reagents to form compounds ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "เรียก noble gases inert absolute วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "ionization energy ต่ำกว่าและ polarizable มากกว่า",
+        "Xe มี valence ไม่เต็ม",
+        "Ne เป็นโลหะ",
+        "Xe ไม่มี core"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "MGR-086",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "รูปร่าง XeF₂ คืออะไร",
+      "explanation": "Xe มี 5 electron domains (2 bonds+3 lone pairs) TBP electron geometry โดย lone pairs equatorial เหลือ linear molecular shape ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ละ lone pairs วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "bent",
+        "linear",
+        "tetrahedral",
+        "square planar"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "MGR-087",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "รูปร่าง XeF₄ คืออะไร",
+      "explanation": "6 domains (4 bonds+2 opposite lone pairs) octahedral electron geometry, square planar shape ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ตอบ electron geometry แทน shape วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "tetrahedral",
+        "seesaw",
+        "square planar",
+        "octahedral molecular"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "MGR-088",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "acid strength HX ในน้ำเพิ่มอย่างไร",
+      "explanation": "H-X bond weakens strongly down group, making dissociation easier despite EN trend ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ electronegativity อย่างเดียว วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "HI< HBr< HCl< HF",
+        "เท่ากัน",
+        "HF strongest",
+        "HF<HCl<HBr<HI"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "MGR-089",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "หาเลขออกซิเดชันของ Xe ใน XeF₂",
+      "explanation": "F เป็น -1 จึงตั้ง x+(-2)=0 ได้ Xe=2 การเกิดสารประกอบสะท้อน ionization energy ที่ลดลงลงหมู่ แต่ยังต้องมี oxidant ที่แรงและสภาวะเหมาะสม ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "คิดว่า noble gas ต้องมีเลขออกซิเดชันศูนย์ในทุกสาร วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          2
+        ],
+        "other_states": [
+          -1
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "MGR-090",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "หาเลขออกซิเดชันของ Xe ใน XeF₄",
+      "explanation": "F เป็น -1 จึงตั้ง x+(-4)=0 ได้ Xe=4 การเกิดสารประกอบสะท้อน ionization energy ที่ลดลงลงหมู่ แต่ยังต้องมี oxidant ที่แรงและสภาวะเหมาะสม ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "คิดว่า noble gas ต้องมีเลขออกซิเดชันศูนย์ในทุกสาร วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          4
+        ],
+        "other_states": [
+          -1
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "MGR-091",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "XeF₄ มีบริเวณพันธะ 4 และคู่โดดเดี่ยวบน Xe 2 คู่ จงหาจำนวนบริเวณอิเล็กตรอนรวม",
+      "explanation": "รวม bonded regions กับ lone pairs ได้ 4+2=6 บริเวณ ใช้ VSEPR แยก electron geometry จาก molecular shape ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "นับเฉพาะพันธะและละคู่โดดเดี่ยวบน Xe วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "บริเวณ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "id": "MGR-092",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "XeF₂ มีบริเวณพันธะ 2 และคู่โดดเดี่ยวบน Xe 3 คู่ จงหาจำนวนบริเวณอิเล็กตรอนรวม",
+      "explanation": "รวม bonded regions กับ lone pairs ได้ 2+3=5 บริเวณ ใช้ VSEPR แยก electron geometry จาก molecular shape ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "นับเฉพาะพันธะและละคู่โดดเดี่ยวบน Xe วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "บริเวณ",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "MGR-093",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "แยก electron geometry/shape ของ XeF₄",
+      "explanation": "6 domains give octahedral electron geometry; 2 lone pairs opposite leave four F in square plane so molecular shape square planar ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องนับ lone pairs",
+      "misconception": "ตอบ octahedral ทั้งสอง วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "6 domains give octahedral electron geometry; 2 lone pairs opposite leave four F in square plane so molecular shape square planar ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-094",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย hydride acidity trend",
+      "explanation": "down group E-H bonds longer/weaker and larger conjugate base more polarizable, so acidity increases for HX and H2E; solvation also matters ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมากกว่า EN",
+      "misconception": "ใช้ EN only วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "down group E-H bonds longer/weaker and larger conjugate base more polarizable, so acidity increases for HX and H2E; solvation also matters ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-095",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ XeF₂/XeF₄/XeF₆",
+      "explanation": "Xe oxidation states +2,+4,+6; domain counts and shapes linear, square planar, and distorted octahedral/complex fluxional description for XeF₆; lone pairs essential ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน oxidation/domain/shape nuance",
+      "misconception": "ใช้ simple hybrid labels without lone pairs วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "Xe oxidation states +2,+4,+6; domain counts and shapes linear, square planar, and distorted octahedral/complex fluxional description for XeF₆; lone pairs essential ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-096",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group18-hydrides",
+      "subtopic": "หมู่ 18 สารประกอบ Xe และแนวโน้ม hydride",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์คำว่า noble gases inert",
+      "explanation": "closed shells make them less reactive, not impossible; heavier Xe/Kr lower IE and higher polarizability react with strong oxidants under special conditions, while lighter gases remain far less reactive ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก kinetic/thermodynamic and trend",
+      "misconception": "ใช้คำ inert เป็น absolute วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "closed shells make them less reactive, not impossible; heavier Xe/Kr lower IE and higher polarizability react with strong oxidants under special conditions, while lighter gases remain far less reactive ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-097",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "Na₂O จัดเป็น oxide ชนิดใด",
+      "explanation": "ionic oxide O²⁻ accepts proton and gives NaOH/water, so strongly basic ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "เห็น O แล้วเรียก acid วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "basic",
+        "acidic",
+        "amphoteric",
+        "neutral"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "MGR-098",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "Al₂O₃ จัดเป็นอะไร",
+      "explanation": "reacts with acids and strong bases, intermediate metal/nonmetal character ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "จำ period trend ไม่มี middle วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "basic only",
+        "amphoteric",
+        "acidic only",
+        "neutral"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "MGR-099",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "SO₃ จัดเป็นอะไร",
+      "explanation": "covalent high oxidation state oxide forms H₂SO₄/neutralizes base ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ sulfur as nonmetal but ignore oxidation state วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "basic",
+        "neutral",
+        "acidic oxide",
+        "hydride"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "MGR-100",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "oxide-acid-base",
+      "subtopic": "แนวโน้มกรด-เบสของออกไซด์ Main Group",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "oxide acidity across period 3 generally changesอย่างไร",
+      "explanation": "bonding becomes more covalent and central oxidation/electronegativity increase across period ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ atomic radius alone วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "acidic→basic",
+        "constant",
+        "random",
+        "basic→amphoteric→acidic"
+      ],
+      "correct_index": 3
+    }
+  ]
+}

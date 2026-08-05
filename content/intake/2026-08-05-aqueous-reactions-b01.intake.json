@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-aqueous-reactions-b01",
+    "title": "Aqueous Reactions - Batch 01 ข้อ 001-020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Aqueous Reactions 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equation, charge, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "AQR-001",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.3,
+      "stem": "สารใดควรเขียนแตกเป็นไอออนในสมการไอออนิกทั้งหมด",
+      "explanation": "NaCl(aq) เป็นอิเล็กโทรไลต์แก่ที่ละลาย จึงเขียนเป็น Na⁺ และ Cl⁻ ส่วนกรดอ่อน ของแข็ง และของเหลวบริสุทธิ์ต้องคงสูตรโมเลกุล",
+      "misconception": "แยกสารทุกชนิดที่มีพันธะไอออนิกโดยไม่ดูสถานะและความแรงของอิเล็กโทรไลต์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "NaCl(aq)",
+        "CH₃COOH(aq)",
+        "AgCl(s)",
+        "H₂O(l)"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "AQR-002",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.6,
+      "stem": "เหตุใด CH₃COOH(aq) จึงมักคงเป็นโมเลกุลในสมการไอออนิกสุทธิ",
+      "explanation": "กรดแอซีติกเป็นอิเล็กโทรไลต์อ่อน อนุภาคส่วนใหญ่ยังเป็น CH₃COOH จึงไม่สมมติว่าแตกเป็น H⁺ และ CH₃COO⁻ หมด",
+      "misconception": "ใช้คำว่ากรดแล้วแยกเป็น H⁺ สมบูรณ์ทุกชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ไม่มี H ในสูตร",
+        "เป็นกรดอ่อน แตกตัวเพียงบางส่วน",
+        "เป็นของแข็ง",
+        "เป็นเกลือหมู่ 1"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "AQR-003",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.9,
+      "stem": "สารใดเป็น nonelectrolyte เมื่ออยู่ในน้ำ",
+      "explanation": "กลูโคสละลายเป็นโมเลกุลและไม่สร้างไอออนจำนวนมาก จึงไม่นำไฟฟ้าแบบอิเล็กโทรไลต์ ส่วนตัวเลือกอื่นให้ไอออนในน้ำ",
+      "misconception": "คิดว่าสารที่ละลายน้ำทุกชนิดต้องแตกเป็นไอออน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "KNO₃",
+        "HCl",
+        "กลูโคส",
+        "Ba(OH)₂"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "AQR-004",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.2,
+      "stem": "ข้อใดอธิบายการนำไฟฟ้าของสารละลายได้ตรงที่สุด",
+      "explanation": "กระแสในสารละลายเกิดจากการเคลื่อนที่ของไอออนบวกและลบภายใต้สนามไฟฟ้า จำนวนและ mobility ของไอออนจึงมีผลต่อ conductivity",
+      "misconception": "ใช้การละลายหรือสีเป็นหลักฐานการมีประจุโดยตรง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ต้องมีโมเลกุลเคลื่อนที่",
+        "ต้องมีตะกอน",
+        "ต้องมีสี",
+        "ต้องมีไอออนเคลื่อนที่ได้"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "AQR-005",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "สารละลาย NaCl 0.120 M แตกไอออนสมบูรณ์และไม่คิด activity จงหาความเข้มข้นรวมของไอออนทุกชนิด",
+      "explanation": "หนึ่งหน่วยสูตรของ NaCl ให้ไอออนรวม 2 อนุภาค จึงมีความเข้มข้นรวมของไอออน = 2(0.120)=0.24 mol L⁻¹ การคำนวณนี้ใช้ได้เมื่อเป็นอิเล็กโทรไลต์แก่และถือว่าปริมาตรไม่เปลี่ยนจากการแตกตัว",
+      "misconception": "ใช้ความเข้มข้นของหน่วยสูตรเป็นความเข้มข้นรวมของไอออน หรือคูณเฉพาะสัมประสิทธิ์ของไอออนชนิดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.24,
+        "unit": "mol L^-1",
+        "tolerance": 0.0005
+      },
+      "verification": {
+        "kind": "total_ion_concentration",
+        "formula_molarity": 0.12,
+        "total_ions_per_formula": 2
+      }
+    },
+    {
+      "id": "AQR-006",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "สารละลาย CaCl₂ 0.080 M แตกไอออนสมบูรณ์และไม่คิด activity จงหาความเข้มข้นรวมของไอออนทุกชนิด",
+      "explanation": "หนึ่งหน่วยสูตรของ CaCl₂ ให้ไอออนรวม 3 อนุภาค จึงมีความเข้มข้นรวมของไอออน = 3(0.080)=0.24 mol L⁻¹ การคำนวณนี้ใช้ได้เมื่อเป็นอิเล็กโทรไลต์แก่และถือว่าปริมาตรไม่เปลี่ยนจากการแตกตัว",
+      "misconception": "ใช้ความเข้มข้นของหน่วยสูตรเป็นความเข้มข้นรวมของไอออน หรือคูณเฉพาะสัมประสิทธิ์ของไอออนชนิดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.24,
+        "unit": "mol L^-1",
+        "tolerance": 0.0005
+      },
+      "verification": {
+        "kind": "total_ion_concentration",
+        "formula_molarity": 0.08,
+        "total_ions_per_formula": 3
+      }
+    },
+    {
+      "id": "AQR-007",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "สารละลาย Al(NO₃)₃ 0.050 M แตกไอออนสมบูรณ์และไม่คิด activity จงหาความเข้มข้นรวมของไอออนทุกชนิด",
+      "explanation": "หนึ่งหน่วยสูตรของ Al(NO₃)₃ ให้ไอออนรวม 4 อนุภาค จึงมีความเข้มข้นรวมของไอออน = 4(0.050)=0.2 mol L⁻¹ การคำนวณนี้ใช้ได้เมื่อเป็นอิเล็กโทรไลต์แก่และถือว่าปริมาตรไม่เปลี่ยนจากการแตกตัว",
+      "misconception": "ใช้ความเข้มข้นของหน่วยสูตรเป็นความเข้มข้นรวมของไอออน หรือคูณเฉพาะสัมประสิทธิ์ของไอออนชนิดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.2,
+        "unit": "mol L^-1",
+        "tolerance": 0.0005
+      },
+      "verification": {
+        "kind": "total_ion_concentration",
+        "formula_molarity": 0.05,
+        "total_ions_per_formula": 4
+      }
+    },
+    {
+      "id": "AQR-008",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "สารละลาย K₂SO₄ 0.075 M แตกไอออนสมบูรณ์และไม่คิด activity จงหาความเข้มข้นรวมของไอออนทุกชนิด",
+      "explanation": "หนึ่งหน่วยสูตรของ K₂SO₄ ให้ไอออนรวม 3 อนุภาค จึงมีความเข้มข้นรวมของไอออน = 3(0.075)=0.225 mol L⁻¹ การคำนวณนี้ใช้ได้เมื่อเป็นอิเล็กโทรไลต์แก่และถือว่าปริมาตรไม่เปลี่ยนจากการแตกตัว",
+      "misconception": "ใช้ความเข้มข้นของหน่วยสูตรเป็นความเข้มข้นรวมของไอออน หรือคูณเฉพาะสัมประสิทธิ์ของไอออนชนิดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.225,
+        "unit": "mol L^-1",
+        "tolerance": 0.0005
+      },
+      "verification": {
+        "kind": "total_ion_concentration",
+        "formula_molarity": 0.075,
+        "total_ions_per_formula": 3
+      }
+    },
+    {
+      "id": "AQR-009",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "แยก strong electrolyte, weak electrolyte และ nonelectrolyte พร้อมตัวอย่าง",
+      "explanation": "strong electrolyte แตกเป็นไอออนเกือบสมบูรณ์ เช่น NaCl หรือ HCl; weak electrolyte แตกตัวบางส่วน เช่น CH₃COOH หรือ NH₃; nonelectrolyte ละลายเป็นโมเลกุล เช่น กลูโคส\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุชนิดอนุภาคจริงและลูกศรทิศเดียวหรือสมดุลให้เหมาะสม",
+      "misconception": "จำแนกจากการละลายได้หรือไม่ได้แทนระดับการเกิดไอออน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "strong electrolyte แตกเป็นไอออนเกือบสมบูรณ์ เช่น NaCl หรือ HCl; weak electrolyte แตกตัวบางส่วน เช่น CH₃COOH หรือ NH₃; nonelectrolyte ละลายเป็นโมเลกุล เช่น กลูโคส",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-010",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เขียน checklist ก่อนแยกสารใน complete ionic equation",
+      "explanation": "ตรวจสถานะ aq ก่อน จากนั้นตรวจว่าเป็น strong electrolyte จริงหรือไม่ แยกเฉพาะชนิดที่ผ่านสองเงื่อนไข และคงของแข็ง ของเหลว แก๊ส และอิเล็กโทรไลต์อ่อนเป็นสูตรเดิม\n\nเกณฑ์ตรวจคำตอบ: คำตอบต้องมีทั้งสถานะและความแรง ไม่ใช้เพียงชนิดพันธะ",
+      "misconception": "เห็น (aq) แล้วแยกทุกสารโดยไม่ตรวจ weak electrolyte",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "ตรวจสถานะ aq ก่อน จากนั้นตรวจว่าเป็น strong electrolyte จริงหรือไม่ แยกเฉพาะชนิดที่ผ่านสองเงื่อนไข และคงของแข็ง ของเหลว แก๊ส และอิเล็กโทรไลต์อ่อนเป็นสูตรเดิม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-011",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์อนุภาคหลักในสารละลายที่มี NaCl, CH₃COOH และกลูโคสร่วมกัน",
+      "explanation": "NaCl ให้ Na⁺ และ Cl⁻ เกือบสมบูรณ์; CH₃COOH ส่วนใหญ่อยู่เป็นโมเลกุลพร้อม H⁺/CH₃COO⁻ เล็กน้อยจากสมดุล; กลูโคสอยู่เป็นโมเลกุล การนำไฟฟ้าหลักจึงมาจาก NaCl และบางส่วนจากกรดอ่อน\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการแยกแต่ละชนิดและไม่กล่าวว่า weak acid ไม่แตกตัวเลย",
+      "misconception": "เขียนทุกตัวเป็นไอออนหรือเขียนกรดอ่อนว่าไม่เกิดไอออนแม้แต่น้อย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "NaCl ให้ Na⁺ และ Cl⁻ เกือบสมบูรณ์; CH₃COOH ส่วนใหญ่อยู่เป็นโมเลกุลพร้อม H⁺/CH₃COO⁻ เล็กน้อยจากสมดุล; กลูโคสอยู่เป็นโมเลกุล การนำไฟฟ้าหลักจึงมาจาก NaCl และบางส่วนจากกรดอ่อน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-012",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "electrolytes-species",
+      "subtopic": "อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ออกแบบการทดลองเปรียบเทียบความเป็นอิเล็กโทรไลต์ของสารสามชนิด",
+      "explanation": "เตรียมสารละลายความเข้มข้นและอุณหภูมิเท่ากัน วัด conductivity พร้อม blank น้ำกลั่นและ standard electrolyte ล้างหัววัดทุกครั้ง แล้วเปรียบเทียบ strong สูง weak ต่ำ และ nonelectrolyte ใกล้ blank พร้อมทำซ้ำ\n\nเกณฑ์ตรวจคำตอบ: ต้องควบคุม concentration, temperature และใช้ blank/standard",
+      "misconception": "เปรียบเทียบหลอดไฟด้วยความเข้มข้นต่างกันแล้วสรุปจากความสว่างครั้งเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "เตรียมสารละลายความเข้มข้นและอุณหภูมิเท่ากัน วัด conductivity พร้อม blank น้ำกลั่นและ standard electrolyte ล้างหัววัดทุกครั้ง แล้วเปรียบเทียบ strong สูง weak ต่ำ และ nonelectrolyte ใกล้ blank พร้อมทำซ้ำ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-013",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.3,
+      "stem": "เกลือใดละลายน้ำตามกฎทั่วไป",
+      "explanation": "เกลือของหมู่ 1 ละลาย แม้ carbonate ส่วนใหญ่ไม่ละลาย ส่วน AgCl, BaSO₄ และ PbI₂ เป็นข้อยกเว้นสำคัญ",
+      "misconception": "จำกฎ anion แต่ลืมว่าหมู่ 1 และ NH₄⁺ เป็นข้อยกเว้นที่ละลาย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "K₂CO₃",
+        "AgCl",
+        "BaSO₄",
+        "PbI₂"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "AQR-014",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.6,
+      "stem": "คู่ใดให้ตะกอนเมื่อผสมสารละลายเจือจางทั่วไป",
+      "explanation": "AgCl ไม่ละลายตามข้อยกเว้นของ halide ขณะที่ nitrate และเกลือหมู่ 1 หรือ ammonium ละลาย",
+      "misconception": "ท่องว่า chloride ทุกชนิดละลายโดยไม่จำ Ag⁺ Pb²⁺ และ Hg₂²⁺",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "Na⁺ กับ NO₃⁻",
+        "Ag⁺ กับ Cl⁻",
+        "K⁺ กับ SO₄²⁻",
+        "NH₄⁺ กับ CO₃²⁻"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "AQR-015",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.9,
+      "stem": "สารใดเป็นข้อยกเว้น sulfate ที่ไม่ละลาย",
+      "explanation": "BaSO₄ มี Ksp ต่ำและเป็นข้อยกเว้นของ sulfate ส่วนเกลือหมู่ 1 และ ammonium ละลาย",
+      "misconception": "ใช้กฎ sulfate มักละลายโดยไม่ตรวจ Ba²⁺ Sr²⁺ และ Pb²⁺",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "Na₂SO₄",
+        "(NH₄)₂SO₄",
+        "BaSO₄",
+        "K₂SO₄"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "AQR-016",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.2,
+      "stem": "เมื่อโจทย์ให้ Ksp ควรทำอย่างไร",
+      "explanation": "Ksp ให้เกณฑ์เชิงปริมาณ ต้องคำนวณความเข้มข้นหลังเจือจาง สร้าง Qsp และเทียบกับ Ksp โดยเฉพาะสารละลายน้อย",
+      "misconception": "ใช้กฎเชิงคุณภาพตัดสินกรณีใกล้ขีดอิ่มตัว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ละเลยตัวเลขและใช้กฎท่องจำ",
+        "ถือว่าทุกเกลือละลาย",
+        "ดูสีตะกอนอย่างเดียว",
+        "คำนวณ Qsp จากความเข้มข้นหลังผสมแล้วเทียบ Ksp"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "AQR-017",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "AgCl มี molar solubility เท่ากับ 1.30e-5 M จงหา [Ag⁺] ในสารละลายอิ่มตัว โดยสัมประสิทธิ์ของ Ag⁺ ต่อหนึ่งหน่วยสูตรเท่ากับ 1",
+      "explanation": "เขียนสมการละลายแล้วคูณ molar solubility ด้วยสัมประสิทธิ์ของไอออนที่ถาม ดังนั้น [Ag⁺]=1(1.30e-5)=0.000013 M ต้องไม่ใช้กฎละลายเชิงคุณภาพแทนค่าปริมาณที่โจทย์ให้",
+      "misconception": "ถือว่าความเข้มข้นของทุกไอออนเท่ากับ s แม้สูตรเกลือมีสัมประสิทธิ์มากกว่าหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.000013,
+        "unit": "mol L^-1",
+        "tolerance": 3.9e-8
+      },
+      "verification": {
+        "kind": "ion_from_molar_solubility",
+        "molar_solubility": 0.000013,
+        "ion_coefficient": 1
+      }
+    },
+    {
+      "id": "AQR-018",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "CaF₂ มี molar solubility เท่ากับ 2.00e-4 M จงหา [F⁻] ในสารละลายอิ่มตัว โดยสัมประสิทธิ์ของ F⁻ ต่อหนึ่งหน่วยสูตรเท่ากับ 2",
+      "explanation": "เขียนสมการละลายแล้วคูณ molar solubility ด้วยสัมประสิทธิ์ของไอออนที่ถาม ดังนั้น [F⁻]=2(2.00e-4)=0.0004 M ต้องไม่ใช้กฎละลายเชิงคุณภาพแทนค่าปริมาณที่โจทย์ให้",
+      "misconception": "ถือว่าความเข้มข้นของทุกไอออนเท่ากับ s แม้สูตรเกลือมีสัมประสิทธิ์มากกว่าหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0004,
+        "unit": "mol L^-1",
+        "tolerance": 0.0000012000000000000002
+      },
+      "verification": {
+        "kind": "ion_from_molar_solubility",
+        "molar_solubility": 0.0002,
+        "ion_coefficient": 2
+      }
+    },
+    {
+      "id": "AQR-019",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "Al(OH)₃ มี molar solubility เท่ากับ 4.00e-7 M จงหา [OH⁻] ในสารละลายอิ่มตัว โดยสัมประสิทธิ์ของ OH⁻ ต่อหนึ่งหน่วยสูตรเท่ากับ 3",
+      "explanation": "เขียนสมการละลายแล้วคูณ molar solubility ด้วยสัมประสิทธิ์ของไอออนที่ถาม ดังนั้น [OH⁻]=3(4.00e-7)=0.0000012 M ต้องไม่ใช้กฎละลายเชิงคุณภาพแทนค่าปริมาณที่โจทย์ให้",
+      "misconception": "ถือว่าความเข้มข้นของทุกไอออนเท่ากับ s แม้สูตรเกลือมีสัมประสิทธิ์มากกว่าหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0000012,
+        "unit": "mol L^-1",
+        "tolerance": 3.6e-9
+      },
+      "verification": {
+        "kind": "ion_from_molar_solubility",
+        "molar_solubility": 4e-7,
+        "ion_coefficient": 3
+      }
+    },
+    {
+      "id": "AQR-020",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "BaSO₄ มี molar solubility เท่ากับ 1.10e-5 M จงหา [SO₄²⁻] ในสารละลายอิ่มตัว โดยสัมประสิทธิ์ของ SO₄²⁻ ต่อหนึ่งหน่วยสูตรเท่ากับ 1",
+      "explanation": "เขียนสมการละลายแล้วคูณ molar solubility ด้วยสัมประสิทธิ์ของไอออนที่ถาม ดังนั้น [SO₄²⁻]=1(1.10e-5)=0.000011 M ต้องไม่ใช้กฎละลายเชิงคุณภาพแทนค่าปริมาณที่โจทย์ให้",
+      "misconception": "ถือว่าความเข้มข้นของทุกไอออนเท่ากับ s แม้สูตรเกลือมีสัมประสิทธิ์มากกว่าหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.000011,
+        "unit": "mol L^-1",
+        "tolerance": 3.3e-8
+      },
+      "verification": {
+        "kind": "ion_from_molar_solubility",
+        "molar_solubility": 0.000011,
+        "ion_coefficient": 1
+      }
+    }
+  ]
+}

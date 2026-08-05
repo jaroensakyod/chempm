@@ -1,0 +1,777 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-inorganic-nomenclature-b04",
+    "title": "Inorganic Nomenclature - Batch 04 ข้อ 061-080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Inorganic Nomenclature 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "โจทย์ สูตร ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้กฎ nomenclature มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์หรือหน้าตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + charge, formula, terminology, uniqueness, distribution, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "NOM-061",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2,
+      "stem": "CO มีชื่อใด",
+      "explanation": "ธาตุแรก carbon ไม่ใช้ mono ตามปกติ ธาตุที่สองหนึ่ง O ใช้ monoxide พร้อมตัดสระเพื่อออกเสียง ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ละ mono ของธาตุที่สองด้วย วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "carbon monoxide",
+        "carbon oxide",
+        "monocarbon oxide",
+        "carbon(I) oxide"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "NOM-062",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "N₂O₅ มีชื่อใด",
+      "explanation": "สารโมเลกุลของอโลหะใช้ di- สำหรับ N₂ และ penta+oxide เป็น pentoxide สำหรับ O₅ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้กฎ Roman numeral ionic กับโจทย์ prefix ที่กำหนด วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "nitrogen oxide",
+        "dinitrogen pentoxide",
+        "nitrogen(V) oxide เท่านั้น",
+        "nitride oxide"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "NOM-063",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "SF₆ มีชื่อใด",
+      "explanation": "S หนึ่งตัวไม่ใช้ mono และ F หกตัวใช้ hexa+fluoride จึง sulfur hexafluoride ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "วาง prefix ของดัชนี 6 หน้าธาตุแรก วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "sulfur fluoride",
+        "sulfur(VI) fluoride",
+        "sulfur hexafluoride",
+        "hexasulfur fluoride"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "NOM-064",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2,
+      "stem": "หลักใดถูกเกี่ยวกับ mono-",
+      "explanation": "conventional molecular nomenclature มักละ mono- ของธาตุแรก แต่เก็บ mono- ของธาตุที่สอง เช่น CO carbon monoxide ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ลบ mono ทุกตำแหน่งจน CO กับ CO₂ แยกชื่อไม่ชัด วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "ต้องใช้กับธาตุแรกเสมอ",
+        "ห้ามใช้ทุกตำแหน่ง",
+        "ใช้เฉพาะ ionic compound",
+        "ธาตุแรกมักละ mono แต่ธาตุที่สองใช้เมื่อมีหนึ่ง"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "NOM-065",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 3.5,
+      "stem": "ชื่อ carbon monoxide ระบุจำนวนอะตอมของธาตุแรกและธาตุที่สองเป็น [1, 1] จงหาจำนวนอะตอมรวมในหนึ่งโมเลกุล",
+      "explanation": "แปลง prefix เป็นดัชนีแล้วรวม 1+1=2 อะตอม ธาตุแรกที่ไม่มี prefix หมายถึงหนึ่งอะตอม ไม่ใช่ศูนย์ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไม่ใส่ดัชนี 1 ให้ธาตุแรกทางความคิด หรือใช้ prefix แบบสารโมเลกุลกับ ionic compound วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "อะตอม",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "NOM-066",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 3.5,
+      "stem": "ชื่อ dinitrogen pentoxide ระบุจำนวนอะตอมของธาตุแรกและธาตุที่สองเป็น [2, 5] จงหาจำนวนอะตอมรวมในหนึ่งโมเลกุล",
+      "explanation": "แปลง prefix เป็นดัชนีแล้วรวม 2+5=7 อะตอม ธาตุแรกที่ไม่มี prefix หมายถึงหนึ่งอะตอม ไม่ใช่ศูนย์ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไม่ใส่ดัชนี 1 ให้ธาตุแรกทางความคิด หรือใช้ prefix แบบสารโมเลกุลกับ ionic compound วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 7,
+        "unit": "อะตอม",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "id": "NOM-067",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "ชื่อ sulfur hexafluoride ระบุจำนวนอะตอมของธาตุแรกและธาตุที่สองเป็น [1, 6] จงหาจำนวนอะตอมรวมในหนึ่งโมเลกุล",
+      "explanation": "แปลง prefix เป็นดัชนีแล้วรวม 1+6=7 อะตอม ธาตุแรกที่ไม่มี prefix หมายถึงหนึ่งอะตอม ไม่ใช่ศูนย์ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไม่ใส่ดัชนี 1 ให้ธาตุแรกทางความคิด หรือใช้ prefix แบบสารโมเลกุลกับ ionic compound วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 7,
+        "unit": "อะตอม",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "id": "NOM-068",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "ชื่อ phosphorus pentachloride ระบุจำนวนอะตอมของธาตุแรกและธาตุที่สองเป็น [1, 5] จงหาจำนวนอะตอมรวมในหนึ่งโมเลกุล",
+      "explanation": "แปลง prefix เป็นดัชนีแล้วรวม 1+5=6 อะตอม ธาตุแรกที่ไม่มี prefix หมายถึงหนึ่งอะตอม ไม่ใช่ศูนย์ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไม่ใส่ดัชนี 1 ให้ธาตุแรกทางความคิด หรือใช้ prefix แบบสารโมเลกุลกับ ionic compound วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "อะตอม",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "id": "NOM-069",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียน prefix 1-10 ที่ใช้เรียก molecular compounds",
+      "explanation": "mono, di, tri, tetra, penta, hexa, hepta, octa, nona, deca โดยธาตุแรกมักละ mono และธาตุที่สองลงท้าย -ide ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องเรียงถูกและกล่าวข้อยกเว้น mono",
+      "misconception": "สลับ hexa/hepta หรือใช้เลขไทยในชื่ออังกฤษ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "mono, di, tri, tetra, penta, hexa, hepta, octa, nona, deca โดยธาตุแรกมักละ mono และธาตุที่สองลงท้าย -ide ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-070",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายการตัดสระใน monoxide/pentoxide",
+      "explanation": "เมื่อ prefix ลงท้ายด้วยสระต่อกับ oxide มักตัดสระเพื่อออกเสียงลื่น เช่น mono+oxide→monoxide และ penta+oxide→pentoxide แต่จำนวนอะตอมไม่เปลี่ยน ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก spelling จาก stoichiometry",
+      "misconception": "คิดว่าการตัดสระลดจำนวน O วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "เมื่อ prefix ลงท้ายด้วยสระต่อกับ oxide มักตัดสระเพื่อออกเสียงลื่น เช่น mono+oxide→monoxide และ penta+oxide→pentoxide แต่จำนวนอะตอมไม่เปลี่ยน ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-071",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "ตั้งชื่อ CO₂, N₂O₃, PCl₅ และ SF₄",
+      "explanation": "carbon dioxide, dinitrogen trioxide, phosphorus pentachloride, sulfur tetrafluoride โดยนับดัชนีและใช้ -ide กับธาตุที่สอง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน prefixes, order และ spelling",
+      "misconception": "ใช้เลขโรมันหรือไม่อ่านดัชนีธาตุที่สอง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "carbon dioxide, dinitrogen trioxide, phosphorus pentachloride, sulfur tetrafluoride โดยนับดัชนีและใช้ -ide กับธาตุที่สอง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-072",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "molecular-prefixes",
+      "subtopic": "สารประกอบโมเลกุลและคำนำหน้าจำนวน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "เขียนสูตรจากชื่อ dinitrogen tetroxide และ phosphorus trichloride",
+      "explanation": "di nitrogen= N₂, tetra oxide=O₄ จึง N₂O₄; phosphorus ไม่มี prefix=1 และ tri chloride=Cl₃ จึง PCl₃ สูตร molecular ไม่ลด N₂O₄ เป็น NO₂ เพราะดัชนีบอกโมเลกุลจริง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องไม่ลด molecular formula เหมือน empirical ionic formula",
+      "misconception": "หารดัชนี N₂O₄ ด้วยสอง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "di nitrogen= N₂, tetra oxide=O₄ จึง N₂O₄; phosphorus ไม่มี prefix=1 และ tri chloride=Cl₃ จึง PCl₃ สูตร molecular ไม่ลด N₂O₄ เป็น NO₂ เพราะดัชนีบอกโมเลกุลจริง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-073",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2,
+      "stem": "HCl(aq) มีชื่อใด",
+      "explanation": "binary acid ใช้ hydro+รากอโลหะ+ic acid จึง hydrochloric acid และต้องมีบริบท aqueous ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "สับสน chloride binary acid กับ chlorate oxyacid วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "hydrochloric acid",
+        "chloric acid",
+        "hydrogen chlorate",
+        "hypochlorous acid"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "NOM-074",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "H₂S(aq) มีชื่อใด",
+      "explanation": "H₂S(aq) เป็น binary acid จึง hydrosulfuric acid ส่วน sulfuric/sulfurous เป็น oxyacids ที่มี O ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "เห็น sulfur แล้วเลือก sulfuric โดยไม่ดู O วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "sulfuric acid",
+        "hydrosulfuric acid",
+        "sulfurous acid",
+        "hydrogen sulfate"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "NOM-075",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "HBr(g) ควรเรียกอย่างไร",
+      "explanation": "เมื่อเป็นก๊าซไม่ใช่ aqueous acid จึงเรียก hydrogen bromide ส่วน HBr(aq) คือ hydrobromic acid ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ละสถานะและใช้ชื่อกรดกับก๊าซ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "hydrobromic acid",
+        "bromic acid",
+        "hydrogen bromide",
+        "hypobromous acid"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "NOM-076",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2,
+      "stem": "รูปแบบชื่อ binary acid คือข้อใด",
+      "explanation": "กรดสองธาตุ H+อโลหะในน้ำใช้ hydro-root-ic acid ต่างจาก oxyacid ที่ไม่มี hydro ตามกฎทั่วไป ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใส่ hydro ให้ oxyacid ทุกตัว วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "ราก+ous acid",
+        "per+ราก+ic acid",
+        "metal+ide",
+        "hydro+รากอโลหะ+ic acid"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "NOM-077",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 3.5,
+      "stem": "กรด hydrochloric acid มีสูตร HCl และจำนวนอะตอม H กับอโลหะเป็น [1, 1] จงหาจำนวนอะตอมรวมในหนึ่งโมเลกุล",
+      "explanation": "อ่านดัชนีในสูตรแล้วรวม 1+1=2 อะตอม ชื่อกรดนี้ใช้เมื่อสารอยู่ในน้ำ; หากเป็นก๊าซต้องเรียกเป็น hydrogen compound ตามบริบท ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ชื่อกรดโดยไม่ดูสถานะ aqueous หรือคิดว่า prefix hydro บอกจำนวน H วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "อะตอม",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "NOM-078",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 3.5,
+      "stem": "กรด hydrobromic acid มีสูตร HBr และจำนวนอะตอม H กับอโลหะเป็น [1, 1] จงหาจำนวนอะตอมรวมในหนึ่งโมเลกุล",
+      "explanation": "อ่านดัชนีในสูตรแล้วรวม 1+1=2 อะตอม ชื่อกรดนี้ใช้เมื่อสารอยู่ในน้ำ; หากเป็นก๊าซต้องเรียกเป็น hydrogen compound ตามบริบท ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ชื่อกรดโดยไม่ดูสถานะ aqueous หรือคิดว่า prefix hydro บอกจำนวน H วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "อะตอม",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "NOM-079",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "กรด hydroiodic acid มีสูตร HI และจำนวนอะตอม H กับอโลหะเป็น [1, 1] จงหาจำนวนอะตอมรวมในหนึ่งโมเลกุล",
+      "explanation": "อ่านดัชนีในสูตรแล้วรวม 1+1=2 อะตอม ชื่อกรดนี้ใช้เมื่อสารอยู่ในน้ำ; หากเป็นก๊าซต้องเรียกเป็น hydrogen compound ตามบริบท ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ชื่อกรดโดยไม่ดูสถานะ aqueous หรือคิดว่า prefix hydro บอกจำนวน H วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "อะตอม",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "NOM-080",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "กรด hydrosulfuric acid มีสูตร H₂S และจำนวนอะตอม H กับอโลหะเป็น [2, 1] จงหาจำนวนอะตอมรวมในหนึ่งโมเลกุล",
+      "explanation": "อ่านดัชนีในสูตรแล้วรวม 2+1=3 อะตอม ชื่อกรดนี้ใช้เมื่อสารอยู่ในน้ำ; หากเป็นก๊าซต้องเรียกเป็น hydrogen compound ตามบริบท ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ชื่อกรดโดยไม่ดูสถานะ aqueous หรือคิดว่า prefix hydro บอกจำนวน H วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "อะตอม",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          2,
+          1
+        ]
+      }
+    }
+  ]
+}

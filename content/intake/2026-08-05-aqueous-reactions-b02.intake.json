@@ -1,0 +1,745 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-aqueous-reactions-b02",
+    "title": "Aqueous Reactions - Batch 02 ข้อ 021-040",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Aqueous Reactions 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equation, charge, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "AQR-021",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สรุปกฎการละลายของ halide พร้อมข้อยกเว้น",
+      "explanation": "Cl⁻ Br⁻ I⁻ ส่วนใหญ่ละลาย แต่ไม่ละลายหรือจำกัดมากกับ Ag⁺ Pb²⁺ และ Hg₂²⁺ จึงต้องตรวจ cation ก่อนทำนาย\n\nเกณฑ์ตรวจคำตอบ: ระบุทั้งแนวโน้มและข้อยกเว้นหลัก",
+      "misconception": "จำว่า halide ละลายทั้งหมด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "Cl⁻ Br⁻ I⁻ ส่วนใหญ่ละลาย แต่ไม่ละลายหรือจำกัดมากกับ Ag⁺ Pb²⁺ และ Hg₂²⁺ จึงต้องตรวจ cation ก่อนทำนาย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-022",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดกฎการละลายจึงไม่แทน Ksp ในทุกกรณี",
+      "explanation": "กฎเป็นแนวโน้มเชิงคุณภาพใกล้อุณหภูมิห้อง แต่การเริ่มตกขึ้นกับความเข้มข้น การเจือจาง activity และ Ksp จึงต้องใช้ Qsp เมื่อมีข้อมูลปริมาณ\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าวถึง concentration หลังผสม",
+      "misconception": "คิดว่าคำว่าไม่ละลายหมายถึง solubility เท่ากับศูนย์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "กฎเป็นแนวโน้มเชิงคุณภาพใกล้อุณหภูมิห้อง แต่การเริ่มตกขึ้นกับความเข้มข้น การเจือจาง activity และ Ksp จึงต้องใช้ Qsp เมื่อมีข้อมูลปริมาณ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-023",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "ทำนายผลิตภัณฑ์และสถานะเมื่อผสม AgNO₃ กับ NaCl และ BaCl₂ กับ Na₂SO₄",
+      "explanation": "คู่แรกให้ AgCl(s)+NaNO₃(aq) เพราะ AgCl ไม่ละลาย คู่สองให้ BaSO₄(s)+NaCl(aq) เพราะ BaSO₄ ไม่ละลาย ต้องดุลสูตรและระบุ spectator ions\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนสูตรถูก สถานะถูก และเหตุผลข้อยกเว้น",
+      "misconception": "สลับประจุโดยไม่ทำสูตรเป็นกลางหรือไม่ใส่สถานะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "คู่แรกให้ AgCl(s)+NaNO₃(aq) เพราะ AgCl ไม่ละลาย คู่สองให้ BaSO₄(s)+NaCl(aq) เพราะ BaSO₄ ไม่ละลาย ต้องดุลสูตรและระบุ spectator ions",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-024",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solubility-rules",
+      "subtopic": "กฎการละลายและข้อยกเว้น",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "สร้างแผนตัดสินการละลายจาก cation และ anion",
+      "explanation": "ตรวจหมู่ 1/NH₄⁺ ก่อน ตามด้วย nitrate/perchlorate/acetate แล้วตรวจ halide และ sulfate พร้อมข้อยกเว้น สุดท้าย carbonate/phosphate/hydroxide ที่มักไม่ละลาย จากนั้นใช้ Ksp หากโจทย์ให้\n\nเกณฑ์ตรวจคำตอบ: ต้องมีลำดับลดการจำผิดและช่องทางไป Qsp/Ksp",
+      "misconception": "ดู anion เพียงอย่างเดียวและไม่ตรวจ cation exception",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "ตรวจหมู่ 1/NH₄⁺ ก่อน ตามด้วย nitrate/perchlorate/acetate แล้วตรวจ halide และ sulfate พร้อมข้อยกเว้น สุดท้าย carbonate/phosphate/hydroxide ที่มักไม่ละลาย จากนั้นใช้ Ksp หากโจทย์ให้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-025",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.3,
+      "stem": "ข้อใดเป็นแรงขับของปฏิกิริยาแลกเปลี่ยนในน้ำ",
+      "explanation": "การเกิดตะกอนดึงไอออนออกจากสารละลาย ทำให้มีการเปลี่ยนองค์ประกอบสุทธิ ส่วนการสลับคู่บนกระดาษโดยทุกชนิดยังละลายไม่ใช่ปฏิกิริยาสุทธิ",
+      "misconception": "เห็นสูตรผลิตภัณฑ์ต่างแล้วสรุปว่าเกิดปฏิกิริยาโดยไม่ตรวจสถานะ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "เกิดตะกอน",
+        "ไอออนทุกชนิดยังละลายเหมือนเดิม",
+        "เปลี่ยนชื่อสาร",
+        "เพิ่ม spectator ion"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "AQR-026",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.6,
+      "stem": "ผสม NaNO₃(aq) กับ KCl(aq) ผลใดถูกต้อง",
+      "explanation": "ผลิตภัณฑ์สมมติ KNO₃ และ NaCl ยังเป็นอิเล็กโทรไลต์แก่ที่ละลาย ไอออนก่อนและหลังเหมือนเดิมทั้งหมด จึง NR",
+      "misconception": "บังคับให้ทุก double displacement ต้องมีผลิตภัณฑ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "เกิด KNO₃(s)",
+        "ไม่มีปฏิกิริยาสุทธิ",
+        "เกิด Cl₂(g)",
+        "เกิดน้ำ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "AQR-027",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.9,
+      "stem": "ปฏิกิริยา H⁺+OH⁻→H₂O มีแรงขับใด",
+      "explanation": "น้ำเป็นอิเล็กโทรไลต์อ่อนมาก ไอออน H⁺ และ OH⁻ ถูกดึงไปเป็นโมเลกุล จึงมีปฏิกิริยาสุทธิ",
+      "misconception": "เขียนน้ำแตกเป็นไอออนทั้งสองด้านแล้วตัดทิ้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "เกิดโลหะ",
+        "เกิดตะกอน",
+        "เกิดโมเลกุลน้ำที่แตกตัวน้อย",
+        "เกิดสารเชิงซ้อน"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "AQR-028",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.2,
+      "stem": "เหตุใดการเกิด CO₂ จาก carbonate กับกรดจึงขับปฏิกิริยา",
+      "explanation": "CO₂ ที่เกิดสามารถหลุดจากสารละลาย ลดผลิตภัณฑ์และผลักปฏิกิริยาไปข้างหน้า พร้อมเกิดน้ำจากกรดคาร์บอนิกที่ไม่เสถียร",
+      "misconception": "เขียน CO₂(aq) เป็น CO₃²⁻ แล้วตัดกับสารตั้งต้น",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "CO₂ เป็น spectator ion",
+        "carbonate เป็นโลหะ",
+        "กรดเป็นตะกอน",
+        "CO₂ ออกจากระบบเป็นแก๊ส"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "AQR-029",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "ผสมไอออนคู่ที่ให้ AgCl: สารละลายไอออน A 40 mL 0.100 M กับไอออน B 30 mL 0.080 M สมการใช้ A:B:AgCl = 1:1:1 จงหา mol ตะกอนสูงสุด",
+      "explanation": "คำนวณ n(A)=0.04(0.1)=0.004 mol และ n(B)=0.03(0.08)=0.0024 mol แล้วหารด้วยสัมประสิทธิ์: n(A)/1 กับ n(B)/1 ค่าน้อยกว่าคือ extent จึงเกิด 0.0024 mol AgCl",
+      "misconception": "เปรียบเทียบความเข้มข้นจากขวดโดยไม่แปลงเป็น mol หรือไม่หาร mol ด้วยสัมประสิทธิ์ในสมการสุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0024,
+        "unit": "mol",
+        "tolerance": 0.0000072
+      },
+      "verification": {
+        "kind": "limiting_product_moles",
+        "moles_a": 0.004,
+        "moles_b": 0.0024,
+        "coefficient_a": 1,
+        "coefficient_b": 1
+      }
+    },
+    {
+      "id": "AQR-030",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ผสมไอออนคู่ที่ให้ BaSO₄: สารละลายไอออน A 25 mL 0.120 M กับไอออน B 40 mL 0.050 M สมการใช้ A:B:BaSO₄ = 1:1:1 จงหา mol ตะกอนสูงสุด",
+      "explanation": "คำนวณ n(A)=0.025(0.12)=0.003 mol และ n(B)=0.04(0.05)=0.002 mol แล้วหารด้วยสัมประสิทธิ์: n(A)/1 กับ n(B)/1 ค่าน้อยกว่าคือ extent จึงเกิด 0.002 mol BaSO₄",
+      "misconception": "เปรียบเทียบความเข้มข้นจากขวดโดยไม่แปลงเป็น mol หรือไม่หาร mol ด้วยสัมประสิทธิ์ในสมการสุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.002,
+        "unit": "mol",
+        "tolerance": 0.000006
+      },
+      "verification": {
+        "kind": "limiting_product_moles",
+        "moles_a": 0.003,
+        "moles_b": 0.002,
+        "coefficient_a": 1,
+        "coefficient_b": 1
+      }
+    },
+    {
+      "id": "AQR-031",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ผสมไอออนคู่ที่ให้ CaCO₃: สารละลายไอออน A 50 mL 0.060 M กับไอออน B 20 mL 0.100 M สมการใช้ A:B:CaCO₃ = 1:1:1 จงหา mol ตะกอนสูงสุด",
+      "explanation": "คำนวณ n(A)=0.05(0.06)=0.003 mol และ n(B)=0.02(0.1)=0.002 mol แล้วหารด้วยสัมประสิทธิ์: n(A)/1 กับ n(B)/1 ค่าน้อยกว่าคือ extent จึงเกิด 0.002 mol CaCO₃",
+      "misconception": "เปรียบเทียบความเข้มข้นจากขวดโดยไม่แปลงเป็น mol หรือไม่หาร mol ด้วยสัมประสิทธิ์ในสมการสุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.002,
+        "unit": "mol",
+        "tolerance": 0.000006
+      },
+      "verification": {
+        "kind": "limiting_product_moles",
+        "moles_a": 0.003,
+        "moles_b": 0.002,
+        "coefficient_a": 1,
+        "coefficient_b": 1
+      }
+    },
+    {
+      "id": "AQR-032",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "ผสมไอออนคู่ที่ให้ Ag₂CrO₄: สารละลายไอออน A 30 mL 0.200 M กับไอออน B 25 mL 0.080 M สมการใช้ A:B:Ag₂CrO₄ = 2:1:1 จงหา mol ตะกอนสูงสุด",
+      "explanation": "คำนวณ n(A)=0.03(0.2)=0.006 mol และ n(B)=0.025(0.08)=0.002 mol แล้วหารด้วยสัมประสิทธิ์: n(A)/2 กับ n(B)/1 ค่าน้อยกว่าคือ extent จึงเกิด 0.002 mol Ag₂CrO₄",
+      "misconception": "เปรียบเทียบความเข้มข้นจากขวดโดยไม่แปลงเป็น mol หรือไม่หาร mol ด้วยสัมประสิทธิ์ในสมการสุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.002,
+        "unit": "mol",
+        "tolerance": 0.000006
+      },
+      "verification": {
+        "kind": "limiting_product_moles",
+        "moles_a": 0.006,
+        "moles_b": 0.002,
+        "coefficient_a": 2,
+        "coefficient_b": 1
+      }
+    },
+    {
+      "id": "AQR-033",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "ระบุแรงขับห้าชนิดของปฏิกิริยาในน้ำ",
+      "explanation": "การเกิดตะกอน โมเลกุลแตกตัวน้อย เช่น น้ำหรือกรดอ่อน การเกิดแก๊ส การถ่ายโอนอิเล็กตรอน และการเกิดสารเชิงซ้อนเสถียร\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อมแต่ละชนิดกับการดึงอนุภาคหรือเปลี่ยนชนิดสาร",
+      "misconception": "จำเฉพาะตะกอนแล้วมองข้ามกรด-เบส แก๊ส และรีดอกซ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "การเกิดตะกอน โมเลกุลแตกตัวน้อย เช่น น้ำหรือกรดอ่อน การเกิดแก๊ส การถ่ายโอนอิเล็กตรอน และการเกิดสารเชิงซ้อนเสถียร",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-034",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายเกณฑ์ตัดสิน no reaction",
+      "explanation": "เขียนอนุภาคจริงก่อนและหลัง หากทุกชนิดยังเป็นไอออนแก่ละลายตัวเดิม ไม่มีตะกอน แก๊ส weak electrolyte redox หรือ complex ก็ไม่มีสมการไอออนิกสุทธิ\n\nเกณฑ์ตรวจคำตอบ: ต้องตัดสินจาก species ไม่ใช่ชื่อสูตรโมเลกุล",
+      "misconception": "เห็นการสลับคู่ไอออนแล้วประกาศผลิตภัณฑ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "เขียนอนุภาคจริงก่อนและหลัง หากทุกชนิดยังเป็นไอออนแก่ละลายตัวเดิม ไม่มีตะกอน แก๊ส weak electrolyte redox หรือ complex ก็ไม่มีสมการไอออนิกสุทธิ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-035",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์แรงขับของ AgNO₃+NaCl, HCl+NaOH และ Na₂CO₃+HCl",
+      "explanation": "ระบบแรกเกิด AgCl(s); ระบบสองเกิด H₂O(l); ระบบสามเกิด CO₂(g)+H₂O(l) แต่ละกรณีต้องเขียนสมการสุทธิและตัด spectator ions ก่อนระบุแรงขับ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนผลิตภัณฑ์ สถานะ สมการสุทธิ และชนิดแรงขับครบสามกรณี",
+      "misconception": "ระบุเพียงว่า double displacement โดยไม่บอกเหตุผลที่เกิดสุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "ระบบแรกเกิด AgCl(s); ระบบสองเกิด H₂O(l); ระบบสามเกิด CO₂(g)+H₂O(l) แต่ละกรณีต้องเขียนสมการสุทธิและตัด spectator ions ก่อนระบุแรงขับ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-036",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "reaction-drivers",
+      "subtopic": "แรงขับของปฏิกิริยาในสารละลาย",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ออกแบบ decision tree ทำนายว่าการผสมสารละลายสองชนิดเกิดปฏิกิริยาหรือไม่",
+      "explanation": "แตก strong aqueous electrolytes ระบุคู่ผลิตภัณฑ์ ตรวจตะกอนด้วยกฎ/Ksp จากนั้นตรวจน้ำหรือ weak electrolyte แก๊ส redox และ complex หากไม่พบแรงขับให้ NR แล้วตรวจอะตอมและประจุ\n\nเกณฑ์ตรวจคำตอบ: ต้องมีลำดับและจุดสิ้นสุด NR",
+      "misconception": "หยุดหลังทำนายสูตรโดยไม่ตรวจสถานะหรือ electron transfer",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "แตก strong aqueous electrolytes ระบุคู่ผลิตภัณฑ์ ตรวจตะกอนด้วยกฎ/Ksp จากนั้นตรวจน้ำหรือ weak electrolyte แก๊ส redox และ complex หากไม่พบแรงขับให้ NR แล้วตรวจอะตอมและประจุ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-037",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.3,
+      "stem": "สมการสุทธิของ AgNO₃+NaCl คือข้อใด",
+      "explanation": "Na⁺ และ NO₃⁻ ปรากฏเหมือนกันทั้งสองข้างจึงเป็น spectator ions เหลือ Ag⁺+Cl⁻→AgCl(s)",
+      "misconception": "ตัดไอออนที่ไม่เหมือนกันหรือเก็บ spectator ions ไว้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "Ag⁺+Cl⁻→AgCl(s)",
+        "Na⁺+NO₃⁻→NaNO₃",
+        "AgNO₃→Ag⁺+NO₃⁻",
+        "NaCl→Na⁺+Cl⁻"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "AQR-038",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.6,
+      "stem": "ชนิดใดห้ามแยกเป็นไอออนใน complete ionic equation",
+      "explanation": "AgCl เป็นของแข็งและต้องคงสูตร ส่วน strong aqueous electrolytes ในตัวเลือกอื่นแยกเป็นไอออน",
+      "misconception": "แยกสารประกอบไอออนิกทุกสถานะรวมถึงตะกอน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "NaNO₃(aq)",
+        "AgCl(s)",
+        "HCl(aq)",
+        "KOH(aq)"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "AQR-039",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.9,
+      "stem": "spectator ion หมายถึงอะไร",
+      "explanation": "spectator ion ไม่เปลี่ยนชนิดหรือปริมาณในสมการ complete ionic จึงตัดได้เมื่อสูตร สถานะ และสัมประสิทธิ์ตรงกัน",
+      "misconception": "ตัดไอออนเพราะชื่อเหมือนกันแต่สัมประสิทธิ์หรือสถานะต่างกัน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ไอออนที่เป็นตะกอน",
+        "ไอออนที่เกิดแก๊ส",
+        "ไอออนที่ปรากฏสูตรและสัมประสิทธิ์เดียวกันทั้งสองข้าง",
+        "ไอออนที่มีประจุสูงสุด"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "AQR-040",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "net-ionic-equations",
+      "subtopic": "สมการไอออนิกสุทธิและไอออนผู้ชม",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.2,
+      "stem": "หลังเขียน net ionic equation ต้องตรวจอะไร",
+      "explanation": "สมการไอออนิกสุทธิต้องอนุรักษ์จำนวนอะตอมของทุกธาตุและประจุสุทธิ การตรวจเพียงสัมประสิทธิ์หรือสถานะไม่พอ",
+      "misconception": "ดุลอะตอมได้แล้วไม่ตรวจประจุ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "เฉพาะจำนวนสาร",
+        "เฉพาะสี",
+        "เฉพาะสถานะ",
+        "ทั้งอะตอมและประจุรวมสองข้าง"
+      ],
+      "correct_index": 3
+    }
+  ]
+}

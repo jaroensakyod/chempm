@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "unit_id": "inorganic-nomenclature",
+  "title": "Blueprint คลังโจทย์การเรียกชื่อและเขียนสูตรสารอนินทรีย์",
+  "target_questions": 120,
+  "copyright_policy": "เขียนโจทย์ ตัวเลือก สูตร และเฉลยใหม่ทั้งหมด ใช้กฎการเรียกชื่อมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์หรือหน้าตารางจากเอกสารอ้างอิง",
+  "subtopic_quotas": [
+    {"id":"compound-classification","label":"จำแนกชนิดสารก่อนเรียกชื่อ","target":12},
+    {"id":"fixed-charge-ionic","label":"สารประกอบไอออนิกประจุคงที่","target":12},
+    {"id":"variable-charge-metals","label":"โลหะหลายเลขออกซิเดชันและเลขโรมัน","target":12},
+    {"id":"polyatomic-ions","label":"ไอออนหลายอะตอมและตระกูลชื่อ","target":12},
+    {"id":"ionic-formula-writing","label":"เขียนสูตรสารประกอบไอออนิกจากชื่อ","target":12},
+    {"id":"molecular-prefixes","label":"สารประกอบโมเลกุลและคำนำหน้าจำนวน","target":12},
+    {"id":"binary-acids","label":"กรดไบนารีและบทบาทของสถานะสาร","target":12},
+    {"id":"oxyacids","label":"กรดออกซีและคู่ -ate/-ic, -ite/-ous","target":12},
+    {"id":"hydroxides-hydrates","label":"เบส ไฮดรอกไซด์ และไฮเดรต","target":12},
+    {"id":"reverse-check-integration","label":"อ่านชื่อย้อนกลับ ตรวจประจุ และโจทย์บูรณาการ","target":12}
+  ],
+  "difficulty_quotas": [
+    {"difficulty":1,"target":10},{"difficulty":2,"target":20},{"difficulty":3,"target":30},{"difficulty":4,"target":40},{"difficulty":5,"target":20}
+  ],
+  "response_type_quotas": [
+    {"response_type":"multiple_choice","target":40},{"response_type":"numeric","target":40},{"response_type":"short_answer","target":20},{"response_type":"written_solution","target":20}
+  ],
+  "batch_plan": [
+    {"batch":1,"range":"001-020","status":"created"},{"batch":2,"range":"021-040","status":"created"},{"batch":3,"range":"041-060","status":"created"},{"batch":4,"range":"061-080","status":"created"},{"batch":5,"range":"081-100","status":"created"},{"batch":6,"range":"101-120","status":"created"}
+  ]
+}

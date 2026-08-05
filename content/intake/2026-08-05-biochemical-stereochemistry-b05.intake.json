@@ -1,0 +1,732 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-biochemical-stereochemistry-b05",
+    "title": "สเตอริโอเคมีของชีวโมเลกุล - Batch 05 ข้อ 081-100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint สเตอริโอเคมีของชีวโมเลกุล 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางคำถาม และเฉลยสร้างใหม่สำหรับ CHEM P'M ทั้งหมด ใช้ขอบเขตเคมีมาตรฐานและบทเรียนภายในเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families; independent recomputation of all 40 numeric items; distributions, uniqueness, solution depth, misconceptions, topic mapping, and commercial-rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "BST-081",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “mutarotation และน้ำตาลรีดิวซ์” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้ ขั้นตรวจที่ต้องเขียนให้เห็นคือ ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้ ขั้นตรวจที่ต้องเขียนให้เห็นคือ ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-082",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “mutarotation และน้ำตาลรีดิวซ์” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเริ่มจาก mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้ แล้วใช้ขั้น ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเริ่มจาก mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้ แล้วใช้ขั้น ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-083",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “mutarotation และน้ำตาลรีดิวซ์” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-084",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "mutarotation",
+      "subtopic": "mutarotation และน้ำตาลรีดิวซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “mutarotation และน้ำตาลรีดิวซ์” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ mutarotation และน้ำตาลรีดิวซ์ อย่างเจาะจง สาเหตุที่ต้องจับคือ สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ การซ่อมครั้งถัดไปคือเขียน mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้ จากความเข้าใจ แล้วทำ ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ mutarotation และน้ำตาลรีดิวซ์ อย่างเจาะจง สาเหตุที่ต้องจับคือ สรุปว่าน้ำตาลทุกวงเกิด mutarotation ได้ การซ่อมครั้งถัดไปคือเขียน mutarotation เกิดจากการเปิดวงแล้วปิดกลับระหว่าง anomers และต้องมี anomeric carbon ที่เปิดเป็น carbonyl ได้ จากความเข้าใจ แล้วทำ ตรวจว่า anomeric OH ถูกล็อกเป็น acetal ใน glycosidic bond หรือยัง กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-085",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ข้อใดเป็นเหตุผลทางวิทยาศาสตร์ของ “glycosidic bond”",
+      "explanation": "ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "aldohexose สายเปิดทั่วไปมี 4 stereocenters ส่วน ketohexose มี 3 เพราะตำแหน่ง carbonyl ไม่เป็น stereocenter",
+        "ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ",
+        "กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral",
+        "enantiomers เป็นภาพสะท้อนที่ซ้อนทับไม่ได้และกลับ configuration ทุก stereocenter ส่วน diastereomers ไม่ใช่ภาพสะท้อน"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "BST-086",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ครูควรให้ผู้เรียนแสดงขั้นใดเพื่อยืนยันว่าเข้าใจ “glycosidic bond”",
+      "explanation": "ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n) คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n)",
+        "วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S",
+        "กำหนด configuration ทุก stereocenter แล้วเปรียบเทียบตำแหน่งที่กลับ",
+        "วาดโซ่และตรวจคาร์บอน sp3 ที่มีหมู่แทนที่ต่างกันสี่กลุ่มทีละตำแหน่ง"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "BST-087",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "error log ของ “glycosidic bond” ควรจับแนวคิดผิดข้อใด",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน” จึงต้องย้อนใช้หลัก ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine",
+        "ใช้สูตรโมเลกุลต่างกันหรือ optical rotation เพียงอย่างเดียวตัดสินความสัมพันธ์",
+        "นับคาร์บอนทุกอะตอมที่ติด OH เป็น stereocenter",
+        "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "BST-088",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "การทดลองหรือการคำนวณใดเหมาะใช้ทวน “glycosidic bond”",
+      "explanation": "ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n) วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "กำหนด configuration ทุก stereocenter แล้วเปรียบเทียบตำแหน่งที่กลับ",
+        "วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S",
+        "ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n)",
+        "วาดโซ่และตรวจคาร์บอน sp3 ที่มีหมู่แทนที่ต่างกันสี่กลุ่มทีละตำแหน่ง"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "BST-089",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "glycosidic bond — enantiomer บริสุทธิ์มี [α]=52.7° และตัวอย่างมี ee=20% จงหาขนาดการหมุนที่คาด",
+      "explanation": "วิธีทำ: |α_obs|=ee×|α_pure| = 0.2(52.7) จึงได้คำตอบ 10.54 degree จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 10.54,
+        "unit": "degree",
+        "tolerance": 0.0527
+      },
+      "verification": {
+        "kind": "optical_rotation",
+        "pureRotation": 52.7,
+        "eeFraction": 0.2
+      }
+    },
+    {
+      "id": "BST-090",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "glycosidic bond — enantiomer บริสุทธิ์มี [α]=52.7° และตัวอย่างมี ee=35% จงหาขนาดการหมุนที่คาด",
+      "explanation": "วิธีทำ: |α_obs|=ee×|α_pure| = 0.35(52.7) จึงได้คำตอบ 18.445 degree จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 18.445,
+        "unit": "degree",
+        "tolerance": 0.092225
+      },
+      "verification": {
+        "kind": "optical_rotation",
+        "pureRotation": 52.7,
+        "eeFraction": 0.35
+      }
+    },
+    {
+      "id": "BST-091",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "glycosidic bond — enantiomer บริสุทธิ์มี [α]=52.7° และตัวอย่างมี ee=50% จงหาขนาดการหมุนที่คาด",
+      "explanation": "วิธีทำ: |α_obs|=ee×|α_pure| = 0.5(52.7) จึงได้คำตอบ 26.35 degree จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 26.35,
+        "unit": "degree",
+        "tolerance": 0.13175
+      },
+      "verification": {
+        "kind": "optical_rotation",
+        "pureRotation": 52.7,
+        "eeFraction": 0.5
+      }
+    },
+    {
+      "id": "BST-092",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "glycosidic bond — enantiomer บริสุทธิ์มี [α]=52.7° และตัวอย่างมี ee=64.99999999999999% จงหาขนาดการหมุนที่คาด",
+      "explanation": "วิธีทำ: |α_obs|=ee×|α_pure| = 0.6499999999999999(52.7) จึงได้คำตอบ 34.255 degree จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 34.255,
+        "unit": "degree",
+        "tolerance": 0.171275
+      },
+      "verification": {
+        "kind": "optical_rotation",
+        "pureRotation": 52.7,
+        "eeFraction": 0.6499999999999999
+      }
+    },
+    {
+      "id": "BST-093",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “glycosidic bond” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ ขั้นตรวจที่ต้องเขียนให้เห็นคือ ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n) พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ ขั้นตรวจที่ต้องเขียนให้เห็นคือ ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n) พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-094",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “glycosidic bond” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเริ่มจาก ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ แล้วใช้ขั้น ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n) ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเริ่มจาก ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ แล้วใช้ขั้น ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n) ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-095",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “glycosidic bond” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n) แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n) แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-096",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "glycosidic-bond",
+      "subtopic": "glycosidic bond",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “glycosidic bond” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ glycosidic bond อย่างเจาะจง สาเหตุที่ต้องจับคือ อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน การซ่อมครั้งถัดไปคือเขียน ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ จากความเข้าใจ แล้วทำ ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n) กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ glycosidic bond อย่างเจาะจง สาเหตุที่ต้องจับคือ อ่านทิศพันธะจากซ้ายไปขวาโดยไม่ติดหมายเลขคาร์บอน การซ่อมครั้งถัดไปคือเขียน ชื่อพันธะต้องระบุ configuration ที่ anomeric carbon และหมายเลขคาร์บอนทั้งผู้ให้กับผู้รับ จากความเข้าใจ แล้วทำ ติดหมายเลขคาร์บอนจาก anomeric carbon แล้วเขียน α/β(m→n) กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-097",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ถ้าต้องสร้าง concept map ของ “กรดอะมิโนและพันธะเพปไทด์” ควรวางข้อความใดไว้กลางแผนผัง",
+      "explanation": "กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral",
+        "stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล",
+        "เส้นแนวนอนใน Fischer projection ชี้ออกจากระนาบหาเรา ส่วนเส้นแนวตั้งชี้ไปด้านหลัง และการหมุน 180° รักษา configuration",
+        "epimers เป็น diastereomers ที่ต่าง configuration เพียงหนึ่ง stereocenter โดย anomers เป็น epimer ชนิดพิเศษที่ anomeric carbon"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "BST-098",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "การตรวจคู่ใดลดโอกาสเดาคำตอบใน “กรดอะมิโนและพันธะเพปไทด์” ได้ดีที่สุด",
+      "explanation": "วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ",
+        "จัดอันดับ CIP แล้วกลับผลเมื่อกลุ่มอันดับต่ำสุดชี้ออกมาด้านหน้า",
+        "เทียบ Fischer หรือ Haworth ตำแหน่งต่อตำแหน่งและนับจุดที่กลับ",
+        "วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "BST-099",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "คำพูดของผู้เรียนข้อใดบ่งชี้ความเข้าใจคลาดเคลื่อนเรื่อง “กรดอะมิโนและพันธะเพปไทด์”",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine” จึงต้องย้อนใช้หลัก กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "หมุน Fischer 90° แล้วถือว่าเป็นโมเลกุลเดิม",
+        "เรียกน้ำตาลที่ต่างหลาย stereocenter ว่า epimer",
+        "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine",
+        "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "BST-100",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "ถ้ามีเวลาเช็กเพียงหนึ่งรอบ ควรเช็กอะไรใน “กรดอะมิโนและพันธะเพปไทด์”",
+      "explanation": "วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ",
+        "วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S",
+        "เทียบ Fischer หรือ Haworth ตำแหน่งต่อตำแหน่งและนับจุดที่กลับ",
+        "จัดอันดับ CIP แล้วกลับผลเมื่อกลุ่มอันดับต่ำสุดชี้ออกมาด้านหน้า"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

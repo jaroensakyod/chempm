@@ -1,0 +1,767 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-advanced-solution-equilibria-b04",
+    "title": "Advanced Solution Equilibria - Batch 04 ข้อ 061-080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Solution Equilibria 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมดุล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักสมดุลสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equilibrium, approximation, free-total, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ASE-061",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "carbonate salt มักละลายมากขึ้นในกรดเพราะอะไร",
+      "explanation": "protonation ดึง carbonate อิสระออกเป็น HCO₃⁻/H₂CO₃/CO₂ ทำให้ dissolution shift right โดย Ksp เดิม ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คิดว่ากรดเปลี่ยน Ksp วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "H⁺ protonates CO₃²⁻ ลด free anion",
+        "Ksp เพิ่ม",
+        "โลหะกลายเป็น solid",
+        "กรดเพิ่ม OH⁻"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ASE-062",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ลด pH มีผลทั่วไปต่อ metal hydroxide อย่างไร",
+      "explanation": "H⁺ neutralizes OH⁻ ลด free hydroxide ใน Ksp expression ทำให้ solid ละลายเพิ่มเพื่อคืนสมดุล ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ total OH จากสูตร solid โดยไม่คิด acid-base วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "ตกมากขึ้น",
+        "ช่วยละลายโดยกำจัด OH⁻",
+        "ไม่มีผล",
+        "ทำให้ Ksp เป็นศูนย์"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ASE-063",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "anion ใดทำให้ solubility ขึ้นกับ pH ชัด",
+      "explanation": "CO₃²⁻ เป็น base และถูก protonate ได้มาก จึงเชื่อม dissolution กับ acid-base equilibria ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "มองทุก anion ตอบสนอง pH เท่ากัน วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "ClO₄⁻",
+        "NO₃⁻",
+        "CO₃²⁻",
+        "Cl⁻ จากกรดแก่"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ASE-064",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "เหตุใด amphoteric hydroxide อาจละลายในเบสจัด",
+      "explanation": "ใน excess OH⁻ โลหะบางชนิดเช่น Al สร้าง [Al(OH)₄]⁻ ลด free metal และดึง solid ให้ละลาย ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ Ksp อย่างเดียวจึงทำนายว่าต้องตกมากขึ้นตลอด วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "OH⁻ หายหมด",
+        "Ksp เปลี่ยน",
+        "เกิดกรดแก่",
+        "เกิด hydroxo complex เสถียร"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ASE-065",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.5,
+      "stem": "สำหรับ Mg(OH)₂ ใช้ Ksp=[M][OH⁻]^2 กำหนด Ksp=1.20e-11 และควบคุม [OH⁻]=1.0e-4 M จงหา [M] อิสระที่สมดุล",
+      "explanation": "จัดรูป [M]=Ksp/[OH⁻]^2=1.2e-11/(0.0001)^2=0.0012 M การลด pH ลด [OH⁻] และเพิ่มความสามารถละลายจนกว่าจะมีสมดุลอื่นควบคุม ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ความเข้มข้นโลหะรวมแทน free metal หรือไม่ยกกำลัง [OH⁻] ตามสัมประสิทธิ์ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0012,
+        "unit": "mol L^-1",
+        "tolerance": 0.000009600000000000001
+      },
+      "verification": {
+        "kind": "metal_from_hydroxide_ksp",
+        "ksp": 1.2e-11,
+        "hydroxide": 0.0001,
+        "hydroxide_power": 2
+      }
+    },
+    {
+      "id": "ASE-066",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.5,
+      "stem": "สำหรับ Fe(OH)₃ ใช้ Ksp=[M][OH⁻]^3 กำหนด Ksp=2.70e-39 และควบคุม [OH⁻]=1.0e-8 M จงหา [M] อิสระที่สมดุล",
+      "explanation": "จัดรูป [M]=Ksp/[OH⁻]^3=2.7e-39/(1e-8)^3=2.7e-15 M การลด pH ลด [OH⁻] และเพิ่มความสามารถละลายจนกว่าจะมีสมดุลอื่นควบคุม ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ความเข้มข้นโลหะรวมแทน free metal หรือไม่ยกกำลัง [OH⁻] ตามสัมประสิทธิ์ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 2.7e-15,
+        "unit": "mol L^-1",
+        "tolerance": 2.16e-17
+      },
+      "verification": {
+        "kind": "metal_from_hydroxide_ksp",
+        "ksp": 2.7e-39,
+        "hydroxide": 1e-8,
+        "hydroxide_power": 3
+      }
+    },
+    {
+      "id": "ASE-067",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "สำหรับ Ca(OH)₂ ใช้ Ksp=[M][OH⁻]^2 กำหนด Ksp=5.50e-6 และควบคุม [OH⁻]=1.0e-2 M จงหา [M] อิสระที่สมดุล",
+      "explanation": "จัดรูป [M]=Ksp/[OH⁻]^2=0.0000055/(0.01)^2=0.055 M การลด pH ลด [OH⁻] และเพิ่มความสามารถละลายจนกว่าจะมีสมดุลอื่นควบคุม ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ความเข้มข้นโลหะรวมแทน free metal หรือไม่ยกกำลัง [OH⁻] ตามสัมประสิทธิ์ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 0.055,
+        "unit": "mol L^-1",
+        "tolerance": 0.00043999999999999996
+      },
+      "verification": {
+        "kind": "metal_from_hydroxide_ksp",
+        "ksp": 0.0000055,
+        "hydroxide": 0.01,
+        "hydroxide_power": 2
+      }
+    },
+    {
+      "id": "ASE-068",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4.5,
+      "stem": "สำหรับ Al(OH)₃ ใช้ Ksp=[M][OH⁻]^3 กำหนด Ksp=2.70e-34 และควบคุม [OH⁻]=1.0e-6 M จงหา [M] อิสระที่สมดุล",
+      "explanation": "จัดรูป [M]=Ksp/[OH⁻]^3=2.7e-34/(0.000001)^3=2.7e-16 M การลด pH ลด [OH⁻] และเพิ่มความสามารถละลายจนกว่าจะมีสมดุลอื่นควบคุม ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ความเข้มข้นโลหะรวมแทน free metal หรือไม่ยกกำลัง [OH⁻] ตามสัมประสิทธิ์ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 2.7e-16,
+        "unit": "mol L^-1",
+        "tolerance": 2.1600000000000004e-18
+      },
+      "verification": {
+        "kind": "metal_from_hydroxide_ksp",
+        "ksp": 2.7e-34,
+        "hydroxide": 0.000001,
+        "hydroxide_power": 3
+      }
+    },
+    {
+      "id": "ASE-069",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย pH-solubility coupling ของ CaCO₃",
+      "explanation": "Ksp ให้ Ca²⁺/CO₃²⁻ แต่ H⁺ protonates carbonate ลด free CO₃²⁻ ทำให้ CaCO₃ ละลายเพิ่ม ต้องรวม Ksp กับ Ka และ mass balance ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าว free anion",
+      "misconception": "บอกว่ากรดทำปฏิกิริยากับ solid โดยไม่เขียน equilibria วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "Ksp ให้ Ca²⁺/CO₃²⁻ แต่ H⁺ protonates carbonate ลด free CO₃²⁻ ทำให้ CaCO₃ ละลายเพิ่ม ต้องรวม Ksp กับ Ka และ mass balance ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-070",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "แยก free ion กับ protonated forms",
+      "explanation": "Ksp ใช้ free anion ตามสมการละลาย ขณะที่ total anion รวม CO₃²⁻, HCO₃⁻, H₂CO₃ เป็นต้น pH กำหนด fraction ของแต่ละรูป ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องมี distribution concept",
+      "misconception": "แทน total carbonate ใน Ksp วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "Ksp ใช้ free anion ตามสมการละลาย ขณะที่ total anion รวม CO₃²⁻, HCO₃⁻, H₂CO₃ เป็นต้น pH กำหนด fraction ของแต่ละรูป ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-071",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์กราฟ solubility ของ carbonate salt กับ pH",
+      "explanation": "ที่ pH สูง carbonate free มากและ common-anion effect กด s; เมื่อ pH ลด protonation ลด free carbonate จึง s เพิ่ม โดยช่วงเปลี่ยนสัมพันธ์กับ pKa และอาจมี CO₂ escape ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน equilibria trend limits",
+      "misconception": "กล่าวเพียงกรดละลายตะกอน วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "ที่ pH สูง carbonate free มากและ common-anion effect กด s; เมื่อ pH ลด protonation ลด free carbonate จึง s เพิ่ม โดยช่วงเปลี่ยนสัมพันธ์กับ pKa และอาจมี CO₂ escape ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-072",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ph-solubility",
+      "subtopic": "ผลของ pH ต่อการละลาย",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบสมการรวมสำหรับ M(OH)₂ ในกรด",
+      "explanation": "M(OH)₂⇌M²⁺+2OH⁻ (Ksp) และ 2(H⁺+OH⁻→H₂O) รวมเป็น M(OH)₂+2H⁺→M²⁺+2H₂O ค่ารวมเกี่ยวกับ Ksp/Kw² ตามทิศสมการ ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องรวม equations/constants ถูกทิศ",
+      "misconception": "บวกค่าคงที่แทนคูณ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "M(OH)₂⇌M²⁺+2OH⁻ (Ksp) และ 2(H⁺+OH⁻→H₂O) รวมเป็น M(OH)₂+2H⁺→M²⁺+2H₂O ค่ารวมเกี่ยวกับ Ksp/Kw² ตามทิศสมการ ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-073",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "สูตร [OH⁻]start ของ M(OH)n คือข้อใด",
+      "explanation": "จาก Ksp=[M][OH]ⁿ ที่ onset ใช้ [M]≈initial แล้วจัดรูปถอดราก n ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ลืม exponent n วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "(Ksp/[M])^(1/n)",
+        "Ksp/[M] ทุกกรณี",
+        "[M]/Ksp",
+        "sqrt(Ksp)"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ASE-074",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "หลังหา [OH⁻] ที่ 25°C ทำอย่างไร",
+      "explanation": "[OH] ให้ pOH ก่อน จากนั้นใช้ pH+pOH=pKw=14.00 ที่ 25°C ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ -log[OH] เป็น pH วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "pH=-log[OH]",
+        "pOH=-log[OH] แล้ว pH=14-pOH",
+        "pH=14+OH",
+        "pOH=Ksp"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ASE-075",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "ที่อุณหภูมิอื่นควรใช้ pKw เท่าใด",
+      "explanation": "pKw ขึ้นกับอุณหภูมิ จึงไม่ควรบังคับ 14.00 นอก 25°C หากมีข้อมูล ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "จำ pH+pOH=14 แบบไม่มีเงื่อนไข วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "14 เสมอ",
+        "0",
+        "ค่าที่โจทย์ให้หรือค่าที่อุณหภูมินั้น",
+        "เท่ากับ Ksp"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ASE-076",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "เหตุใดใช้ [M]initial ที่ onset ได้",
+      "explanation": "ที่ first precipitate amount solid เข้าใกล้ศูนย์ การลด total metal จึงเล็กและ free metal ใกล้ initial หากไม่มี complex ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ approximation ต่อไปแม้ตกไปมากแล้ว วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "metal ไม่มีประจุ",
+        "solid ไม่มี mass",
+        "Ksp ใหญ่มาก",
+        "ก่อนเริ่มตก metal ยังถูกกำจัดน้อยมาก"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ASE-077",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.5,
+      "stem": "Mg(OH)₂ เริ่มตกเมื่อ [OH⁻]=(Ksp/[M])^(1/2) ให้ Ksp=1.20e-11, [M]=0.01 M และ pKw=14.00 จงหา pH เริ่มตก",
+      "explanation": "คำนวณ [OH⁻]=(1.2e-11/0.01)^(1/2)=0.00003464 M จากนั้น pOH=-log[OH⁻] และ pH=14.00-pOH=9.54 ต้องใช้ [M] ก่อนตกโดยประมาณ ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คำนวณ pH จาก -log[OH⁻] โดยตรง หรือใช้รากผิดอันดับสำหรับ M(OH)n วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 9.54,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "hydroxide_onset_ph",
+        "ksp": 1.2e-11,
+        "metal_concentration": 0.01,
+        "hydroxide_power": 2,
+        "pkw": 14
+      }
+    },
+    {
+      "id": "ASE-078",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.5,
+      "stem": "Fe(OH)₃ เริ่มตกเมื่อ [OH⁻]=(Ksp/[M])^(1/3) ให้ Ksp=2.70e-39, [M]=0.001 M และ pKw=14.00 จงหา pH เริ่มตก",
+      "explanation": "คำนวณ [OH⁻]=(2.7e-39/0.001)^(1/3)=1.392e-12 M จากนั้น pOH=-log[OH⁻] และ pH=14.00-pOH=2.144 ต้องใช้ [M] ก่อนตกโดยประมาณ ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คำนวณ pH จาก -log[OH⁻] โดยตรง หรือใช้รากผิดอันดับสำหรับ M(OH)n วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 2.144,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "hydroxide_onset_ph",
+        "ksp": 2.7e-39,
+        "metal_concentration": 0.001,
+        "hydroxide_power": 3,
+        "pkw": 14
+      }
+    },
+    {
+      "id": "ASE-079",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "Al(OH)₃ เริ่มตกเมื่อ [OH⁻]=(Ksp/[M])^(1/3) ให้ Ksp=2.70e-34, [M]=0.01 M และ pKw=14.00 จงหา pH เริ่มตก",
+      "explanation": "คำนวณ [OH⁻]=(2.7e-34/0.01)^(1/3)=3e-11 M จากนั้น pOH=-log[OH⁻] และ pH=14.00-pOH=3.477 ต้องใช้ [M] ก่อนตกโดยประมาณ ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คำนวณ pH จาก -log[OH⁻] โดยตรง หรือใช้รากผิดอันดับสำหรับ M(OH)n วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 3.477,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "hydroxide_onset_ph",
+        "ksp": 2.7e-34,
+        "metal_concentration": 0.01,
+        "hydroxide_power": 3,
+        "pkw": 14
+      }
+    },
+    {
+      "id": "ASE-080",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "hydroxide-onset-ph",
+      "subtopic": "pH ที่เริ่มตกตะกอนโลหะไฮดรอกไซด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4.5,
+      "stem": "Ca(OH)₂ เริ่มตกเมื่อ [OH⁻]=(Ksp/[M])^(1/2) ให้ Ksp=5.50e-6, [M]=0.05 M และ pKw=14.00 จงหา pH เริ่มตก",
+      "explanation": "คำนวณ [OH⁻]=(0.0000055/0.05)^(1/2)=0.01049 M จากนั้น pOH=-log[OH⁻] และ pH=14.00-pOH=12.02 ต้องใช้ [M] ก่อนตกโดยประมาณ ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คำนวณ pH จาก -log[OH⁻] โดยตรง หรือใช้รากผิดอันดับสำหรับ M(OH)n วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 12.02,
+        "unit": "",
+        "tolerance": 0.01
+      },
+      "verification": {
+        "kind": "hydroxide_onset_ph",
+        "ksp": 0.0000055,
+        "metal_concentration": 0.05,
+        "hydroxide_power": 2,
+        "pkw": 14
+      }
+    }
+  ]
+}

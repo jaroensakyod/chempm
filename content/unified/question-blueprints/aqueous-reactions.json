@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "unit_id": "aqueous-reactions",
+  "title": "Blueprint คลังโจทย์ปฏิกิริยาในสารละลายน้ำ",
+  "target_questions": 120,
+  "copyright_policy": "เขียนสถานการณ์ ตัวเลข ตัวเลือก และเฉลยใหม่ทั้งหมด ใช้หลักเคมีสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจากเอกสารอ้างอิง",
+  "subtopic_quotas": [
+    {"id":"electrolytes-species","label":"อิเล็กโทรไลต์และชนิดอนุภาคในน้ำ","target":12},
+    {"id":"solubility-rules","label":"กฎการละลายและข้อยกเว้น","target":12},
+    {"id":"reaction-drivers","label":"แรงขับของปฏิกิริยาในสารละลาย","target":12},
+    {"id":"net-ionic-equations","label":"สมการไอออนิกสุทธิและไอออนผู้ชม","target":12},
+    {"id":"precipitation-qsp","label":"การทำนายตะกอนด้วย Qsp และ Ksp","target":12},
+    {"id":"acid-base-ionic","label":"กรด-เบสและสมการไอออนิก","target":12},
+    {"id":"gas-evolution","label":"ปฏิกิริยาเกิดแก๊ส","target":12},
+    {"id":"aqueous-redox","label":"รีดอกซ์และการดุลครึ่งปฏิกิริยา","target":12},
+    {"id":"solution-stoichiometry-titration","label":"ปริมาณสัมพันธ์หลังผสมและการไทเทรต","target":12},
+    {"id":"selective-precipitation-analysis","label":"การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ","target":12}
+  ],
+  "difficulty_quotas": [
+    {"difficulty":1,"target":10},{"difficulty":2,"target":20},{"difficulty":3,"target":30},{"difficulty":4,"target":40},{"difficulty":5,"target":20}
+  ],
+  "response_type_quotas": [
+    {"response_type":"multiple_choice","target":40},{"response_type":"numeric","target":40},{"response_type":"short_answer","target":20},{"response_type":"written_solution","target":20}
+  ],
+  "batch_plan": [
+    {"batch":1,"range":"001-020","status":"created"},{"batch":2,"range":"021-040","status":"created"},{"batch":3,"range":"041-060","status":"created"},{"batch":4,"range":"061-080","status":"created"},{"batch":5,"range":"081-100","status":"created"},{"batch":6,"range":"101-120","status":"created"}
+  ]
+}

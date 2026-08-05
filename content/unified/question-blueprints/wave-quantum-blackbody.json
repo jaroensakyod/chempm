@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "unit_id": "wave-quantum-blackbody",
+  "title": "Blueprint คลังโจทย์สมบัติของคลื่น ควอนตัม และการแผ่รังสีวัตถุดำ",
+  "target_questions": 120,
+  "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+  "subtopic_quotas": [
+    {
+      "id": "wave-parameters",
+      "label": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "target": 12
+    },
+    {
+      "id": "phase-superposition",
+      "label": "เฟส superposition และ interference",
+      "target": 12
+    },
+    {
+      "id": "em-intensity",
+      "label": "คลื่นแม่เหล็กไฟฟ้าและกฎกำลังสองผกผัน",
+      "target": 12
+    },
+    {
+      "id": "standing-quantization",
+      "label": "standing wave และการควอนไทซ์เชิงขอบเขต",
+      "target": 12
+    },
+    {
+      "id": "blackbody-wien",
+      "label": "วัตถุดำและกฎ Wien",
+      "target": 12
+    },
+    {
+      "id": "stefan-boltzmann",
+      "label": "กำลังแผ่รังสีและกฎ Stefan–Boltzmann",
+      "target": 12
+    },
+    {
+      "id": "photon-planck",
+      "label": "พลังงานโฟตอนและสมมติฐาน Planck",
+      "target": 12
+    },
+    {
+      "id": "photoelectric",
+      "label": "photoelectric effect",
+      "target": 12
+    },
+    {
+      "id": "hydrogen-spectrum",
+      "label": "สเปกตรัมเส้นและระดับพลังงานไฮโดรเจน",
+      "target": 12
+    },
+    {
+      "id": "matter-wave",
+      "label": "คลื่นสสารและความไม่แน่นอน",
+      "target": 12
+    }
+  ],
+  "difficulty_quotas": [
+    {
+      "difficulty": 1,
+      "target": 10
+    },
+    {
+      "difficulty": 2,
+      "target": 20
+    },
+    {
+      "difficulty": 3,
+      "target": 30
+    },
+    {
+      "difficulty": 4,
+      "target": 40
+    },
+    {
+      "difficulty": 5,
+      "target": 20
+    }
+  ],
+  "response_type_quotas": [
+    {
+      "response_type": "multiple_choice",
+      "target": 40
+    },
+    {
+      "response_type": "numeric",
+      "target": 40
+    },
+    {
+      "response_type": "short_answer",
+      "target": 20
+    },
+    {
+      "response_type": "written_solution",
+      "target": 20
+    }
+  ],
+  "batch_plan": [
+    {
+      "batch": 1,
+      "range": "001-020",
+      "status": "created"
+    },
+    {
+      "batch": 2,
+      "range": "021-040",
+      "status": "created"
+    },
+    {
+      "batch": 3,
+      "range": "041-060",
+      "status": "created"
+    },
+    {
+      "batch": 4,
+      "range": "061-080",
+      "status": "created"
+    },
+    {
+      "batch": 5,
+      "range": "081-100",
+      "status": "created"
+    },
+    {
+      "batch": 6,
+      "range": "101-120",
+      "status": "created"
+    }
+  ]
+}

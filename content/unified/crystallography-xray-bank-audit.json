@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T07:37:23.469Z",
+  "pass": true,
+  "summary": {
+    "unit_id": "crystallography-xray",
+    "batches": 6,
+    "questions": 120,
+    "subtopics": 10,
+    "numeric_recomputed": 40,
+    "response_types": {
+      "multiple_choice": 40,
+      "numeric": 40,
+      "short_answer": 20,
+      "written_solution": 20
+    },
+    "difficulty_levels": {
+      "1": 10,
+      "2": 20,
+      "3": 30,
+      "4": 40,
+      "5": 20
+    },
+    "commercial_rights_confirmed": true
+  },
+  "errors": []
+}

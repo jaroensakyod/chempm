@@ -1,0 +1,728 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-chemistry-toolkit-appendices-b05",
+    "title": "ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย - Batch 05 ข้อ 081-100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางคำถาม และเฉลยสร้างใหม่สำหรับ CHEM P'M ทั้งหมด ใช้ขอบเขตเคมีมาตรฐานและบทเรียนภายในเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families; independent recomputation of all 40 numeric items; distributions, uniqueness, solution depth, misconceptions, topic mapping, and commercial-rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "TKT-081",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "constants",
+      "subtopic": "ค่าคงที่พื้นฐาน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “ค่าคงที่พื้นฐาน” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "เลือกค่าคงที่ให้หน่วยสอดคล้อง เช่น R=8.314 J mol⁻¹ K⁻¹ หรือ 0.082057 L atm mol⁻¹ K⁻¹ และไม่ผสมระบบหน่วย ขั้นตรวจที่ต้องเขียนให้เห็นคือ วงกลมหน่วยผลลัพธ์ก่อนเลือกค่าคงที่ พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "เลือกค่า R จากตัวเลขที่จำได้โดยไม่ดูหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เลือกค่าคงที่ให้หน่วยสอดคล้อง เช่น R=8.314 J mol⁻¹ K⁻¹ หรือ 0.082057 L atm mol⁻¹ K⁻¹ และไม่ผสมระบบหน่วย ขั้นตรวจที่ต้องเขียนให้เห็นคือ วงกลมหน่วยผลลัพธ์ก่อนเลือกค่าคงที่ พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-082",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "constants",
+      "subtopic": "ค่าคงที่พื้นฐาน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “ค่าคงที่พื้นฐาน” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ เลือกค่า R จากตัวเลขที่จำได้โดยไม่ดูหน่วย วิธีซ่อมคือเริ่มจาก เลือกค่าคงที่ให้หน่วยสอดคล้อง เช่น R=8.314 J mol⁻¹ K⁻¹ หรือ 0.082057 L atm mol⁻¹ K⁻¹ และไม่ผสมระบบหน่วย แล้วใช้ขั้น วงกลมหน่วยผลลัพธ์ก่อนเลือกค่าคงที่ ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "เลือกค่า R จากตัวเลขที่จำได้โดยไม่ดูหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ เลือกค่า R จากตัวเลขที่จำได้โดยไม่ดูหน่วย วิธีซ่อมคือเริ่มจาก เลือกค่าคงที่ให้หน่วยสอดคล้อง เช่น R=8.314 J mol⁻¹ K⁻¹ หรือ 0.082057 L atm mol⁻¹ K⁻¹ และไม่ผสมระบบหน่วย แล้วใช้ขั้น วงกลมหน่วยผลลัพธ์ก่อนเลือกค่าคงที่ ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-083",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "constants",
+      "subtopic": "ค่าคงที่พื้นฐาน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “ค่าคงที่พื้นฐาน” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก เลือกค่าคงที่ให้หน่วยสอดคล้อง เช่น R=8.314 J mol⁻¹ K⁻¹ หรือ 0.082057 L atm mol⁻¹ K⁻¹ และไม่ผสมระบบหน่วย จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม วงกลมหน่วยผลลัพธ์ก่อนเลือกค่าคงที่ แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า เลือกค่า R จากตัวเลขที่จำได้โดยไม่ดูหน่วย\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "เลือกค่า R จากตัวเลขที่จำได้โดยไม่ดูหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก เลือกค่าคงที่ให้หน่วยสอดคล้อง เช่น R=8.314 J mol⁻¹ K⁻¹ หรือ 0.082057 L atm mol⁻¹ K⁻¹ และไม่ผสมระบบหน่วย จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม วงกลมหน่วยผลลัพธ์ก่อนเลือกค่าคงที่ แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า เลือกค่า R จากตัวเลขที่จำได้โดยไม่ดูหน่วย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-084",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "constants",
+      "subtopic": "ค่าคงที่พื้นฐาน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “ค่าคงที่พื้นฐาน” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ ค่าคงที่พื้นฐาน อย่างเจาะจง สาเหตุที่ต้องจับคือ เลือกค่า R จากตัวเลขที่จำได้โดยไม่ดูหน่วย การซ่อมครั้งถัดไปคือเขียน เลือกค่าคงที่ให้หน่วยสอดคล้อง เช่น R=8.314 J mol⁻¹ K⁻¹ หรือ 0.082057 L atm mol⁻¹ K⁻¹ และไม่ผสมระบบหน่วย จากความเข้าใจ แล้วทำ วงกลมหน่วยผลลัพธ์ก่อนเลือกค่าคงที่ กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "เลือกค่า R จากตัวเลขที่จำได้โดยไม่ดูหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ ค่าคงที่พื้นฐาน อย่างเจาะจง สาเหตุที่ต้องจับคือ เลือกค่า R จากตัวเลขที่จำได้โดยไม่ดูหน่วย การซ่อมครั้งถัดไปคือเขียน เลือกค่าคงที่ให้หน่วยสอดคล้อง เช่น R=8.314 J mol⁻¹ K⁻¹ หรือ 0.082057 L atm mol⁻¹ K⁻¹ และไม่ผสมระบบหน่วย จากความเข้าใจ แล้วทำ วงกลมหน่วยผลลัพธ์ก่อนเลือกค่าคงที่ กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-085",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ข้อใดเป็นเหตุผลทางวิทยาศาสตร์ของ “การแปลงหน่วยสำคัญ”",
+      "explanation": "การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน",
+        "การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³",
+        "subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons",
+        "สัญกรณ์มาตรฐานมีสัมประสิทธิ์ตั้งแต่ 1 ถึงน้อยกว่า 10 และต้องติดตามเลขชี้กำลังเมื่อคูณหรือหาร"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "TKT-086",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ครูควรให้ผู้เรียนแสดงขั้นใดเพื่อยืนยันว่าเข้าใจ “การแปลงหน่วยสำคัญ”",
+      "explanation": "เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ",
+        "ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin",
+        "แยก mantissa กับ exponent และประมาณ order of magnitude ก่อนกดเครื่อง",
+        "เขียนหน่วยทุกพจน์และตัดหน่วยก่อนคูณตัวเลข"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TKT-087",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "error log ของ “การแปลงหน่วยสำคัญ” ควรจับแนวคิดผิดข้อใด",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร” จึงต้องย้อนใช้หลัก การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals",
+        "เลื่อนจุดทศนิยมแล้วไม่ชดเชยเลขชี้กำลัง",
+        "จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด",
+        "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "TKT-088",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "การทดลองหรือการคำนวณใดเหมาะใช้ทวน “การแปลงหน่วยสำคัญ”",
+      "explanation": "เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "แยก mantissa กับ exponent และประมาณ order of magnitude ก่อนกดเครื่อง",
+        "ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin",
+        "เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ",
+        "เขียนหน่วยทุกพจน์และตัดหน่วยก่อนคูณตัวเลข"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "TKT-089",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "การแปลงหน่วยสำคัญ — จงแปลง 25 cm³ เป็น m³ โดยยกกำลัง conversion factor ให้ครบ",
+      "explanation": "วิธีทำ: 25(10⁻2 m)³ = 25×10⁻6 m³ จึงได้คำตอบ 0.000025 m^3 จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0.000025,
+        "unit": "m^3",
+        "tolerance": 1.2500000000000002e-7
+      },
+      "verification": {
+        "kind": "volume_conversion",
+        "cm3": 25
+      }
+    },
+    {
+      "id": "TKT-090",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "การแปลงหน่วยสำคัญ — จงแปลง 30 cm³ เป็น m³ โดยยกกำลัง conversion factor ให้ครบ",
+      "explanation": "วิธีทำ: 30(10⁻2 m)³ = 30×10⁻6 m³ จึงได้คำตอบ 0.00003 m^3 จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0.00003,
+        "unit": "m^3",
+        "tolerance": 1.5000000000000002e-7
+      },
+      "verification": {
+        "kind": "volume_conversion",
+        "cm3": 30
+      }
+    },
+    {
+      "id": "TKT-091",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "การแปลงหน่วยสำคัญ — จงแปลง 35 cm³ เป็น m³ โดยยกกำลัง conversion factor ให้ครบ",
+      "explanation": "วิธีทำ: 35(10⁻2 m)³ = 35×10⁻6 m³ จึงได้คำตอบ 0.000035 m^3 จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0.000035,
+        "unit": "m^3",
+        "tolerance": 1.75e-7
+      },
+      "verification": {
+        "kind": "volume_conversion",
+        "cm3": 35
+      }
+    },
+    {
+      "id": "TKT-092",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "การแปลงหน่วยสำคัญ — จงแปลง 40 cm³ เป็น m³ โดยยกกำลัง conversion factor ให้ครบ",
+      "explanation": "วิธีทำ: 40(10⁻2 m)³ = 40×10⁻6 m³ จึงได้คำตอบ 0.00004 m^3 จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0.00004,
+        "unit": "m^3",
+        "tolerance": 2.0000000000000002e-7
+      },
+      "verification": {
+        "kind": "volume_conversion",
+        "cm3": 40
+      }
+    },
+    {
+      "id": "TKT-093",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “การแปลงหน่วยสำคัญ” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³ ขั้นตรวจที่ต้องเขียนให้เห็นคือ เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³ ขั้นตรวจที่ต้องเขียนให้เห็นคือ เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-094",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “การแปลงหน่วยสำคัญ” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเริ่มจาก การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³ แล้วใช้ขั้น เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเริ่มจาก การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³ แล้วใช้ขั้น เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-095",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “การแปลงหน่วยสำคัญ” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-096",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "unit-conversions",
+      "subtopic": "การแปลงหน่วยสำคัญ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “การแปลงหน่วยสำคัญ” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ การแปลงหน่วยสำคัญ อย่างเจาะจง สาเหตุที่ต้องจับคือ แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร การซ่อมครั้งถัดไปคือเขียน การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³ จากความเข้าใจ แล้วทำ เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ การแปลงหน่วยสำคัญ อย่างเจาะจง สาเหตุที่ต้องจับคือ แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร การซ่อมครั้งถัดไปคือเขียน การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³ จากความเข้าใจ แล้วทำ เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-097",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ถ้าต้องสร้าง concept map ของ “การนับออร์บิทัลและอิเล็กตรอน” ควรวางข้อความใดไว้กลางแผนผัง",
+      "explanation": "subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons",
+        "ต้องตรวจโหมด DEG/RAD วงเล็บ และลำดับเลขชี้กำลัง พร้อมประมาณค่าหรือแทนย้อนกลับโดยไม่พึ่งรุ่นเครื่อง",
+        "log(ab)=log a+log b และ −log(10⁻x)=x แต่การบวกจำนวนก่อน log ต้องทำในวงเล็บจริง",
+        "ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TKT-098",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "การตรวจคู่ใดลดโอกาสเดาคำตอบใน “การนับออร์บิทัลและอิเล็กตรอน” ได้ดีที่สุด",
+      "explanation": "ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ",
+        "แยก characteristic/mantissa และตรวจคำตอบด้วยการยกกำลังย้อนกลับ",
+        "เขียน convention และแปลงหน่วยก่อนรวมพลังงาน",
+        "ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "TKT-099",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "คำพูดของผู้เรียนข้อใดบ่งชี้ความเข้าใจคลาดเคลื่อนเรื่อง “การนับออร์บิทัลและอิเล็กตรอน”",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals” จึงต้องย้อนใช้หลัก subshell ที่มี quantum number l มี 2l+1 orbitals และจุได้ 2(2l+1) electrons คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "แจก log เข้าไปในการบวกเป็น log(a+b)=log a+log b",
+        "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย",
+        "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals",
+        "เชื่อหน้าจอทันทีแม้เครื่องหมาย เลขชี้กำลัง หรือโหมดมุมผิด"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "TKT-100",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "electron-orbitals",
+      "subtopic": "การนับออร์บิทัลและอิเล็กตรอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "ถ้ามีเวลาเช็กเพียงหนึ่งรอบ ควรเช็กอะไรใน “การนับออร์บิทัลและอิเล็กตรอน”",
+      "explanation": "ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า d subshell มี 5 อิเล็กตรอนเพราะมี 5 orbitals วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "คำนวณ order of magnitude และหน่วยล่วงหน้าแล้วเทียบหน้าจอ",
+        "ระบุ l ก่อนนับ m_l และคูณสองสำหรับ spin",
+        "เขียน convention และแปลงหน่วยก่อนรวมพลังงาน",
+        "แยก characteristic/mantissa และตรวจคำตอบด้วยการยกกำลังย้อนกลับ"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

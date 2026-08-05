@@ -1,0 +1,769 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-inorganic-nomenclature-b05",
+    "title": "Inorganic Nomenclature - Batch 05 ข้อ 081-100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Inorganic Nomenclature 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "โจทย์ สูตร ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้กฎ nomenclature มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์หรือหน้าตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + charge, formula, terminology, uniqueness, distribution, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "NOM-081",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เปรียบเทียบ hydrogen chloride กับ hydrochloric acid",
+      "explanation": "ทั้งคู่มี HCl แต่ hydrogen chloride ใช้กับโมเลกุลบริสุทธิ์หรือก๊าซ ส่วน hydrochloric acid ใช้กับ HCl(aq) ที่แตกตัวในน้ำ สถานะจึงต้องปรากฏในคำตอบ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุ g/aq และ species",
+      "misconception": "ถือว่าเป็นชื่อพ้องทุกบริบท วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ทั้งคู่มี HCl แต่ hydrogen chloride ใช้กับโมเลกุลบริสุทธิ์หรือก๊าซ ส่วน hydrochloric acid ใช้กับ HCl(aq) ที่แตกตัวในน้ำ สถานะจึงต้องปรากฏในคำตอบ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-082",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เขียนชื่อ HBr(aq), HI(aq), H₂S(aq)",
+      "explanation": "hydrobromic acid, hydroiodic acid และ hydrosulfuric acid ตามแบบ hydro+root+ic acid โดยตรวจว่าทุกสูตรเป็น binary และอยู่ในน้ำ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องสะกดรากและสถานะ",
+      "misconception": "ใช้ -ous กับ H₂S เพราะ S มีเลขออกซิเดชันต่ำ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "hydrobromic acid, hydroiodic acid และ hydrosulfuric acid ตามแบบ hydro+root+ic acid โดยตรวจว่าทุกสูตรเป็น binary และอยู่ในน้ำ ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-083",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "สร้าง decision rule แยก binary acid จาก oxyacid",
+      "explanation": "ถ้าสูตรเริ่ม H และเป็น aq ให้ดูว่ามี O หรือไม่: ไม่มี O ใช้ hydro-root-ic; มี O ให้ย้อนชื่อ oxyanion แล้วแปลง -ate/-ic หรือ -ite/-ous พร้อมคง per-/hypo- ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องมี state, oxygen test และ suffix mapping",
+      "misconception": "ใช้ hydro กับ HNO₃ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ถ้าสูตรเริ่ม H และเป็น aq ให้ดูว่ามี O หรือไม่: ไม่มี O ใช้ hydro-root-ic; มี O ให้ย้อนชื่อ oxyanion แล้วแปลง -ate/-ic หรือ -ite/-ous พร้อมคง per-/hypo- ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-084",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "binary-acids",
+      "subtopic": "กรดไบนารีและบทบาทของสถานะสาร",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "วิเคราะห์ชื่อผิด 'HCl(g) hydrochloric acid' และซ่อม",
+      "explanation": "ข้อผิดคือไม่ดูสถานะ HCl(g) ต้องเรียก hydrogen chloride หากเปลี่ยนเป็น HCl(aq) จึงเรียก hydrochloric acid การซ่อมคือใส่ state symbol ก่อนตัดสินกฎ acid ทุกครั้ง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุ failed skill, misconception และ repair action",
+      "misconception": "แก้เพียงสะกดโดยไม่แก้บริบท วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ข้อผิดคือไม่ดูสถานะ HCl(g) ต้องเรียก hydrogen chloride หากเปลี่ยนเป็น HCl(aq) จึงเรียก hydrochloric acid การซ่อมคือใส่ state symbol ก่อนตัดสินกฎ acid ทุกครั้ง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-085",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2,
+      "stem": "กรดจาก nitrate มีชื่อใด",
+      "explanation": "nitrate ลงท้าย -ate เปลี่ยนเป็น -ic acid จึง nitric acid HNO₃ โดยไม่ใช้ hydro ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "สลับ -ate/-ic กับ -ite/-ous วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "nitric acid",
+        "nitrous acid",
+        "hydronitric acid",
+        "nitrate acid"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "NOM-086",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "HNO₂ มีชื่อใด",
+      "explanation": "anion NO₂⁻ คือ nitrite จึงเปลี่ยน -ite เป็น -ous acid ได้ nitrous acid ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "เห็น N แล้วใช้ nitric กับทั้ง HNO₂/HNO₃ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "nitric acid",
+        "nitrous acid",
+        "hyponitric acid",
+        "hydronitrous acid"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "NOM-087",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "กรดจาก sulfate คือสูตรใด",
+      "explanation": "SO₄²⁻ ต้องเติม H⁺ สองตัวเป็น H₂SO₄ sulfuric acid ส่วน H₂SO₃ มาจาก sulfite ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ประจุ -2 เป็นดัชนีของ S วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "H₂SO₃",
+        "HSO₄",
+        "H₂SO₄",
+        "H₂S"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "NOM-088",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2,
+      "stem": "perchlorate เปลี่ยนเป็นชื่อกรดอย่างไร",
+      "explanation": "prefix per- คงอยู่และ -ate→-ic จึง perchloric acid ส่วนจำนวน O ไม่ต้องอ่านเป็น prefix molecular ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ทำ per- หายเมื่อเปลี่ยน suffix วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "chlorous acid",
+        "hypochlorous acid",
+        "hydrochloric acid",
+        "perchloric acid"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "NOM-089",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 3.5,
+      "stem": "ในกรด HNO₃ ให้ H=+1 และ O=-2 จงหาเลขออกซิเดชันของอะตอมกลาง",
+      "explanation": "สารเป็นกลางจึงตั้ง 1(+1)+1x+3(-2)=0 ได้ x=5 ค่าออกซิเดชันช่วยตรวจสูตรและความสัมพันธ์ของ oxyanion/oxyacid แต่ชื่อ -ic/-ous มาจากชื่อแอนไอออน ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ลืมคูณเลขออกซิเดชันด้วยดัชนี H หรือ O ก่อนตั้งผลรวมเป็นศูนย์ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          1,
+          3
+        ],
+        "other_states": [
+          1,
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-090",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 3.5,
+      "stem": "ในกรด HNO₂ ให้ H=+1 และ O=-2 จงหาเลขออกซิเดชันของอะตอมกลาง",
+      "explanation": "สารเป็นกลางจึงตั้ง 1(+1)+1x+2(-2)=0 ได้ x=3 ค่าออกซิเดชันช่วยตรวจสูตรและความสัมพันธ์ของ oxyanion/oxyacid แต่ชื่อ -ic/-ous มาจากชื่อแอนไอออน ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ลืมคูณเลขออกซิเดชันด้วยดัชนี H หรือ O ก่อนตั้งผลรวมเป็นศูนย์ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          1,
+          2
+        ],
+        "other_states": [
+          1,
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-091",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "ในกรด H₂SO₄ ให้ H=+1 และ O=-2 จงหาเลขออกซิเดชันของอะตอมกลาง",
+      "explanation": "สารเป็นกลางจึงตั้ง 2(+1)+1x+4(-2)=0 ได้ x=6 ค่าออกซิเดชันช่วยตรวจสูตรและความสัมพันธ์ของ oxyanion/oxyacid แต่ชื่อ -ic/-ous มาจากชื่อแอนไอออน ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ลืมคูณเลขออกซิเดชันด้วยดัชนี H หรือ O ก่อนตั้งผลรวมเป็นศูนย์ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          2,
+          4
+        ],
+        "other_states": [
+          1,
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-092",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "ในกรด H₃PO₄ ให้ H=+1 และ O=-2 จงหาเลขออกซิเดชันของอะตอมกลาง",
+      "explanation": "สารเป็นกลางจึงตั้ง 3(+1)+1x+4(-2)=0 ได้ x=5 ค่าออกซิเดชันช่วยตรวจสูตรและความสัมพันธ์ของ oxyanion/oxyacid แต่ชื่อ -ic/-ous มาจากชื่อแอนไอออน ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ลืมคูณเลขออกซิเดชันด้วยดัชนี H หรือ O ก่อนตั้งผลรวมเป็นศูนย์ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          3,
+          4
+        ],
+        "other_states": [
+          1,
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "NOM-093",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สรุป mapping oxyanion ไป oxyacid",
+      "explanation": "-ate เปลี่ยนเป็น -ic acid และ -ite เปลี่ยนเป็น -ous acid โดยคง prefixes per- และ hypo- สูตรกรดเติม H⁺ ให้สมดุลประจุของ anion ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องมี suffix และ charge balance",
+      "misconception": "ใส่ hydro ให้ oxyacid วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "-ate เปลี่ยนเป็น -ic acid และ -ite เปลี่ยนเป็น -ous acid โดยคง prefixes per- และ hypo- สูตรกรดเติม H⁺ ให้สมดุลประจุของ anion ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-094",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เปรียบเทียบ sulfuric กับ sulfurous acid",
+      "explanation": "sulfate SO₄²⁻ ให้ H₂SO₄ sulfuric acid ส่วน sulfite SO₃²⁻ ให้ H₂SO₃ sulfurous acid ต่างกันหนึ่ง O และ suffix -ic/-ous ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องให้สูตร anion และ acid",
+      "misconception": "สลับจำนวน O วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "sulfate SO₄²⁻ ให้ H₂SO₄ sulfuric acid ส่วน sulfite SO₃²⁻ ให้ H₂SO₃ sulfurous acid ต่างกันหนึ่ง O และ suffix -ic/-ous ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-095",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "เขียนชื่อและที่มาของ HNO₃, HNO₂, H₂SO₄, H₂SO₃, H₃PO₄",
+      "explanation": "nitric จาก nitrate, nitrous จาก nitrite, sulfuric จาก sulfate, sulfurous จาก sulfite, phosphoric จาก phosphate โดยเติม H ตามขนาดประจุ anion ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน formula-name-suffix relation ครบ",
+      "misconception": "จำชื่อโดด ๆ โดยไม่เชื่อม anion วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "nitric จาก nitrate, nitrous จาก nitrite, sulfuric จาก sulfate, sulfurous จาก sulfite, phosphoric จาก phosphate โดยเติม H ตามขนาดประจุ anion ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-096",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "oxyacids",
+      "subtopic": "กรดออกซีและคู่ -ate/-ic, -ite/-ous",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "วิเคราะห์ตระกูล chlorine oxyacids จาก hypo- ถึง per-",
+      "explanation": "ClO⁻ hypochlorite→HClO hypochlorous; ClO₂⁻ chlorite→HClO₂ chlorous; ClO₃⁻ chlorate→HClO₃ chloric; ClO₄⁻ perchlorate→HClO₄ perchloric ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องเรียง O, prefixes และ suffix ถูก",
+      "misconception": "ใช้ hydro- หรือสลับ hypo/per วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ClO⁻ hypochlorite→HClO hypochlorous; ClO₂⁻ chlorite→HClO₂ chlorous; ClO₃⁻ chlorate→HClO₃ chloric; ClO₄⁻ perchlorate→HClO₄ perchloric ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-097",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2,
+      "stem": "Fe(OH)₃ มีชื่อใด",
+      "explanation": "OH⁻ สามหน่วยรวม -3 ทำให้ Fe +3 จึง iron(III) hydroxide และวงเล็บรักษากลุ่ม OH ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "อ่านดัชนี 3 เป็น prefix แทน Roman numeral วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "iron(III) hydroxide",
+        "iron trihydroxide",
+        "iron(II) hydroxide",
+        "ferric hydride"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "NOM-098",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "CuSO₄·5H₂O มีชื่อใด",
+      "explanation": "SO₄²⁻ ทำให้ Cu +2 และน้ำห้าหน่วยให้ pentahydrate จึง copper(II) sulfate pentahydrate ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้จำนวน H₂O เป็น Roman numeral ของโลหะ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "copper sulfate water",
+        "copper(II) sulfate pentahydrate",
+        "copper(V) sulfate hydrate",
+        "copper sulfide pentahydrate"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "NOM-099",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "จุดกลางใน hydrate หมายถึงอะไร",
+      "explanation": "dot แยกเกลือกับน้ำผลึกในอัตราส่วนผลึกคงที่ และน้ำสามารถสูญเสียเมื่อให้ความร้อนโดยเกลือหลักยังระบุแยก ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "กระจายเลขน้ำเข้าไปในสูตรเกลือ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "ปฏิกิริยาคูณสูตร",
+        "พันธะสาม",
+        "อัตราส่วนน้ำผลึกต่อหน่วยสูตร",
+        "ประจุรวม"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "NOM-100",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "hydroxides-hydrates",
+      "subtopic": "เบส ไฮดรอกไซด์ และไฮเดรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2,
+      "stem": "BaCl₂·2H₂O ลงท้ายชื่อว่าอะไร",
+      "explanation": "น้ำผลึกสองโมเลกุลใช้ prefix di- จึง barium chloride dihydrate ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นับ H สี่อะตอมแล้วเรียก tetrahydrate วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "monohydrate",
+        "pentahydrate",
+        "hexahydrate",
+        "dihydrate"
+      ],
+      "correct_index": 3
+    }
+  ]
+}

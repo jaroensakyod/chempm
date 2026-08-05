@@ -1,0 +1,769 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-inorganic-nomenclature-b01",
+    "title": "Inorganic Nomenclature - Batch 01 ข้อ 001-020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Inorganic Nomenclature 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "โจทย์ สูตร ตัวเลือก และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้กฎ nomenclature มาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์หรือหน้าตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + charge, formula, terminology, uniqueness, distribution, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "NOM-001",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2,
+      "stem": "สารใดควรจัดเป็น ionic compound",
+      "explanation": "Na เป็นโลหะและ Cl เป็นอโลหะ จึงประกอบด้วย Na⁺/Cl⁻ และเรียกแบบไอออนิก ไม่ใช้ mono-/di- กำหนดอัตราส่วน ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "เห็นสูตรมีสองธาตุแล้วใช้ prefix แบบ molecular ทุกกรณี วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "NaCl",
+        "CO₂",
+        "N₂O₅",
+        "HCl(g)"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "NOM-002",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "สูตรใดเป็น molecular compound ของอโลหะ",
+      "explanation": "P และ Cl เป็นอโลหะทั้งคู่ จึงเรียกด้วย prefix ตามดัชนี ส่วน MgO, CaF₂ และ NH₄Cl เป็น ionic ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "คิดว่า NH₄Cl เป็น molecular เพราะไม่มีโลหะ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "MgO",
+        "PCl₃",
+        "CaF₂",
+        "NH₄Cl"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "NOM-003",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "HCl(aq) ควรจัดเข้ากลุ่มใดเมื่อเรียกชื่อ",
+      "explanation": "สถานะ aqueous ทำให้ HCl ใช้ชื่อ hydrochloric acid ขณะที่ HCl(g) คือ hydrogen chloride บริบทสถานะจึงเป็นส่วนของการตั้งชื่อ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ชื่อ acid โดยไม่ดูสถานะ aq วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "hydrate",
+        "ionic salt",
+        "binary acid",
+        "molecular prefix compound"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "NOM-004",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2,
+      "stem": "สัญลักษณ์ ·nH₂O ในสูตรบอกอะไร",
+      "explanation": "จุดกลางตามด้วย nH₂O ระบุ hydrate และต้องเติม prefix+hydrate หลังชื่อเกลือ ไม่ใช่น้ำที่เกิดจากปฏิกิริยาในสูตร ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "กระจาย n เข้าไปคูณดัชนีทุกอะตอมของเกลือ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "ประจุของเกลือ",
+        "จำนวนโปรตอน",
+        "พันธะโคเวเลนต์ใหม่",
+        "น้ำผลึกในอัตราส่วนคงที่"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "NOM-005",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 3.5,
+      "stem": "หนึ่งหน่วยสูตรของ NaCl เมื่อแตกไอออนสมบูรณ์ให้ Na⁺ และ Cl⁻ ตามดัชนี [1, 1] จงหาจำนวนไอออนรวมต่อหนึ่งหน่วยสูตร",
+      "explanation": "อ่านดัชนีของไอออนแต่ละชนิดแล้วรวม 1+1=2 ไอออน วงเล็บในสูตรหมายถึงคูณทั้งกลุ่ม polyatomic ion ไม่ใช่นับอะตอมภายในเป็นไอออนแยก ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นับจำนวนอะตอมทั้งหมดแทนจำนวนไอออน หรือไม่กระจายดัชนีนอกวงเล็บให้ทั้งกลุ่ม วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "ไอออน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "NOM-006",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 3.5,
+      "stem": "หนึ่งหน่วยสูตรของ CaCl₂ เมื่อแตกไอออนสมบูรณ์ให้ Ca²⁺ และ Cl⁻ ตามดัชนี [1, 2] จงหาจำนวนไอออนรวมต่อหนึ่งหน่วยสูตร",
+      "explanation": "อ่านดัชนีของไอออนแต่ละชนิดแล้วรวม 1+2=3 ไอออน วงเล็บในสูตรหมายถึงคูณทั้งกลุ่ม polyatomic ion ไม่ใช่นับอะตอมภายในเป็นไอออนแยก ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นับจำนวนอะตอมทั้งหมดแทนจำนวนไอออน หรือไม่กระจายดัชนีนอกวงเล็บให้ทั้งกลุ่ม วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "ไอออน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "NOM-007",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "หนึ่งหน่วยสูตรของ Al₂O₃ เมื่อแตกไอออนสมบูรณ์ให้ Al³⁺ และ O²⁻ ตามดัชนี [2, 3] จงหาจำนวนไอออนรวมต่อหนึ่งหน่วยสูตร",
+      "explanation": "อ่านดัชนีของไอออนแต่ละชนิดแล้วรวม 2+3=5 ไอออน วงเล็บในสูตรหมายถึงคูณทั้งกลุ่ม polyatomic ion ไม่ใช่นับอะตอมภายในเป็นไอออนแยก ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นับจำนวนอะตอมทั้งหมดแทนจำนวนไอออน หรือไม่กระจายดัชนีนอกวงเล็บให้ทั้งกลุ่ม วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "ไอออน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "NOM-008",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "หนึ่งหน่วยสูตรของ (NH₄)₂SO₄ เมื่อแตกไอออนสมบูรณ์ให้ NH₄⁺ และ SO₄²⁻ ตามดัชนี [2, 1] จงหาจำนวนไอออนรวมต่อหนึ่งหน่วยสูตร",
+      "explanation": "อ่านดัชนีของไอออนแต่ละชนิดแล้วรวม 2+1=3 ไอออน วงเล็บในสูตรหมายถึงคูณทั้งกลุ่ม polyatomic ion ไม่ใช่นับอะตอมภายในเป็นไอออนแยก ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "นับจำนวนอะตอมทั้งหมดแทนจำนวนไอออน หรือไม่กระจายดัชนีนอกวงเล็บให้ทั้งกลุ่ม วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "ไอออน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "NOM-009",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียน decision tree จำแนก ionic, molecular, acid และ hydrate",
+      "explanation": "ตรวจ ·nH₂O ก่อน จากนั้นดูโลหะหรือ NH₄⁺ สำหรับ ionic ดู H พร้อม aq สำหรับ acid และถ้าเหลือเฉพาะอโลหะเป็น molecular แล้วจึงเลือกกฎชื่อเฉพาะกลุ่ม ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องมีเกณฑ์โลหะ NH₄⁺ สถานะ aq และจุดน้ำผลึก",
+      "misconception": "ตัดสินจากจำนวนธาตุในสูตรเท่านั้น วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "ตรวจ ·nH₂O ก่อน จากนั้นดูโลหะหรือ NH₄⁺ สำหรับ ionic ดู H พร้อม aq สำหรับ acid และถ้าเหลือเฉพาะอโลหะเป็น molecular แล้วจึงเลือกกฎชื่อเฉพาะกลุ่ม ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-010",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายเหตุใด HCl(g) กับ HCl(aq) ใช้ชื่อต่างกัน",
+      "explanation": "HCl(g) เป็นโมเลกุล hydrogen chloride ส่วน HCl(aq) แตกตัวในน้ำและอยู่ในบริบทกรด จึงเรียก hydrochloric acid สถานะสารสื่อระบบและสมบัติที่กำลังกล่าวถึง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าวถึงสถานะและบริบท acid",
+      "misconception": "คิดว่าสูตรอย่างเดียวกำหนดชื่อโดยไม่ต้องใส่สถานะ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "HCl(g) เป็นโมเลกุล hydrogen chloride ส่วน HCl(aq) แตกตัวในน้ำและอยู่ในบริบทกรด จึงเรียก hydrochloric acid สถานะสารสื่อระบบและสมบัติที่กำลังกล่าวถึง ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-011",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 8,
+      "stem": "จำแนก Na₂SO₄, N₂O₄, H₂S(aq) และ CuSO₄·5H₂O พร้อมระบุกฎชื่อ",
+      "explanation": "Na₂SO₄ เป็น ionic ใช้ชื่อไอออน; N₂O₄ เป็น molecular ใช้ prefixes; H₂S(aq) เป็น binary acid; CuSO₄·5H₂O เป็น ionic hydrate ต้องหา Cu(II) และเติม pentahydrate ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน classification และ naming rule ครบทุกสูตร",
+      "misconception": "ใช้กฎเดียวกับทั้งสี่สูตร วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "Na₂SO₄ เป็น ionic ใช้ชื่อไอออน; N₂O₄ เป็น molecular ใช้ prefixes; H₂S(aq) เป็น binary acid; CuSO₄·5H₂O เป็น ionic hydrate ต้องหา Cu(II) และเติม pentahydrate ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-012",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "compound-classification",
+      "subtopic": "จำแนกชนิดสารก่อนเรียกชื่อ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 8,
+      "stem": "วิเคราะห์กรณีสูตรมี NH₄⁺ แต่ไม่มีโลหะ",
+      "explanation": "NH₄⁺ เป็น polyatomic cation จึงทำให้สารเช่น NH₄NO₃ เป็น ionic compound เรียก ammonium nitrate ไม่ใช้ molecular prefixes อัตราส่วนมาจากสมดุลประจุและเมื่อแตกตัวให้ไอออนสองชนิด ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุประจุและเหตุผลที่เป็น ionic",
+      "misconception": "เห็นอโลหะทั้งหมดแล้วเรียกแบบ molecular วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": "NH₄⁺ เป็น polyatomic cation จึงทำให้สารเช่น NH₄NO₃ เป็น ionic compound เรียก ammonium nitrate ไม่ใช้ molecular prefixes อัตราส่วนมาจากสมดุลประจุและเมื่อแตกตัวให้ไอออนสองชนิด ขั้นสุดท้ายควรอ่านคำตอบย้อนกลับระหว่างชื่อกับสูตร และตรวจประจุ ดัชนี วงเล็บ หรือสถานะสารอีกหนึ่งรอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "NOM-013",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2,
+      "stem": "NaCl มีชื่อใด",
+      "explanation": "ionic compound เรียก cation ก่อนแล้ว monatomic anion ลงท้าย -ide จึงเป็น sodium chloride และไม่ใช้ mono- ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใช้ prefix เพื่อบอกอัตราส่วนของ ionic compound วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "sodium chloride",
+        "sodium monochloride",
+        "monosodium chloride",
+        "sodium chlorine"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "NOM-014",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2,
+      "stem": "MgO มีชื่อใด",
+      "explanation": "Mg มีประจุคงที่ +2 และ O²⁻ ชื่อ oxide จึงเป็น magnesium oxide ไม่ต้องใส่เลขโรมันหรือ prefix ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ใส่เลขโรมันให้โลหะหมู่ 2 ที่ประจุคงที่ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "magnesium monoxide",
+        "magnesium oxide",
+        "magnesium(I) oxide",
+        "monomagnesium oxide"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "NOM-015",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2,
+      "stem": "สูตรของ calcium nitride คือข้อใด",
+      "explanation": "Ca²⁺ กับ N³⁻ ต้องใช้ประจุรวม 6 จึง Ca₃N₂ และลดเป็นอัตราส่วนอย่างต่ำแล้ว ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไขว้ประจุผิดตำแหน่งหรือไม่ตรวจผลรวมเป็นศูนย์ วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "CaN",
+        "Ca₂N₃",
+        "Ca₃N₂",
+        "CaN₂"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "NOM-016",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2,
+      "stem": "เหตุใด ionic compound ไม่ใช้ di-/tri- ตามปกติ",
+      "explanation": "ชื่อไอออนและประจุชี้อัตราส่วนสูตรอยู่แล้ว จึงไม่ใช้ prefix แบบสารโมเลกุลกับเกลือไอออนิกทั่วไป ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "คิดว่าดัชนีทุกตัวต้องอ่านเป็น prefix วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "choices": [
+        "ไม่มีอะตอม",
+        "ไม่มีประจุ",
+        "ออกเสียงไม่ได้",
+        "อัตราส่วนถูกกำหนดด้วยสมดุลประจุ"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "NOM-017",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 3.5,
+      "stem": "ต้องสร้างสูตรเป็นกลางจาก Na⁺ และ Cl⁻ จงหาผลรวมดัชนีจำนวนเต็มอย่างต่ำของไอออนบวกและลบ",
+      "explanation": "ค.ร.น. ของขนาดประจุ 1 และ 1 เท่ากับ 1 จึงใช้ไอออนบวก 1 หน่วยและไอออนลบ 1 หน่วย ผลรวมดัชนี=1+1=2 พร้อมตรวจว่าประจุรวมเป็นศูนย์ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไขว้เลขประจุแล้วไม่ลดอัตราส่วน หรือเขียนเครื่องหมายประจุไว้ในสูตรสารประกอบเป็นกลาง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "neutral_formula_index_sum",
+        "cation_charge": 1,
+        "anion_charge": 1
+      }
+    },
+    {
+      "id": "NOM-018",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 3.5,
+      "stem": "ต้องสร้างสูตรเป็นกลางจาก Mg²⁺ และ Cl⁻ จงหาผลรวมดัชนีจำนวนเต็มอย่างต่ำของไอออนบวกและลบ",
+      "explanation": "ค.ร.น. ของขนาดประจุ 2 และ 1 เท่ากับ 2 จึงใช้ไอออนบวก 1 หน่วยและไอออนลบ 2 หน่วย ผลรวมดัชนี=1+2=3 พร้อมตรวจว่าประจุรวมเป็นศูนย์ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไขว้เลขประจุแล้วไม่ลดอัตราส่วน หรือเขียนเครื่องหมายประจุไว้ในสูตรสารประกอบเป็นกลาง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "neutral_formula_index_sum",
+        "cation_charge": 2,
+        "anion_charge": 1
+      }
+    },
+    {
+      "id": "NOM-019",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 3.5,
+      "stem": "ต้องสร้างสูตรเป็นกลางจาก Al³⁺ และ O²⁻ จงหาผลรวมดัชนีจำนวนเต็มอย่างต่ำของไอออนบวกและลบ",
+      "explanation": "ค.ร.น. ของขนาดประจุ 3 และ 2 เท่ากับ 6 จึงใช้ไอออนบวก 2 หน่วยและไอออนลบ 3 หน่วย ผลรวมดัชนี=2+3=5 พร้อมตรวจว่าประจุรวมเป็นศูนย์ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไขว้เลขประจุแล้วไม่ลดอัตราส่วน หรือเขียนเครื่องหมายประจุไว้ในสูตรสารประกอบเป็นกลาง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "neutral_formula_index_sum",
+        "cation_charge": 3,
+        "anion_charge": 2
+      }
+    },
+    {
+      "id": "NOM-020",
+      "unit_id": "inorganic-nomenclature",
+      "topic": "การเรียกชื่อสารอนินทรีย์",
+      "blueprint_subtopic_id": "fixed-charge-ionic",
+      "subtopic": "สารประกอบไอออนิกประจุคงที่",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 3.5,
+      "stem": "ต้องสร้างสูตรเป็นกลางจาก Ca²⁺ และ N³⁻ จงหาผลรวมดัชนีจำนวนเต็มอย่างต่ำของไอออนบวกและลบ",
+      "explanation": "ค.ร.น. ของขนาดประจุ 2 และ 3 เท่ากับ 6 จึงใช้ไอออนบวก 3 หน่วยและไอออนลบ 2 หน่วย ผลรวมดัชนี=3+2=5 พร้อมตรวจว่าประจุรวมเป็นศูนย์ ตรวจคำตอบโดยอ่านชื่อย้อนเป็นสูตรหรือใช้ผลรวมประจุและเลขออกซิเดชันยืนยันอีกครั้ง",
+      "misconception": "ไขว้เลขประจุแล้วไม่ลดอัตราส่วน หรือเขียนเครื่องหมายประจุไว้ในสูตรสารประกอบเป็นกลาง วิธีซ่อมคือกลับไปจำแนกชนิดสารและตรวจชื่อย้อนเป็นสูตรหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดสาร สูตรไอออน ประจุ ดัชนี วงเล็บ เลขโรมัน prefix สถานะกรด และคำนวณย้อนกลับด้วย audit-inorganic-nomenclature-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "neutral_formula_index_sum",
+        "cation_charge": 2,
+        "anion_charge": 3
+      }
+    }
+  ]
+}

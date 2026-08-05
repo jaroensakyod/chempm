@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "unit_id": "transition-metallurgy-band-theory",
+  "title": "Blueprint คลังโจทย์โลหะแทรนซิชัน โลหะวิทยา และทฤษฎีแถบพลังงาน",
+  "target_questions": 120,
+  "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+  "subtopic_quotas": [
+    {
+      "id": "transition-electrons",
+      "label": "การจัดเรียงอิเล็กตรอนและ d count",
+      "target": 12
+    },
+    {
+      "id": "magnetism",
+      "label": "อิเล็กตรอนไม่จับคู่และสมบัติแม่เหล็ก",
+      "target": 12
+    },
+    {
+      "id": "oxidation-states",
+      "label": "เลขออกซิเดชันหลายค่า",
+      "target": 12
+    },
+    {
+      "id": "complex-color",
+      "label": "สีและการดูดกลืนของสารเชิงซ้อน",
+      "target": 12
+    },
+    {
+      "id": "redox-catalysis",
+      "label": "รีดอกซ์และการเร่งปฏิกิริยา",
+      "target": 12
+    },
+    {
+      "id": "ore-concentration",
+      "label": "การแต่งแร่และสมดุลมวล",
+      "target": 12
+    },
+    {
+      "id": "extraction-reduction",
+      "label": "การสกัดและตัวรีดิวซ์",
+      "target": 12
+    },
+    {
+      "id": "electrometallurgy",
+      "label": "electrowinning และ electrorefining",
+      "target": 12
+    },
+    {
+      "id": "alloys-corrosion",
+      "label": "โลหะผสม การกัดกร่อน และ passivation",
+      "target": 12
+    },
+    {
+      "id": "band-theory",
+      "label": "แถบพลังงานและสารกึ่งตัวนำ",
+      "target": 12
+    }
+  ],
+  "difficulty_quotas": [
+    {
+      "difficulty": 1,
+      "target": 10
+    },
+    {
+      "difficulty": 2,
+      "target": 20
+    },
+    {
+      "difficulty": 3,
+      "target": 30
+    },
+    {
+      "difficulty": 4,
+      "target": 40
+    },
+    {
+      "difficulty": 5,
+      "target": 20
+    }
+  ],
+  "response_type_quotas": [
+    {
+      "response_type": "multiple_choice",
+      "target": 40
+    },
+    {
+      "response_type": "numeric",
+      "target": 40
+    },
+    {
+      "response_type": "short_answer",
+      "target": 20
+    },
+    {
+      "response_type": "written_solution",
+      "target": 20
+    }
+  ],
+  "batch_plan": [
+    {
+      "batch": 1,
+      "range": "001-020",
+      "status": "created"
+    },
+    {
+      "batch": 2,
+      "range": "021-040",
+      "status": "created"
+    },
+    {
+      "batch": 3,
+      "range": "041-060",
+      "status": "created"
+    },
+    {
+      "batch": 4,
+      "range": "061-080",
+      "status": "created"
+    },
+    {
+      "batch": 5,
+      "range": "081-100",
+      "status": "created"
+    },
+    {
+      "batch": 6,
+      "range": "101-120",
+      "status": "created"
+    }
+  ]
+}

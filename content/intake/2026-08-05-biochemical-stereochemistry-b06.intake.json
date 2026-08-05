@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-biochemical-stereochemistry-b06",
+    "title": "สเตอริโอเคมีของชีวโมเลกุล - Batch 06 ข้อ 101-120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint สเตอริโอเคมีของชีวโมเลกุล 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางคำถาม และเฉลยสร้างใหม่สำหรับ CHEM P'M ทั้งหมด ใช้ขอบเขตเคมีมาตรฐานและบทเรียนภายในเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families; independent recomputation of all 40 numeric items; distributions, uniqueness, solution depth, misconceptions, topic mapping, and commercial-rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "BST-101",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กรดอะมิโนและพันธะเพปไทด์ — สร้าง peptide จากกรดอะมิโน 4 residues แบ่งเป็น 1 สาย จงหา mol H₂O ที่คายต่อ mol ผลิตภัณฑ์",
+      "explanation": "วิธีทำ: จำนวน peptide bonds = residues − chains = 4−1 จึงได้คำตอบ 3 mol H2O ต่อ mol peptide จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "mol H2O ต่อ mol peptide",
+        "tolerance": 0.015
+      },
+      "verification": {
+        "kind": "peptide_water",
+        "residues": 4,
+        "chains": 1
+      }
+    },
+    {
+      "id": "BST-102",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "กรดอะมิโนและพันธะเพปไทด์ — สร้าง peptide จากกรดอะมิโน 5 residues แบ่งเป็น 2 สาย จงหา mol H₂O ที่คายต่อ mol ผลิตภัณฑ์",
+      "explanation": "วิธีทำ: จำนวน peptide bonds = residues − chains = 5−2 จึงได้คำตอบ 3 mol H2O ต่อ mol peptide จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "mol H2O ต่อ mol peptide",
+        "tolerance": 0.015
+      },
+      "verification": {
+        "kind": "peptide_water",
+        "residues": 5,
+        "chains": 2
+      }
+    },
+    {
+      "id": "BST-103",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "กรดอะมิโนและพันธะเพปไทด์ — สร้าง peptide จากกรดอะมิโน 6 residues แบ่งเป็น 1 สาย จงหา mol H₂O ที่คายต่อ mol ผลิตภัณฑ์",
+      "explanation": "วิธีทำ: จำนวน peptide bonds = residues − chains = 6−1 จึงได้คำตอบ 5 mol H2O ต่อ mol peptide จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "mol H2O ต่อ mol peptide",
+        "tolerance": 0.025
+      },
+      "verification": {
+        "kind": "peptide_water",
+        "residues": 6,
+        "chains": 1
+      }
+    },
+    {
+      "id": "BST-104",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "กรดอะมิโนและพันธะเพปไทด์ — สร้าง peptide จากกรดอะมิโน 7 residues แบ่งเป็น 2 สาย จงหา mol H₂O ที่คายต่อ mol ผลิตภัณฑ์",
+      "explanation": "วิธีทำ: จำนวน peptide bonds = residues − chains = 7−2 จึงได้คำตอบ 5 mol H2O ต่อ mol peptide จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "mol H2O ต่อ mol peptide",
+        "tolerance": 0.025
+      },
+      "verification": {
+        "kind": "peptide_water",
+        "residues": 7,
+        "chains": 2
+      }
+    },
+    {
+      "id": "BST-105",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “กรดอะมิโนและพันธะเพปไทด์” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral ขั้นตรวจที่ต้องเขียนให้เห็นคือ วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral ขั้นตรวจที่ต้องเขียนให้เห็นคือ วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-106",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “กรดอะมิโนและพันธะเพปไทด์” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเริ่มจาก กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral แล้วใช้ขั้น วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเริ่มจาก กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral แล้วใช้ขั้น วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-107",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “กรดอะมิโนและพันธะเพปไทด์” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-108",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "amino-peptide",
+      "subtopic": "กรดอะมิโนและพันธะเพปไทด์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “กรดอะมิโนและพันธะเพปไทด์” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ กรดอะมิโนและพันธะเพปไทด์ อย่างเจาะจง สาเหตุที่ต้องจับคือ สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine การซ่อมครั้งถัดไปคือเขียน กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral จากความเข้าใจ แล้วทำ วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ กรดอะมิโนและพันธะเพปไทด์ อย่างเจาะจง สาเหตุที่ต้องจับคือ สรุปว่า L-amino acid ทุกชนิดต้องเป็น S โดยไม่พิจารณา cysteine การซ่อมครั้งถัดไปคือเขียน กรดอะมิโนในโปรตีนส่วนใหญ่เป็น L แต่เครื่องหมาย R/S ต้องตัดสินด้วย CIP และ glycine ไม่เป็น chiral จากความเข้าใจ แล้วทำ วาด Fischer ของกรดอะมิโนและแยก D/L ออกจาก R/S กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-109",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "คำอธิบายใดเหมาะใช้ตรวจความเข้าใจ “สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก” มากที่สุด",
+      "explanation": "stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "enantiomers เป็นภาพสะท้อนที่ซ้อนทับไม่ได้และกลับ configuration ทุก stereocenter ส่วน diastereomers ไม่ใช่ภาพสะท้อน",
+        "D/L กำหนดจาก OH ที่ stereocenter ไกล carbonyl ที่สุดใน Fischer ไม่ใช่เครื่องหมายการหมุนแสง",
+        "anomeric carbon มาจาก carbonyl carbon และ α/β ดูความสัมพันธ์ cis/trans กับหมู่อ้างอิง ไม่ใช่ดูขึ้นหรือลงแบบตายตัว",
+        "stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "BST-110",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ก่อนวงคำตอบสุดท้ายของ “สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก” ควรทำข้อใด",
+      "explanation": "ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "หาคาร์บอนอ้างอิงก่อนดู OH ทางขวาหรือซ้าย",
+        "ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β",
+        "ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ",
+        "กำหนด configuration ทุก stereocenter แล้วเปรียบเทียบตำแหน่งที่กลับ"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "BST-111",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "การลัดขั้นแบบใดอันตรายที่สุดใน “สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก”",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน” จึงต้องย้อนใช้หลัก stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "จำว่า α ต้องชี้ลงเสมอโดยไม่ระบุ D/L หรือรูปวง",
+        "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน",
+        "ใช้สูตรโมเลกุลต่างกันหรือ optical rotation เพียงอย่างเดียวตัดสินความสัมพันธ์",
+        "ตีความ D เป็นหมุนแสงขวาและ L เป็นหมุนแสงซ้ายเสมอ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "BST-112",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "วิธีใดให้หลักฐานตรวจสอบได้มากกว่าการจำคำตอบใน “สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก”",
+      "explanation": "ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ",
+        "ระบุ D/L และหมู่ CH2OH อ้างอิงก่อนตัดสิน α หรือ β",
+        "หาคาร์บอนอ้างอิงก่อนดู OH ทางขวาหรือซ้าย",
+        "กำหนด configuration ทุก stereocenter แล้วเปรียบเทียบตำแหน่งที่กลับ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "BST-113",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก — กรดอะมิโนตั้งต้นรวมมีมวลโมล 400 g mol⁻¹ สร้างสาย 1 สายจาก 4 residues จงหามวลโมลผลิตภัณฑ์",
+      "explanation": "วิธีทำ: M_product=400−18.015(4−1) จึงได้คำตอบ 345.955 g mol^-1 จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 345.955,
+        "unit": "g mol^-1",
+        "tolerance": 1.729775
+      },
+      "verification": {
+        "kind": "peptide_mass",
+        "sumResidueMolarMass": 400,
+        "residues": 4,
+        "chains": 1
+      }
+    },
+    {
+      "id": "BST-114",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก — กรดอะมิโนตั้งต้นรวมมีมวลโมล 450 g mol⁻¹ สร้างสาย 1 สายจาก 5 residues จงหามวลโมลผลิตภัณฑ์",
+      "explanation": "วิธีทำ: M_product=450−18.015(5−1) จึงได้คำตอบ 377.94 g mol^-1 จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 377.94,
+        "unit": "g mol^-1",
+        "tolerance": 1.8897
+      },
+      "verification": {
+        "kind": "peptide_mass",
+        "sumResidueMolarMass": 450,
+        "residues": 5,
+        "chains": 1
+      }
+    },
+    {
+      "id": "BST-115",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก — กรดอะมิโนตั้งต้นรวมมีมวลโมล 500 g mol⁻¹ สร้างสาย 1 สายจาก 6 residues จงหามวลโมลผลิตภัณฑ์",
+      "explanation": "วิธีทำ: M_product=500−18.015(6−1) จึงได้คำตอบ 409.925 g mol^-1 จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 409.925,
+        "unit": "g mol^-1",
+        "tolerance": 2.0496250000000003
+      },
+      "verification": {
+        "kind": "peptide_mass",
+        "sumResidueMolarMass": 500,
+        "residues": 6,
+        "chains": 1
+      }
+    },
+    {
+      "id": "BST-116",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก — กรดอะมิโนตั้งต้นรวมมีมวลโมล 550 g mol⁻¹ สร้างสาย 1 สายจาก 7 residues จงหามวลโมลผลิตภัณฑ์",
+      "explanation": "วิธีทำ: M_product=550−18.015(7−1) จึงได้คำตอบ 441.91 g mol^-1 จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 441.91,
+        "unit": "g mol^-1",
+        "tolerance": 2.20955
+      },
+      "verification": {
+        "kind": "peptide_mass",
+        "sumResidueMolarMass": 550,
+        "residues": 7,
+        "chains": 1
+      }
+    },
+    {
+      "id": "BST-117",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล ขั้นตรวจที่ต้องเขียนให้เห็นคือ ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล ขั้นตรวจที่ต้องเขียนให้เห็นคือ ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-118",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเริ่มจาก stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล แล้วใช้ขั้น ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเริ่มจาก stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล แล้วใช้ขั้น ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-119",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "BST-120",
+      "unit_id": "biochemical-stereochemistry",
+      "topic": "Fischer projection",
+      "blueprint_subtopic_id": "biomolecule-integration",
+      "subtopic": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก อย่างเจาะจง สาเหตุที่ต้องจับคือ พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน การซ่อมครั้งถัดไปคือเขียน stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล จากความเข้าใจ แล้วทำ ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก อย่างเจาะจง สาเหตุที่ต้องจับคือ พิจารณาเพียงสูตรโมเลกุลแล้วสรุปว่าสมบัติชีวภาพเหมือนกัน การซ่อมครั้งถัดไปคือเขียน stereochemistry กำหนดการพับ การจับจำเพาะ และทิศทาง backbone จึงต้องรักษา configuration เมื่อวิเคราะห์ชีวโมเลกุล จากความเข้าใจ แล้วทำ ติดตาม stereocenter, bond direction และการสูญเสียน้ำในทุกขั้นของการประกอบ กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    }
+  ]
+}

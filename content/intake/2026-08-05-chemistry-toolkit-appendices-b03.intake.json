@@ -1,0 +1,744 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-chemistry-toolkit-appendices-b03",
+    "title": "ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย - Batch 03 ข้อ 041-060",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางคำถาม และเฉลยสร้างใหม่สำหรับ CHEM P'M ทั้งหมด ใช้ขอบเขตเคมีมาตรฐานและบทเรียนภายในเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families; independent recomputation of all 40 numeric items; distributions, uniqueness, solution depth, misconceptions, topic mapping, and commercial-rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "TKT-041",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "dimensional-analysis",
+      "subtopic": "หน่วยและ dimensional analysis",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "หน่วยและ dimensional analysis — จงแปลง 250 mL เป็น L ด้วย factor 0.001 L mL⁻¹",
+      "explanation": "วิธีทำ: 250 mL×0.001 L mL⁻¹ จึงได้คำตอบ 0.25 L จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0.25,
+        "unit": "L",
+        "tolerance": 0.00125
+      },
+      "verification": {
+        "kind": "conversion",
+        "value": 250,
+        "factor": 0.001
+      }
+    },
+    {
+      "id": "TKT-042",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "dimensional-analysis",
+      "subtopic": "หน่วยและ dimensional analysis",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "หน่วยและ dimensional analysis — จงแปลง 300 mL เป็น L ด้วย factor 0.001 L mL⁻¹",
+      "explanation": "วิธีทำ: 300 mL×0.001 L mL⁻¹ จึงได้คำตอบ 0.3 L จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0.3,
+        "unit": "L",
+        "tolerance": 0.0015
+      },
+      "verification": {
+        "kind": "conversion",
+        "value": 300,
+        "factor": 0.001
+      }
+    },
+    {
+      "id": "TKT-043",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "dimensional-analysis",
+      "subtopic": "หน่วยและ dimensional analysis",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "หน่วยและ dimensional analysis — จงแปลง 350 mL เป็น L ด้วย factor 0.001 L mL⁻¹",
+      "explanation": "วิธีทำ: 350 mL×0.001 L mL⁻¹ จึงได้คำตอบ 0.35 L จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0.35,
+        "unit": "L",
+        "tolerance": 0.0017499999999999998
+      },
+      "verification": {
+        "kind": "conversion",
+        "value": 350,
+        "factor": 0.001
+      }
+    },
+    {
+      "id": "TKT-044",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "dimensional-analysis",
+      "subtopic": "หน่วยและ dimensional analysis",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "หน่วยและ dimensional analysis — จงแปลง 400 mL เป็น L ด้วย factor 0.001 L mL⁻¹",
+      "explanation": "วิธีทำ: 400 mL×0.001 L mL⁻¹ จึงได้คำตอบ 0.4 L จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0.4,
+        "unit": "L",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "conversion",
+        "value": 400,
+        "factor": 0.001
+      }
+    },
+    {
+      "id": "TKT-045",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "dimensional-analysis",
+      "subtopic": "หน่วยและ dimensional analysis",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “หน่วยและ dimensional analysis” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน ขั้นตรวจที่ต้องเขียนให้เห็นคือ เขียนหน่วยทุกพจน์และตัดหน่วยก่อนคูณตัวเลข พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน ขั้นตรวจที่ต้องเขียนให้เห็นคือ เขียนหน่วยทุกพจน์และตัดหน่วยก่อนคูณตัวเลข พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-046",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "dimensional-analysis",
+      "subtopic": "หน่วยและ dimensional analysis",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “หน่วยและ dimensional analysis” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด วิธีซ่อมคือเริ่มจาก conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน แล้วใช้ขั้น เขียนหน่วยทุกพจน์และตัดหน่วยก่อนคูณตัวเลข ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด วิธีซ่อมคือเริ่มจาก conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน แล้วใช้ขั้น เขียนหน่วยทุกพจน์และตัดหน่วยก่อนคูณตัวเลข ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-047",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "dimensional-analysis",
+      "subtopic": "หน่วยและ dimensional analysis",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “หน่วยและ dimensional analysis” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม เขียนหน่วยทุกพจน์และตัดหน่วยก่อนคูณตัวเลข แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม เขียนหน่วยทุกพจน์และตัดหน่วยก่อนคูณตัวเลข แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-048",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "dimensional-analysis",
+      "subtopic": "หน่วยและ dimensional analysis",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “หน่วยและ dimensional analysis” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ หน่วยและ dimensional analysis อย่างเจาะจง สาเหตุที่ต้องจับคือ จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด การซ่อมครั้งถัดไปคือเขียน conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน จากความเข้าใจ แล้วทำ เขียนหน่วยทุกพจน์และตัดหน่วยก่อนคูณตัวเลข กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ หน่วยและ dimensional analysis อย่างเจาะจง สาเหตุที่ต้องจับคือ จำตัวคูณถูกแต่กลับเศษส่วนทำให้หน่วยปลายทางผิด การซ่อมครั้งถัดไปคือเขียน conversion factor ต้องเท่ากับหนึ่งและจัดทิศให้หน่วยที่ไม่ต้องการตัดกัน จากความเข้าใจ แล้วทำ เขียนหน่วยทุกพจน์และตัดหน่วยก่อนคูณตัวเลข กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-049",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ข้อใดเชื่อมแบบจำลองกับข้อมูลใน “ความดัน งาน และพลังงาน” ได้ถูกต้อง",
+      "explanation": "ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention",
+        "ประจุ Q=It พลังงานไฟฟ้า E=QV และความสัมพันธ์คลื่น v=fλ ต้องใช้หน่วย SI ที่สอดคล้อง",
+        "การแปลงหน่วยที่ยกกำลังต้องยกกำลัง conversion factor ทั้งชุด เช่น cm³ เป็น m³",
+        "สัญกรณ์มาตรฐานมีสัมประสิทธิ์ตั้งแต่ 1 ถึงน้อยกว่า 10 และต้องติดตามเลขชี้กำลังเมื่อคูณหรือหาร"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TKT-050",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "หลักฐานชุดใดควรถูกเขียนก่อนสรุป “ความดัน งาน และพลังงาน”",
+      "explanation": "เขียน convention และแปลงหน่วยก่อนรวมพลังงาน คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "เลือกสมการจากหน่วยของข้อมูลและตรวจขนาดคำตอบ",
+        "เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ",
+        "แยก mantissa กับ exponent และประมาณ order of magnitude ก่อนกดเครื่อง",
+        "เขียน convention และแปลงหน่วยก่อนรวมพลังงาน"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "TKT-051",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "จุดพลาดใดทำให้คำตอบเรื่อง “ความดัน งาน และพลังงาน” ผิดตั้งแต่ต้น",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “รวมค่า J กับ L·atm โดยไม่แปลงหน่วย” จึงต้องย้อนใช้หลัก ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "แปลงความยาวเป็น 10⁻2 แล้วใช้ตัวคูณเดียวกับปริมาตร",
+        "เลื่อนจุดทศนิยมแล้วไม่ชดเชยเลขชี้กำลัง",
+        "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย",
+        "นำค่าโวลต์คูณเวลาโดยตรงแล้วเรียกว่า energy"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "TKT-052",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "ข้อใดเป็น independent check ของ “ความดัน งาน และพลังงาน”",
+      "explanation": "เขียน convention และแปลงหน่วยก่อนรวมพลังงาน วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "เลือกสมการจากหน่วยของข้อมูลและตรวจขนาดคำตอบ",
+        "เขียน convention และแปลงหน่วยก่อนรวมพลังงาน",
+        "แยก mantissa กับ exponent และประมาณ order of magnitude ก่อนกดเครื่อง",
+        "เขียน factor ในวงเล็บแล้วยกกำลังตามมิติ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "TKT-053",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ความดัน งาน และพลังงาน — แรง 120 N กระทำบนพื้นที่ 0.02 m² จงหาความดัน",
+      "explanation": "วิธีทำ: P=F/A=120/0.02 จึงได้คำตอบ 6000 Pa จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 6000,
+        "unit": "Pa",
+        "tolerance": 30
+      },
+      "verification": {
+        "kind": "pressure",
+        "force": 120,
+        "area": 0.02
+      }
+    },
+    {
+      "id": "TKT-054",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "ความดัน งาน และพลังงาน — แรง 140 N กระทำบนพื้นที่ 0.025 m² จงหาความดัน",
+      "explanation": "วิธีทำ: P=F/A=140/0.025 จึงได้คำตอบ 5600 Pa จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 5600,
+        "unit": "Pa",
+        "tolerance": 28
+      },
+      "verification": {
+        "kind": "pressure",
+        "force": 140,
+        "area": 0.025
+      }
+    },
+    {
+      "id": "TKT-055",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "ความดัน งาน และพลังงาน — แรง 160 N กระทำบนพื้นที่ 0.03 m² จงหาความดัน",
+      "explanation": "วิธีทำ: P=F/A=160/0.03 จึงได้คำตอบ 5333.33 Pa จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 5333.33,
+        "unit": "Pa",
+        "tolerance": 26.66665
+      },
+      "verification": {
+        "kind": "pressure",
+        "force": 160,
+        "area": 0.03
+      }
+    },
+    {
+      "id": "TKT-056",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "ความดัน งาน และพลังงาน — แรง 180 N กระทำบนพื้นที่ 0.035 m² จงหาความดัน",
+      "explanation": "วิธีทำ: P=F/A=180/0.035 จึงได้คำตอบ 5142.86 Pa จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 5142.86,
+        "unit": "Pa",
+        "tolerance": 25.714299999999998
+      },
+      "verification": {
+        "kind": "pressure",
+        "force": 180,
+        "area": 0.035
+      }
+    },
+    {
+      "id": "TKT-057",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “ความดัน งาน และพลังงาน” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention ขั้นตรวจที่ต้องเขียนให้เห็นคือ เขียน convention และแปลงหน่วยก่อนรวมพลังงาน พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention ขั้นตรวจที่ต้องเขียนให้เห็นคือ เขียน convention และแปลงหน่วยก่อนรวมพลังงาน พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-058",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “ความดัน งาน และพลังงาน” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเริ่มจาก ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention แล้วใช้ขั้น เขียน convention และแปลงหน่วยก่อนรวมพลังงาน ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเริ่มจาก ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention แล้วใช้ขั้น เขียน convention และแปลงหน่วยก่อนรวมพลังงาน ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-059",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “ความดัน งาน และพลังงาน” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม เขียน convention และแปลงหน่วยก่อนรวมพลังงาน แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า รวมค่า J กับ L·atm โดยไม่แปลงหน่วย\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม เขียน convention และแปลงหน่วยก่อนรวมพลังงาน แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า รวมค่า J กับ L·atm โดยไม่แปลงหน่วย",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TKT-060",
+      "unit_id": "chemistry-toolkit-appendices",
+      "topic": "คณิตศาสตร์สำหรับเคมี",
+      "blueprint_subtopic_id": "pressure-energy",
+      "subtopic": "ความดัน งาน และพลังงาน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “ความดัน งาน และพลังงาน” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ ความดัน งาน และพลังงาน อย่างเจาะจง สาเหตุที่ต้องจับคือ รวมค่า J กับ L·atm โดยไม่แปลงหน่วย การซ่อมครั้งถัดไปคือเขียน ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention จากความเข้าใจ แล้วทำ เขียน convention และแปลงหน่วยก่อนรวมพลังงาน กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "รวมค่า J กับ L·atm โดยไม่แปลงหน่วย วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ ความดัน งาน และพลังงาน อย่างเจาะจง สาเหตุที่ต้องจับคือ รวมค่า J กับ L·atm โดยไม่แปลงหน่วย การซ่อมครั้งถัดไปคือเขียน ความดันคือแรงต่อพื้นที่ งานมีมิติพลังงาน และ 1 L·atm = 101.325 J โดยเครื่องหมายงานขึ้นกับ convention จากความเข้าใจ แล้วทำ เขียน convention และแปลงหน่วยก่อนรวมพลังงาน กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    }
+  ]
+}

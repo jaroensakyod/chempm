@@ -54,7 +54,7 @@
         "4.8 mol"
       ],
       "correct_index": 0,
-      "explanation": "จากอัตราส่วน $N_2:NH_3=1:2$ จึงได้ 2.4 mol",
+      "explanation": "ดุลสมการเป็น $\\mathrm{N_2+3H_2\\rightarrow2NH_3}$ ข้อมูล 1.2 mol $\\mathrm{N_2}$ ต้องใช้ 3.6 mol $\\mathrm{H_2}$ พอดี จึงไม่มีสารใดเหลือ และอัตราส่วน $N_2:NH_3=1:2$ ให้ $n(NH_3)=1.2\\times2=2.4$ mol ตรวจอะตอม N และ H แล้วสมดุลครบ",
       "misconception": "ใช้อัตราส่วน 1:1",
       "ai_review": {
         "status": "passed_first_review",

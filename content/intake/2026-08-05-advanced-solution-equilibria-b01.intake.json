@@ -1,0 +1,787 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-advanced-solution-equilibria-b01",
+    "title": "Advanced Solution Equilibria - Batch 01 ข้อ 001-020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Solution Equilibria 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมดุล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักสมดุลสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equilibrium, approximation, free-total, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ASE-001",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ข้อความใดถูกเกี่ยวกับ Ksp",
+      "explanation": "Ksp เป็น equilibrium constant ของสมการละลายที่กำหนด ณ อุณหภูมิหนึ่ง ส่วน s ขึ้นกับสภาวะแวดล้อมและสโตอิจิโอเมตรี ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ Ksp กับ s เป็นคำเดียวกัน วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "เป็นค่าคงที่สมดุลที่อุณหภูมิหนึ่ง",
+        "เป็น molar solubility เสมอ",
+        "เพิ่มเมื่อเติม common ion",
+        "ใช้ความเข้มข้นของของแข็งในนิพจน์"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ASE-002",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "เหตุใดเปรียบเทียบ Ksp ของ AgCl กับ CaF₂ เพื่อจัด s โดยตรงไม่ได้",
+      "explanation": "AgCl ให้ Ksp=s² แต่ CaF₂ ให้ Ksp=4s³ จึงต้องแปลงเป็น s ก่อน การเรียง Ksp ตรง ๆ อาจให้ผลผิด ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ละเลยสัมประสิทธิ์และ degree ของ s วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "AgCl ไม่มีไอออน",
+        "นิพจน์ Ksp กับความสัมพันธ์ต่อ s ต่างกัน",
+        "CaF₂ เป็นก๊าซ",
+        "Ksp ไม่มีหน่วยจึงเปรียบไม่ได้"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ASE-003",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "ชนิดใดไม่ปรากฏใน Ksp expression",
+      "explanation": "activity ของของแข็งบริสุทธิ์รวมอยู่ในค่าคงที่แล้ว จึงเขียนเฉพาะ species ละลายในนิพจน์ ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใส่ concentration ของ solid ซึ่งนิยามไม่ได้แบบ molarity วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "ไอออนโลหะ",
+        "แอนไอออน",
+        "ของแข็งบริสุทธิ์",
+        "ไอออนอิสระ"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ASE-004",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "molar solubility s หมายถึงอะไร",
+      "explanation": "s เป็นจำนวน mol formula units ของของแข็งที่ละลายต่อปริมาตรและใช้สโตอิจิโอเมตรีแปลงเป็น ion concentrations ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ตีความ s เป็นผลรวมความเข้มข้นไอออน วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "มวลเกลือต่อ mol",
+        "ค่า Qsp",
+        "ประจุไอออน",
+        "mol ของของแข็งที่ละลายต่อ L"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ASE-005",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.5,
+      "stem": "สาร AgCl มี molar solubility s=1.30e-5 M ในน้ำบริสุทธิ์ สัมประสิทธิ์ไอออน [1, 1] และเลขชี้กำลัง Ksp [1, 1] จงหา Ksp",
+      "explanation": "จาก s ได้ความเข้มข้นไอออน [1.300e-5, 1.300e-5] M แล้วแทนตามเลขชี้กำลัง จึง Ksp=1.69e-10 สัมประสิทธิ์มีผลทั้งต่อความเข้มข้นและเลขชี้กำลัง ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "แทนทุกความเข้มข้นเป็น s โดยไม่คูณสัมประสิทธิ์ หรือใช้สัมประสิทธิ์เป็นตัวคูณแทนเลขชี้กำลัง วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 1.69e-10,
+        "unit": "",
+        "tolerance": 8.449999999999999e-13
+      },
+      "verification": {
+        "kind": "ksp_from_s",
+        "solubility": 0.000013,
+        "coefficients": [
+          1,
+          1
+        ],
+        "powers": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ASE-006",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.5,
+      "stem": "สาร CaF₂ มี molar solubility s=2.00e-4 M ในน้ำบริสุทธิ์ สัมประสิทธิ์ไอออน [1, 2] และเลขชี้กำลัง Ksp [1, 2] จงหา Ksp",
+      "explanation": "จาก s ได้ความเข้มข้นไอออน [2.000e-4, 4.000e-4] M แล้วแทนตามเลขชี้กำลัง จึง Ksp=3.2e-11 สัมประสิทธิ์มีผลทั้งต่อความเข้มข้นและเลขชี้กำลัง ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "แทนทุกความเข้มข้นเป็น s โดยไม่คูณสัมประสิทธิ์ หรือใช้สัมประสิทธิ์เป็นตัวคูณแทนเลขชี้กำลัง วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 3.2e-11,
+        "unit": "",
+        "tolerance": 1.6e-13
+      },
+      "verification": {
+        "kind": "ksp_from_s",
+        "solubility": 0.0002,
+        "coefficients": [
+          1,
+          2
+        ],
+        "powers": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "ASE-007",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "สาร Ag₂CrO₄ มี molar solubility s=6.00e-5 M ในน้ำบริสุทธิ์ สัมประสิทธิ์ไอออน [2, 1] และเลขชี้กำลัง Ksp [2, 1] จงหา Ksp",
+      "explanation": "จาก s ได้ความเข้มข้นไอออน [1.200e-4, 6.000e-5] M แล้วแทนตามเลขชี้กำลัง จึง Ksp=8.64e-13 สัมประสิทธิ์มีผลทั้งต่อความเข้มข้นและเลขชี้กำลัง ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "แทนทุกความเข้มข้นเป็น s โดยไม่คูณสัมประสิทธิ์ หรือใช้สัมประสิทธิ์เป็นตัวคูณแทนเลขชี้กำลัง วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 8.64e-13,
+        "unit": "",
+        "tolerance": 4.32e-15
+      },
+      "verification": {
+        "kind": "ksp_from_s",
+        "solubility": 0.00006,
+        "coefficients": [
+          2,
+          1
+        ],
+        "powers": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ASE-008",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4.5,
+      "stem": "สาร Al(OH)₃ มี molar solubility s=4.00e-7 M ในน้ำบริสุทธิ์ สัมประสิทธิ์ไอออน [1, 3] และเลขชี้กำลัง Ksp [1, 3] จงหา Ksp",
+      "explanation": "จาก s ได้ความเข้มข้นไอออน [4.000e-7, 1.200e-6] M แล้วแทนตามเลขชี้กำลัง จึง Ksp=6.912e-25 สัมประสิทธิ์มีผลทั้งต่อความเข้มข้นและเลขชี้กำลัง ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "แทนทุกความเข้มข้นเป็น s โดยไม่คูณสัมประสิทธิ์ หรือใช้สัมประสิทธิ์เป็นตัวคูณแทนเลขชี้กำลัง วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 6.912e-25,
+        "unit": "",
+        "tolerance": 1e-20
+      },
+      "verification": {
+        "kind": "ksp_from_s",
+        "solubility": 4e-7,
+        "coefficients": [
+          1,
+          3
+        ],
+        "powers": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "ASE-009",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "แยก Ksp, Qsp และ s",
+      "explanation": "Ksp เป็นค่าคงที่สมดุล Qsp เป็น ion product ณ สภาวะใด ๆ และ s เป็น molar solubility ที่ขึ้นกับสภาวะ ต้องเขียนสมการละลายเชื่อมทั้งสาม ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องนิยามและบอกบทบาท",
+      "misconception": "ใช้ Ksp เป็น concentration วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "Ksp เป็นค่าคงที่สมดุล Qsp เป็น ion product ณ สภาวะใด ๆ และ s เป็น molar solubility ที่ขึ้นกับสภาวะ ต้องเขียนสมการละลายเชื่อมทั้งสาม ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-010",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "เหตุใดสโตอิจิโอเมตรีสำคัญต่อ Ksp↔s",
+      "explanation": "สัมประสิทธิ์กำหนดทั้ง [ion]=νs และเลขชี้กำลังใน Ksp เช่น CaF₂ ให้ s(2s)²=4s³ จึงต่างจากเกลือ 1:1 ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องแสดงตัวอย่างสมการ",
+      "misconception": "ถอดรากสองทุกกรณี วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "สัมประสิทธิ์กำหนดทั้ง [ion]=νs และเลขชี้กำลังใน Ksp เช่น CaF₂ ให้ s(2s)²=4s³ จึงต่างจากเกลือ 1:1 ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-011",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ AgCl, CaF₂ และ Ag₂CrO₄ ในการแปลง s เป็น Ksp",
+      "explanation": "AgCl: s²; CaF₂: s(2s)²=4s³; Ag₂CrO₄:(2s)²s=4s³ ต้องเริ่มจากสมการละลายและไม่เปรียบ Ksp ตรง ๆ ก่อนแปลง s ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน coefficients concentrations powers",
+      "misconception": "แทน ion concentrations เป็น s ทั้งหมด วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "AgCl: s²; CaF₂: s(2s)²=4s³; Ag₂CrO₄:(2s)²s=4s³ ต้องเริ่มจากสมการละลายและไม่เปรียบ Ksp ตรง ๆ ก่อนแปลง s ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-012",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-solubility-meaning",
+      "subtopic": "ความหมายของ Ksp และ molar solubility",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์ความหมายคำว่าไม่ละลาย",
+      "explanation": "สารที่เรียกไม่ละลายยังมี solubility จำกัดและสมดุลกับไอออน Ksp ไม่เป็นศูนย์ การตัดสินตะกอนต้องใช้ Qsp/Ksp และมวลสาร ไม่ใช่สมมติว่าไม่มีไอออนเลย ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก qualitative label จาก zero solubility",
+      "misconception": "ตั้ง concentration ไอออนเป็นศูนย์ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "สารที่เรียกไม่ละลายยังมี solubility จำกัดและสมดุลกับไอออน Ksp ไม่เป็นศูนย์ การตัดสินตะกอนต้องใช้ Qsp/Ksp และมวลสาร ไม่ใช่สมมติว่าไม่มีไอออนเลย ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-013",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "CaF₂ ในน้ำบริสุทธิ์ให้สมการใด",
+      "explanation": "[Ca²⁺]=s และ [F⁻]=2s จึง Ksp=s(2s)²=4s³ ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ลืมยกกำลัง [F⁻] สอง วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "Ksp=4s³",
+        "Ksp=s²",
+        "Ksp=2s²",
+        "Ksp=3s"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ASE-014",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "Ag₂CrO₄ ที่ละลาย s ให้ [Ag⁺] เท่าใด",
+      "explanation": "หนึ่ง formula unit ให้ Ag⁺ สองตัว จึง [Ag⁺]=2s และ [CrO₄²⁻]=s ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "อ่านดัชนี 2 เป็นเลขชี้กำลังอย่างเดียว วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "s",
+        "2s",
+        "s/2",
+        "4s"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ASE-015",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "ถ้า Ksp=4s³ ควรหา s อย่างไร",
+      "explanation": "จัดรูป s³=Ksp/4 แล้วถอดรากสาม ต้องไม่ใช้ square root ตามความคุ้นเคยจากเกลือ 1:1 ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "เลือกชนิดรากโดยไม่รวม powers วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "Ksp/4",
+        "sqrt(Ksp/4)",
+        "cube root(Ksp/4)",
+        "4/Ksp"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ASE-016",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "ขั้นตรวจคำตอบ s ที่ดีที่สุดคืออะไร",
+      "explanation": "คำนวณ [ion] จาก s แล้วแทนกลับในนิพจน์ Ksp เป็น independent check ของ factor และ exponent ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "อ่านวิธีเดิมซ้ำโดยไม่แทนกลับ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "ดูจำนวนเลขนัยสำคัญอย่างเดียว",
+        "เทียบชื่อเกลือ",
+        "ใช้ Ksp เป็น s",
+        "แทน ion concentrations กลับใน Ksp"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ASE-017",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.5,
+      "stem": "สำหรับ AgCl ในน้ำบริสุทธิ์ นิพจน์ลดรูปเป็น Ksp=1s^2 และ Ksp=1.80e-10 จงหา molar solubility s",
+      "explanation": "จัดรูป s=(Ksp/1)^(1/2)=(1.8e-10/1)^(1/2)=0.00001342 M ต้องเลือก degree จากสโตอิจิโอเมตรีก่อนเปรียบเทียบความสามารถละลาย ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ถอดรากที่สองให้ทุกเกลือโดยไม่ดูจำนวนไอออนและเลขชี้กำลังรวม วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 0.00001342,
+        "unit": "mol L^-1",
+        "tolerance": 6.708203932499369e-8
+      },
+      "verification": {
+        "kind": "s_from_reduced_ksp",
+        "ksp": 1.8e-10,
+        "factor": 1,
+        "degree": 2
+      }
+    },
+    {
+      "id": "ASE-018",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.5,
+      "stem": "สำหรับ CaF₂ ในน้ำบริสุทธิ์ นิพจน์ลดรูปเป็น Ksp=4s^3 และ Ksp=3.20e-11 จงหา molar solubility s",
+      "explanation": "จัดรูป s=(Ksp/4)^(1/3)=(3.2e-11/4)^(1/3)=0.0002 M ต้องเลือก degree จากสโตอิจิโอเมตรีก่อนเปรียบเทียบความสามารถละลาย ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ถอดรากที่สองให้ทุกเกลือโดยไม่ดูจำนวนไอออนและเลขชี้กำลังรวม วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0002,
+        "unit": "mol L^-1",
+        "tolerance": 0.0000010000000000000004
+      },
+      "verification": {
+        "kind": "s_from_reduced_ksp",
+        "ksp": 3.2e-11,
+        "factor": 4,
+        "degree": 3
+      }
+    },
+    {
+      "id": "ASE-019",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "สำหรับ Ag₂CrO₄ ในน้ำบริสุทธิ์ นิพจน์ลดรูปเป็น Ksp=4s^3 และ Ksp=1.10e-12 จงหา molar solubility s",
+      "explanation": "จัดรูป s=(Ksp/4)^(1/3)=(1.1e-12/4)^(1/3)=0.00006503 M ต้องเลือก degree จากสโตอิจิโอเมตรีก่อนเปรียบเทียบความสามารถละลาย ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ถอดรากที่สองให้ทุกเกลือโดยไม่ดูจำนวนไอออนและเลขชี้กำลังรวม วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 0.00006503,
+        "unit": "mol L^-1",
+        "tolerance": 3.251478617128469e-7
+      },
+      "verification": {
+        "kind": "s_from_reduced_ksp",
+        "ksp": 1.1e-12,
+        "factor": 4,
+        "degree": 3
+      }
+    },
+    {
+      "id": "ASE-020",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4.5,
+      "stem": "สำหรับ Al(OH)₃ ในน้ำบริสุทธิ์ นิพจน์ลดรูปเป็น Ksp=27s^4 และ Ksp=2.70e-34 จงหา molar solubility s",
+      "explanation": "จัดรูป s=(Ksp/27)^(1/4)=(2.7e-34/27)^(1/4)=1.778e-9 M ต้องเลือก degree จากสโตอิจิโอเมตรีก่อนเปรียบเทียบความสามารถละลาย ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ถอดรากที่สองให้ทุกเกลือโดยไม่ดูจำนวนไอออนและเลขชี้กำลังรวม วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 1.778e-9,
+        "unit": "mol L^-1",
+        "tolerance": 8.891397050194615e-12
+      },
+      "verification": {
+        "kind": "s_from_reduced_ksp",
+        "ksp": 2.7e-34,
+        "factor": 27,
+        "degree": 4
+      }
+    }
+  ]
+}

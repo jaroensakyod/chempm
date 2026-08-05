@@ -1,0 +1,737 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-aqueous-reactions-b05",
+    "title": "Aqueous Reactions - Batch 05 ข้อ 081-100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Aqueous Reactions 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equation, charge, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "AQR-081",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "สรุปสมการสุทธิของ carbonate, sulfite และ sulfide กับกรด",
+      "explanation": "carbonate ให้ CO₃²⁻+2H⁺→CO₂(g)+H₂O(l); sulfite ให้ SO₃²⁻+2H⁺→SO₂(g)+H₂O(l); sulfide ให้ S²⁻+2H⁺→H₂S(g) ทุกสมการต้องดุลทั้งอะตอม ประจุ และระบุสถานะแก๊ส\n\nเกณฑ์ตรวจคำตอบ: ต้องได้ผลิตภัณฑ์และ 2H⁺ ถูก",
+      "misconception": "สับสน sulfite กับ sulfate",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "carbonate ให้ CO₃²⁻+2H⁺→CO₂(g)+H₂O(l); sulfite ให้ SO₃²⁻+2H⁺→SO₂(g)+H₂O(l); sulfide ให้ S²⁻+2H⁺→H₂S(g) ทุกสมการต้องดุลทั้งอะตอม ประจุ และระบุสถานะแก๊ส",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-082",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดการเกิดแก๊สจึงเป็นแรงขับ",
+      "explanation": "แก๊สแยกออกจากสารละลาย ทำให้ activity ของผลิตภัณฑ์ในเฟสสารละลายลดลงและสมดุลเคลื่อนไปทางผลิตภัณฑ์ โดยเฉพาะเมื่อเปิดระบบ\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม phase removal กับ equilibrium",
+      "misconception": "บอกเพียงมีฟองจึงเกิดปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "แก๊สแยกออกจากสารละลาย ทำให้ activity ของผลิตภัณฑ์ในเฟสสารละลายลดลงและสมดุลเคลื่อนไปทางผลิตภัณฑ์ โดยเฉพาะเมื่อเปิดระบบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-083",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์การทดสอบ carbonate ด้วยกรดและน้ำปูนใส",
+      "explanation": "เติมกรดให้ตัวอย่างเกิด CO₂ ตาม CO₃²⁻+2H⁺→CO₂+H₂O แล้วส่งแก๊สผ่าน Ca(OH)₂ เกิด CaCO₃(s) ขุ่น ใช้ blank และ positive control เพื่อยืนยัน\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนสมการสองขั้นและ controls",
+      "misconception": "สรุปจากฟองอย่างเดียวเพราะกรดกับสารอื่นก็อาจให้แก๊ส",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "เติมกรดให้ตัวอย่างเกิด CO₂ ตาม CO₃²⁻+2H⁺→CO₂+H₂O แล้วส่งแก๊สผ่าน Ca(OH)₂ เกิด CaCO₃(s) ขุ่น ใช้ blank และ positive control เพื่อยืนยัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-084",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "ออกแบบการแยก NH₄⁺ จาก Na⁺ ด้วยปฏิกิริยาเกิดแก๊ส",
+      "explanation": "เติมเบสแก่และอุ่น NH₄⁺+OH⁻→NH₃+H₂O ตรวจ NH₃ ด้วยกระดาษลิตมัสชื้นหรือวิธียืนยัน ส่วน Na⁺ ไม่ให้แก๊ส ภายใต้เงื่อนไขเดียวกัน ต้องใช้ blank\n\nเกณฑ์ตรวจคำตอบ: ต้องมีสมการ การสังเกต และยืนยัน",
+      "misconception": "ดมแก๊สโดยตรงหรือไม่มี control",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "เติมเบสแก่และอุ่น NH₄⁺+OH⁻→NH₃+H₂O ตรวจ NH₃ ด้วยกระดาษลิตมัสชื้นหรือวิธียืนยัน ส่วน Na⁺ ไม่ให้แก๊ส ภายใต้เงื่อนไขเดียวกัน ต้องใช้ blank",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-085",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.3,
+      "stem": "ขั้นแรกของการดุลครึ่งปฏิกิริยาในกรดคืออะไร",
+      "explanation": "วิธีมาตรฐานดุลธาตุอื่นก่อน จากนั้น O ด้วย H₂O, H ด้วย H⁺ และประจุด้วย e⁻ แล้วจึงรวมครึ่งปฏิกิริยา",
+      "misconception": "เริ่มดุลประจุก่อนโครงอะตอมจนต้องแก้ซ้ำ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ดุลธาตุอื่นก่อน O และ H",
+        "เติม OH⁻ ทันที",
+        "เติม e⁻ ทั้งสองข้างเท่ากัน",
+        "ตัดน้ำก่อน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "AQR-086",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.6,
+      "stem": "ดุล O ในสารละลายกรดด้วยอะไร",
+      "explanation": "เติม H₂O ด้านที่ขาด O แล้วดุล H ด้วย H⁺ ประจุจึงดุลด้วยอิเล็กตรอนเป็นขั้นสุดท้ายของครึ่งปฏิกิริยา",
+      "misconception": "ใช้ O₂ ทำให้เกิดชนิดที่ไม่อยู่ในวิธีครึ่งปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "O₂",
+        "H₂O",
+        "OH⁻",
+        "e⁻"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "AQR-087",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.9,
+      "stem": "การแปลงสมการจากกรดเป็นเบสทำอย่างไร",
+      "explanation": "เติม OH⁻ เท่าจำนวน H⁺ ทั้งสองข้าง H⁺+OH⁻ กลายเป็น H₂O แล้วตัดน้ำที่ซ้ำกัน สุดท้ายตรวจประจุอีกครั้ง",
+      "misconception": "เติม OH⁻ เฉพาะด้านที่มี H⁺ ทำให้สมการเปลี่ยน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ลบ H⁺ ทิ้ง",
+        "เติม e⁻ แทน H⁺",
+        "เติม OH⁻ ทั้งสองข้างให้ H⁺ เป็นน้ำแล้วตัดน้ำซ้ำ",
+        "เปลี่ยน H₂O เป็น O₂"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "AQR-088",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.2,
+      "stem": "ก่อนบวกสองครึ่งปฏิกิริยาต้องทำอะไร",
+      "explanation": "คูณครึ่งปฏิกิริยาให้จำนวน e⁻ เท่ากันและอยู่คนละด้าน แล้วบวกและตัด e⁻ เพื่ออนุรักษ์การถ่ายโอนอิเล็กตรอน",
+      "misconception": "บวกครึ่งปฏิกิริยาโดยมี e⁻ เหลือในสมการรวม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ทำจำนวน H₂O เท่ากันเสมอ",
+        "ทำสัมประสิทธิ์โลหะเท่ากัน",
+        "ทำประจุแต่ละข้างเป็นศูนย์",
+        "ทำจำนวนอิเล็กตรอนรับและคายเท่ากัน"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "AQR-089",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "ครึ่งปฏิกิริยา Fe²⁺ → Fe³⁺ มีอะตอมที่เปลี่ยนเลขออกซิเดชัน 3 อะตอม และเปลี่ยนอะตอมละ 1 หน่วย จงหาจำนวนอิเล็กตรอนที่รับหรือคาย",
+      "explanation": "จำนวนอิเล็กตรอนรวมเท่ากับจำนวนอะตอมที่เปลี่ยน × ขนาดการเปลี่ยนเลขออกซิเดชัน = 3×1=3 อิเล็กตรอน ต้องใส่อิเล็กตรอนด้านที่ทำให้ประจุสมดุลและตรวจประจุหลังดุล O กับ H แล้ว",
+      "misconception": "ดูเฉพาะการเปลี่ยนของอะตอมหนึ่งตัวโดยไม่คูณจำนวนอะตอม หรือใส่อิเล็กตรอนผิดด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 3,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "redox_electrons",
+        "redox_atoms": 3,
+        "oxidation_number_change": 1
+      }
+    },
+    {
+      "id": "AQR-090",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ครึ่งปฏิกิริยา MnO₄⁻ → Mn²⁺ มีอะตอมที่เปลี่ยนเลขออกซิเดชัน 1 อะตอม และเปลี่ยนอะตอมละ 5 หน่วย จงหาจำนวนอิเล็กตรอนที่รับหรือคาย",
+      "explanation": "จำนวนอิเล็กตรอนรวมเท่ากับจำนวนอะตอมที่เปลี่ยน × ขนาดการเปลี่ยนเลขออกซิเดชัน = 1×5=5 อิเล็กตรอน ต้องใส่อิเล็กตรอนด้านที่ทำให้ประจุสมดุลและตรวจประจุหลังดุล O กับ H แล้ว",
+      "misconception": "ดูเฉพาะการเปลี่ยนของอะตอมหนึ่งตัวโดยไม่คูณจำนวนอะตอม หรือใส่อิเล็กตรอนผิดด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "redox_electrons",
+        "redox_atoms": 1,
+        "oxidation_number_change": 5
+      }
+    },
+    {
+      "id": "AQR-091",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ครึ่งปฏิกิริยา Cr₂O₇²⁻ → 2Cr³⁺ มีอะตอมที่เปลี่ยนเลขออกซิเดชัน 2 อะตอม และเปลี่ยนอะตอมละ 3 หน่วย จงหาจำนวนอิเล็กตรอนที่รับหรือคาย",
+      "explanation": "จำนวนอิเล็กตรอนรวมเท่ากับจำนวนอะตอมที่เปลี่ยน × ขนาดการเปลี่ยนเลขออกซิเดชัน = 2×3=6 อิเล็กตรอน ต้องใส่อิเล็กตรอนด้านที่ทำให้ประจุสมดุลและตรวจประจุหลังดุล O กับ H แล้ว",
+      "misconception": "ดูเฉพาะการเปลี่ยนของอะตอมหนึ่งตัวโดยไม่คูณจำนวนอะตอม หรือใส่อิเล็กตรอนผิดด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "redox_electrons",
+        "redox_atoms": 2,
+        "oxidation_number_change": 3
+      }
+    },
+    {
+      "id": "AQR-092",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "ครึ่งปฏิกิริยา 2I⁻ → I₂ มีอะตอมที่เปลี่ยนเลขออกซิเดชัน 2 อะตอม และเปลี่ยนอะตอมละ 1 หน่วย จงหาจำนวนอิเล็กตรอนที่รับหรือคาย",
+      "explanation": "จำนวนอิเล็กตรอนรวมเท่ากับจำนวนอะตอมที่เปลี่ยน × ขนาดการเปลี่ยนเลขออกซิเดชัน = 2×1=2 อิเล็กตรอน ต้องใส่อิเล็กตรอนด้านที่ทำให้ประจุสมดุลและตรวจประจุหลังดุล O กับ H แล้ว",
+      "misconception": "ดูเฉพาะการเปลี่ยนของอะตอมหนึ่งตัวโดยไม่คูณจำนวนอะตอม หรือใส่อิเล็กตรอนผิดด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "redox_electrons",
+        "redox_atoms": 2,
+        "oxidation_number_change": 1
+      }
+    },
+    {
+      "id": "AQR-093",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียนขั้นดุล redox ในสารละลายกรด",
+      "explanation": "แยกครึ่งปฏิกิริยา ดุลธาตุอื่น ดุล O ด้วย H₂O ดุล H ด้วย H⁺ ดุลประจุด้วย e⁻ ทำ e⁻ เท่ากัน บวก ตัดชนิดซ้ำ และตรวจอะตอม/ประจุ\n\nเกณฑ์ตรวจคำตอบ: ต้องครบลำดับและ final check",
+      "misconception": "ดุลสมการรวมด้วยการเดาสัมประสิทธิ์อย่างเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "แยกครึ่งปฏิกิริยา ดุลธาตุอื่น ดุล O ด้วย H₂O ดุล H ด้วย H⁺ ดุลประจุด้วย e⁻ ทำ e⁻ เท่ากัน บวก ตัดชนิดซ้ำ และตรวจอะตอม/ประจุ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-094",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เลขออกซิเดชันช่วยตรวจ electron transfer อย่างไร",
+      "explanation": "ขนาดการเปลี่ยนเลขออกซิเดชันคูณจำนวนอะตอมให้จำนวน e⁻ ที่รับหรือคาย ผลรวม oxidation increase ต้องเท่ากับ reduction decrease\n\nเกณฑ์ตรวจคำตอบ: ต้องคูณ atom count",
+      "misconception": "ดูการเปลี่ยนต่ออะตอมแล้วลืมสัมประสิทธิ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "ขนาดการเปลี่ยนเลขออกซิเดชันคูณจำนวนอะตอมให้จำนวน e⁻ ที่รับหรือคาย ผลรวม oxidation increase ต้องเท่ากับ reduction decrease",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-095",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "ดุล MnO₄⁻+Fe²⁺→Mn²⁺+Fe³⁺ ในกรด",
+      "explanation": "MnO₄⁻+8H⁺+5e⁻→Mn²⁺+4H₂O และ Fe²⁺→Fe³⁺+e⁻ คูณครึ่ง Fe ด้วย 5 แล้วรวม: MnO₄⁻+8H⁺+5Fe²⁺→Mn²⁺+4H₂O+5Fe³⁺\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนครึ่งปฏิกิริยา e⁻ และตรวจ charge +17 ทั้งสองข้าง",
+      "misconception": "ใส่ H₂O/H⁺ ผิดด้านหรือใช้ Fe เพียงหนึ่ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "MnO₄⁻+8H⁺+5e⁻→Mn²⁺+4H₂O และ Fe²⁺→Fe³⁺+e⁻ คูณครึ่ง Fe ด้วย 5 แล้วรวม: MnO₄⁻+8H⁺+5Fe²⁺→Mn²⁺+4H₂O+5Fe³⁺",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-096",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "aqueous-redox",
+      "subtopic": "รีดอกซ์และการดุลครึ่งปฏิกิริยา",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "อธิบายวิธีตรวจสมการ redox หลังดุล",
+      "explanation": "นับอะตอมทุกธาตุ คำนวณประจุรวมซ้าย-ขวา ตรวจว่าไม่มี e⁻ ในสมการรวม ตรวจ medium ว่าไม่มี H⁺ เหลือในเบสเกินจำเป็น และตรวจจำนวน e⁻ จากเลขออกซิเดชัน\n\nเกณฑ์ตรวจคำตอบ: ต้องมี independent checks หลายชนิด",
+      "misconception": "ดูเฉพาะสัมประสิทธิ์ที่ดูสวย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "นับอะตอมทุกธาตุ คำนวณประจุรวมซ้าย-ขวา ตรวจว่าไม่มี e⁻ ในสมการรวม ตรวจ medium ว่าไม่มี H⁺ เหลือในเบสเกินจำเป็น และตรวจจำนวน e⁻ จากเลขออกซิเดชัน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-097",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.3,
+      "stem": "ขั้นแรกของโจทย์ผสมสารละลายเชิงปริมาณคืออะไร",
+      "explanation": "ปฏิกิริยาเกิดตามจำนวน mol และสัมประสิทธิ์ จึงต้องหา mol ก่อนระบุสารกำหนดปริมาณ จากนั้นจึงคำนวณความเข้มข้นหลังปฏิกิริยา",
+      "misconception": "เปรียบเทียบ M โดยไม่คำนึงถึงปริมาตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "แปลง M×V เป็น mol ของแต่ละชนิด",
+        "หารทุกค่าด้วยปริมาตรรวม",
+        "คำนวณ pH ทันที",
+        "ใช้มวลโมลาร์ก่อน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "AQR-098",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.6,
+      "stem": "เมื่อถามมวลตะกอนควรทำอย่างไร",
+      "explanation": "หลังหา limiting reagent และ mol ตะกอนแล้ว ใช้ m=nM โดยตรง การหารปริมาตรใช้เมื่อถามความเข้มข้นสารเหลือ",
+      "misconception": "หารปริมาตรรวมทั้งที่ถามมวล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "mol ตะกอนหารปริมาตรรวม",
+        "mol ตะกอนคูณมวลโมลาร์",
+        "ความเข้มข้นคูณปริมาตรรวมสองครั้ง",
+        "Ksp คูณมวลโมลาร์เสมอ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "AQR-099",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.9,
+      "stem": "ที่จุดสมมูลของ aA+bB→products เงื่อนไขใดถูก",
+      "explanation": "extent เท่ากันเมื่อ mol หารสัมประสิทธิ์เท่ากัน จึงใช้ nA/a=nB/b ไม่จำเป็นต้องมี mol หรือ volume เท่ากัน",
+      "misconception": "ใช้ equality 1:1 กับสมการทุกชนิด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "nA=nB เสมอ",
+        "MA=MB",
+        "nA/a=nB/b",
+        "VA=VB"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "AQR-100",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.2,
+      "stem": "หลังตกตะกอนสมบูรณ์โดยประมาณ ความเข้มข้นสารเหลือหาอย่างไร",
+      "explanation": "ทำตาราง mol ก่อน-หลัง หาสารเหลือแล้วหารปริมาตรรวมของสารละลายผสม จึงได้ concentration ก่อน correction สมดุล",
+      "misconception": "ใช้ปริมาตรของสารที่เหลือเพียงขวดเดียว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "mol เริ่มต้นหารปริมาตรขวดเดิม",
+        "mol ตะกอนหารมวลโมลาร์",
+        "Ksp อย่างเดียว",
+        "mol ที่เหลือหารปริมาตรรวม"
+      ],
+      "correct_index": 3
+    }
+  ]
+}

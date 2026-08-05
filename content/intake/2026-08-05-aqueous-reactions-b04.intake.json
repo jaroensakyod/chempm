@@ -1,0 +1,769 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-aqueous-reactions-b04",
+    "title": "Aqueous Reactions - Batch 04 ข้อ 061-080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Aqueous Reactions 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equation, charge, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "AQR-061",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.3,
+      "stem": "สมการสุทธิของกรดแก่กับเบสแก่คือข้อใด",
+      "explanation": "กรดแก่และเบสแก่แตกเป็นไอออน spectator ions ถูกตัด เหลือ H⁺+OH⁻→H₂O ซึ่งเป็น weak electrolyte",
+      "misconception": "เก็บเกลือที่ละลายเป็นผลิตภัณฑ์สุทธิ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "H⁺+OH⁻→H₂O(l)",
+        "Na⁺+Cl⁻→NaCl",
+        "H₂O→H⁺+OH⁻",
+        "HCl+NaOH→NaCl(s)"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "AQR-062",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.6,
+      "stem": "สมการสุทธิ CH₃COOH กับ OH⁻ ควรเริ่มอย่างไร",
+      "explanation": "กรดอ่อนต้องคงเป็น CH₃COOH ทางซ้าย แล้วทำปฏิกิริยากับ OH⁻ ให้ CH₃COO⁻ และ H₂O เพราะโมเลกุลกรดเป็นอนุภาคหลักก่อนการสะเทิน",
+      "misconception": "แยกกรดอ่อนสมบูรณ์ก่อนปฏิกิริยา",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "H⁺+CH₃COO⁻+OH⁻",
+        "CH₃COOH+OH⁻",
+        "CH₃COO⁻+H₂O",
+        "Na⁺+OH⁻"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "AQR-063",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.9,
+      "stem": "ที่จุดสมมูลกรดอ่อน-เบสแก่ สารละลายโดยทั่วไปเป็นอย่างไร",
+      "explanation": "ที่ equivalence เหลือเกลือของ conjugate base ซึ่งทำปฏิกิริยากับน้ำให้ OH⁻ จึง pH>7 โดยทั่วไป",
+      "misconception": "ใช้คำว่าจุดสมมูลเท่ากับ pH 7 ทุกระบบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "เป็นกลางเสมอ",
+        "เป็นกรดแก่",
+        "เป็นเบสเพราะ conjugate base hydrolysis",
+        "ไม่มีไอออน"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "AQR-064",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.2,
+      "stem": "สูตร MAVA=MBVB ใช้ตรง ๆ เมื่อใด",
+      "explanation": "สูตรย่อเกิดจาก nA=nB จึงใช้ตรงเมื่อ stoichiometric ratio 1:1 หากไม่ใช่ต้องใส่สัมประสิทธิ์หรือ equivalents",
+      "misconception": "ละเลยจำนวน H⁺/OH⁻ ต่อสูตร",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ทุก titration",
+        "เมื่อใช้หน่วย mL เท่านั้น",
+        "เมื่อกรดอ่อนเท่านั้น",
+        "เมื่ออัตราส่วนปฏิกิริยา 1:1"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "AQR-065",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "ผสมกรด 40 mL 0.100 M ให้ H⁺ 1 mol ต่อ mol กับเบส 25 mL 0.120 M ให้ OH⁻ 1 mol ต่อ mol จงหา mol H+ ที่เหลือหลังปฏิกิริยา",
+      "explanation": "สมการสุทธิคือ H⁺+OH⁻→H₂O คำนวณสมมูลกรด=0.004 mol และสมมูลเบส=0.003 mol แล้วหักล้างแบบ 1:1 จึงเหลือ H+=0.001 mol ก่อนคำนวณความเข้มข้นหรือ pH ต้องหารด้วยปริมาตรรวม",
+      "misconception": "ใช้ M×V โดยไม่คูณจำนวน H⁺ หรือ OH⁻ ต่อสูตร หรือหารปริมาตรรวมก่อนหาสารกำหนดปริมาณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.001,
+        "unit": "mol",
+        "tolerance": 0.000003
+      },
+      "verification": {
+        "kind": "neutralization_leftover",
+        "acid_equivalents": 0.004,
+        "base_equivalents": 0.003,
+        "species": "H+"
+      }
+    },
+    {
+      "id": "AQR-066",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "ผสมกรด 30 mL 0.080 M ให้ H⁺ 2 mol ต่อ mol กับเบส 40 mL 0.100 M ให้ OH⁻ 1 mol ต่อ mol จงหา mol H+ ที่เหลือหลังปฏิกิริยา",
+      "explanation": "สมการสุทธิคือ H⁺+OH⁻→H₂O คำนวณสมมูลกรด=0.0048 mol และสมมูลเบส=0.004 mol แล้วหักล้างแบบ 1:1 จึงเหลือ H+=0.0008 mol ก่อนคำนวณความเข้มข้นหรือ pH ต้องหารด้วยปริมาตรรวม",
+      "misconception": "ใช้ M×V โดยไม่คูณจำนวน H⁺ หรือ OH⁻ ต่อสูตร หรือหารปริมาตรรวมก่อนหาสารกำหนดปริมาณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0008,
+        "unit": "mol",
+        "tolerance": 0.0000023999999999999986
+      },
+      "verification": {
+        "kind": "neutralization_leftover",
+        "acid_equivalents": 0.0048,
+        "base_equivalents": 0.004,
+        "species": "H+"
+      }
+    },
+    {
+      "id": "AQR-067",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "ผสมกรด 20 mL 0.050 M ให้ H⁺ 1 mol ต่อ mol กับเบส 25 mL 0.100 M ให้ OH⁻ 1 mol ต่อ mol จงหา mol OH- ที่เหลือหลังปฏิกิริยา",
+      "explanation": "สมการสุทธิคือ H⁺+OH⁻→H₂O คำนวณสมมูลกรด=0.001 mol และสมมูลเบส=0.0025 mol แล้วหักล้างแบบ 1:1 จึงเหลือ OH-=0.0015 mol ก่อนคำนวณความเข้มข้นหรือ pH ต้องหารด้วยปริมาตรรวม",
+      "misconception": "ใช้ M×V โดยไม่คูณจำนวน H⁺ หรือ OH⁻ ต่อสูตร หรือหารปริมาตรรวมก่อนหาสารกำหนดปริมาณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0015,
+        "unit": "mol",
+        "tolerance": 0.000004500000000000002
+      },
+      "verification": {
+        "kind": "neutralization_leftover",
+        "acid_equivalents": 0.001,
+        "base_equivalents": 0.0025000000000000005,
+        "species": "OH-"
+      }
+    },
+    {
+      "id": "AQR-068",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "ผสมกรด 10 mL 0.150 M ให้ H⁺ 1 mol ต่อ mol กับเบส 20 mL 0.050 M ให้ OH⁻ 1 mol ต่อ mol จงหา mol H+ ที่เหลือหลังปฏิกิริยา",
+      "explanation": "สมการสุทธิคือ H⁺+OH⁻→H₂O คำนวณสมมูลกรด=0.0015 mol และสมมูลเบส=0.001 mol แล้วหักล้างแบบ 1:1 จึงเหลือ H+=0.0005 mol ก่อนคำนวณความเข้มข้นหรือ pH ต้องหารด้วยปริมาตรรวม",
+      "misconception": "ใช้ M×V โดยไม่คูณจำนวน H⁺ หรือ OH⁻ ต่อสูตร หรือหารปริมาตรรวมก่อนหาสารกำหนดปริมาณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0005,
+        "unit": "mol",
+        "tolerance": 0.0000015
+      },
+      "verification": {
+        "kind": "neutralization_leftover",
+        "acid_equivalents": 0.0015,
+        "base_equivalents": 0.001,
+        "species": "H+"
+      }
+    },
+    {
+      "id": "AQR-069",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดกรดอ่อนต้องคงเป็นโมเลกุลในสมการสุทธิ",
+      "explanation": "กรดอ่อนแตกตัวบางส่วนและโมเลกุลเป็นชนิดหลัก OH⁻ จึงทำปฏิกิริยากับโมเลกุลกรดโดยดึงโปรตอน การเขียน H⁺ ตั้งแต่ต้นสมมติแตกหมดและซ่อนสมดุล\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม species กับ reaction",
+      "misconception": "ใช้กฎจำโดยไม่อธิบาย equilibrium",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "กรดอ่อนแตกตัวบางส่วนและโมเลกุลเป็นชนิดหลัก OH⁻ จึงทำปฏิกิริยากับโมเลกุลกรดโดยดึงโปรตอน การเขียน H⁺ ตั้งแต่ต้นสมมติแตกหมดและซ่อนสมดุล",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-070",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เขียนลำดับแก้โจทย์ neutralization หลังผสม",
+      "explanation": "แปลงปริมาตรเป็นลิตร หา mol และ acid/base equivalents หักล้างตามสมการ ระบุชนิดเหลือ แล้วหารด้วยปริมาตรรวมก่อนหา pH\n\nเกณฑ์ตรวจคำตอบ: ต้องหาสารเหลือก่อน equilibrium",
+      "misconception": "นำค่า pH ของสารละลายสองขวดมาเฉลี่ยโดยไม่คำนวณ mol และปฏิกิริยาสะเทิน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "แปลงปริมาตรเป็นลิตร หา mol และ acid/base equivalents หักล้างตามสมการ ระบุชนิดเหลือ แล้วหารด้วยปริมาตรรวมก่อนหา pH",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-071",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "เปรียบเทียบ strong acid-strong base กับ weak acid-strong base ใน net ionic form",
+      "explanation": "กรดแก่ให้ H⁺+OH⁻→H₂O ส่วนกรดอ่อนให้ HA+OH⁻→A⁻+H₂O เพราะ HA ไม่แตกหมด ที่สมมูลระบบแรกใกล้กลางแต่ระบบหลังมี A⁻ hydrolysis เป็นเบส\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนสมการ species และ pH equivalence",
+      "misconception": "เขียนสมการสุทธิเหมือนกันทั้งสองระบบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "กรดแก่ให้ H⁺+OH⁻→H₂O ส่วนกรดอ่อนให้ HA+OH⁻→A⁻+H₂O เพราะ HA ไม่แตกหมด ที่สมมูลระบบแรกใกล้กลางแต่ระบบหลังมี A⁻ hydrolysis เป็นเบส",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-072",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "acid-base-ionic",
+      "subtopic": "กรด-เบสและสมการไอออนิก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์ข้อผิดพลาดจากการใช้ MAVA=MBVB กับ H₂SO₄-NaOH",
+      "explanation": "สมการ H₂SO₄+2NaOH→Na₂SO₄+2H₂O จึงต้องใช้ 2 mol OH⁻ ต่อ mol H₂SO₄ หรือใช้ normality สูตรไม่แก้สัมประสิทธิ์จะให้ปริมาตรเบสต่ำครึ่งหนึ่ง\n\nเกณฑ์ตรวจคำตอบ: ต้องแสดง ratio และทิศของ error",
+      "misconception": "คิดว่าเลข 2 ใต้ H ไม่มีผลต่อ stoichiometry",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "สมการ H₂SO₄+2NaOH→Na₂SO₄+2H₂O จึงต้องใช้ 2 mol OH⁻ ต่อ mol H₂SO₄ หรือใช้ normality สูตรไม่แก้สัมประสิทธิ์จะให้ปริมาตรเบสต่ำครึ่งหนึ่ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-073",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.3,
+      "stem": "carbonate กับกรดให้แก๊สใด",
+      "explanation": "carbonate รับ H⁺ เกิด carbonic acid ที่สลายเป็น CO₂(g)+H₂O จึงเห็นฟองและเกิดแรงขับ",
+      "misconception": "คิดว่า carbonate ให้ CO(g) เพราะตัดออกซิเจนหนึ่งตัว",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "CO₂",
+        "O₂",
+        "H₂",
+        "Cl₂"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "AQR-074",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.6,
+      "stem": "สมการสุทธิของ sulfide กับกรดคือข้อใด",
+      "explanation": "เมื่อกรดเพียงพอ S²⁻ รับสองโปรตอนเป็น H₂S(g) ต้องดุลทั้ง H และประจุ",
+      "misconception": "ใช้ H⁺ หนึ่งตัวทำให้ประจุไม่สมดุล",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "S²⁻+H⁺→HS⁻ เท่านั้น",
+        "S²⁻+2H⁺→H₂S(g)",
+        "S²⁻→S(s)+2e⁻",
+        "SO₄²⁻+H⁺→SO₂"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "AQR-075",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.9,
+      "stem": "NH₄⁺ กับ OH⁻ เมื่อให้ความร้อนให้ผลิตภัณฑ์ใด",
+      "explanation": "OH⁻ ดึงโปรตอนจาก NH₄⁺ ได้ NH₃ ซึ่งระเหยออกและน้ำ สมการสุทธิสมดุลประจุเป็นศูนย์ทั้งสองข้าง",
+      "misconception": "เขียน NH₄OH เป็นผลิตภัณฑ์สุดท้ายโดยไม่พิจารณา NH₃",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "N₂+H₂",
+        "NO₃⁻",
+        "NH₃(g)+H₂O",
+        "NH₄OH(s) เท่านั้น"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "AQR-076",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.2,
+      "stem": "หลักตรวจสมการเกิดแก๊สที่สำคัญที่สุดคืออะไร",
+      "explanation": "แม้แก๊สออกจากระบบ สมการยังต้องอนุรักษ์อะตอมและประจุ การตรวจสองอย่างช่วยจับสัมประสิทธิ์ H⁺ ที่พลาด",
+      "misconception": "ดุลเฉพาะอะตอมแล้วไม่ตรวจ charge",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "สีสาร",
+        "ชื่อเกลือ",
+        "จำนวนชนิดสาร",
+        "อะตอมและประจุรวมทั้งสองข้าง"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "AQR-077",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "มี CO₃²⁻ 0.0040 mol ทำปฏิกิริยากับรีเอเจนต์ส่วนเกิน โดยอัตราส่วน CO₃²⁻:CO₂=1:1 จงหา mol CO₂ สูงสุด",
+      "explanation": "สารตั้งต้นที่กำหนดเป็นตัวจำกัด ใช้อัตราส่วนสมการ n(CO₂)=0.004(1/1)=0.004 mol การเกิดแก๊สดึงผลิตภัณฑ์ออกจากสารละลายและเป็นแรงขับของปฏิกิริยา",
+      "misconception": "เขียนแก๊สเป็นไอออนในผลิตภัณฑ์หรือใช้อัตราส่วนสัมประสิทธิ์กลับด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.004,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.004,
+        "limiting_coefficient": 1,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "AQR-078",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "มี SO₃²⁻ 0.0035 mol ทำปฏิกิริยากับรีเอเจนต์ส่วนเกิน โดยอัตราส่วน SO₃²⁻:SO₂=1:1 จงหา mol SO₂ สูงสุด",
+      "explanation": "สารตั้งต้นที่กำหนดเป็นตัวจำกัด ใช้อัตราส่วนสมการ n(SO₂)=0.0035(1/1)=0.0035 mol การเกิดแก๊สดึงผลิตภัณฑ์ออกจากสารละลายและเป็นแรงขับของปฏิกิริยา",
+      "misconception": "เขียนแก๊สเป็นไอออนในผลิตภัณฑ์หรือใช้อัตราส่วนสัมประสิทธิ์กลับด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0035,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.0035,
+        "limiting_coefficient": 1,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "AQR-079",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "มี S²⁻ 0.0020 mol ทำปฏิกิริยากับรีเอเจนต์ส่วนเกิน โดยอัตราส่วน S²⁻:H₂S=1:1 จงหา mol H₂S สูงสุด",
+      "explanation": "สารตั้งต้นที่กำหนดเป็นตัวจำกัด ใช้อัตราส่วนสมการ n(H₂S)=0.002(1/1)=0.002 mol การเกิดแก๊สดึงผลิตภัณฑ์ออกจากสารละลายและเป็นแรงขับของปฏิกิริยา",
+      "misconception": "เขียนแก๊สเป็นไอออนในผลิตภัณฑ์หรือใช้อัตราส่วนสัมประสิทธิ์กลับด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.002,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.002,
+        "limiting_coefficient": 1,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "AQR-080",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "gas-evolution",
+      "subtopic": "ปฏิกิริยาเกิดแก๊ส",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "มี NH₄⁺ 0.0060 mol ทำปฏิกิริยากับรีเอเจนต์ส่วนเกิน โดยอัตราส่วน NH₄⁺:NH₃=1:1 จงหา mol NH₃ สูงสุด",
+      "explanation": "สารตั้งต้นที่กำหนดเป็นตัวจำกัด ใช้อัตราส่วนสมการ n(NH₃)=0.006(1/1)=0.006 mol การเกิดแก๊สดึงผลิตภัณฑ์ออกจากสารละลายและเป็นแรงขับของปฏิกิริยา",
+      "misconception": "เขียนแก๊สเป็นไอออนในผลิตภัณฑ์หรือใช้อัตราส่วนสัมประสิทธิ์กลับด้าน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.006,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.006,
+        "limiting_coefficient": 1,
+        "product_coefficient": 1
+      }
+    }
+  ]
+}

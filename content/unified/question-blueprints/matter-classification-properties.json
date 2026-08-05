@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "unit_id": "matter-classification-properties",
+  "title": "Blueprint คลังโจทย์การจำแนกสสารและสมบัติของสาร",
+  "target_questions": 120,
+  "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+  "subtopic_quotas": [
+    {
+      "id": "system-sample",
+      "label": "ระบบ สิ่งแวดล้อม และตัวอย่าง",
+      "target": 12
+    },
+    {
+      "id": "pure-mixture",
+      "label": "สารบริสุทธิ์และสารผสม",
+      "target": 12
+    },
+    {
+      "id": "element-compound",
+      "label": "ธาตุและสารประกอบ",
+      "target": 12
+    },
+    {
+      "id": "homogeneous-heterogeneous",
+      "label": "สารผสมเนื้อเดียวและเนื้อผสม",
+      "target": 12
+    },
+    {
+      "id": "solution-colloid-suspension",
+      "label": "solution, colloid และ suspension",
+      "target": 12
+    },
+    {
+      "id": "physical-chemical",
+      "label": "สมบัติกายภาพและสมบัติเคมี",
+      "target": 12
+    },
+    {
+      "id": "extensive-intensive",
+      "label": "สมบัติ extensive และ intensive",
+      "target": 12
+    },
+    {
+      "id": "separation",
+      "label": "การเลือกวิธีแยกสาร",
+      "target": 12
+    },
+    {
+      "id": "phase-component",
+      "label": "phase และ component",
+      "target": 12
+    },
+    {
+      "id": "density-evidence",
+      "label": "ความหนาแน่น ความบริสุทธิ์ และหลักฐาน",
+      "target": 12
+    }
+  ],
+  "difficulty_quotas": [
+    {
+      "difficulty": 1,
+      "target": 10
+    },
+    {
+      "difficulty": 2,
+      "target": 20
+    },
+    {
+      "difficulty": 3,
+      "target": 30
+    },
+    {
+      "difficulty": 4,
+      "target": 40
+    },
+    {
+      "difficulty": 5,
+      "target": 20
+    }
+  ],
+  "response_type_quotas": [
+    {
+      "response_type": "multiple_choice",
+      "target": 40
+    },
+    {
+      "response_type": "numeric",
+      "target": 40
+    },
+    {
+      "response_type": "short_answer",
+      "target": 20
+    },
+    {
+      "response_type": "written_solution",
+      "target": 20
+    }
+  ],
+  "batch_plan": [
+    {
+      "batch": 1,
+      "range": "001-020",
+      "status": "created"
+    },
+    {
+      "batch": 2,
+      "range": "021-040",
+      "status": "created"
+    },
+    {
+      "batch": 3,
+      "range": "041-060",
+      "status": "created"
+    },
+    {
+      "batch": 4,
+      "range": "061-080",
+      "status": "created"
+    },
+    {
+      "batch": 5,
+      "range": "081-100",
+      "status": "created"
+    },
+    {
+      "batch": 6,
+      "range": "101-120",
+      "status": "created"
+    }
+  ]
+}

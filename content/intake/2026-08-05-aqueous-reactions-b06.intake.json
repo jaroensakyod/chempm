@@ -1,0 +1,760 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-aqueous-reactions-b06",
+    "title": "Aqueous Reactions - Batch 06 ข้อ 101-120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Aqueous Reactions 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equation, charge, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "AQR-101",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "มีสารตั้งต้นให้ AgCl จำนวน 0.005 mol และ 0.003 mol ตามอัตราส่วนที่ใช้ 1 mol ของตัวที่สองต่อ 1 mol ตะกอน ถ้า M(AgCl)=143.32 g mol⁻¹ จงหามวลตะกอน",
+      "explanation": "extent ของปฏิกิริยา = min(0.005, 0.003/1)=0.003 mol จึงได้มวล AgCl=0.003(143.32)=0.43 g มวลไม่ต้องหารด้วยปริมาตรรวม",
+      "misconception": "นำความเข้มข้นหรือปริมาตรมาคูณมวลโมลาร์โดยไม่หาสารกำหนดปริมาณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.43,
+        "unit": "g",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "precipitate_mass",
+        "moles_a": 0.005,
+        "moles_b": 0.003,
+        "b_per_product": 1,
+        "molar_mass": 143.32
+      }
+    },
+    {
+      "id": "AQR-102",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "มีสารตั้งต้นให้ BaSO₄ จำนวน 0.0025 mol และ 0.004 mol ตามอัตราส่วนที่ใช้ 1 mol ของตัวที่สองต่อ 1 mol ตะกอน ถ้า M(BaSO₄)=233.39 g mol⁻¹ จงหามวลตะกอน",
+      "explanation": "extent ของปฏิกิริยา = min(0.0025, 0.004/1)=0.0025 mol จึงได้มวล BaSO₄=0.0025(233.39)=0.5835 g มวลไม่ต้องหารด้วยปริมาตรรวม",
+      "misconception": "นำความเข้มข้นหรือปริมาตรมาคูณมวลโมลาร์โดยไม่หาสารกำหนดปริมาณ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.5835,
+        "unit": "g",
+        "tolerance": 0.002
+      },
+      "verification": {
+        "kind": "precipitate_mass",
+        "moles_a": 0.0025,
+        "moles_b": 0.004,
+        "b_per_product": 1,
+        "molar_mass": 233.39
+      }
+    },
+    {
+      "id": "AQR-103",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "HCl กับ NaOH 1:1: สารวิเคราะห์ 25 mL 0.100 M ต้องใช้ titrant 0.125 M โดยอัตราส่วน mol titrant/mol analyte=1 จงหาปริมาตร titrant ที่จุดสมมูล",
+      "explanation": "n analyte=0.1(0.025)=0.0025 mol จึงต้องใช้ titrant 1 เท่า แล้ว V=n/M=0.02 L=20 mL สูตร MAVA=MBVB ใช้ตรง ๆ ได้เฉพาะอัตราส่วน 1:1",
+      "misconception": "ลืมอัตราส่วนสมการหรือใช้ mL ร่วมกับ mol L⁻¹ โดยไม่ตรวจหน่วย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 20,
+        "unit": "mL",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "titration_volume",
+        "analyte_molarity": 0.1,
+        "analyte_volume_l": 0.025,
+        "titrant_per_analyte": 1,
+        "titrant_molarity": 0.125
+      }
+    },
+    {
+      "id": "AQR-104",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "H₂SO₄ กับ NaOH 1:2: สารวิเคราะห์ 20 mL 0.080 M ต้องใช้ titrant 0.100 M โดยอัตราส่วน mol titrant/mol analyte=2 จงหาปริมาตร titrant ที่จุดสมมูล",
+      "explanation": "n analyte=0.08(0.02)=0.0016 mol จึงต้องใช้ titrant 2 เท่า แล้ว V=n/M=0.032 L=32 mL สูตร MAVA=MBVB ใช้ตรง ๆ ได้เฉพาะอัตราส่วน 1:1",
+      "misconception": "ลืมอัตราส่วนสมการหรือใช้ mL ร่วมกับ mol L⁻¹ โดยไม่ตรวจหน่วย",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 32,
+        "unit": "mL",
+        "tolerance": 0.05
+      },
+      "verification": {
+        "kind": "titration_volume",
+        "analyte_molarity": 0.08,
+        "analyte_volume_l": 0.02,
+        "titrant_per_analyte": 2,
+        "titrant_molarity": 0.1
+      }
+    },
+    {
+      "id": "AQR-105",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียน workflow โจทย์ตะกอนหลังผสม",
+      "explanation": "หา mol ไอออน ดุลสมการ เปรียบเทียบ mol/สัมประสิทธิ์ หา limiting reagent และ mol ตะกอน คำนวณมวลหรือ mol เหลือ แล้วใช้ปริมาตรรวมและ Ksp เมื่อจำเป็น\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก stoichiometry จาก equilibrium",
+      "misconception": "เริ่มด้วย Ksp ทั้งที่สารตั้งต้นต่างกันมากและมี limiting reagent ชัด",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "หา mol ไอออน ดุลสมการ เปรียบเทียบ mol/สัมประสิทธิ์ หา limiting reagent และ mol ตะกอน คำนวณมวลหรือ mol เหลือ แล้วใช้ปริมาตรรวมและ Ksp เมื่อจำเป็น",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-106",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "อธิบายความหมาย equivalence point กับ endpoint",
+      "explanation": "equivalence point คือปริมาณตาม stoichiometry พอดี ส่วน endpoint คือสัญญาณทดลองจาก indicator/instrument ซึ่งควรใกล้แต่ไม่จำเป็นต้องตรง จึงมี indicator error ได้\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก theoretical กับ observed",
+      "misconception": "ใช้สองคำแทนกันโดยไม่กล่าวถึง error",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "equivalence point คือปริมาณตาม stoichiometry พอดี ส่วน endpoint คือสัญญาณทดลองจาก indicator/instrument ซึ่งควรใกล้แต่ไม่จำเป็นต้องตรง จึงมี indicator error ได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-107",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "แก้โจทย์ AgNO₃ 50.0 mL 0.100 M กับ NaCl 30.0 mL 0.100 M",
+      "explanation": "Ag⁺=5.00 mmol Cl⁻=3.00 mmol จึง Cl⁻ จำกัด เกิด AgCl 3.00 mmol มวล 0.430 g เหลือ Ag⁺ 2.00 mmol ใน 80.0 mL ได้ 0.0250 M ก่อน Ksp correction\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน mol limiting mass leftover concentration และ units",
+      "misconception": "ใช้ 0.100 M เป็น concentration หลังผสม",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "Ag⁺=5.00 mmol Cl⁻=3.00 mmol จึง Cl⁻ จำกัด เกิด AgCl 3.00 mmol มวล 0.430 g เหลือ Ag⁺ 2.00 mmol ใน 80.0 mL ได้ 0.0250 M ก่อน Ksp correction",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-108",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "solution-stoichiometry-titration",
+      "subtopic": "ปริมาณสัมพันธ์หลังผสมและการไทเทรต",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์ titration H₂SO₄ ด้วย NaOH ตั้งแต่สมการถึงปริมาตรสมมูล",
+      "explanation": "ดุล H₂SO₄+2NaOH→Na₂SO₄+2H₂O หา n acid จาก M×V คูณ 2 เป็น n NaOH แล้ว V=n/M ต้องพิจารณา second dissociation ตามระดับโจทย์และใช้ indicator เหมาะสม\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนสมการ ratio calculation และ assumption",
+      "misconception": "ใช้สูตร 1:1 โดยไม่ดูสัมประสิทธิ์",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "ดุล H₂SO₄+2NaOH→Na₂SO₄+2H₂O หา n acid จาก M×V คูณ 2 เป็น n NaOH แล้ว V=n/M ต้องพิจารณา second dissociation ตามระดับโจทย์และใช้ indicator เหมาะสม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-109",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.3,
+      "stem": "สำหรับเกลือ 1:1 MX จุดเริ่มตกมี [X⁻] เท่าใด",
+      "explanation": "ที่จุดเริ่ม Qsp=[M⁺][X⁻]=Ksp จัดรูป [X⁻]=Ksp/[M⁺] โดยใช้ความเข้มข้นโลหะในขณะนั้น",
+      "misconception": "เปรียบเทียบ Ksp อย่างเดียวโดยไม่รวม metal concentration",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "Ksp/[M⁺]",
+        "Ksp[M⁺]",
+        "[M⁺]/Ksp",
+        "sqrt(Ksp) เสมอ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "AQR-110",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.6,
+      "stem": "สารใดเริ่มตกก่อนเมื่อเพิ่ม X⁻ ทีละน้อย",
+      "explanation": "คำนวณ threshold ของแต่ละเกลือภายใต้สภาวะเดียวกัน ค่าความเข้มข้น precipitant ที่ต่ำกว่าจะถึง Qsp=Ksp ก่อน",
+      "misconception": "เลือกจาก Ksp อย่างเดียวแม้ stoichiometry และ [M] ต่าง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "สารที่มีมวลโมลาร์สูงสุด",
+        "สารที่ต้องการ [X⁻]start ต่ำกว่า",
+        "สารที่มีสีเข้มกว่า",
+        "สารที่มีประจุน้อยกว่าเสมอ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "AQR-111",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.9,
+      "stem": "การแยกแบบ selective precipitation ที่ดีต้องมีอะไร",
+      "explanation": "ต้องมี separation window กว้างพอให้ลดไอออนแรกมากก่อน threshold ของไอออนสอง มิฉะนั้นจะเกิด coprecipitation",
+      "misconception": "เห็นลำดับเริ่มตกต่างกันเล็กน้อยแล้วสรุปว่าแยกเชิงปริมาณได้",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "ตะกอนสองชนิดเริ่มพร้อมกัน",
+        "Ksp เท่ากัน",
+        "ช่วงที่ชนิดแรกตกเกือบหมดก่อนชนิดที่สองเริ่ม",
+        "ใช้ precipitant เข้มข้นครั้งเดียว"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "AQR-112",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 3.2,
+      "stem": "เหตุใดการวิเคราะห์เชิงคุณภาพควรใช้ positive control และ blank",
+      "explanation": "blank ตรวจสัญญาณพื้นหลังหรือการปนเปื้อน ส่วน positive control ยืนยันว่ารีเอเจนต์และขั้นตอนให้ผลบวกได้ จึงตีความตัวอย่างได้มั่นใจขึ้น",
+      "misconception": "สรุปชนิดไอออนจากสีหรือฟองครั้งเดียวโดยไม่มี control",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "choices": [
+        "เพิ่มตะกอนให้มาก",
+        "เปลี่ยน Ksp",
+        "ลดจำนวนสมการ",
+        "แยกผลของรีเอเจนต์/การปนเปื้อนและยืนยันว่าการทดสอบทำงาน"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "AQR-113",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "core",
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.2,
+      "stem": "สาร AgCl เริ่มตกเมื่อ Ksp=[M]×[Cl⁻]^1 กำหนด Ksp=1.80e-10 และ [M]=0.01 M จงหา [Cl⁻] ที่เริ่มตก",
+      "explanation": "ที่จุดเริ่ม Qsp=Ksp จัดรูป [Cl⁻]=(Ksp/[M])^(1/1)=(1.8e-10/0.01)^(1/1)=1.8e-8 M ต้องใช้ความเข้มข้นของโลหะ ณ ขณะนั้นและเลขชี้กำลังตามสูตรเกลือ",
+      "misconception": "เปรียบเทียบ Ksp อย่างเดียวโดยไม่หารความเข้มข้นโลหะ หรือถอดรากผิดเมื่อสัมประสิทธิ์ไอออนไม่ใช่ 1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 1.8e-8,
+        "unit": "mol L^-1",
+        "tolerance": 1e-10
+      },
+      "verification": {
+        "kind": "precipitation_threshold",
+        "ksp": 1.8e-10,
+        "metal_concentration": 0.01,
+        "anion_power": 1
+      }
+    },
+    {
+      "id": "AQR-114",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.8,
+      "stem": "สาร PbI₂ (จุดเริ่มใช้ [I⁻]²) เริ่มตกเมื่อ Ksp=[M]×[I⁻]^2 กำหนด Ksp=8.00e-9 และ [M]=0.02 M จงหา [I⁻] ที่เริ่มตก",
+      "explanation": "ที่จุดเริ่ม Qsp=Ksp จัดรูป [I⁻]=(Ksp/[M])^(1/2)=(8e-9/0.02)^(1/2)=0.0006325 M ต้องใช้ความเข้มข้นของโลหะ ณ ขณะนั้นและเลขชี้กำลังตามสูตรเกลือ",
+      "misconception": "เปรียบเทียบ Ksp อย่างเดียวโดยไม่หารความเข้มข้นโลหะ หรือถอดรากผิดเมื่อสัมประสิทธิ์ไอออนไม่ใช่ 1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0006325,
+        "unit": "mol L^-1",
+        "tolerance": 0.0000025298221281347038
+      },
+      "verification": {
+        "kind": "precipitation_threshold",
+        "ksp": 8e-9,
+        "metal_concentration": 0.02,
+        "anion_power": 2
+      }
+    },
+    {
+      "id": "AQR-115",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 5.4,
+      "stem": "สาร BaSO₄ เริ่มตกเมื่อ Ksp=[M]×[SO₄²⁻]^1 กำหนด Ksp=1.10e-10 และ [M]=0.005 M จงหา [SO₄²⁻] ที่เริ่มตก",
+      "explanation": "ที่จุดเริ่ม Qsp=Ksp จัดรูป [SO₄²⁻]=(Ksp/[M])^(1/1)=(1.1e-10/0.005)^(1/1)=2.2e-8 M ต้องใช้ความเข้มข้นของโลหะ ณ ขณะนั้นและเลขชี้กำลังตามสูตรเกลือ",
+      "misconception": "เปรียบเทียบ Ksp อย่างเดียวโดยไม่หารความเข้มข้นโลหะ หรือถอดรากผิดเมื่อสัมประสิทธิ์ไอออนไม่ใช่ 1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 2.2e-8,
+        "unit": "mol L^-1",
+        "tolerance": 1e-10
+      },
+      "verification": {
+        "kind": "precipitation_threshold",
+        "ksp": 1.1e-10,
+        "metal_concentration": 0.005,
+        "anion_power": 1
+      }
+    },
+    {
+      "id": "AQR-116",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 6,
+      "stem": "สาร CaCO₃ เริ่มตกเมื่อ Ksp=[M]×[CO₃²⁻]^1 กำหนด Ksp=3.30e-9 และ [M]=0.03 M จงหา [CO₃²⁻] ที่เริ่มตก",
+      "explanation": "ที่จุดเริ่ม Qsp=Ksp จัดรูป [CO₃²⁻]=(Ksp/[M])^(1/1)=(3.3e-9/0.03)^(1/1)=1.1e-7 M ต้องใช้ความเข้มข้นของโลหะ ณ ขณะนั้นและเลขชี้กำลังตามสูตรเกลือ",
+      "misconception": "เปรียบเทียบ Ksp อย่างเดียวโดยไม่หารความเข้มข้นโลหะ หรือถอดรากผิดเมื่อสัมประสิทธิ์ไอออนไม่ใช่ 1",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": 1.1e-7,
+        "unit": "mol L^-1",
+        "tolerance": 4.4000000000000003e-10
+      },
+      "verification": {
+        "kind": "precipitation_threshold",
+        "ksp": 3.3e-9,
+        "metal_concentration": 0.03,
+        "anion_power": 1
+      }
+    },
+    {
+      "id": "AQR-117",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 5,
+      "stem": "เขียนขั้นเปรียบเทียบการเริ่มตกของเกลือสองชนิด",
+      "explanation": "เขียน Ksp expression ของแต่ละเกลือ ใช้ความเข้มข้นโลหะหลังเจือจาง คำนวณ precipitant threshold พร้อมเลขชี้กำลัง แล้วเรียงค่าต่ำไปสูง\n\nเกณฑ์ตรวจคำตอบ: ต้องใช้ expression เฉพาะสูตร",
+      "misconception": "เรียงค่า Ksp โดยตรงโดยไม่พิจารณาความเข้มข้นโลหะและเลขชี้กำลังของ precipitant",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "เขียน Ksp expression ของแต่ละเกลือ ใช้ความเข้มข้นโลหะหลังเจือจาง คำนวณ precipitant threshold พร้อมเลขชี้กำลัง แล้วเรียงค่าต่ำไปสูง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-118",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 5,
+      "stem": "เหตุใดสีตะกอนอย่างเดียวไม่พอยืนยันไอออน",
+      "explanation": "หลายสารมีสีคล้ายกัน ความเข้มสีขึ้นกับขนาดอนุภาคและสิ่งเจือปน จึงต้องใช้ blank positive control และการทดสอบยืนยันที่อาศัยสมบัติอีกชนิด\n\nเกณฑ์ตรวจคำตอบ: ต้องเสนอ confirmatory test",
+      "misconception": "เห็นสีตรงตารางแล้วสรุปทันที",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "หลายสารมีสีคล้ายกัน ความเข้มสีขึ้นกับขนาดอนุภาคและสิ่งเจือปน จึงต้องใช้ blank positive control และการทดสอบยืนยันที่อาศัยสมบัติอีกชนิด",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-119",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 9,
+      "stem": "ออกแบบการแยก Ag⁺ และ Ba²⁺ ด้วยรีเอเจนต์ที่เหมาะสม",
+      "explanation": "อาจเติม Cl⁻ อย่างควบคุมให้ AgCl ตกก่อนเพราะ BaCl₂ ละลาย กรองและล้างตะกอน จากนั้นเติม SO₄²⁻ ให้ BaSO₄ ตก ใช้สมการสุทธิและ controls ตรวจ filtrate เพื่อยืนยันการแยก\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน selectivity ลำดับ filtration equations และ confirmation",
+      "misconception": "เติม sulfate ก่อนจน BaSO₄ และ Ag₂SO₄ อาจรบกวนโดยไม่ประเมิน",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "อาจเติม Cl⁻ อย่างควบคุมให้ AgCl ตกก่อนเพราะ BaCl₂ ละลาย กรองและล้างตะกอน จากนั้นเติม SO₄²⁻ ให้ BaSO₄ ตก ใช้สมการสุทธิและ controls ตรวจ filtrate เพื่อยืนยันการแยก",
+        "unit": ""
+      }
+    },
+    {
+      "id": "AQR-120",
+      "unit_id": "aqueous-reactions",
+      "topic": "ปฏิกิริยาในสารละลายน้ำ",
+      "blueprint_subtopic_id": "selective-precipitation-analysis",
+      "subtopic": "การตกตะกอนแบบเลือกและการวิเคราะห์เชิงคุณภาพ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 9,
+      "stem": "วิเคราะห์ separation window จากค่า threshold สองค่า",
+      "explanation": "คำนวณ [X]start ของสารแรกและสารสอง แล้วที่ก่อนสารสองเริ่มใช้ Ksp ของสารแรกหาความเข้มข้นโลหะแรกที่เหลือ คำนวณร้อยละตก หากเหลือน้อยตามเกณฑ์จึงถือว่าแยกได้ดี พร้อมพิจารณา dilution และ complexation\n\nเกณฑ์ตรวจคำตอบ: ต้องมากกว่าการเรียงว่าใครตกก่อน โดยคำนวณ residual fraction",
+      "misconception": "สรุปว่า Ksp ต่างหลายหลักจึงแยกได้โดยไม่ดูสูตรและ concentration",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจชนิดอนุภาค สถานะสาร สมดุลอะตอมและประจุ สัมประสิทธิ์ หน่วย limiting reagent และคำนวณย้อนกลับด้วย audit-aqueous-reactions-bank.mjs"
+      },
+      "answer": {
+        "value": "คำนวณ [X]start ของสารแรกและสารสอง แล้วที่ก่อนสารสองเริ่มใช้ Ksp ของสารแรกหาความเข้มข้นโลหะแรกที่เหลือ คำนวณร้อยละตก หากเหลือน้อยตามเกณฑ์จึงถือว่าแยกได้ดี พร้อมพิจารณา dilution และ complexation",
+        "unit": ""
+      }
+    }
+  ]
+}

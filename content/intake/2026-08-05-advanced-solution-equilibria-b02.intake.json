@@ -1,0 +1,736 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-advanced-solution-equilibria-b02",
+    "title": "Advanced Solution Equilibria - Batch 02 ข้อ 021-040",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Solution Equilibria 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมดุล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักสมดุลสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equilibrium, approximation, free-total, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ASE-021",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "เขียนขั้นทั่วไปแปลง Ksp เป็น s",
+      "explanation": "ดุลสมการละลาย ตั้ง [ion]=coefficient×s สร้าง Ksp รวม factor กับ degree จัดรูปหา s แล้วแทนกลับตรวจ ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องเริ่มจาก balanced dissolution",
+      "misconception": "จำสูตรตามชนิดเกลือโดยไม่ดุล วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "ดุลสมการละลาย ตั้ง [ion]=coefficient×s สร้าง Ksp รวม factor กับ degree จัดรูปหา s แล้วแทนกลับตรวจ ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-022",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย factor 27 ใน Al(OH)₃",
+      "explanation": "[Al³⁺]=s และ [OH⁻]=3s จึง Ksp=s(3s)³=27s⁴ factor 27 มาจาก 3³ และ degree รวมเป็น 4 ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก factor กับ degree",
+      "misconception": "เขียน 3s³ หรือ 9s⁴ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "[Al³⁺]=s และ [OH⁻]=3s จึง Ksp=s(3s)³=27s⁴ factor 27 มาจาก 3³ และ degree รวมเป็น 4 ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-023",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "คำนวณเชิงสัญลักษณ์ s ของ M₂X₃",
+      "explanation": "M₂X₃→2M+3X จึง Ksp=(2s)²(3s)³=4×27s⁵=108s⁵ และ s=(Ksp/108)^(1/5) ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน equation coefficients factor degree",
+      "misconception": "ใช้ Ksp=6s² วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "M₂X₃→2M+3X จึง Ksp=(2s)²(3s)³=4×27s⁵=108s⁵ และ s=(Ksp/108)^(1/5) ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-024",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "ksp-s-conversion",
+      "subtopic": "การแปลงระหว่าง Ksp กับ molar solubility",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์ผลของการรายงาน s โดยไม่ระบุ medium",
+      "explanation": "s ในน้ำบริสุทธิ์ต่างจาก s ใน common ion, acid หรือ ligand เพราะ equilibria อื่นเปลี่ยน free-ion concentrations จึงต้องระบุอุณหภูมิ medium และ assumptions ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม conditional solubility",
+      "misconception": "รายงาน s เป็นสมบัติคงที่เหมือน Ksp วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "s ในน้ำบริสุทธิ์ต่างจาก s ใน common ion, acid หรือ ligand เพราะ equilibria อื่นเปลี่ยน free-ion concentrations จึงต้องระบุอุณหภูมิ medium และ assumptions ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-025",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "เติม Cl⁻ ลงในสมดุล AgCl มีผลอย่างไร",
+      "explanation": "common ion เพิ่มผลิตภัณฑ์ในสมดุลละลาย ทำให้เลื่อนไปทางของแข็งและลด s โดย Ksp คงเดิม ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คิดว่า Ksp เปลี่ยนเมื่อเติมเกลือ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "s ลดลง",
+        "Ksp เพิ่ม",
+        "AgCl ละลายหมด",
+        "ไม่มีผล"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ASE-026",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "สำหรับ AgCl ใน C M Cl⁻ เมื่อ s≪C ใช้ approximation ใด",
+      "explanation": "[Cl⁻]=C+s≈C ขณะที่ [Ag⁺]=s จึง s≈Ksp/C ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ละ s ผิดชนิดหรือแทน [Ag⁺] ด้วย C วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "[Cl⁻]=s",
+        "[Cl⁻]≈C",
+        "[Ag⁺]=C",
+        "Ksp=C+s"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ASE-027",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "หลังใช้ s≪C ควรตรวจอะไร",
+      "explanation": "คำนวณ s/C หรือเปอร์เซ็นต์ correction หากเล็กตามเกณฑ์ที่ยอมรับ approximation จึงสมเหตุผล ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ประกาศ approximation โดยไม่ตรวจย้อน วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "sKsp",
+        "C/Ksp",
+        "s/C",
+        "s+C=1"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ASE-028",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "หาก s/C ไม่เล็กควรทำอย่างไร",
+      "explanation": "เมื่อ correction ไม่เล็กต้องรักษา C+s และแก้ quadratic หรือสมการเต็มตาม stoichiometry ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ยังใช้ Ksp/C และรายงานหลายหลัก วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "ปัด s เป็นศูนย์",
+        "เปลี่ยน Ksp",
+        "เพิ่ม common ion ในคำตอบ",
+        "แก้สมการเต็ม Ksp=s(C+s)"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ASE-029",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.5,
+      "stem": "AgCl ใน Cl⁻: ให้ไอออนร่วมเริ่มต้น C=0.1 M และเมื่อ s≪C ใช้ Ksp=sC^1 โดย Ksp=1.80e-10 จงหา s โดยประมาณ",
+      "explanation": "ใช้ s≈Ksp/C^1=1.8e-10/0.1^1=1.8e-9 M หลังคำนวณต้องตรวจ s/C; หากไม่เล็กต้องกลับไปแก้สมการเต็ม ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ Ksp/C เสมอแม้ไอออนร่วมมีเลขชี้กำลังสอง หรือไม่ตรวจสมมติฐาน s≪C วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 1.8e-9,
+        "unit": "mol L^-1",
+        "tolerance": 1.0800000000000001e-11
+      },
+      "verification": {
+        "kind": "common_ion_s",
+        "ksp": 1.8e-10,
+        "common_concentration": 0.1,
+        "common_power": 1
+      }
+    },
+    {
+      "id": "ASE-030",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.5,
+      "stem": "BaSO₄ ใน SO₄²⁻: ให้ไอออนร่วมเริ่มต้น C=0.05 M และเมื่อ s≪C ใช้ Ksp=sC^1 โดย Ksp=1.10e-10 จงหา s โดยประมาณ",
+      "explanation": "ใช้ s≈Ksp/C^1=1.1e-10/0.05^1=2.2e-9 M หลังคำนวณต้องตรวจ s/C; หากไม่เล็กต้องกลับไปแก้สมการเต็ม ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ Ksp/C เสมอแม้ไอออนร่วมมีเลขชี้กำลังสอง หรือไม่ตรวจสมมติฐาน s≪C วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 2.2e-9,
+        "unit": "mol L^-1",
+        "tolerance": 1.3199999999999999e-11
+      },
+      "verification": {
+        "kind": "common_ion_s",
+        "ksp": 1.1e-10,
+        "common_concentration": 0.05,
+        "common_power": 1
+      }
+    },
+    {
+      "id": "ASE-031",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "CaF₂ ใน F⁻: ให้ไอออนร่วมเริ่มต้น C=0.02 M และเมื่อ s≪C ใช้ Ksp=sC^2 โดย Ksp=3.20e-11 จงหา s โดยประมาณ",
+      "explanation": "ใช้ s≈Ksp/C^2=3.2e-11/0.02^2=8e-8 M หลังคำนวณต้องตรวจ s/C; หากไม่เล็กต้องกลับไปแก้สมการเต็ม ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ Ksp/C เสมอแม้ไอออนร่วมมีเลขชี้กำลังสอง หรือไม่ตรวจสมมติฐาน s≪C วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 8e-8,
+        "unit": "mol L^-1",
+        "tolerance": 4.799999999999999e-10
+      },
+      "verification": {
+        "kind": "common_ion_s",
+        "ksp": 3.2e-11,
+        "common_concentration": 0.02,
+        "common_power": 2
+      }
+    },
+    {
+      "id": "ASE-032",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4.5,
+      "stem": "Ag₂CrO₄ ใน Ag⁺: ให้ไอออนร่วมเริ่มต้น C=0.01 M และเมื่อ s≪C ใช้ Ksp=sC^2 โดย Ksp=1.10e-12 จงหา s โดยประมาณ",
+      "explanation": "ใช้ s≈Ksp/C^2=1.1e-12/0.01^2=1.1e-8 M หลังคำนวณต้องตรวจ s/C; หากไม่เล็กต้องกลับไปแก้สมการเต็ม ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ Ksp/C เสมอแม้ไอออนร่วมมีเลขชี้กำลังสอง หรือไม่ตรวจสมมติฐาน s≪C วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 1.1e-8,
+        "unit": "mol L^-1",
+        "tolerance": 6.599999999999999e-11
+      },
+      "verification": {
+        "kind": "common_ion_s",
+        "ksp": 1.1e-12,
+        "common_concentration": 0.01,
+        "common_power": 2
+      }
+    },
+    {
+      "id": "ASE-033",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย common-ion effect ด้วย Le Chatelier และ Ksp",
+      "explanation": "เติมไอออนผลิตภัณฑ์ทำให้ Qsp สูง สมดุลเลื่อนไปทางของแข็งจน Ksp กลับเท่าเดิม free concentration ของไอออนอีกชนิดและ s ลดลง ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าวว่า Ksp ไม่เปลี่ยน",
+      "misconception": "บอกเพียงละลายน้อยลงโดยไม่บอก Q/K วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "เติมไอออนผลิตภัณฑ์ทำให้ Qsp สูง สมดุลเลื่อนไปทางของแข็งจน Ksp กลับเท่าเดิม free concentration ของไอออนอีกชนิดและ s ลดลง ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-034",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "เขียนเกณฑ์ตรวจ approximation",
+      "explanation": "คำนวณคำตอบจาก approximation แล้วหาสัดส่วน s/C หรือ correction ต่อ background หากต่ำกว่า tolerance ที่โจทย์/หลักสูตรกำหนดจึงยอมรับ มิฉะนั้นแก้สมการเต็ม ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องรายงานตัวเลขตรวจ",
+      "misconception": "ใช้กฎ 5% โดยไม่คำนวณ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "คำนวณคำตอบจาก approximation แล้วหาสัดส่วน s/C หรือ correction ต่อ background หากต่ำกว่า tolerance ที่โจทย์/หลักสูตรกำหนดจึงยอมรับ มิฉะนั้นแก้สมการเต็ม ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-035",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "แก้ AgCl ใน 0.100 M Cl⁻ พร้อมตรวจ approximation",
+      "explanation": "s≈1.8×10⁻10/0.100=1.8×10⁻9 M และ s/C=1.8×10⁻8 หรือ 1.8×10⁻6% จึง approximation ดีมาก ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน expression value ratio conclusion",
+      "misconception": "หาร Ksp ด้วย s แทน C วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "s≈1.8×10⁻10/0.100=1.8×10⁻9 M และ s/C=1.8×10⁻8 หรือ 1.8×10⁻6% จึง approximation ดีมาก ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-036",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "common-ion-approximation",
+      "subtopic": "ผลไอออนร่วมและการตรวจค่าประมาณ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ common ion กับ salt effect/activity",
+      "explanation": "common ion เปลี่ยน composition และสมดุลโดยตรง ส่วน ionic strength เปลี่ยน activity coefficients แม้ไม่มี common species ในโจทย์ขั้นสูงต้องแยก concentration approximation จาก activity correction ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องแยกกลไก",
+      "misconception": "เรียก electrolyte ทุกชนิดว่า common ion วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "common ion เปลี่ยน composition และสมดุลโดยตรง ส่วน ionic strength เปลี่ยน activity coefficients แม้ไม่มี common species ในโจทย์ขั้นสูงต้องแยก concentration approximation จาก activity correction ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-037",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "เมื่อ Qsp>Ksp ระบบทำอย่างไร",
+      "explanation": "ion product สูงเกินอิ่มตัวจึงเกิด solid ลด free ions จน Qsp=Ksp แต่ไม่จำเป็นต้องกำจัดไอออนหมด ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ถือว่าการตกทำให้ concentration เป็นศูนย์ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "ตกตะกอนจนกลับสมดุล",
+        "ละลายของแข็งเพิ่ม",
+        "Ksp เพิ่ม",
+        "ไอออนหายหมด"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ASE-038",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "Qsp หลังผสมต้องใช้ concentration ใด",
+      "explanation": "หา mol แล้วหาร total volume ก่อนสร้าง Qsp เพราะการผสมเปลี่ยน concentration ทันที ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คูณ molarity เดิมโดยไม่ dilute วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "จากขวดเดิม",
+        "หลังเจือจางในปริมาตรรวม",
+        "ของ solid",
+        "ค่าเฉลี่ย Ksp"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ASE-039",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "หลังตะกอนเกิดมาก ขั้นคำนวณใดควรมาก่อน Ksp correction",
+      "explanation": "ปฏิกิริยาตกตะกอนที่ไปไกลต้องใช้ limiting reagent/mass balance ก่อน แล้วจึงใช้ Ksp กับ residual amounts ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "แทน initial concentrations ใน equilibrium ICE โดยไม่ทำ reaction stoichiometry วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "คำนวณ pH",
+        "เลือก indicator",
+        "ทำ stoichiometry ของการตก",
+        "ตั้ง solid concentration"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ASE-040",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "Qsp=Ksp หมายถึงอะไร",
+      "explanation": "ion product เท่าค่าคงที่จึงอยู่ที่ equilibrium saturation; หากยังไม่มี solid นี่คือจุดเริ่มตก ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ตีความ equality ว่าตะกอนทั้งหมดเกิดแล้ว วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "ไม่มีไอออน",
+        "ตกหมด",
+        "Ksp เป็นศูนย์",
+        "อิ่มตัว/อยู่ที่ threshold"
+      ],
+      "correct_index": 3
+    }
+  ]
+}

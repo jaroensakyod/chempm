@@ -1,0 +1,773 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-main-group-chemistry-b04",
+    "title": "Main Group Chemistry - Batch 04 ข้อ 061-080",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Main Group Chemistry 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีธาตุหมู่หลักมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + oxidation-state, stoichiometry, trend, condition, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "MGR-061",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "SO₂ มีเลขออกซิเดชัน S เท่าใด",
+      "explanation": "x+2(-2)=0 จึง S=+4 และสามารถถูก oxidize เป็น +6 หรือ reduce ลงได้ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "จำ S=+6 ทุก oxide วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "+4",
+        "+6",
+        "-2",
+        "0"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "MGR-062",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "Contact process ขั้นสมดุลหลักคือข้อใด",
+      "explanation": "Contact ใช้ catalytic oxidation SO₂→SO₃ ก่อนผลิต sulfuric acid ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "สับสนกับ Haber วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "N₂+H₂",
+        "2SO₂+O₂⇌2SO₃",
+        "Cl₂+OH⁻",
+        "CO₂+NH₃"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "MGR-063",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "SO₂ สามารถเป็นได้ทั้ง oxidant/reductant เพราะอะไร",
+      "explanation": "S(+4) ถูก oxidized to +6 หรือ reduced to lower states depending partner ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ตัดสินบทบาทจากสูตรโดยไม่เทียบ oxidation states วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "S ไม่มีเลขออกซิเดชัน",
+        "O เปลี่ยนเสมอ",
+        "S +4 อยู่กึ่งกลางและเปลี่ยนขึ้นหรือลงได้",
+        "SO₂ เป็น ionic"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "MGR-064",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "H₂SO₄ เข้มข้นอาจมีบทบาทใด",
+      "explanation": "สมบัติหลายด้านขึ้นกับ concentration/temperature/substrate จึงต้องระบุ conditions ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้บทบาทเดียวทุก reaction วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "base เท่านั้น",
+        "inert solvent",
+        "reducing agent เท่านั้น",
+        "acid, dehydrating และ oxidizing agent ตามสภาวะ"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "MGR-065",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "หาเลขออกซิเดชันของ S ใน SO₂",
+      "explanation": "ตั้ง x+(-4)=0 จึงได้ S=4 ใช้ค่านี้วิเคราะห์ว่า SO₂ อาจถูกออกซิไดซ์ต่อหรือทำหน้าที่ oxidant/reductant ตามคู่ปฏิกิริยา ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "จำว่า sulfur มี +6 เสมอในสารประกอบที่มี O วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 4,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          2
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": 0
+      }
+    },
+    {
+      "id": "MGR-066",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "หาเลขออกซิเดชันของ S ใน SO₄²⁻",
+      "explanation": "ตั้ง x+(-8)=-2 จึงได้ S=6 ใช้ค่านี้วิเคราะห์ว่า SO₂ อาจถูกออกซิไดซ์ต่อหรือทำหน้าที่ oxidant/reductant ตามคู่ปฏิกิริยา ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "จำว่า sulfur มี +6 เสมอในสารประกอบที่มี O วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 6,
+        "unit": "",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "oxidation_state",
+        "target_count": 1,
+        "other_counts": [
+          4
+        ],
+        "other_states": [
+          -2
+        ],
+        "overall_charge": -2
+      }
+    },
+    {
+      "id": "MGR-067",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "สมการ 2SO₂+O₂→2SO₃ มีสารตั้งต้นหลัก 0.3 mol จงหา mol SO₃ สูงสุด",
+      "explanation": "ใช้อัตราส่วน 2/2 ได้ 0.3 mol SO₃ ในกระบวนการจริง equilibrium conversion ต้องแยกจาก theoretical stoichiometry ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "สรุปปริมาณจริงจากสัมประสิทธิ์โดยไม่กล่าวถึง equilibrium conversion เมื่อโจทย์ไม่ระบุ complete reaction วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.3,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.3,
+        "limiting_coefficient": 2,
+        "product_coefficient": 2
+      }
+    },
+    {
+      "id": "MGR-068",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "สมการ 2H₂S+3O₂→2SO₂+2H₂O มีสารตั้งต้นหลัก 0.12 mol จงหา mol SO₂ สูงสุด",
+      "explanation": "ใช้อัตราส่วน 2/2 ได้ 0.12 mol SO₂ ในกระบวนการจริง equilibrium conversion ต้องแยกจาก theoretical stoichiometry ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "สรุปปริมาณจริงจากสัมประสิทธิ์โดยไม่กล่าวถึง equilibrium conversion เมื่อโจทย์ไม่ระบุ complete reaction วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.12,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.12,
+        "limiting_coefficient": 2,
+        "product_coefficient": 2
+      }
+    },
+    {
+      "id": "MGR-069",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบาย SO₂ redox duality",
+      "explanation": "S ใน SO₂ เป็น +4 จึงรับ electron ไป 0/-2 ทำหน้าที่ oxidant หรือเสีย electronไป +6 ทำหน้าที่ reductant ต้องดูคู่ reactant ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องระบุ direction",
+      "misconception": "เรียก SO₂ reductant เสมอ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "S ใน SO₂ เป็น +4 จึงรับ electron ไป 0/-2 ทำหน้าที่ oxidant หรือเสีย electronไป +6 ทำหน้าที่ reductant ต้องดูคู่ reactant ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-070",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "เชื่อม acid strength ของ hydrides หมู่16",
+      "explanation": "H-E bond อ่อนลงเมื่อ E ใหญ่ ทำให้ acidity เพิ่ม H₂O<H₂S<H₂Se<H₂Te แม้ EN ลดลง จึง bond strength สำคัญ ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าว bond strength",
+      "misconception": "ใช้ EN อย่างเดียว วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "H-E bond อ่อนลงเมื่อ E ใหญ่ ทำให้ acidity เพิ่ม H₂O<H₂S<H₂Se<H₂Te แม้ EN ลดลง จึง bond strength สำคัญ ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-071",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์ Contact process",
+      "explanation": "2SO₂+O₂⇌2SO₃ exothermic, pressure effect modest, compromise T with V₂O₅ catalyst, absorb SO₃ via oleum route and recycle/heat integration ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน equilibrium kinetics absorption",
+      "misconception": "เติม SO₃ ลงน้ำตรงโดยไม่กล่าว mist issue วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "2SO₂+O₂⇌2SO₃ exothermic, pressure effect modest, compromise T with V₂O₅ catalyst, absorb SO₃ via oleum route and recycle/heat integration ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-072",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group16",
+      "subtopic": "หมู่ 16 ออกไซด์ของกำมะถันและเคมีรีดอกซ์",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "เปรียบเทียบ oxide/peroxide/superoxide",
+      "explanation": "oxide O²⁻, peroxide O₂²⁻ มี O -1, superoxide O₂⁻ มี average -1/2; stability influenced by cation size and products must match conditions ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี species/oxidation states",
+      "misconception": "เรียกทุกชนิด oxide วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "oxide O²⁻, peroxide O₂²⁻ มี O -1, superoxide O₂⁻ มี average -1/2; stability influenced by cation size and products must match conditions ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-073",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "oxidizing strength halogens เรียงอย่างไร",
+      "explanation": "halogen reduction tendency generally decreases down group under standard aqueous comparison ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "สลับกับ reducing strength halide วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "F₂>Cl₂>Br₂>I₂",
+        "I₂>Br₂>Cl₂>F₂",
+        "Cl₂>F₂>I₂>Br₂",
+        "เท่ากัน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "MGR-074",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "Cl₂ ทำปฏิกิริยากับ Br⁻ ให้ผลิตภัณฑ์ใด",
+      "explanation": "Cl₂ oxidizes Br⁻ to Br₂ and is reduced to Cl⁻: Cl₂+2Br⁻→2Cl⁻+Br₂ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ให้ Br₂ oxidize Cl⁻ กลับ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "ไม่มี reaction",
+        "Cl⁻+Br₂",
+        "ClO⁻",
+        "BrCl only"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "MGR-075",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "reducing strength halide เรียงอย่างไร",
+      "explanation": "halide oxidation becomes easier down group, so I⁻ strongest reducing among common halides ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "คัดลอก halogen order โดยไม่กลับ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "F⁻>Cl⁻>Br⁻>I⁻",
+        "เท่ากัน",
+        "I⁻>Br⁻>Cl⁻>F⁻",
+        "Cl⁻>I⁻>F⁻>Br⁻"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "MGR-076",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "Cl₂ กับเบสเย็นเจือจางให้ oxyanion ใด",
+      "explanation": "cold dilute base disproportionates to Cl⁻ and hypochlorite ClO⁻; hot concentrated gives chlorate ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "สลับ conditions วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "ClO₃⁻",
+        "ClO₄⁻",
+        "ClO₂⁻",
+        "ClO⁻"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "MGR-077",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ตามสมการ Cl₂+2Br⁻→2Cl⁻+Br₂ มีสารตั้งต้นที่อ้างอิง 0.2 mol และสารอื่นส่วนเกิน จงหา mol Br₂",
+      "explanation": "ใช้สัมประสิทธิ์ Br₂/สารตั้งต้น=1/2 จึงได้ 0.1 mol ต้องเลือกสมการ disproportionation ให้ตรงอุณหภูมิและความเข้มข้นเบส ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้สมการเบสเย็นกับเบสร้อนสลับกัน หรือใช้ halogen ที่อ่อนกว่าแทนที่ halide ที่แรงกว่า วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.1,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.2,
+        "limiting_coefficient": 2,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-078",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "ตามสมการ Br₂+2I⁻→2Br⁻+I₂ มีสารตั้งต้นที่อ้างอิง 0.12 mol และสารอื่นส่วนเกิน จงหา mol I₂",
+      "explanation": "ใช้สัมประสิทธิ์ I₂/สารตั้งต้น=1/2 จึงได้ 0.06 mol ต้องเลือกสมการ disproportionation ให้ตรงอุณหภูมิและความเข้มข้นเบส ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้สมการเบสเย็นกับเบสร้อนสลับกัน หรือใช้ halogen ที่อ่อนกว่าแทนที่ halide ที่แรงกว่า วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.06,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.12,
+        "limiting_coefficient": 2,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-079",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "ตามสมการ Cl₂+2OH⁻→Cl⁻+ClO⁻+H₂O มีสารตั้งต้นที่อ้างอิง 0.09 mol และสารอื่นส่วนเกิน จงหา mol ClO⁻",
+      "explanation": "ใช้สัมประสิทธิ์ ClO⁻/สารตั้งต้น=1/1 จึงได้ 0.09 mol ต้องเลือกสมการ disproportionation ให้ตรงอุณหภูมิและความเข้มข้นเบส ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้สมการเบสเย็นกับเบสร้อนสลับกัน หรือใช้ halogen ที่อ่อนกว่าแทนที่ halide ที่แรงกว่า วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.09,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.09,
+        "limiting_coefficient": 1,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-080",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group17-halogen",
+      "subtopic": "หมู่ 17 การแทนที่ halide และ disproportionation",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "ตามสมการ 3Cl₂+6OH⁻→5Cl⁻+ClO₃⁻+3H₂O มีสารตั้งต้นที่อ้างอิง 0.15 mol และสารอื่นส่วนเกิน จงหา mol ClO₃⁻",
+      "explanation": "ใช้สัมประสิทธิ์ ClO₃⁻/สารตั้งต้น=1/3 จึงได้ 0.05 mol ต้องเลือกสมการ disproportionation ให้ตรงอุณหภูมิและความเข้มข้นเบส ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้สมการเบสเย็นกับเบสร้อนสลับกัน หรือใช้ halogen ที่อ่อนกว่าแทนที่ halide ที่แรงกว่า วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.05,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.15,
+        "limiting_coefficient": 3,
+        "product_coefficient": 1
+      }
+    }
+  ]
+}

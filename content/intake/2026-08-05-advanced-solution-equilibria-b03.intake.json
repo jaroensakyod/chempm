@@ -1,0 +1,772 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-advanced-solution-equilibria-b03",
+    "title": "Advanced Solution Equilibria - Batch 03 ข้อ 041-060",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Advanced Solution Equilibria 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมดุล และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักสมดุลสารละลายมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + equilibrium, approximation, free-total, distribution, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "ASE-041",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.5,
+      "stem": "หลังผสม ระบบ AgCl มีความเข้มข้นไอออน [0.01, 0.02] M และ powers [1, 1] จงคำนวณ Qsp",
+      "explanation": "ใช้ความเข้มข้นหลังผสมสร้าง Qsp=(0.01)^1×(0.02)^1=0.0002 แล้วจึงเทียบ Ksp เพื่อบอกไม่ตก เริ่มอิ่มตัว หรือตกตะกอน ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ความเข้มข้นก่อนเจือจาง หรือใส่ของแข็งลงใน ion-product expression วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 0.0002,
+        "unit": "",
+        "tolerance": 0.0000010000000000000002
+      },
+      "verification": {
+        "kind": "ion_product",
+        "concentrations": [
+          0.01,
+          0.02
+        ],
+        "powers": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ASE-042",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.5,
+      "stem": "หลังผสม ระบบ CaF₂ มีความเข้มข้นไอออน [0.004, 0.012] M และ powers [1, 2] จงคำนวณ Qsp",
+      "explanation": "ใช้ความเข้มข้นหลังผสมสร้าง Qsp=(0.004)^1×(0.012)^2=5.76e-7 แล้วจึงเทียบ Ksp เพื่อบอกไม่ตก เริ่มอิ่มตัว หรือตกตะกอน ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ความเข้มข้นก่อนเจือจาง หรือใส่ของแข็งลงใน ion-product expression วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 5.76e-7,
+        "unit": "",
+        "tolerance": 2.8800000000000004e-9
+      },
+      "verification": {
+        "kind": "ion_product",
+        "concentrations": [
+          0.004,
+          0.012
+        ],
+        "powers": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "id": "ASE-043",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "หลังผสม ระบบ Ag₂CrO₄ มีความเข้มข้นไอออน [0.006, 0.002] M และ powers [2, 1] จงคำนวณ Qsp",
+      "explanation": "ใช้ความเข้มข้นหลังผสมสร้าง Qsp=(0.006)^2×(0.002)^1=7.2e-8 แล้วจึงเทียบ Ksp เพื่อบอกไม่ตก เริ่มอิ่มตัว หรือตกตะกอน ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ความเข้มข้นก่อนเจือจาง หรือใส่ของแข็งลงใน ion-product expression วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 7.2e-8,
+        "unit": "",
+        "tolerance": 3.6000000000000005e-10
+      },
+      "verification": {
+        "kind": "ion_product",
+        "concentrations": [
+          0.006,
+          0.002
+        ],
+        "powers": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ASE-044",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4.5,
+      "stem": "หลังผสม ระบบ Al(OH)₃ มีความเข้มข้นไอออน [0.001, 0.003] M และ powers [1, 3] จงคำนวณ Qsp",
+      "explanation": "ใช้ความเข้มข้นหลังผสมสร้าง Qsp=(0.001)^1×(0.003)^3=2.7e-11 แล้วจึงเทียบ Ksp เพื่อบอกไม่ตก เริ่มอิ่มตัว หรือตกตะกอน ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ความเข้มข้นก่อนเจือจาง หรือใส่ของแข็งลงใน ion-product expression วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 2.7e-11,
+        "unit": "",
+        "tolerance": 1.35e-13
+      },
+      "verification": {
+        "kind": "ion_product",
+        "concentrations": [
+          0.001,
+          0.003
+        ],
+        "powers": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "id": "ASE-045",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "เขียน workflow precipitation หลังผสม",
+      "explanation": "คำนวณ diluted concentrations และ Qsp เทียบ Ksp หากตกให้ทำ stoichiometry/mass balance ของการตกก่อน แล้วใช้ Ksp หา residual free ions ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องแยก before/after precipitation",
+      "misconception": "ใช้ Ksp ตั้งแต่ initial state ที่ไม่สมดุล วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "คำนวณ diluted concentrations และ Qsp เทียบ Ksp หากตกให้ทำ stoichiometry/mass balance ของการตกก่อน แล้วใช้ Ksp หา residual free ions ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-046",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "เหตุใด Qsp ใช้ concentration หลังผสม",
+      "explanation": "Qsp นิยามจากสภาวะจริง ณ ขณะนั้น การรวมปริมาตรเปลี่ยน concentration แม้ mol คงเดิม จึงต้อง dilute ก่อนประเมิน supersaturation ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม state function-like quotient",
+      "misconception": "ใช้ average molarity วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "Qsp นิยามจากสภาวะจริง ณ ขณะนั้น การรวมปริมาตรเปลี่ยน concentration แม้ mol คงเดิม จึงต้อง dilute ก่อนประเมิน supersaturation ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-047",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์กรณี Qsp สูงกว่า Ksp หลายลำดับ",
+      "explanation": "เกิดตะกอนเกือบสมบูรณ์ตาม limiting ion ทำ extent calculation จากนั้น residual concentration ถูกควบคุมโดย Ksp และ mass balance ต้องไม่ใช้คำว่า complete แบบศูนย์แน่นอน ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน direction stoichiometry equilibrium residual",
+      "misconception": "ลบไอออนทั้งสองเป็นศูนย์ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "เกิดตะกอนเกือบสมบูรณ์ตาม limiting ion ทำ extent calculation จากนั้น residual concentration ถูกควบคุมโดย Ksp และ mass balance ต้องไม่ใช้คำว่า complete แบบศูนย์แน่นอน ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-048",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "qsp-precipitation",
+      "subtopic": "Qsp และสมดุลหลังตกตะกอน",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ independent check สำหรับโจทย์ Qsp",
+      "explanation": "ตรวจ dilution ด้วย mol conservation ตรวจ powers จาก balanced dissolution ตรวจ units/magnitude และหลังคำนวณ final ions แทนกลับให้ Qsp≈Ksp พร้อมตรวจ mass/charge balance ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องมีอย่างน้อยสาม checks",
+      "misconception": "ตรวจเพียงเครื่องคิดเลข วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "ตรวจ dilution ด้วย mol conservation ตรวจ powers จาก balanced dissolution ตรวจ units/magnitude และหลังคำนวณ final ions แทนกลับให้ Qsp≈Ksp พร้อมตรวจ mass/charge balance ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-049",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "สารใดเริ่มตกก่อนเมื่อเติม precipitant",
+      "explanation": "ต้องคำนวณ precipitant concentration ที่ทำให้ Qsp=Ksp ภายใต้ [metal] จริง ค่าต่ำกว่าถึง saturation ก่อน ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "เรียง Ksp ตรง ๆ โดยไม่ดู stoichiometry/[M] วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "ชนิดที่มี threshold ต่ำกว่า",
+        "ชนิด Ksp ใหญ่กว่าเสมอ",
+        "ชนิด molar mass สูงกว่า",
+        "ชนิดสีเข้มกว่า"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "ASE-050",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "เหตุใดจุดเริ่มตกอย่างเดียวไม่พอตัดสินการแยก",
+      "explanation": "separation ต้องมี window ระหว่าง threshold สำหรับ residual fraction ของสารแรกกับ onset ของสารสอง ไม่ใช่แค่เริ่มต่างกัน ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "เห็น onset ต่างกันเล็กน้อยแล้วสรุป quantitative separation วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "ไม่มี Ksp",
+        "ต้องตรวจว่าสารแรกตกเกือบหมดก่อนสารสองเริ่ม",
+        "ตะกอนไม่มีสี",
+        "โลหะไม่มีประจุ"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "ASE-051",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "การตก 99.9% หมายถึง metal เหลือ fraction เท่าใด",
+      "explanation": "หากตก 99.9% จะเหลือ 0.1%=0.001 ของ initial metal ซึ่งใช้ใน Ksp expression เพื่อหาค่า precipitant ที่ต้องการ ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้ 0.999 เป็น residual วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "0.999",
+        "0.1",
+        "0.001",
+        "0"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "ASE-052",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "เกลือที่ stoichiometry ต่างกันควรเปรียบเทียบอย่างไร",
+      "explanation": "powers ของ precipitant ต่างกันทำให้ onset concentration เป็น root/power ต่างกัน จึงต้อง derivation แยกแต่ละเกลือ ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "ใช้สูตร Ksp/[M] กับทุกเกลือ วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "choices": [
+        "Ksp อย่างเดียว",
+        "จำนวนอะตอม",
+        "สี",
+        "เขียน threshold expression ของแต่ละสูตร"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "ASE-053",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4.5,
+      "stem": "AgCl เป็นเกลือ 1:1 มี Ksp=1.80e-10 และ [M]₀=0.01 M ต้องการคำนวณ [X] เมื่อโลหะเหลือ fraction=1 ของค่าเริ่มต้น จงหา [X]",
+      "explanation": "ที่เงื่อนไขนี้ [M]=1(0.01) และ Ksp=[M][X] จึง [X]=1.8e-10/(1×0.01)=1.8e-8 M ค่า fraction=1 คือเริ่มตก ส่วน 0.001 ใช้ตรวจการตก 99.9% ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คำนวณเฉพาะจุดเริ่มตกแล้วสรุปว่าแยกได้ดี โดยไม่ตรวจความเข้มข้นที่ต้องใช้ให้สารแรกตกเกือบหมด วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 1.8e-8,
+        "unit": "mol L^-1",
+        "tolerance": 9e-11
+      },
+      "verification": {
+        "kind": "selective_threshold",
+        "ksp": 1.8e-10,
+        "initial_metal": 0.01,
+        "residual_fraction": 1
+      }
+    },
+    {
+      "id": "ASE-054",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4.5,
+      "stem": "BaSO₄ เป็นเกลือ 1:1 มี Ksp=1.10e-10 และ [M]₀=0.005 M ต้องการคำนวณ [X] เมื่อโลหะเหลือ fraction=1 ของค่าเริ่มต้น จงหา [X]",
+      "explanation": "ที่เงื่อนไขนี้ [M]=1(0.005) และ Ksp=[M][X] จึง [X]=1.1e-10/(1×0.005)=2.2e-8 M ค่า fraction=1 คือเริ่มตก ส่วน 0.001 ใช้ตรวจการตก 99.9% ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คำนวณเฉพาะจุดเริ่มตกแล้วสรุปว่าแยกได้ดี โดยไม่ตรวจความเข้มข้นที่ต้องใช้ให้สารแรกตกเกือบหมด วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 2.2e-8,
+        "unit": "mol L^-1",
+        "tolerance": 1.1e-10
+      },
+      "verification": {
+        "kind": "selective_threshold",
+        "ksp": 1.1e-10,
+        "initial_metal": 0.005,
+        "residual_fraction": 1
+      }
+    },
+    {
+      "id": "ASE-055",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4.5,
+      "stem": "AgCl ที่เหลือ 0.1% เป็นเกลือ 1:1 มี Ksp=1.80e-10 และ [M]₀=0.01 M ต้องการคำนวณ [X] เมื่อโลหะเหลือ fraction=0.001 ของค่าเริ่มต้น จงหา [X]",
+      "explanation": "ที่เงื่อนไขนี้ [M]=0.001(0.01) และ Ksp=[M][X] จึง [X]=1.8e-10/(0.001×0.01)=0.000018 M ค่า fraction=1 คือเริ่มตก ส่วน 0.001 ใช้ตรวจการตก 99.9% ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คำนวณเฉพาะจุดเริ่มตกแล้วสรุปว่าแยกได้ดี โดยไม่ตรวจความเข้มข้นที่ต้องใช้ให้สารแรกตกเกือบหมด วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 0.000018,
+        "unit": "mol L^-1",
+        "tolerance": 8.999999999999999e-8
+      },
+      "verification": {
+        "kind": "selective_threshold",
+        "ksp": 1.8e-10,
+        "initial_metal": 0.01,
+        "residual_fraction": 0.001
+      }
+    },
+    {
+      "id": "ASE-056",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4.5,
+      "stem": "BaSO₄ ที่เหลือ 0.1% เป็นเกลือ 1:1 มี Ksp=1.10e-10 และ [M]₀=0.005 M ต้องการคำนวณ [X] เมื่อโลหะเหลือ fraction=0.001 ของค่าเริ่มต้น จงหา [X]",
+      "explanation": "ที่เงื่อนไขนี้ [M]=0.001(0.005) และ Ksp=[M][X] จึง [X]=1.1e-10/(0.001×0.005)=0.000022 M ค่า fraction=1 คือเริ่มตก ส่วน 0.001 ใช้ตรวจการตก 99.9% ตรวจด้วยการแทนกลับในนิพจน์สมดุลและระบุชนิด free/total ให้ชัด",
+      "misconception": "คำนวณเฉพาะจุดเริ่มตกแล้วสรุปว่าแยกได้ดี โดยไม่ตรวจความเข้มข้นที่ต้องใช้ให้สารแรกตกเกือบหมด วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": 0.000022,
+        "unit": "mol L^-1",
+        "tolerance": 1.0999999999999998e-7
+      },
+      "verification": {
+        "kind": "selective_threshold",
+        "ksp": 1.1e-10,
+        "initial_metal": 0.005,
+        "residual_fraction": 0.001
+      }
+    },
+    {
+      "id": "ASE-057",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "นิยาม separation window",
+      "explanation": "ช่วงความเข้มข้น precipitant ที่ทำให้สารแรกตกถึงเกณฑ์ เช่น 99.9% แต่ยังต่ำกว่าค่าเริ่มตกของสารที่สอง ยิ่งช่วงกว้างยิ่งควบคุมการแยกง่าย ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องมี lower/upper bounds",
+      "misconception": "บอกเพียง Ksp ต่างกัน วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "ช่วงความเข้มข้น precipitant ที่ทำให้สารแรกตกถึงเกณฑ์ เช่น 99.9% แต่ยังต่ำกว่าค่าเริ่มตกของสารที่สอง ยิ่งช่วงกว้างยิ่งควบคุมการแยกง่าย ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-058",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "เขียนขั้นตรวจ selective precipitation",
+      "explanation": "หา onset ของทุกชนิด หา precipitant ที่ทำให้ชนิดแรกเหลือ fraction เป้าหมาย แล้วเทียบกับ onset ชนิดถัดไป พร้อมคิด dilution, complexation และ pH ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องมี residual calculation",
+      "misconception": "เรียง onset อย่างเดียว วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "หา onset ของทุกชนิด หา precipitant ที่ทำให้ชนิดแรกเหลือ fraction เป้าหมาย แล้วเทียบกับ onset ชนิดถัดไป พร้อมคิด dilution, complexation และ pH ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-059",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบการแยก M1/M2 ด้วย X",
+      "explanation": "เขียน Ksp expressions คำนวณ [X]start ทั้งคู่ เลือกชนิด threshold ต่ำ คำนวณ [X] ที่ M1 เหลือ 0.001M10 หากค่านี้ต่ำกว่า M2 start จึงแยกได้ แล้วเติม X ช้า กรอง และตรวจ filtrate ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน inequalities และ procedure",
+      "misconception": "เติม precipitant ส่วนเกินทันที วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "เขียน Ksp expressions คำนวณ [X]start ทั้งคู่ เลือกชนิด threshold ต่ำ คำนวณ [X] ที่ M1 เหลือ 0.001M10 หากค่านี้ต่ำกว่า M2 start จึงแยกได้ แล้วเติม X ช้า กรอง และตรวจ filtrate ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    },
+    {
+      "id": "ASE-060",
+      "unit_id": "advanced-solution-equilibria",
+      "topic": "สมดุลสารละลายขั้นสูง",
+      "blueprint_subtopic_id": "selective-precipitation",
+      "subtopic": "การตกตะกอนแบบเลือกและช่วงแยก",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์ผลของ complexing agent ต่อ selective precipitation",
+      "explanation": "ligand ลด free metal ไม่ใช่ total metal ทำให้ Qsp และ onset เปลี่ยนแตกต่างตาม Kf ของแต่ละโลหะ อาจเพิ่มหรือทำลาย selectivity ต้องใช้ side-reaction coefficients/conditional constants ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม free concentration กับ threshold",
+      "misconception": "ใช้ total concentration ใน Ksp วิธีซ่อมคือเขียนสมดุลย่อยและนิพจน์ค่าคงที่ก่อนแทนตัวเลขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ Ksp/Qsp/Kf, stoichiometric powers, logarithms, free-total distinction, approximations และคำนวณย้อนกลับด้วย audit-advanced-solution-equilibria-bank.mjs"
+      },
+      "answer": {
+        "value": "ligand ลด free metal ไม่ใช่ total metal ทำให้ Qsp และ onset เปลี่ยนแตกต่างตาม Kf ของแต่ละโลหะ อาจเพิ่มหรือทำลาย selectivity ต้องใช้ side-reaction coefficients/conditional constants ขั้นสุดท้ายต้องแทนค่ากลับในสมดุล ตรวจ mass/charge balance และระบุว่าเป็นความเข้มข้น free หรือ total",
+        "unit": ""
+      }
+    }
+  ]
+}

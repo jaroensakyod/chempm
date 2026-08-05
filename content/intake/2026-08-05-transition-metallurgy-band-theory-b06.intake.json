@@ -1,0 +1,740 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-transition-metallurgy-band-theory-b06",
+    "title": "โลหะแทรนซิชัน โลหะวิทยา และทฤษฎีแถบพลังงาน - Batch 06 ข้อ 101-120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint โลหะแทรนซิชัน โลหะวิทยา และทฤษฎีแถบพลังงาน 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางคำถาม และเฉลยสร้างใหม่สำหรับ CHEM P'M ทั้งหมด ใช้ขอบเขตเคมีมาตรฐานและบทเรียนภายในเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families; independent recomputation of all 40 numeric items; distributions, uniqueness, solution depth, misconceptions, topic mapping, and commercial-rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "TMB-101",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "alloys-corrosion",
+      "subtopic": "โลหะผสม การกัดกร่อน และ passivation",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "โลหะผสม การกัดกร่อน และ passivation — ตัวอย่างมีส่วนเป้าหมาย 18 g จากมวลรวม 80 g จงหาร้อยละโดยมวล",
+      "explanation": "วิธีทำ: ร้อยละ = (18/80)×100 จึงได้คำตอบ 22.5 % จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 22.5,
+        "unit": "%",
+        "tolerance": 0.1125
+      },
+      "verification": {
+        "kind": "percent",
+        "part": 18,
+        "total": 80
+      }
+    },
+    {
+      "id": "TMB-102",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "alloys-corrosion",
+      "subtopic": "โลหะผสม การกัดกร่อน และ passivation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "โลหะผสม การกัดกร่อน และ passivation — ตัวอย่างมีส่วนเป้าหมาย 21 g จากมวลรวม 85 g จงหาร้อยละโดยมวล",
+      "explanation": "วิธีทำ: ร้อยละ = (21/85)×100 จึงได้คำตอบ 24.7059 % จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 24.7059,
+        "unit": "%",
+        "tolerance": 0.1235295
+      },
+      "verification": {
+        "kind": "percent",
+        "part": 21,
+        "total": 85
+      }
+    },
+    {
+      "id": "TMB-103",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "alloys-corrosion",
+      "subtopic": "โลหะผสม การกัดกร่อน และ passivation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "โลหะผสม การกัดกร่อน และ passivation — ตัวอย่างมีส่วนเป้าหมาย 24 g จากมวลรวม 90 g จงหาร้อยละโดยมวล",
+      "explanation": "วิธีทำ: ร้อยละ = (24/90)×100 จึงได้คำตอบ 26.6667 % จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 26.6667,
+        "unit": "%",
+        "tolerance": 0.1333335
+      },
+      "verification": {
+        "kind": "percent",
+        "part": 24,
+        "total": 90
+      }
+    },
+    {
+      "id": "TMB-104",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "alloys-corrosion",
+      "subtopic": "โลหะผสม การกัดกร่อน และ passivation",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "โลหะผสม การกัดกร่อน และ passivation — ตัวอย่างมีส่วนเป้าหมาย 27 g จากมวลรวม 95 g จงหาร้อยละโดยมวล",
+      "explanation": "วิธีทำ: ร้อยละ = (27/95)×100 จึงได้คำตอบ 28.4211 % จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 28.4211,
+        "unit": "%",
+        "tolerance": 0.1421055
+      },
+      "verification": {
+        "kind": "percent",
+        "part": 27,
+        "total": 95
+      }
+    },
+    {
+      "id": "TMB-105",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "alloys-corrosion",
+      "subtopic": "โลหะผสม การกัดกร่อน และ passivation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “โลหะผสม การกัดกร่อน และ passivation” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์ ขั้นตรวจที่ต้องเขียนให้เห็นคือ แยก anode/cathode ระบุ electrolyte และคำนวณองค์ประกอบโลหะผสมจากมวลจริง พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์ ขั้นตรวจที่ต้องเขียนให้เห็นคือ แยก anode/cathode ระบุ electrolyte และคำนวณองค์ประกอบโลหะผสมจากมวลจริง พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TMB-106",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "alloys-corrosion",
+      "subtopic": "โลหะผสม การกัดกร่อน และ passivation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “โลหะผสม การกัดกร่อน และ passivation” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม วิธีซ่อมคือเริ่มจาก การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์ แล้วใช้ขั้น แยก anode/cathode ระบุ electrolyte และคำนวณองค์ประกอบโลหะผสมจากมวลจริง ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม วิธีซ่อมคือเริ่มจาก การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์ แล้วใช้ขั้น แยก anode/cathode ระบุ electrolyte และคำนวณองค์ประกอบโลหะผสมจากมวลจริง ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TMB-107",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "alloys-corrosion",
+      "subtopic": "โลหะผสม การกัดกร่อน และ passivation",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “โลหะผสม การกัดกร่อน และ passivation” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม แยก anode/cathode ระบุ electrolyte และคำนวณองค์ประกอบโลหะผสมจากมวลจริง แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม แยก anode/cathode ระบุ electrolyte และคำนวณองค์ประกอบโลหะผสมจากมวลจริง แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TMB-108",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "alloys-corrosion",
+      "subtopic": "โลหะผสม การกัดกร่อน และ passivation",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “โลหะผสม การกัดกร่อน และ passivation” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ โลหะผสม การกัดกร่อน และ passivation อย่างเจาะจง สาเหตุที่ต้องจับคือ เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม การซ่อมครั้งถัดไปคือเขียน การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์ จากความเข้าใจ แล้วทำ แยก anode/cathode ระบุ electrolyte และคำนวณองค์ประกอบโลหะผสมจากมวลจริง กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ โลหะผสม การกัดกร่อน และ passivation อย่างเจาะจง สาเหตุที่ต้องจับคือ เหมารวมว่าโลหะศักย์รีดักชันต่ำกว่าจะไม่กัดกร่อนเมื่อมีฟิล์ม การซ่อมครั้งถัดไปคือเขียน การกัดกร่อนเป็นเซลล์ไฟฟ้าเคมีเฉพาะที่ ส่วน passivation ลดอัตราด้วยฟิล์ม ไม่ได้แปลว่าปฏิกิริยาไม่เอื้อทางอุณหพลศาสตร์ จากความเข้าใจ แล้วทำ แยก anode/cathode ระบุ electrolyte และคำนวณองค์ประกอบโลหะผสมจากมวลจริง กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TMB-109",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "คำอธิบายใดเหมาะใช้ตรวจความเข้าใจ “แถบพลังงานและสารกึ่งตัวนำ” มากที่สุด",
+      "explanation": "ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "เมื่อเกิดไอออนของโลหะแทรนซิชันต้องดึงอิเล็กตรอนจาก ns ก่อน (n−1)d แล้วจึงนับ d electron",
+        "หาเลขออกซิเดชันจากผลรวมประจุของลิแกนด์และประจุรวม ไม่ใช้สีหรือสูตรจำเป็นหลัก",
+        "การแต่งแร่เพิ่มสัดส่วนแร่เป้าหมายแต่ไม่สร้างโลหะเพิ่ม ต้องติดตาม recovery และ grade แยกกัน",
+        "ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "TMB-110",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ก่อนวงคำตอบสุดท้ายของ “แถบพลังงานและสารกึ่งตัวนำ” ควรทำข้อใด",
+      "explanation": "ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ตั้งผลรวมเลขออกซิเดชันให้เท่าประจุรวม แล้วใช้ d count ตรวจย้อนกลับ",
+        "ทำสมดุลมวลของ feed, concentrate และ tailing พร้อมหน่วยเดียวกัน",
+        "ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ",
+        "เขียน configuration ของอะตอมเป็นกลางก่อน ตัด ns ตามประจุ และตรวจผลรวมอิเล็กตรอน"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "TMB-111",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "การลัดขั้นแบบใดอันตรายที่สุดใน “แถบพลังงานและสารกึ่งตัวนำ”",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์” จึงต้องย้อนใช้หลัก ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ใช้เปอร์เซ็นต์เกรดแทนเปอร์เซ็นต์การกู้คืนโดยไม่คูณมวลกระแส",
+        "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์",
+        "ดึงอิเล็กตรอน 3d ก่อน 4s เพียงเพราะ 3d เขียนอยู่ข้างหน้า",
+        "ให้ลิแกนด์เป็นกลางทุกชนิดหรือสับสนประจุของ oxo, halide และ aqua"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "TMB-112",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "วิธีใดให้หลักฐานตรวจสอบได้มากกว่าการจำคำตอบใน “แถบพลังงานและสารกึ่งตัวนำ”",
+      "explanation": "ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ",
+        "ทำสมดุลมวลของ feed, concentrate และ tailing พร้อมหน่วยเดียวกัน",
+        "ตั้งผลรวมเลขออกซิเดชันให้เท่าประจุรวม แล้วใช้ d count ตรวจย้อนกลับ",
+        "เขียน configuration ของอะตอมเป็นกลางก่อน ตัด ns ตามประจุ และตรวจผลรวมอิเล็กตรอน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "TMB-113",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "แถบพลังงานและสารกึ่งตัวนำ — วัสดุมีช่วงพลังงาน 1.2 eV จงหาความยาวคลื่นขอบโดยใช้ hc=1239.841984 eV·nm",
+      "explanation": "วิธีทำ: λ=hc/E = 1239.841984/1.2 จึงได้คำตอบ 1033.2 nm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 1033.2,
+        "unit": "nm",
+        "tolerance": 5.166
+      },
+      "verification": {
+        "kind": "gaplambda",
+        "eV": 1.2
+      }
+    },
+    {
+      "id": "TMB-114",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "แถบพลังงานและสารกึ่งตัวนำ — วัสดุมีช่วงพลังงาน 1.6 eV จงหาความยาวคลื่นขอบโดยใช้ hc=1239.841984 eV·nm",
+      "explanation": "วิธีทำ: λ=hc/E = 1239.841984/1.6 จึงได้คำตอบ 774.901 nm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 774.901,
+        "unit": "nm",
+        "tolerance": 3.8745049999999996
+      },
+      "verification": {
+        "kind": "gaplambda",
+        "eV": 1.6
+      }
+    },
+    {
+      "id": "TMB-115",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "แถบพลังงานและสารกึ่งตัวนำ — วัสดุมีช่วงพลังงาน 2 eV จงหาความยาวคลื่นขอบโดยใช้ hc=1239.841984 eV·nm",
+      "explanation": "วิธีทำ: λ=hc/E = 1239.841984/2 จึงได้คำตอบ 619.921 nm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 619.921,
+        "unit": "nm",
+        "tolerance": 3.0996050000000004
+      },
+      "verification": {
+        "kind": "gaplambda",
+        "eV": 2
+      }
+    },
+    {
+      "id": "TMB-116",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "แถบพลังงานและสารกึ่งตัวนำ — วัสดุมีช่วงพลังงาน 2.4000000000000004 eV จงหาความยาวคลื่นขอบโดยใช้ hc=1239.841984 eV·nm",
+      "explanation": "วิธีทำ: λ=hc/E = 1239.841984/2.4000000000000004 จึงได้คำตอบ 516.601 nm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 516.601,
+        "unit": "nm",
+        "tolerance": 2.583005
+      },
+      "verification": {
+        "kind": "gaplambda",
+        "eV": 2.4000000000000004
+      }
+    },
+    {
+      "id": "TMB-117",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “แถบพลังงานและสารกึ่งตัวนำ” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน ขั้นตรวจที่ต้องเขียนให้เห็นคือ ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน ขั้นตรวจที่ต้องเขียนให้เห็นคือ ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TMB-118",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “แถบพลังงานและสารกึ่งตัวนำ” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเริ่มจาก ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน แล้วใช้ขั้น ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเริ่มจาก ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน แล้วใช้ขั้น ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TMB-119",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “แถบพลังงานและสารกึ่งตัวนำ” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์",
+        "unit": ""
+      }
+    },
+    {
+      "id": "TMB-120",
+      "unit_id": "transition-metallurgy-band-theory",
+      "topic": "โลหะแทรนซิชัน",
+      "blueprint_subtopic_id": "band-theory",
+      "subtopic": "แถบพลังงานและสารกึ่งตัวนำ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “แถบพลังงานและสารกึ่งตัวนำ” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ แถบพลังงานและสารกึ่งตัวนำ อย่างเจาะจง สาเหตุที่ต้องจับคือ คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ การซ่อมครั้งถัดไปคือเขียน ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน จากความเข้าใจ แล้วทำ ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ แถบพลังงานและสารกึ่งตัวนำ อย่างเจาะจง สาเหตุที่ต้องจับคือ คิดว่า n-type มีประจุลบสุทธิหรือ metal ทุกชนิดต้องมี band gap เป็นศูนย์ การซ่อมครั้งถัดไปคือเขียน ตัวนำมีแถบไม่เต็มหรือแถบซ้อนกัน semiconductor มี band gap เล็ก และ insulator มี gap ใหญ่ภายใต้สภาวะเดียวกัน จากความเข้าใจ แล้วทำ ใช้ Eg คำนวณขอบการดูดกลืนและพิจารณาจำนวน carrier กับอุณหภูมิ กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    }
+  ]
+}

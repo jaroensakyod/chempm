@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "unit_id": "chemistry-toolkit-appendices",
+  "title": "Blueprint คลังโจทย์ภาคผนวกเครื่องมือสำหรับเคมี ม.ปลาย",
+  "target_questions": 120,
+  "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+  "subtopic_quotas": [
+    {
+      "id": "scientific-notation",
+      "label": "สัญกรณ์วิทยาศาสตร์และเลขยกกำลัง",
+      "target": 12
+    },
+    {
+      "id": "log-exp",
+      "label": "logarithm และ exponential",
+      "target": 12
+    },
+    {
+      "id": "algebra-graph",
+      "label": "พีชคณิต กราฟ และการตรวจราก",
+      "target": 12
+    },
+    {
+      "id": "dimensional-analysis",
+      "label": "หน่วยและ dimensional analysis",
+      "target": 12
+    },
+    {
+      "id": "pressure-energy",
+      "label": "ความดัน งาน และพลังงาน",
+      "target": 12
+    },
+    {
+      "id": "electric-wave",
+      "label": "ไฟฟ้า คลื่น และพลังงาน",
+      "target": 12
+    },
+    {
+      "id": "constants",
+      "label": "ค่าคงที่พื้นฐาน",
+      "target": 12
+    },
+    {
+      "id": "unit-conversions",
+      "label": "การแปลงหน่วยสำคัญ",
+      "target": 12
+    },
+    {
+      "id": "electron-orbitals",
+      "label": "การนับออร์บิทัลและอิเล็กตรอน",
+      "target": 12
+    },
+    {
+      "id": "calculator-check",
+      "label": "เครื่องคิดเลขวิทยาศาสตร์และการตรวจคำตอบ",
+      "target": 12
+    }
+  ],
+  "difficulty_quotas": [
+    {
+      "difficulty": 1,
+      "target": 10
+    },
+    {
+      "difficulty": 2,
+      "target": 20
+    },
+    {
+      "difficulty": 3,
+      "target": 30
+    },
+    {
+      "difficulty": 4,
+      "target": 40
+    },
+    {
+      "difficulty": 5,
+      "target": 20
+    }
+  ],
+  "response_type_quotas": [
+    {
+      "response_type": "multiple_choice",
+      "target": 40
+    },
+    {
+      "response_type": "numeric",
+      "target": 40
+    },
+    {
+      "response_type": "short_answer",
+      "target": 20
+    },
+    {
+      "response_type": "written_solution",
+      "target": 20
+    }
+  ],
+  "batch_plan": [
+    {
+      "batch": 1,
+      "range": "001-020",
+      "status": "created"
+    },
+    {
+      "batch": 2,
+      "range": "021-040",
+      "status": "created"
+    },
+    {
+      "batch": 3,
+      "range": "041-060",
+      "status": "created"
+    },
+    {
+      "batch": 4,
+      "range": "061-080",
+      "status": "created"
+    },
+    {
+      "batch": 5,
+      "range": "081-100",
+      "status": "created"
+    },
+    {
+      "batch": 6,
+      "range": "101-120",
+      "status": "created"
+    }
+  ]
+}

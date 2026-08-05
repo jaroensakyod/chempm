@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "unit_id": "crystallography-xray",
+  "title": "Blueprint คลังโจทย์ผลึกศาสตร์ Unit Cell และการเลี้ยวเบนรังสีเอกซ์",
+  "target_questions": 120,
+  "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+  "subtopic_quotas": [
+    {
+      "id": "lattice-basis",
+      "label": "lattice, basis และ unit cell",
+      "target": 12
+    },
+    {
+      "id": "atom-counting",
+      "label": "การนับอนุภาคที่มุม ขอบ หน้า และกลางเซลล์",
+      "target": 12
+    },
+    {
+      "id": "sc-bcc-fcc",
+      "label": "SC, BCC และ FCC",
+      "target": 12
+    },
+    {
+      "id": "radius-edge",
+      "label": "ความสัมพันธ์รัศมีกับความยาวขอบ",
+      "target": 12
+    },
+    {
+      "id": "coordination-holes",
+      "label": "coordination และช่องว่างใน close packing",
+      "target": 12
+    },
+    {
+      "id": "crystal-density",
+      "label": "ความหนาแน่นผลึก",
+      "target": 12
+    },
+    {
+      "id": "miller-indices",
+      "label": "Miller indices และระยะระหว่างระนาบ",
+      "target": 12
+    },
+    {
+      "id": "bragg-law",
+      "label": "กฎของ Bragg",
+      "target": 12
+    },
+    {
+      "id": "powder-indexing",
+      "label": "การ index powder pattern",
+      "target": 12
+    },
+    {
+      "id": "systematic-absence",
+      "label": "systematic absences และคุณภาพข้อมูล",
+      "target": 12
+    }
+  ],
+  "difficulty_quotas": [
+    {
+      "difficulty": 1,
+      "target": 10
+    },
+    {
+      "difficulty": 2,
+      "target": 20
+    },
+    {
+      "difficulty": 3,
+      "target": 30
+    },
+    {
+      "difficulty": 4,
+      "target": 40
+    },
+    {
+      "difficulty": 5,
+      "target": 20
+    }
+  ],
+  "response_type_quotas": [
+    {
+      "response_type": "multiple_choice",
+      "target": 40
+    },
+    {
+      "response_type": "numeric",
+      "target": 40
+    },
+    {
+      "response_type": "short_answer",
+      "target": 20
+    },
+    {
+      "response_type": "written_solution",
+      "target": 20
+    }
+  ],
+  "batch_plan": [
+    {
+      "batch": 1,
+      "range": "001-020",
+      "status": "created"
+    },
+    {
+      "batch": 2,
+      "range": "021-040",
+      "status": "created"
+    },
+    {
+      "batch": 3,
+      "range": "041-060",
+      "status": "created"
+    },
+    {
+      "batch": 4,
+      "range": "061-080",
+      "status": "created"
+    },
+    {
+      "batch": 5,
+      "range": "081-100",
+      "status": "created"
+    },
+    {
+      "batch": 6,
+      "range": "101-120",
+      "status": "created"
+    }
+  ]
+}

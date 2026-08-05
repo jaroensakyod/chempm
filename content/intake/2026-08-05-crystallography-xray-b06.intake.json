@@ -1,0 +1,760 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-crystallography-xray-b06",
+    "title": "ผลึกศาสตร์ Unit Cell และการเลี้ยวเบนรังสีเอกซ์ - Batch 06 ข้อ 101-120",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint ผลึกศาสตร์ Unit Cell และการเลี้ยวเบนรังสีเอกซ์ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางคำถาม และเฉลยสร้างใหม่สำหรับ CHEM P'M ทั้งหมด ใช้ขอบเขตเคมีมาตรฐานและบทเรียนภายในเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families; independent recomputation of all 40 numeric items; distributions, uniqueness, solution depth, misconceptions, topic mapping, and commercial-rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "XRD-101",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "การ index powder pattern — ระนาบ (110) มี d=180 pm ใน cubic crystal จงหา lattice parameter a",
+      "explanation": "วิธีทำ: a=d√(h²+k²+l²) = 180√(1²+1²+0²) จึงได้คำตอบ 254.558 pm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 254.558,
+        "unit": "pm",
+        "tolerance": 1.27279
+      },
+      "verification": {
+        "kind": "lattice_a",
+        "d": 180,
+        "h": 1,
+        "k": 1,
+        "l": 0
+      }
+    },
+    {
+      "id": "XRD-102",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "การ index powder pattern — ระนาบ (211) มี d=192 pm ใน cubic crystal จงหา lattice parameter a",
+      "explanation": "วิธีทำ: a=d√(h²+k²+l²) = 192√(2²+1²+1²) จึงได้คำตอบ 470.302 pm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 470.302,
+        "unit": "pm",
+        "tolerance": 2.35151
+      },
+      "verification": {
+        "kind": "lattice_a",
+        "d": 192,
+        "h": 2,
+        "k": 1,
+        "l": 1
+      }
+    },
+    {
+      "id": "XRD-103",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "การ index powder pattern — ระนาบ (110) มี d=204 pm ใน cubic crystal จงหา lattice parameter a",
+      "explanation": "วิธีทำ: a=d√(h²+k²+l²) = 204√(1²+1²+0²) จึงได้คำตอบ 288.5 pm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 288.5,
+        "unit": "pm",
+        "tolerance": 1.4425000000000001
+      },
+      "verification": {
+        "kind": "lattice_a",
+        "d": 204,
+        "h": 1,
+        "k": 1,
+        "l": 0
+      }
+    },
+    {
+      "id": "XRD-104",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "การ index powder pattern — ระนาบ (211) มี d=216 pm ใน cubic crystal จงหา lattice parameter a",
+      "explanation": "วิธีทำ: a=d√(h²+k²+l²) = 216√(2²+1²+1²) จึงได้คำตอบ 529.09 pm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 529.09,
+        "unit": "pm",
+        "tolerance": 2.6454500000000003
+      },
+      "verification": {
+        "kind": "lattice_a",
+        "d": 216,
+        "h": 2,
+        "k": 1,
+        "l": 1
+      }
+    },
+    {
+      "id": "XRD-105",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “การ index powder pattern” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak ขั้นตรวจที่ต้องเขียนให้เห็นคือ normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak ขั้นตรวจที่ต้องเขียนให้เห็นคือ normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-106",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “การ index powder pattern” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเริ่มจาก สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak แล้วใช้ขั้น normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเริ่มจาก สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak แล้วใช้ขั้น normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-107",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “การ index powder pattern” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า ระบุ lattice จาก peak สูงสุดเพียง peak เดียว\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า ระบุ lattice จาก peak สูงสุดเพียง peak เดียว",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-108",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “การ index powder pattern” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ การ index powder pattern อย่างเจาะจง สาเหตุที่ต้องจับคือ ระบุ lattice จาก peak สูงสุดเพียง peak เดียว การซ่อมครั้งถัดไปคือเขียน สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak จากความเข้าใจ แล้วทำ normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ การ index powder pattern อย่างเจาะจง สาเหตุที่ต้องจับคือ ระบุ lattice จาก peak สูงสุดเพียง peak เดียว การซ่อมครั้งถัดไปคือเขียน สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak จากความเข้าใจ แล้วทำ normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-109",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "คำอธิบายใดเหมาะใช้ตรวจความเข้าใจ “systematic absences และคุณภาพข้อมูล” มากที่สุด",
+      "explanation": "BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "lattice บอกสมมาตรการเลื่อน ส่วน basis คืออะตอมหรือกลุ่มอะตอมที่วางบน lattice point และ conventional cell ไม่จำเป็นต้องเป็น primitive cell",
+        "SC, BCC และ FCC มี Z เท่ากับ 1, 2 และ 4 และ coordination number เท่ากับ 6, 8 และ 12 ตามลำดับ",
+        "ความหนาแน่นผลึกคำนวณจาก ρ=ZM/(N_A a³) สำหรับ cubic cell โดย a ต้องแปลงเป็น cm ก่อนยกกำลังสาม",
+        "BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "XRD-110",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ก่อนวงคำตอบสุดท้ายของ “systematic absences และคุณภาพข้อมูล” ควรทำข้อใด",
+      "explanation": "ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ระบุชนิดโครงสร้างจากตำแหน่งอะตอมและตรวจด้วยทั้ง Z กับ coordination",
+        "ตรวจว่า Z และ molar mass อ้างถึงสิ่งเดียวกัน จากนั้นทำ unit conversion แยกบรรทัด",
+        "ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน",
+        "แยกจำนวน lattice point สุทธิออกจากจำนวนอะตอมใน basis ก่อนนับ Z"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "XRD-111",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "การลัดขั้นแบบใดอันตรายที่สุดใน “systematic absences และคุณภาพข้อมูล”",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ” จึงต้องย้อนใช้หลัก BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "แทน a หน่วย pm ลงใน a³ แล้วค่อยแปลงหน่วยภายหลัง",
+        "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ",
+        "สรุปว่า unit cell ทุกแบบมีหนึ่งอะตอมเพราะ primitive cell มีหนึ่ง lattice point",
+        "สับสนจำนวนอะตอมต่อ cell กับ coordination number"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "XRD-112",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "วิธีใดให้หลักฐานตรวจสอบได้มากกว่าการจำคำตอบใน “systematic absences และคุณภาพข้อมูล”",
+      "explanation": "ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน",
+        "ตรวจว่า Z และ molar mass อ้างถึงสิ่งเดียวกัน จากนั้นทำ unit conversion แยกบรรทัด",
+        "ระบุชนิดโครงสร้างจากตำแหน่งอะตอมและตรวจด้วยทั้ง Z กับ coordination",
+        "แยกจำนวน lattice point สุทธิออกจากจำนวนอะตอมใน basis ก่อนนับ Z"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "XRD-113",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "systematic absences และคุณภาพข้อมูล — โครงผลึก BCC พิจารณา reflection (110) จงตอบ 1 ถ้าอนุญาต หรือ 0 ถ้า forbidden ตาม centering rule",
+      "explanation": "วิธีทำ: BCC อนุญาตเมื่อ h+k+l=2 เป็นจำนวนคู่ จึงได้คำตอบ 1 (1=อนุญาต, 0=ไม่อนุญาต) จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 1,
+        "unit": "(1=อนุญาต, 0=ไม่อนุญาต)",
+        "tolerance": 0.005
+      },
+      "verification": {
+        "kind": "reflection",
+        "lattice": "BCC",
+        "h": 1,
+        "k": 1,
+        "l": 0
+      }
+    },
+    {
+      "id": "XRD-114",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "systematic absences และคุณภาพข้อมูล — โครงผลึก FCC พิจารณา reflection (211) จงตอบ 1 ถ้าอนุญาต หรือ 0 ถ้า forbidden ตาม centering rule",
+      "explanation": "วิธีทำ: FCC อนุญาตเมื่อ h,k,l เป็นคู่ทั้งหมดหรือคี่ทั้งหมด จึงได้คำตอบ 0 (1=อนุญาต, 0=ไม่อนุญาต) จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0,
+        "unit": "(1=อนุญาต, 0=ไม่อนุญาต)",
+        "tolerance": 1e-9
+      },
+      "verification": {
+        "kind": "reflection",
+        "lattice": "FCC",
+        "h": 2,
+        "k": 1,
+        "l": 1
+      }
+    },
+    {
+      "id": "XRD-115",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "systematic absences และคุณภาพข้อมูล — โครงผลึก BCC พิจารณา reflection (312) จงตอบ 1 ถ้าอนุญาต หรือ 0 ถ้า forbidden ตาม centering rule",
+      "explanation": "วิธีทำ: BCC อนุญาตเมื่อ h+k+l=6 เป็นจำนวนคู่ จึงได้คำตอบ 1 (1=อนุญาต, 0=ไม่อนุญาต) จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 1,
+        "unit": "(1=อนุญาต, 0=ไม่อนุญาต)",
+        "tolerance": 0.005
+      },
+      "verification": {
+        "kind": "reflection",
+        "lattice": "BCC",
+        "h": 3,
+        "k": 1,
+        "l": 2
+      }
+    },
+    {
+      "id": "XRD-116",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "systematic absences และคุณภาพข้อมูล — โครงผลึก FCC พิจารณา reflection (410) จงตอบ 1 ถ้าอนุญาต หรือ 0 ถ้า forbidden ตาม centering rule",
+      "explanation": "วิธีทำ: FCC อนุญาตเมื่อ h,k,l เป็นคู่ทั้งหมดหรือคี่ทั้งหมด จึงได้คำตอบ 0 (1=อนุญาต, 0=ไม่อนุญาต) จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 0,
+        "unit": "(1=อนุญาต, 0=ไม่อนุญาต)",
+        "tolerance": 1e-9
+      },
+      "verification": {
+        "kind": "reflection",
+        "lattice": "FCC",
+        "h": 4,
+        "k": 1,
+        "l": 0
+      }
+    },
+    {
+      "id": "XRD-117",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “systematic absences และคุณภาพข้อมูล” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ ขั้นตรวจที่ต้องเขียนให้เห็นคือ ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ ขั้นตรวจที่ต้องเขียนให้เห็นคือ ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-118",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “systematic absences และคุณภาพข้อมูล” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเริ่มจาก BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ แล้วใช้ขั้น ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเริ่มจาก BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ แล้วใช้ขั้น ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-119",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “systematic absences และคุณภาพข้อมูล” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-120",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "systematic-absence",
+      "subtopic": "systematic absences และคุณภาพข้อมูล",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “systematic absences และคุณภาพข้อมูล” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ systematic absences และคุณภาพข้อมูล อย่างเจาะจง สาเหตุที่ต้องจับคือ ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ การซ่อมครั้งถัดไปคือเขียน BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ จากความเข้าใจ แล้วทำ ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ systematic absences และคุณภาพข้อมูล อย่างเจาะจง สาเหตุที่ต้องจับคือ ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ การซ่อมครั้งถัดไปคือเขียน BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ จากความเข้าใจ แล้วทำ ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    }
+  ]
+}

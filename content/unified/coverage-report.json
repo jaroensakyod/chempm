@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-08-04T10:29:09.863Z",
+  "generated_at": "2026-08-05T07:36:34.732Z",
   "scoring": {
     "lesson": 35,
     "question_volume": 40,
@@ -37,16 +37,16 @@
   "summary": {
     "total_units": 32,
     "units_with_lessons": 32,
-    "units_with_questions": 22,
-    "strong_units": 22,
+    "units_with_questions": 32,
+    "strong_units": 32,
     "foundation_units": 0,
-    "partial_units": 10,
+    "partial_units": 0,
     "missing_units": 0,
     "total_original_questions": 533,
-    "intake_questions": 2089,
-    "intake_approved_questions": 2089,
+    "intake_questions": 3289,
+    "intake_approved_questions": 3289,
     "intake_pending_questions": 0,
-    "pipeline_questions": 2622,
+    "pipeline_questions": 3822,
     "target_questions": 3600,
     "mapped_questions": 533,
     "unmapped_questions": 0
@@ -56,40 +56,40 @@
       "id": "core",
       "label": "เคมีพื้นฐาน ม.ปลาย",
       "unit_count": 21,
-      "average_readiness": 85,
-      "strong_units": 16,
+      "average_readiness": 100,
+      "strong_units": 21,
       "missing_units": []
     },
     {
       "id": "alevel",
       "label": "A-Level เคมี",
       "unit_count": 25,
-      "average_readiness": 74,
-      "strong_units": 15,
+      "average_readiness": 100,
+      "strong_units": 25,
       "missing_units": []
     },
     {
       "id": "nine_subject_chem",
       "label": "เคมี 9 วิชาสามัญ",
       "unit_count": 25,
-      "average_readiness": 77,
-      "strong_units": 16,
+      "average_readiness": 100,
+      "strong_units": 25,
       "missing_units": []
     },
     {
       "id": "posn_selection",
       "label": "สอบคัดเลือก สอวน.",
       "unit_count": 20,
-      "average_readiness": 68,
-      "strong_units": 10,
+      "average_readiness": 100,
+      "strong_units": 20,
       "missing_units": []
     },
     {
       "id": "posn_camp",
       "label": "สอวน. ค่ายและโอลิมปิก",
       "unit_count": 27,
-      "average_readiness": 78,
-      "strong_units": 18,
+      "average_readiness": 100,
+      "strong_units": 27,
       "missing_units": []
     }
   ],
@@ -585,10 +585,10 @@
       "pipeline_lesson_present": true,
       "pipeline_lesson_sections": 14,
       "question_count": 0,
-      "intake_question_count": 0,
-      "intake_approved_question_count": 0,
+      "intake_question_count": 120,
+      "intake_approved_question_count": 120,
       "intake_pending_question_count": 0,
-      "pipeline_question_count": 0,
+      "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
         "id": "not_started",
@@ -597,37 +597,45 @@
         "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
       },
       "pipeline_milestone": {
-        "id": "not_started",
-        "minimum_questions": 0,
-        "label": "ยังไม่ถึงชุดเริ่มต้น",
-        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       },
       "subtopic_count": 0,
-      "intake_subtopic_count": 0,
+      "intake_subtopic_count": 10,
       "intake_pending_subtopic_count": 0,
-      "pipeline_subtopic_count": 0,
+      "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
-      "intake_difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intake_pending_difficulty_levels": [],
-      "pipeline_difficulty_levels": [],
-      "intake_numeric_count": 0,
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 40,
       "verified_readiness_score": 0,
       "verified_status": "missing",
-      "readiness_score": 35,
-      "status": "partial",
-      "gaps": [
-        "โจทย์อีก 20 ข้อ เพื่อถึง “เริ่มต้น”",
-        "หัวข้อย่อยอีกอย่างน้อย 6 แนว",
-        "ระดับความยากอีก 4 ระดับ"
-      ],
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
       "content_stage": "owner_chemistry_approved",
       "product_readiness": {
-        "daily_free": false,
-        "summary_sheet": false,
-        "low_ticket": false,
-        "topic_workbook": false,
-        "mock_exam": false,
-        "full_course": false
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
       }
     },
     {
@@ -804,10 +812,10 @@
       "pipeline_lesson_present": true,
       "pipeline_lesson_sections": 14,
       "question_count": 0,
-      "intake_question_count": 0,
-      "intake_approved_question_count": 0,
+      "intake_question_count": 120,
+      "intake_approved_question_count": 120,
       "intake_pending_question_count": 0,
-      "pipeline_question_count": 0,
+      "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
         "id": "not_started",
@@ -816,37 +824,45 @@
         "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
       },
       "pipeline_milestone": {
-        "id": "not_started",
-        "minimum_questions": 0,
-        "label": "ยังไม่ถึงชุดเริ่มต้น",
-        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       },
       "subtopic_count": 0,
-      "intake_subtopic_count": 0,
+      "intake_subtopic_count": 10,
       "intake_pending_subtopic_count": 0,
-      "pipeline_subtopic_count": 0,
+      "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
-      "intake_difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intake_pending_difficulty_levels": [],
-      "pipeline_difficulty_levels": [],
-      "intake_numeric_count": 0,
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 40,
       "verified_readiness_score": 0,
       "verified_status": "missing",
-      "readiness_score": 35,
-      "status": "partial",
-      "gaps": [
-        "โจทย์อีก 20 ข้อ เพื่อถึง “เริ่มต้น”",
-        "หัวข้อย่อยอีกอย่างน้อย 6 แนว",
-        "ระดับความยากอีก 4 ระดับ"
-      ],
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
       "content_stage": "owner_chemistry_approved",
       "product_readiness": {
-        "daily_free": false,
-        "summary_sheet": false,
-        "low_ticket": false,
-        "topic_workbook": false,
-        "mock_exam": false,
-        "full_course": false
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
       }
     },
     {
@@ -959,10 +975,10 @@
       "pipeline_lesson_present": true,
       "pipeline_lesson_sections": 14,
       "question_count": 0,
-      "intake_question_count": 0,
-      "intake_approved_question_count": 0,
+      "intake_question_count": 120,
+      "intake_approved_question_count": 120,
       "intake_pending_question_count": 0,
-      "pipeline_question_count": 0,
+      "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
         "id": "not_started",
@@ -971,37 +987,45 @@
         "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
       },
       "pipeline_milestone": {
-        "id": "not_started",
-        "minimum_questions": 0,
-        "label": "ยังไม่ถึงชุดเริ่มต้น",
-        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       },
       "subtopic_count": 0,
-      "intake_subtopic_count": 0,
+      "intake_subtopic_count": 10,
       "intake_pending_subtopic_count": 0,
-      "pipeline_subtopic_count": 0,
+      "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
-      "intake_difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intake_pending_difficulty_levels": [],
-      "pipeline_difficulty_levels": [],
-      "intake_numeric_count": 0,
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 40,
       "verified_readiness_score": 0,
       "verified_status": "missing",
-      "readiness_score": 35,
-      "status": "partial",
-      "gaps": [
-        "โจทย์อีก 20 ข้อ เพื่อถึง “เริ่มต้น”",
-        "หัวข้อย่อยอีกอย่างน้อย 6 แนว",
-        "ระดับความยากอีก 4 ระดับ"
-      ],
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
       "content_stage": "owner_chemistry_approved",
       "product_readiness": {
-        "daily_free": false,
-        "summary_sheet": false,
-        "low_ticket": false,
-        "topic_workbook": false,
-        "mock_exam": false,
-        "full_course": false
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
       }
     },
     {
@@ -1033,10 +1057,10 @@
       "pipeline_lesson_present": true,
       "pipeline_lesson_sections": 16,
       "question_count": 0,
-      "intake_question_count": 0,
-      "intake_approved_question_count": 0,
+      "intake_question_count": 120,
+      "intake_approved_question_count": 120,
       "intake_pending_question_count": 0,
-      "pipeline_question_count": 0,
+      "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
         "id": "not_started",
@@ -1045,37 +1069,45 @@
         "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
       },
       "pipeline_milestone": {
-        "id": "not_started",
-        "minimum_questions": 0,
-        "label": "ยังไม่ถึงชุดเริ่มต้น",
-        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       },
       "subtopic_count": 0,
-      "intake_subtopic_count": 0,
+      "intake_subtopic_count": 10,
       "intake_pending_subtopic_count": 0,
-      "pipeline_subtopic_count": 0,
+      "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
-      "intake_difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intake_pending_difficulty_levels": [],
-      "pipeline_difficulty_levels": [],
-      "intake_numeric_count": 0,
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 40,
       "verified_readiness_score": 0,
       "verified_status": "missing",
-      "readiness_score": 35,
-      "status": "partial",
-      "gaps": [
-        "โจทย์อีก 20 ข้อ เพื่อถึง “เริ่มต้น”",
-        "หัวข้อย่อยอีกอย่างน้อย 6 แนว",
-        "ระดับความยากอีก 4 ระดับ"
-      ],
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
       "content_stage": "owner_chemistry_approved",
       "product_readiness": {
-        "daily_free": false,
-        "summary_sheet": false,
-        "low_ticket": false,
-        "topic_workbook": false,
-        "mock_exam": false,
-        "full_course": false
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
       }
     },
     {
@@ -1275,10 +1307,10 @@
       "pipeline_lesson_present": true,
       "pipeline_lesson_sections": 16,
       "question_count": 0,
-      "intake_question_count": 0,
-      "intake_approved_question_count": 0,
+      "intake_question_count": 120,
+      "intake_approved_question_count": 120,
       "intake_pending_question_count": 0,
-      "pipeline_question_count": 0,
+      "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
         "id": "not_started",
@@ -1287,37 +1319,45 @@
         "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
       },
       "pipeline_milestone": {
-        "id": "not_started",
-        "minimum_questions": 0,
-        "label": "ยังไม่ถึงชุดเริ่มต้น",
-        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       },
       "subtopic_count": 0,
-      "intake_subtopic_count": 0,
+      "intake_subtopic_count": 10,
       "intake_pending_subtopic_count": 0,
-      "pipeline_subtopic_count": 0,
+      "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
-      "intake_difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intake_pending_difficulty_levels": [],
-      "pipeline_difficulty_levels": [],
-      "intake_numeric_count": 0,
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 40,
       "verified_readiness_score": 0,
       "verified_status": "missing",
-      "readiness_score": 35,
-      "status": "partial",
-      "gaps": [
-        "โจทย์อีก 20 ข้อ เพื่อถึง “เริ่มต้น”",
-        "หัวข้อย่อยอีกอย่างน้อย 6 แนว",
-        "ระดับความยากอีก 4 ระดับ"
-      ],
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
       "content_stage": "owner_chemistry_approved",
       "product_readiness": {
-        "daily_free": false,
-        "summary_sheet": false,
-        "low_ticket": false,
-        "topic_workbook": false,
-        "mock_exam": false,
-        "full_course": false
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
       }
     },
     {
@@ -1732,10 +1772,10 @@
       "pipeline_lesson_present": true,
       "pipeline_lesson_sections": 16,
       "question_count": 0,
-      "intake_question_count": 0,
-      "intake_approved_question_count": 0,
+      "intake_question_count": 120,
+      "intake_approved_question_count": 120,
       "intake_pending_question_count": 0,
-      "pipeline_question_count": 0,
+      "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
         "id": "not_started",
@@ -1744,37 +1784,45 @@
         "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
       },
       "pipeline_milestone": {
-        "id": "not_started",
-        "minimum_questions": 0,
-        "label": "ยังไม่ถึงชุดเริ่มต้น",
-        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       },
       "subtopic_count": 0,
-      "intake_subtopic_count": 0,
+      "intake_subtopic_count": 10,
       "intake_pending_subtopic_count": 0,
-      "pipeline_subtopic_count": 0,
+      "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
-      "intake_difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intake_pending_difficulty_levels": [],
-      "pipeline_difficulty_levels": [],
-      "intake_numeric_count": 0,
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 40,
       "verified_readiness_score": 0,
       "verified_status": "missing",
-      "readiness_score": 35,
-      "status": "partial",
-      "gaps": [
-        "โจทย์อีก 20 ข้อ เพื่อถึง “เริ่มต้น”",
-        "หัวข้อย่อยอีกอย่างน้อย 6 แนว",
-        "ระดับความยากอีก 4 ระดับ"
-      ],
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
       "content_stage": "owner_chemistry_approved",
       "product_readiness": {
-        "daily_free": false,
-        "summary_sheet": false,
-        "low_ticket": false,
-        "topic_workbook": false,
-        "mock_exam": false,
-        "full_course": false
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
       }
     },
     {
@@ -1804,10 +1852,10 @@
       "pipeline_lesson_present": true,
       "pipeline_lesson_sections": 16,
       "question_count": 0,
-      "intake_question_count": 0,
-      "intake_approved_question_count": 0,
+      "intake_question_count": 120,
+      "intake_approved_question_count": 120,
       "intake_pending_question_count": 0,
-      "pipeline_question_count": 0,
+      "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
         "id": "not_started",
@@ -1816,37 +1864,45 @@
         "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
       },
       "pipeline_milestone": {
-        "id": "not_started",
-        "minimum_questions": 0,
-        "label": "ยังไม่ถึงชุดเริ่มต้น",
-        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       },
       "subtopic_count": 0,
-      "intake_subtopic_count": 0,
+      "intake_subtopic_count": 10,
       "intake_pending_subtopic_count": 0,
-      "pipeline_subtopic_count": 0,
+      "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
-      "intake_difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intake_pending_difficulty_levels": [],
-      "pipeline_difficulty_levels": [],
-      "intake_numeric_count": 0,
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 40,
       "verified_readiness_score": 0,
       "verified_status": "missing",
-      "readiness_score": 35,
-      "status": "partial",
-      "gaps": [
-        "โจทย์อีก 20 ข้อ เพื่อถึง “เริ่มต้น”",
-        "หัวข้อย่อยอีกอย่างน้อย 6 แนว",
-        "ระดับความยากอีก 4 ระดับ"
-      ],
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
       "content_stage": "owner_chemistry_approved",
       "product_readiness": {
-        "daily_free": false,
-        "summary_sheet": false,
-        "low_ticket": false,
-        "topic_workbook": false,
-        "mock_exam": false,
-        "full_course": false
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
       }
     },
     {
@@ -1870,10 +1926,10 @@
       "pipeline_lesson_present": true,
       "pipeline_lesson_sections": 14,
       "question_count": 0,
-      "intake_question_count": 0,
-      "intake_approved_question_count": 0,
+      "intake_question_count": 120,
+      "intake_approved_question_count": 120,
       "intake_pending_question_count": 0,
-      "pipeline_question_count": 0,
+      "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
         "id": "not_started",
@@ -1882,37 +1938,45 @@
         "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
       },
       "pipeline_milestone": {
-        "id": "not_started",
-        "minimum_questions": 0,
-        "label": "ยังไม่ถึงชุดเริ่มต้น",
-        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       },
       "subtopic_count": 0,
-      "intake_subtopic_count": 0,
+      "intake_subtopic_count": 10,
       "intake_pending_subtopic_count": 0,
-      "pipeline_subtopic_count": 0,
+      "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
-      "intake_difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intake_pending_difficulty_levels": [],
-      "pipeline_difficulty_levels": [],
-      "intake_numeric_count": 0,
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 40,
       "verified_readiness_score": 0,
       "verified_status": "missing",
-      "readiness_score": 35,
-      "status": "partial",
-      "gaps": [
-        "โจทย์อีก 20 ข้อ เพื่อถึง “เริ่มต้น”",
-        "หัวข้อย่อยอีกอย่างน้อย 6 แนว",
-        "ระดับความยากอีก 4 ระดับ"
-      ],
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
       "content_stage": "owner_chemistry_approved",
       "product_readiness": {
-        "daily_free": false,
-        "summary_sheet": false,
-        "low_ticket": false,
-        "topic_workbook": false,
-        "mock_exam": false,
-        "full_course": false
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
       }
     },
     {
@@ -2169,10 +2233,10 @@
       "pipeline_lesson_present": true,
       "pipeline_lesson_sections": 16,
       "question_count": 0,
-      "intake_question_count": 0,
-      "intake_approved_question_count": 0,
+      "intake_question_count": 120,
+      "intake_approved_question_count": 120,
       "intake_pending_question_count": 0,
-      "pipeline_question_count": 0,
+      "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
         "id": "not_started",
@@ -2181,37 +2245,45 @@
         "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
       },
       "pipeline_milestone": {
-        "id": "not_started",
-        "minimum_questions": 0,
-        "label": "ยังไม่ถึงชุดเริ่มต้น",
-        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       },
       "subtopic_count": 0,
-      "intake_subtopic_count": 0,
+      "intake_subtopic_count": 10,
       "intake_pending_subtopic_count": 0,
-      "pipeline_subtopic_count": 0,
+      "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
-      "intake_difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intake_pending_difficulty_levels": [],
-      "pipeline_difficulty_levels": [],
-      "intake_numeric_count": 0,
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 40,
       "verified_readiness_score": 0,
       "verified_status": "missing",
-      "readiness_score": 35,
-      "status": "partial",
-      "gaps": [
-        "โจทย์อีก 20 ข้อ เพื่อถึง “เริ่มต้น”",
-        "หัวข้อย่อยอีกอย่างน้อย 6 แนว",
-        "ระดับความยากอีก 4 ระดับ"
-      ],
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
       "content_stage": "owner_chemistry_approved",
       "product_readiness": {
-        "daily_free": false,
-        "summary_sheet": false,
-        "low_ticket": false,
-        "topic_workbook": false,
-        "mock_exam": false,
-        "full_course": false
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
       }
     },
     {
@@ -2240,10 +2312,10 @@
       "pipeline_lesson_present": true,
       "pipeline_lesson_sections": 16,
       "question_count": 0,
-      "intake_question_count": 0,
-      "intake_approved_question_count": 0,
+      "intake_question_count": 120,
+      "intake_approved_question_count": 120,
       "intake_pending_question_count": 0,
-      "pipeline_question_count": 0,
+      "pipeline_question_count": 120,
       "target_question_count": 120,
       "milestone": {
         "id": "not_started",
@@ -2252,37 +2324,45 @@
         "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
       },
       "pipeline_milestone": {
-        "id": "not_started",
-        "minimum_questions": 0,
-        "label": "ยังไม่ถึงชุดเริ่มต้น",
-        "meaning": "ยังมีโจทย์ไม่พอสำหรับตรวจแนวและคุณภาพ"
+        "id": "comprehensive",
+        "minimum_questions": 120,
+        "label": "ครอบคลุม",
+        "meaning": "ครบแกนหลัก บันไดระดับ และรูปแบบคำตอบ"
       },
       "subtopic_count": 0,
-      "intake_subtopic_count": 0,
+      "intake_subtopic_count": 10,
       "intake_pending_subtopic_count": 0,
-      "pipeline_subtopic_count": 0,
+      "pipeline_subtopic_count": 10,
       "difficulty_levels": [],
-      "intake_difficulty_levels": [],
+      "intake_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intake_pending_difficulty_levels": [],
-      "pipeline_difficulty_levels": [],
-      "intake_numeric_count": 0,
+      "pipeline_difficulty_levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "intake_numeric_count": 40,
       "verified_readiness_score": 0,
       "verified_status": "missing",
-      "readiness_score": 35,
-      "status": "partial",
-      "gaps": [
-        "โจทย์อีก 20 ข้อ เพื่อถึง “เริ่มต้น”",
-        "หัวข้อย่อยอีกอย่างน้อย 6 แนว",
-        "ระดับความยากอีก 4 ระดับ"
-      ],
+      "readiness_score": 100,
+      "status": "strong",
+      "gaps": [],
       "content_stage": "owner_chemistry_approved",
       "product_readiness": {
-        "daily_free": false,
-        "summary_sheet": false,
-        "low_ticket": false,
-        "topic_workbook": false,
-        "mock_exam": false,
-        "full_course": false
+        "daily_free": true,
+        "summary_sheet": true,
+        "low_ticket": true,
+        "topic_workbook": true,
+        "mock_exam": true,
+        "full_course": true
       }
     },
     {

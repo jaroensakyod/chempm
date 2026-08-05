@@ -1,0 +1,765 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-main-group-chemistry-b01",
+    "title": "Main Group Chemistry - Batch 01 ข้อ 001-020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint Main Group Chemistry 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก สมการ และเฉลยสร้างใหม่สำหรับ CHEM P'M ใช้หลักเคมีธาตุหมู่หลักมาตรฐานเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families + independent recomputation of all 40 numeric questions + oxidation-state, stoichiometry, trend, condition, uniqueness, solution-depth, and rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "MGR-001",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "Main Group ประกอบด้วย block ใด",
+      "explanation": "ธาตุหมู่หลักอยู่ใน s/p blocks พฤติกรรมสัมพันธ์กับ ns และ np valence electrons ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "รวม transition metals เป็น Main Group วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "s และ p block",
+        "d block เท่านั้น",
+        "f block เท่านั้น",
+        "d และ f block"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "MGR-002",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "แนวโน้มใดมักเพิ่มลงหมู่",
+      "explanation": "มี shell เพิ่มทำให้รัศมีใหญ่ขึ้น แม้ shielding/effective nuclear charge ทำให้รายละเอียดต้องพิจารณา ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "จำทิศแนวโน้มคาบกับหมู่สลับกัน วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "ionization energy",
+        "atomic radius",
+        "electronegativity เสมอ",
+        "bond multiplicity"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "MGR-003",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "inert pair effect ทำให้สถานะใดเสถียรมากขึ้นลง p block",
+      "explanation": "คู่ ns² มีส่วนร่วมในพันธะน้อยลงสำหรับธาตุหนัก ทำให้ oxidation state ต่ำกว่า เช่น +1 หมู่13 หรือ +2 หมู่14 เสถียรขึ้น ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "เลือก oxidation state สูงสุดเสมอ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "สถานะสูงสุด",
+        "ประจุลบทุกชนิด",
+        "สถานะออกซิเดชันต่ำกว่าที่เหลือคู่ ns²",
+        "ศูนย์เท่านั้น"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "MGR-004",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "การทำนายผลิตภัณฑ์ที่ดีต้องระบุอะไร",
+      "explanation": "Main Group หลายระบบให้ผลิตภัณฑ์ต่างกันตาม O₂, temperature, solvent และ excess reagent จึงต้องระบุ conditions ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "จำผลิตภัณฑ์เดียวโดยไม่ดูสภาวะ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "ชื่อผู้ทดลอง",
+        "สีตารางธาตุ",
+        "ปีค้นพบ",
+        "สภาวะ อุณหภูมิ ตัวทำละลาย และสารส่วนเกิน"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "MGR-005",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ธาตุ Main Group มี configuration เวเลนซ์ ns¹ โดยจำนวนอิเล็กตรอนใน subshell เป็น [1] จงหาจำนวนอิเล็กตรอนเวเลนซ์",
+      "explanation": "รวมอิเล็กตรอนใน ns และ np ได้ 1=1 ตัว สอดคล้องกับ หมู่ 1 และใช้เป็นจุดเริ่มทำนายเลขออกซิเดชันและชนิดพันธะ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "นับเลขชั้นพลังงาน n เป็นจำนวนอิเล็กตรอน หรือรวม core electrons เข้ามาด้วย วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 1,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "MGR-006",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "ธาตุ Main Group มี configuration เวเลนซ์ ns² โดยจำนวนอิเล็กตรอนใน subshell เป็น [2] จงหาจำนวนอิเล็กตรอนเวเลนซ์",
+      "explanation": "รวมอิเล็กตรอนใน ns และ np ได้ 2=2 ตัว สอดคล้องกับ หมู่ 2 และใช้เป็นจุดเริ่มทำนายเลขออกซิเดชันและชนิดพันธะ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "นับเลขชั้นพลังงาน n เป็นจำนวนอิเล็กตรอน หรือรวม core electrons เข้ามาด้วย วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 2,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "MGR-007",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "ธาตุ Main Group มี configuration เวเลนซ์ ns²np³ โดยจำนวนอิเล็กตรอนใน subshell เป็น [2, 3] จงหาจำนวนอิเล็กตรอนเวเลนซ์",
+      "explanation": "รวมอิเล็กตรอนใน ns และ np ได้ 2+3=5 ตัว สอดคล้องกับ หมู่ 15 และใช้เป็นจุดเริ่มทำนายเลขออกซิเดชันและชนิดพันธะ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "นับเลขชั้นพลังงาน n เป็นจำนวนอิเล็กตรอน หรือรวม core electrons เข้ามาด้วย วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 5,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "MGR-008",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "ธาตุ Main Group มี configuration เวเลนซ์ ns²np⁵ โดยจำนวนอิเล็กตรอนใน subshell เป็น [2, 5] จงหาจำนวนอิเล็กตรอนเวเลนซ์",
+      "explanation": "รวมอิเล็กตรอนใน ns และ np ได้ 2+5=7 ตัว สอดคล้องกับ หมู่ 17 และใช้เป็นจุดเริ่มทำนายเลขออกซิเดชันและชนิดพันธะ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "นับเลขชั้นพลังงาน n เป็นจำนวนอิเล็กตรอน หรือรวม core electrons เข้ามาด้วย วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 7,
+        "unit": "อิเล็กตรอน",
+        "tolerance": 0
+      },
+      "verification": {
+        "kind": "sum",
+        "values": [
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "id": "MGR-009",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "เชื่อม valence configuration กับเลขออกซิเดชัน",
+      "explanation": "จำนวน ns/np electrons ชี้จำนวนที่สูญเสีย รับ หรือแชร์ได้ แต่ oxidation states จริงขึ้นกับ EN, bond energy และ inert pair effect จึงใช้เป็นจุดเริ่มไม่ใช่คำตอบตายตัว ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องกล่าวข้อจำกัด",
+      "misconception": "ใช้ group number เป็น oxidation state เดียว วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "จำนวน ns/np electrons ชี้จำนวนที่สูญเสีย รับ หรือแชร์ได้ แต่ oxidation states จริงขึ้นกับ EN, bond energy และ inert pair effect จึงใช้เป็นจุดเริ่มไม่ใช่คำตอบตายตัว ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-010",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "เขียน workflow ทำนาย Main Group reaction",
+      "explanation": "ระบุหมู่/valence states ระบุ conditions ทำนาย product family ตรวจ acid-base/redox ดุล atoms/charge และเช็กกับ periodic trend ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องมี conditions และ balancing",
+      "misconception": "เลือกสมการจากความจำทันที วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "ระบุหมู่/valence states ระบุ conditions ทำนาย product family ตรวจ acid-base/redox ดุล atoms/charge และเช็กกับ periodic trend ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-011",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "วิเคราะห์แนวโน้ม oxidation states ของหมู่ 13 และ 14",
+      "explanation": "หมู่13 มี +3 แต่ +1 เสถียรขึ้นลงหมู่; หมู่14 มี +4 แต่ +2 เสถียรขึ้นลงหมู่ จาก inert pair effect ของ ns² และพลังงานพันธะ/โครงผลึก ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน states trend cause",
+      "misconception": "กล่าวเพียงอะตอมใหญ่จึงเสถียร วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "หมู่13 มี +3 แต่ +1 เสถียรขึ้นลงหมู่; หมู่14 มี +4 แต่ +2 เสถียรขึ้นลงหมู่ จาก inert pair effect ของ ns² และพลังงานพันธะ/โครงผลึก ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-012",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "main-group-valence-map",
+      "subtopic": "แผนที่ Main Group อิเล็กตรอนเวเลนซ์ และแนวโน้มคาบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบตารางแนวโน้มที่ไม่กลายเป็นรายการท่องจำ",
+      "explanation": "ใช้คอลัมน์ valence config, common states, atomic size/IE, bond types, oxide acid-base, hydride trend, conditional products และหลักฐานตัวอย่าง พร้อมลูกศรและข้อยกเว้น ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง\n\nเกณฑ์ตรวจคำตอบ: ต้องเชื่อม cause→trend→example",
+      "misconception": "ทำตารางชื่อผลิตภัณฑ์ไม่มีเหตุผล วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": "ใช้คอลัมน์ valence config, common states, atomic size/IE, bond types, oxide acid-base, hydride trend, conditional products และหลักฐานตัวอย่าง พร้อมลูกศรและข้อยกเว้น ขั้นสุดท้ายต้องระบุสภาวะ ตรวจเลขออกซิเดชัน ดุลอะตอมและประจุ และเทียบแนวโน้มคาบอีกครั้ง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "MGR-013",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ความว่องไวของหมู่ 1 กับน้ำเปลี่ยนอย่างไรลงหมู่",
+      "explanation": "ionization energy ลดและ electron loss ง่ายขึ้น ทำให้ reactivity โดยทั่วไปเพิ่มลงหมู่ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ดู melting point อย่างเดียว วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "เพิ่มขึ้น",
+        "ลดลง",
+        "คงที่",
+        "สุ่ม"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "MGR-014",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ผลิตภัณฑ์เด่นของ Li กับ O₂ คืออะไร",
+      "explanation": "Li⁺ เล็กช่วยเสถียร oxide O²⁻ จึง Li₂O เด่น ขณะที่ cation ใหญ่เสถียร peroxide/superoxide มากขึ้น ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "เขียน superoxide เหมือน K วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "LiO₂",
+        "Li₂O",
+        "Li₂O₂ เท่านั้น",
+        "LiOH"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "MGR-015",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "Na กับ O₂ มากพอมีแนวโน้มให้ชนิดใด",
+      "explanation": "Na⁺ ขนาดกลางเสถียร peroxide Na₂O₂ เด่นภายใต้เงื่อนไขทั่วไปที่เหมาะ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "จำ oxide เหมือนกันทั้งหมู่ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "Na₂O เท่านั้น",
+        "NaO₂ เท่านั้น",
+        "Na₂O₂",
+        "NaOH"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "MGR-016",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "hydride ion ทำปฏิกิริยากับน้ำให้ผลิตภัณฑ์ใด",
+      "explanation": "H⁻ เป็นเบสแรงรับโปรตอนจากน้ำ ให้ H₂ และ OH⁻ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "คิดว่า hydride เสถียรในน้ำ วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "choices": [
+        "O₂",
+        "H₂O₂",
+        "H⁺",
+        "H₂+OH⁻"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "MGR-017",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ตามสมการ 2Li+2H₂O→2LiOH+H₂ มีโลหะ 0.1 mol และสารอื่นส่วนเกิน จงหา mol H₂ ที่ใช้หรือเกิดตามสัมประสิทธิ์",
+      "explanation": "ใช้อัตราส่วน H₂/metal=1/2 จึง n(H₂)=0.1(1/2)=0.05 mol ต้องแยกกรณี H₂ เป็นสารตั้งต้นหรือผลิตภัณฑ์จากสมการที่ให้ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ mol โลหะเท่ากับ mol H₂ โดยไม่หารสัมประสิทธิ์ 2 วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.05,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.1,
+        "limiting_coefficient": 2,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-018",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "ตามสมการ 2Na+2H₂O→2NaOH+H₂ มีโลหะ 0.25 mol และสารอื่นส่วนเกิน จงหา mol H₂ ที่ใช้หรือเกิดตามสัมประสิทธิ์",
+      "explanation": "ใช้อัตราส่วน H₂/metal=1/2 จึง n(H₂)=0.25(1/2)=0.125 mol ต้องแยกกรณี H₂ เป็นสารตั้งต้นหรือผลิตภัณฑ์จากสมการที่ให้ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ mol โลหะเท่ากับ mol H₂ โดยไม่หารสัมประสิทธิ์ 2 วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.125,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.25,
+        "limiting_coefficient": 2,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-019",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "ตามสมการ 2K+2H₂O→2KOH+H₂ มีโลหะ 0.06 mol และสารอื่นส่วนเกิน จงหา mol H₂ ที่ใช้หรือเกิดตามสัมประสิทธิ์",
+      "explanation": "ใช้อัตราส่วน H₂/metal=1/2 จึง n(H₂)=0.06(1/2)=0.03 mol ต้องแยกกรณี H₂ เป็นสารตั้งต้นหรือผลิตภัณฑ์จากสมการที่ให้ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ mol โลหะเท่ากับ mol H₂ โดยไม่หารสัมประสิทธิ์ 2 วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.03,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.06,
+        "limiting_coefficient": 2,
+        "product_coefficient": 1
+      }
+    },
+    {
+      "id": "MGR-020",
+      "unit_id": "main-group-chemistry",
+      "topic": "ปฏิกิริยา Main Group",
+      "blueprint_subtopic_id": "group1-hydrogen",
+      "subtopic": "ไฮโดรเจนและธาตุหมู่ 1",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "ตามสมการ 2Na+H₂→2NaH มีโลหะ 0.14 mol และสารอื่นส่วนเกิน จงหา mol H₂ ที่ใช้หรือเกิดตามสัมประสิทธิ์",
+      "explanation": "ใช้อัตราส่วน H₂/metal=1/2 จึง n(H₂)=0.14(1/2)=0.07 mol ต้องแยกกรณี H₂ เป็นสารตั้งต้นหรือผลิตภัณฑ์จากสมการที่ให้ ตรวจด้วยเลขออกซิเดชัน สมการดุล และเงื่อนไขของปฏิกิริยา",
+      "misconception": "ใช้ mol โลหะเท่ากับ mol H₂ โดยไม่หารสัมประสิทธิ์ 2 วิธีซ่อมคือเขียนแนวโน้มพร้อมตัวอย่างอ้างอิงและตรวจสมการหนึ่งรอบ",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจ periodic trend, oxidation state, conditional products, atom/charge balance และคำนวณย้อนกลับด้วย audit-main-group-chemistry-bank.mjs"
+      },
+      "answer": {
+        "value": 0.07,
+        "unit": "mol",
+        "tolerance": 0.000001
+      },
+      "verification": {
+        "kind": "stoichiometric_product",
+        "limiting_moles": 0.14,
+        "limiting_coefficient": 2,
+        "product_coefficient": 1
+      }
+    }
+  ]
+}

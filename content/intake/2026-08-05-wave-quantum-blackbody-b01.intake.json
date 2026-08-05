@@ -1,0 +1,751 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-wave-quantum-blackbody-b01",
+    "title": "สมบัติของคลื่น ควอนตัม และการแผ่รังสีวัตถุดำ - Batch 01 ข้อ 001-020",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint สมบัติของคลื่น ควอนตัม และการแผ่รังสีวัตถุดำ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางคำถาม และเฉลยสร้างใหม่สำหรับ CHEM P'M ทั้งหมด ใช้ขอบเขตเคมีมาตรฐานและบทเรียนภายในเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families; independent recomputation of all 40 numeric items; distributions, uniqueness, solution depth, misconceptions, topic mapping, and commercial-rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "WQB-001",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ข้อสรุปใดใช้เป็นแกนตัดสินเรื่อง “ความยาวคลื่น ความถี่ และอัตราเร็ว” ได้",
+      "explanation": "คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ",
+        "ผลรวมคลื่นขึ้นกับ phase difference; เฟสตรงกันเสริมกันและต่าง π หักล้างเมื่อแอมพลิจูดเท่ากัน",
+        "เงื่อนไขขอบเขตทำให้ความยาวที่ยอมรับได้เป็นจำนวนเต็มของครึ่งความยาวคลื่น จึงเกิดโหมดไม่ต่อเนื่อง",
+        "พลังงานโฟตอน E=hν=hc/λ และพลังงานรวมขึ้นกับจำนวนโฟตอนกับพลังงานต่อโฟตอน"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "WQB-002",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ขั้นตอนใดช่วยกันความผิดพลาดใน “ความยาวคลื่น ความถี่ และอัตราเร็ว” ได้ตรงจุด",
+      "explanation": "เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "แปลงผลต่างทางเดินเป็นจำนวนรอบหรือเรเดียนก่อนรวมแอมพลิจูด",
+        "วาด node และ antinode แล้วเขียน L=nλ/2 สำหรับปลายตรึงทั้งสอง",
+        "แปลง λ เป็นเมตร คำนวณ E ต่อโฟตอน แล้วจึงคูณจำนวนโฟตอน",
+        "เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "WQB-003",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "ข้อใดเป็น misconception ที่ทำให้พลาด “ความยาวคลื่น ความถี่ และอัตราเร็ว” บ่อย",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9” จึงต้องย้อนใช้หลัก คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ใช้ L=nλ กับเส้นตรึงสองปลายทุกกรณี",
+        "คิดว่าเพิ่มความเข้มทำให้พลังงานต่อโฟตอนสูงขึ้นทั้งที่ความถี่คงเดิม",
+        "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9",
+        "บวกความเข้มโดยไม่พิจารณา coherence และเฟส"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "WQB-004",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "หลักฐานใดพอใช้ยืนยันข้อสรุปของ “ความยาวคลื่น ความถี่ และอัตราเร็ว”",
+      "explanation": "เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "แปลงผลต่างทางเดินเป็นจำนวนรอบหรือเรเดียนก่อนรวมแอมพลิจูด",
+        "เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง",
+        "แปลง λ เป็นเมตร คำนวณ E ต่อโฟตอน แล้วจึงคูณจำนวนโฟตอน",
+        "วาด node และ antinode แล้วเขียน L=nλ/2 สำหรับปลายตรึงทั้งสอง"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "WQB-005",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "ความยาวคลื่น ความถี่ และอัตราเร็ว — คลื่นแม่เหล็กไฟฟ้ามีความถี่ 400000000000000 Hz จงหาความยาวคลื่นในสุญญากาศ",
+      "explanation": "วิธีทำ: λ=c/f แล้วคูณ 10⁹ เพื่อเปลี่ยน m เป็น nm จึงได้คำตอบ 749.481 nm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 749.481,
+        "unit": "nm",
+        "tolerance": 3.747405
+      },
+      "verification": {
+        "kind": "wavelength",
+        "frequency": 400000000000000
+      }
+    },
+    {
+      "id": "WQB-006",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "ความยาวคลื่น ความถี่ และอัตราเร็ว — คลื่นแม่เหล็กไฟฟ้ามีความถี่ 450000000000000 Hz จงหาความยาวคลื่นในสุญญากาศ",
+      "explanation": "วิธีทำ: λ=c/f แล้วคูณ 10⁹ เพื่อเปลี่ยน m เป็น nm จึงได้คำตอบ 666.205 nm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 666.205,
+        "unit": "nm",
+        "tolerance": 3.3310250000000003
+      },
+      "verification": {
+        "kind": "wavelength",
+        "frequency": 450000000000000
+      }
+    },
+    {
+      "id": "WQB-007",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "ความยาวคลื่น ความถี่ และอัตราเร็ว — คลื่นแม่เหล็กไฟฟ้ามีความถี่ 500000000000000 Hz จงหาความยาวคลื่นในสุญญากาศ",
+      "explanation": "วิธีทำ: λ=c/f แล้วคูณ 10⁹ เพื่อเปลี่ยน m เป็น nm จึงได้คำตอบ 599.585 nm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 599.585,
+        "unit": "nm",
+        "tolerance": 2.9979250000000004
+      },
+      "verification": {
+        "kind": "wavelength",
+        "frequency": 500000000000000
+      }
+    },
+    {
+      "id": "WQB-008",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "ความยาวคลื่น ความถี่ และอัตราเร็ว — คลื่นแม่เหล็กไฟฟ้ามีความถี่ 550000000000000 Hz จงหาความยาวคลื่นในสุญญากาศ",
+      "explanation": "วิธีทำ: λ=c/f แล้วคูณ 10⁹ เพื่อเปลี่ยน m เป็น nm จึงได้คำตอบ 545.077 nm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 545.077,
+        "unit": "nm",
+        "tolerance": 2.725385
+      },
+      "verification": {
+        "kind": "wavelength",
+        "frequency": 550000000000000
+      }
+    },
+    {
+      "id": "WQB-009",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “ความยาวคลื่น ความถี่ และอัตราเร็ว” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ ขั้นตรวจที่ต้องเขียนให้เห็นคือ เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ ขั้นตรวจที่ต้องเขียนให้เห็นคือ เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "WQB-010",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “ความยาวคลื่น ความถี่ และอัตราเร็ว” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเริ่มจาก คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ แล้วใช้ขั้น เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเริ่มจาก คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ แล้วใช้ขั้น เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "WQB-011",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “ความยาวคลื่น ความถี่ และอัตราเร็ว” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9",
+        "unit": ""
+      }
+    },
+    {
+      "id": "WQB-012",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "wave-parameters",
+      "subtopic": "ความยาวคลื่น ความถี่ และอัตราเร็ว",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “ความยาวคลื่น ความถี่ และอัตราเร็ว” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ ความยาวคลื่น ความถี่ และอัตราเร็ว อย่างเจาะจง สาเหตุที่ต้องจับคือ ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 การซ่อมครั้งถัดไปคือเขียน คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ จากความเข้าใจ แล้วทำ เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ ความยาวคลื่น ความถี่ และอัตราเร็ว อย่างเจาะจง สาเหตุที่ต้องจับคือ ใช้ c กับคลื่นทุกชนิดหรือแทน nm เป็น m โดยไม่คูณ 10⁻9 การซ่อมครั้งถัดไปคือเขียน คลื่นเป็นไปตาม v=fλ และสำหรับแสงในสุญญากาศใช้ c โดยต้องแปลงหน่วยความยาวก่อนคำนวณ จากความเข้าใจ แล้วทำ เขียนหน่วยของ v, f และ λ แล้วตรวจเลขชี้กำลัง กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "WQB-013",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "phase-superposition",
+      "subtopic": "เฟส superposition และ interference",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "หากต้องสอน “เฟส superposition และ interference” ด้วยประโยคเดียว ควรเลือกข้อใด",
+      "explanation": "ผลรวมคลื่นขึ้นกับ phase difference; เฟสตรงกันเสริมกันและต่าง π หักล้างเมื่อแอมพลิจูดเท่ากัน คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "บวกความเข้มโดยไม่พิจารณา coherence และเฟส วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ความถี่คงที่เมื่อคลื่นผ่านขอบเขตตัวกลาง และความเข้มจากแหล่งจุดแปรผกผันกับ r²",
+        "วัตถุดำเป็นตัวแผ่ในอุดมคติและ λmaxT=b ดังนั้นอุณหภูมิสูงขึ้นทำให้ยอดเลื่อนไปคลื่นสั้น",
+        "พลังงานจลน์สูงสุดเป็น Kmax=hν−φ เมื่อ ν สูงกว่าความถี่ขีดเริ่ม; ความเข้มเพิ่มจำนวนอิเล็กตรอนไม่เพิ่ม Kmax ที่ความถี่เดิม",
+        "ผลรวมคลื่นขึ้นกับ phase difference; เฟสตรงกันเสริมกันและต่าง π หักล้างเมื่อแอมพลิจูดเท่ากัน"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "WQB-014",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "phase-superposition",
+      "subtopic": "เฟส superposition และ interference",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "หลังตั้งสมการของ “เฟส superposition และ interference” แล้วควรตรวจอะไรต่อ",
+      "explanation": "แปลงผลต่างทางเดินเป็นจำนวนรอบหรือเรเดียนก่อนรวมแอมพลิจูด คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "บวกความเข้มโดยไม่พิจารณา coherence และเฟส วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "อ่าน λmax จากกราฟ แปลงเป็นเมตร แล้วใช้ค่าคงที่ Wien",
+        "คำนวณพลังงานโฟตอนเทียบ work function ก่อนหักลบ",
+        "แปลงผลต่างทางเดินเป็นจำนวนรอบหรือเรเดียนก่อนรวมแอมพลิจูด",
+        "แยกการเปลี่ยนความเร็ว/ความยาวคลื่นออกจากความถี่ แล้วใช้อัตราส่วนระยะ"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "WQB-015",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "phase-superposition",
+      "subtopic": "เฟส superposition และ interference",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "งานของนักเรียนแบบใดแสดงว่าต้องซ่อมทักษะ “เฟส superposition และ interference”",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “บวกความเข้มโดยไม่พิจารณา coherence และเฟส” จึงต้องย้อนใช้หลัก ผลรวมคลื่นขึ้นกับ phase difference; เฟสตรงกันเสริมกันและต่าง π หักล้างเมื่อแอมพลิจูดเท่ากัน คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "บวกความเข้มโดยไม่พิจารณา coherence และเฟส วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ใช้ความเข้มเอาชนะแรงยึดเมื่อความถี่ต่ำกว่าขีดเริ่ม",
+        "บวกความเข้มโดยไม่พิจารณา coherence และเฟส",
+        "คิดว่าความถี่ลดลงเมื่อแสงเข้าสู่ตัวกลางที่ช้ากว่า",
+        "คิดว่ายอดสูงขึ้นต้องเลื่อนไปคลื่นยาวเพราะพลังงานรวมเพิ่ม"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "WQB-016",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "phase-superposition",
+      "subtopic": "เฟส superposition และ interference",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "ผลตรวจใดควรสอดคล้องกันหากคำตอบ “เฟส superposition และ interference” ถูก",
+      "explanation": "แปลงผลต่างทางเดินเป็นจำนวนรอบหรือเรเดียนก่อนรวมแอมพลิจูด วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "บวกความเข้มโดยไม่พิจารณา coherence และเฟส วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "แปลงผลต่างทางเดินเป็นจำนวนรอบหรือเรเดียนก่อนรวมแอมพลิจูด",
+        "คำนวณพลังงานโฟตอนเทียบ work function ก่อนหักลบ",
+        "อ่าน λmax จากกราฟ แปลงเป็นเมตร แล้วใช้ค่าคงที่ Wien",
+        "แยกการเปลี่ยนความเร็ว/ความยาวคลื่นออกจากความถี่ แล้วใช้อัตราส่วนระยะ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "WQB-017",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "phase-superposition",
+      "subtopic": "เฟส superposition และ interference",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "เฟส superposition และ interference — คลื่นมีผลต่างทางเดิน 100 nm และ λ=400 nm จงหาผลต่างเฟสเป็นองศา",
+      "explanation": "วิธีทำ: Δφ=(100/400)360° จึงได้คำตอบ 90 degree จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ผลรวมคลื่นขึ้นกับ phase difference; เฟสตรงกันเสริมกันและต่าง π หักล้างเมื่อแอมพลิจูดเท่ากัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "บวกความเข้มโดยไม่พิจารณา coherence และเฟส วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 90,
+        "unit": "degree",
+        "tolerance": 0.45
+      },
+      "verification": {
+        "kind": "phasecycles",
+        "pathDifference": 100,
+        "wavelength": 400
+      }
+    },
+    {
+      "id": "WQB-018",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "phase-superposition",
+      "subtopic": "เฟส superposition และ interference",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "เฟส superposition และ interference — คลื่นมีผลต่างทางเดิน 125 nm และ λ=420 nm จงหาผลต่างเฟสเป็นองศา",
+      "explanation": "วิธีทำ: Δφ=(125/420)360° จึงได้คำตอบ 107.143 degree จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ผลรวมคลื่นขึ้นกับ phase difference; เฟสตรงกันเสริมกันและต่าง π หักล้างเมื่อแอมพลิจูดเท่ากัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "บวกความเข้มโดยไม่พิจารณา coherence และเฟส วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 107.143,
+        "unit": "degree",
+        "tolerance": 0.535715
+      },
+      "verification": {
+        "kind": "phasecycles",
+        "pathDifference": 125,
+        "wavelength": 420
+      }
+    },
+    {
+      "id": "WQB-019",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "phase-superposition",
+      "subtopic": "เฟส superposition และ interference",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "เฟส superposition และ interference — คลื่นมีผลต่างทางเดิน 150 nm และ λ=440 nm จงหาผลต่างเฟสเป็นองศา",
+      "explanation": "วิธีทำ: Δφ=(150/440)360° จึงได้คำตอบ 122.727 degree จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ผลรวมคลื่นขึ้นกับ phase difference; เฟสตรงกันเสริมกันและต่าง π หักล้างเมื่อแอมพลิจูดเท่ากัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "บวกความเข้มโดยไม่พิจารณา coherence และเฟส วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 122.727,
+        "unit": "degree",
+        "tolerance": 0.613635
+      },
+      "verification": {
+        "kind": "phasecycles",
+        "pathDifference": 150,
+        "wavelength": 440
+      }
+    },
+    {
+      "id": "WQB-020",
+      "unit_id": "wave-quantum-blackbody",
+      "topic": "สมบัติคลื่น",
+      "blueprint_subtopic_id": "phase-superposition",
+      "subtopic": "เฟส superposition และ interference",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "เฟส superposition และ interference — คลื่นมีผลต่างทางเดิน 175 nm และ λ=460 nm จงหาผลต่างเฟสเป็นองศา",
+      "explanation": "วิธีทำ: Δφ=(175/460)360° จึงได้คำตอบ 136.957 degree จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “ผลรวมคลื่นขึ้นกับ phase difference; เฟสตรงกันเสริมกันและต่าง π หักล้างเมื่อแอมพลิจูดเท่ากัน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "บวกความเข้มโดยไม่พิจารณา coherence และเฟส วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 136.957,
+        "unit": "degree",
+        "tolerance": 0.684785
+      },
+      "verification": {
+        "kind": "phasecycles",
+        "pathDifference": 175,
+        "wavelength": 460
+      }
+    }
+  ]
+}

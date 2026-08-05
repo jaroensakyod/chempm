@@ -1,0 +1,736 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-08-05-crystallography-xray-b05",
+    "title": "ผลึกศาสตร์ Unit Cell และการเลี้ยวเบนรังสีเอกซ์ - Batch 05 ข้อ 081-100",
+    "created_by": "CHEM P'M content pipeline",
+    "created_at": "2026-08-05",
+    "status": "approved",
+    "source": {
+      "kind": "original",
+      "label": "โจทย์ต้นฉบับตาม Blueprint ผลึกศาสตร์ Unit Cell และการเลี้ยวเบนรังสีเอกซ์ 120 ข้อ",
+      "reference_url": "",
+      "license": "owner_confirmed_commercial_use",
+      "commercial_use_confirmed": true,
+      "evidence_note": "สถานการณ์ ตัวเลข ตัวเลือก ตารางคำถาม และเฉลยสร้างใหม่สำหรับ CHEM P'M ทั้งหมด ใช้ขอบเขตเคมีมาตรฐานและบทเรียนภายในเป็นแผนทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางจาก PDF อ้างอิง"
+    },
+    "ai_review": {
+      "status": "passed_first_review",
+      "reviewed_by": "Codex chemistry QA",
+      "reviewed_at": "2026-08-05",
+      "final_owner_approval_required": true
+    },
+    "chemistry_audit": {
+      "status": "approved",
+      "reviewer": "Codex chemistry second-pass QA",
+      "reviewed_at": "2026-08-05",
+      "method": "10 skill families; independent recomputation of all 40 numeric items; distributions, uniqueness, solution depth, misconceptions, topic mapping, and commercial-rights checks"
+    }
+  },
+  "questions": [
+    {
+      "id": "XRD-081",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "miller-indices",
+      "subtopic": "Miller indices และระยะระหว่างระนาบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “Miller indices และระยะระหว่างระนาบ” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "Miller indices มาจากส่วนกลับของจุดตัดแกน และสำหรับ cubic crystal d_hkl=a/√(h²+k²+l²) ขั้นตรวจที่ต้องเขียนให้เห็นคือ แยกสัญลักษณ์ระนาบ (hkl) ออกจากทิศ [uvw] และลดดัชนีเป็นจำนวนเต็มต่ำสุด พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "ใช้จุดตัดแกนเป็นดัชนีโดยไม่กลับเศษส่วน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "Miller indices มาจากส่วนกลับของจุดตัดแกน และสำหรับ cubic crystal d_hkl=a/√(h²+k²+l²) ขั้นตรวจที่ต้องเขียนให้เห็นคือ แยกสัญลักษณ์ระนาบ (hkl) ออกจากทิศ [uvw] และลดดัชนีเป็นจำนวนเต็มต่ำสุด พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-082",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "miller-indices",
+      "subtopic": "Miller indices และระยะระหว่างระนาบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “Miller indices และระยะระหว่างระนาบ” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ ใช้จุดตัดแกนเป็นดัชนีโดยไม่กลับเศษส่วน วิธีซ่อมคือเริ่มจาก Miller indices มาจากส่วนกลับของจุดตัดแกน และสำหรับ cubic crystal d_hkl=a/√(h²+k²+l²) แล้วใช้ขั้น แยกสัญลักษณ์ระนาบ (hkl) ออกจากทิศ [uvw] และลดดัชนีเป็นจำนวนเต็มต่ำสุด ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "ใช้จุดตัดแกนเป็นดัชนีโดยไม่กลับเศษส่วน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ ใช้จุดตัดแกนเป็นดัชนีโดยไม่กลับเศษส่วน วิธีซ่อมคือเริ่มจาก Miller indices มาจากส่วนกลับของจุดตัดแกน และสำหรับ cubic crystal d_hkl=a/√(h²+k²+l²) แล้วใช้ขั้น แยกสัญลักษณ์ระนาบ (hkl) ออกจากทิศ [uvw] และลดดัชนีเป็นจำนวนเต็มต่ำสุด ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-083",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "miller-indices",
+      "subtopic": "Miller indices และระยะระหว่างระนาบ",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “Miller indices และระยะระหว่างระนาบ” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก Miller indices มาจากส่วนกลับของจุดตัดแกน และสำหรับ cubic crystal d_hkl=a/√(h²+k²+l²) จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม แยกสัญลักษณ์ระนาบ (hkl) ออกจากทิศ [uvw] และลดดัชนีเป็นจำนวนเต็มต่ำสุด แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า ใช้จุดตัดแกนเป็นดัชนีโดยไม่กลับเศษส่วน\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "ใช้จุดตัดแกนเป็นดัชนีโดยไม่กลับเศษส่วน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก Miller indices มาจากส่วนกลับของจุดตัดแกน และสำหรับ cubic crystal d_hkl=a/√(h²+k²+l²) จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม แยกสัญลักษณ์ระนาบ (hkl) ออกจากทิศ [uvw] และลดดัชนีเป็นจำนวนเต็มต่ำสุด แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า ใช้จุดตัดแกนเป็นดัชนีโดยไม่กลับเศษส่วน",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-084",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "miller-indices",
+      "subtopic": "Miller indices และระยะระหว่างระนาบ",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “Miller indices และระยะระหว่างระนาบ” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ Miller indices และระยะระหว่างระนาบ อย่างเจาะจง สาเหตุที่ต้องจับคือ ใช้จุดตัดแกนเป็นดัชนีโดยไม่กลับเศษส่วน การซ่อมครั้งถัดไปคือเขียน Miller indices มาจากส่วนกลับของจุดตัดแกน และสำหรับ cubic crystal d_hkl=a/√(h²+k²+l²) จากความเข้าใจ แล้วทำ แยกสัญลักษณ์ระนาบ (hkl) ออกจากทิศ [uvw] และลดดัชนีเป็นจำนวนเต็มต่ำสุด กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "ใช้จุดตัดแกนเป็นดัชนีโดยไม่กลับเศษส่วน วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ Miller indices และระยะระหว่างระนาบ อย่างเจาะจง สาเหตุที่ต้องจับคือ ใช้จุดตัดแกนเป็นดัชนีโดยไม่กลับเศษส่วน การซ่อมครั้งถัดไปคือเขียน Miller indices มาจากส่วนกลับของจุดตัดแกน และสำหรับ cubic crystal d_hkl=a/√(h²+k²+l²) จากความเข้าใจ แล้วทำ แยกสัญลักษณ์ระนาบ (hkl) ออกจากทิศ [uvw] และลดดัชนีเป็นจำนวนเต็มต่ำสุด กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-085",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ข้อใดเป็นเหตุผลทางวิทยาศาสตร์ของ “กฎของ Bragg”",
+      "explanation": "การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "SC สัมผัสตามขอบ a=2r, BCC ตาม body diagonal √3a=4r และ FCC ตาม face diagonal √2a=4r",
+        "การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน",
+        "สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak",
+        "lattice บอกสมมาตรการเลื่อน ส่วน basis คืออะตอมหรือกลุ่มอะตอมที่วางบน lattice point และ conventional cell ไม่จำเป็นต้องเป็น primitive cell"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": "XRD-086",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "ครูควรให้ผู้เรียนแสดงขั้นใดเพื่อยืนยันว่าเข้าใจ “กฎของ Bragg”",
+      "explanation": "วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง",
+        "normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection",
+        "แยกจำนวน lattice point สุทธิออกจากจำนวนอะตอมใน basis ก่อนนับ Z",
+        "วาดเส้นผ่านศูนย์กลางที่อะตอมสัมผัสจริงก่อนตั้งสมการ"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "XRD-087",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "error log ของ “กฎของ Bragg” ควรจับแนวคิดผิดข้อใด",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “แทนค่า 2θ ลงใน sine โดยตรง” จึงต้องย้อนใช้หลัก การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว",
+        "สรุปว่า unit cell ทุกแบบมีหนึ่งอะตอมเพราะ primitive cell มีหนึ่ง lattice point",
+        "ใช้สมการ a=2r กับโครงสร้างลูกบาศก์ทุกชนิด",
+        "แทนค่า 2θ ลงใน sine โดยตรง"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "XRD-088",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "การทดลองหรือการคำนวณใดเหมาะใช้ทวน “กฎของ Bragg”",
+      "explanation": "วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "แยกจำนวน lattice point สุทธิออกจากจำนวนอะตอมใน basis ก่อนนับ Z",
+        "normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection",
+        "วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง",
+        "วาดเส้นผ่านศูนย์กลางที่อะตอมสัมผัสจริงก่อนตั้งสมการ"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "XRD-089",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "numeric",
+      "difficulty": 2,
+      "estimated_minutes": 4,
+      "stem": "กฎของ Bragg — ใช้รังสี λ=154.06 pm ลำดับ n=1 พบ peak ที่ 2θ=30° จงหา d",
+      "explanation": "วิธีทำ: θ=30/2° แล้ว d=nλ/[2sinθ] จึงได้คำตอบ 297.621 pm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 297.621,
+        "unit": "pm",
+        "tolerance": 1.488105
+      },
+      "verification": {
+        "kind": "bragg_d",
+        "order": 1,
+        "lambda": 154.06,
+        "twoTheta": 30
+      }
+    },
+    {
+      "id": "XRD-090",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 3,
+      "estimated_minutes": 4,
+      "stem": "กฎของ Bragg — ใช้รังสี λ=154.06 pm ลำดับ n=1 พบ peak ที่ 2θ=35° จงหา d",
+      "explanation": "วิธีทำ: θ=35/2° แล้ว d=nλ/[2sinθ] จึงได้คำตอบ 256.164 pm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 256.164,
+        "unit": "pm",
+        "tolerance": 1.28082
+      },
+      "verification": {
+        "kind": "bragg_d",
+        "order": 1,
+        "lambda": 154.06,
+        "twoTheta": 35
+      }
+    },
+    {
+      "id": "XRD-091",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "numeric",
+      "difficulty": 4,
+      "estimated_minutes": 4,
+      "stem": "กฎของ Bragg — ใช้รังสี λ=154.06 pm ลำดับ n=1 พบ peak ที่ 2θ=40° จงหา d",
+      "explanation": "วิธีทำ: θ=40/2° แล้ว d=nλ/[2sinθ] จึงได้คำตอบ 225.221 pm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 225.221,
+        "unit": "pm",
+        "tolerance": 1.1261050000000001
+      },
+      "verification": {
+        "kind": "bragg_d",
+        "order": 1,
+        "lambda": 154.06,
+        "twoTheta": 40
+      }
+    },
+    {
+      "id": "XRD-092",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "numeric",
+      "difficulty": 5,
+      "estimated_minutes": 4,
+      "stem": "กฎของ Bragg — ใช้รังสี λ=154.06 pm ลำดับ n=1 พบ peak ที่ 2θ=45° จงหา d",
+      "explanation": "วิธีทำ: θ=45/2° แล้ว d=nλ/[2sinθ] จึงได้คำตอบ 201.289 pm จากนั้นตรวจหน่วย ขนาด และเงื่อนไขย้อนกับหลัก “การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน” หากเป็นค่าที่มีหน่วยยกกำลัง ต้องแปลงหน่วยก่อนยกกำลังทุกครั้ง คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": 201.289,
+        "unit": "pm",
+        "tolerance": 1.006445
+      },
+      "verification": {
+        "kind": "bragg_d",
+        "order": 1,
+        "lambda": 154.06,
+        "twoTheta": 45
+      }
+    },
+    {
+      "id": "XRD-093",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 3,
+      "estimated_minutes": 6,
+      "stem": "อธิบายหลัก “กฎของ Bragg” และยกขั้นตรวจคำตอบหนึ่งขั้นที่ใช้ได้จริง",
+      "explanation": "การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน ขั้นตรวจที่ต้องเขียนให้เห็นคือ วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนหลักการ 2 คะแนน ขั้นตรวจ 1 คะแนน และเงื่อนไข/หน่วย 1 คะแนน",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน ขั้นตรวจที่ต้องเขียนให้เห็นคือ วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง พร้อมระบุสมมติฐาน หน่วย และเงื่อนไขของระบบ เพื่อให้ผู้อ่านตรวจย้อนกลับได้",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-094",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "short_answer",
+      "difficulty": 4,
+      "estimated_minutes": 6,
+      "stem": "วิเคราะห์ความเข้าใจผิดในหัวข้อ “กฎของ Bragg” และเขียนวิธีซ่อมที่เฉพาะเจาะจง",
+      "explanation": "ความเข้าใจผิดคือ แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเริ่มจาก การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน แล้วใช้ขั้น วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการชี้จุดผิด เหตุผลที่ผิด ขั้นซ่อม และการตรวจซ้ำ อย่างละ 1 คะแนน",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ความเข้าใจผิดคือ แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเริ่มจาก การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน แล้วใช้ขั้น วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง ตรวจด้วยข้อมูลอีกชุดหนึ่งก่อนสรุป",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-095",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 4,
+      "estimated_minutes": 10,
+      "stem": "เขียนแนวเฉลยแบบครูสำหรับสถานการณ์ “กฎของ Bragg” ตั้งแต่ตีความข้อมูลจนถึงตรวจคำตอบ",
+      "explanation": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า แทนค่า 2θ ลงใน sine โดยตรง\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนนการตั้งระบบ 2 หลักการ 2 ลำดับคำนวณ/เหตุผล 2 การตรวจ 2 และข้อสรุป 2 คะแนน",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "เริ่มจากกำหนดระบบและสิ่งที่โจทย์ถาม จากนั้นใช้หลัก การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน จัดข้อมูลและสมการให้หน่วยสอดคล้อง ดำเนินการตาม วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง แล้วตรวจอะตอม ประจุ หน่วย ขนาด และเงื่อนไข ข้อสรุปต้องไม่อาศัยแนวคิดผิดว่า แทนค่า 2θ ลงใน sine โดยตรง",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-096",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "bragg-law",
+      "subtopic": "กฎของ Bragg",
+      "tracks": [
+        "posn_camp"
+      ],
+      "response_type": "written_solution",
+      "difficulty": 5,
+      "estimated_minutes": 10,
+      "stem": "ออกแบบ error log สำหรับ “กฎของ Bragg” ให้มีข้อที่พลาด สาเหตุ และการซ่อมครั้งถัดไป",
+      "explanation": "ข้อที่พลาดต้องระบุทักษะ กฎของ Bragg อย่างเจาะจง สาเหตุที่ต้องจับคือ แทนค่า 2θ ลงใน sine โดยตรง การซ่อมครั้งถัดไปคือเขียน การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน จากความเข้าใจ แล้วทำ วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ\n\nเกณฑ์ตรวจคำตอบ: ให้คะแนน failed item 2 misconception 3 repair action 3 และหลักฐานการตรวจซ้ำ 2 คะแนน",
+      "misconception": "แทนค่า 2θ ลงใน sine โดยตรง วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "answer": {
+        "value": "ข้อที่พลาดต้องระบุทักษะ กฎของ Bragg อย่างเจาะจง สาเหตุที่ต้องจับคือ แทนค่า 2θ ลงใน sine โดยตรง การซ่อมครั้งถัดไปคือเขียน การแทรกสอดเสริมเกิดเมื่อ nλ=2d sinθ โดย diffractometer มักรายงาน 2θ จึงต้องหารสองก่อนแทน จากความเข้าใจ แล้วทำ วงกลมชื่อแกนกราฟ แปลง 2θ เป็น θ แล้วตรวจว่า sinθ ไม่เกินหนึ่ง กับโจทย์ใหม่สองข้อ พร้อมบันทึกหน่วย เงื่อนไข และหลักฐานตรวจคำตอบ",
+        "unit": ""
+      }
+    },
+    {
+      "id": "XRD-097",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 1,
+      "estimated_minutes": 2.5,
+      "stem": "ถ้าต้องสร้าง concept map ของ “การ index powder pattern” ควรวางข้อความใดไว้กลางแผนผัง",
+      "explanation": "สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak",
+        "BCC อนุญาต h+k+l เป็นคู่ ส่วน FCC อนุญาตดัชนีที่เป็นคู่ทั้งหมดหรือคี่ทั้งหมด แต่ peak หายอาจมีสาเหตุด้าน intensity และเครื่องมือ",
+        "อนุภาคที่มุม ขอบ หน้า และกลาง cell มีส่วนร่วม 1/8, 1/4, 1/2 และ 1 ตามลำดับ",
+        "สำหรับทรงกลม N ลูกใน close packing มี tetrahedral holes 2N และ octahedral holes N โดย coordination ของ FCC/HCP เท่ากับ 12"
+      ],
+      "correct_index": 0
+    },
+    {
+      "id": "XRD-098",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "alevel"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 2,
+      "estimated_minutes": 2.5,
+      "stem": "การตรวจคู่ใดลดโอกาสเดาคำตอบใน “การ index powder pattern” ได้ดีที่สุด",
+      "explanation": "normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน",
+        "คูณจำนวนตำแหน่งด้วยสัดส่วนการแชร์ทีละชนิดแล้วรวมเป็น Z",
+        "นับจำนวน host particles ก่อนคูณอัตราส่วนช่องว่าง",
+        "normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection"
+      ],
+      "correct_index": 3
+    },
+    {
+      "id": "XRD-099",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 3,
+      "estimated_minutes": 2.5,
+      "stem": "คำพูดของผู้เรียนข้อใดบ่งชี้ความเข้าใจคลาดเคลื่อนเรื่อง “การ index powder pattern”",
+      "explanation": "แนวคิดผิดเฉพาะของทักษะนี้คือ “ระบุ lattice จาก peak สูงสุดเพียง peak เดียว” จึงต้องย้อนใช้หลัก สำหรับ cubic crystal ค่า sin²θ แปรตาม h²+k²+l² และ a ควรสอดคล้องกันจากหลาย peak คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "นับวงกลมทุกวงในภาพ perspective เป็นหนึ่งอะตอมเต็ม",
+        "นับช่องว่างจากรูปชั้นเดียวหรือคิดว่า tetrahedral กับ octahedral holes มีจำนวนเท่ากัน",
+        "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว",
+        "ตัดสิน phase จาก reflection เดียวหรือถือว่า peak หายคือ forbidden เสมอ"
+      ],
+      "correct_index": 2
+    },
+    {
+      "id": "XRD-100",
+      "unit_id": "crystallography-xray",
+      "topic": "unit cell",
+      "blueprint_subtopic_id": "powder-indexing",
+      "subtopic": "การ index powder pattern",
+      "tracks": [
+        "alevel",
+        "posn_selection"
+      ],
+      "response_type": "multiple_choice",
+      "difficulty": 4,
+      "estimated_minutes": 2.5,
+      "stem": "ถ้ามีเวลาเช็กเพียงหนึ่งรอบ ควรเช็กอะไรใน “การ index powder pattern”",
+      "explanation": "normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection วิธีนี้ตรวจทั้งสมการ หน่วย และเงื่อนไข ไม่อาศัยการจำคำตอบ คำตอบที่สมบูรณ์ต้องระบุหลักที่ใช้และหลักฐานตรวจย้อนกลับ ไม่ให้คะแนนจากตัวเลขหรือคำสำคัญที่เดาถูกเพียงอย่างเดียว",
+      "misconception": "ระบุ lattice จาก peak สูงสุดเพียง peak เดียว วิธีซ่อมคือเขียนหลักที่ถูกต้องหนึ่งบรรทัด ทำตัวอย่างใหม่ และตรวจหน่วยหรือเงื่อนไขทุกครั้ง",
+      "ai_review": {
+        "status": "passed_first_review",
+        "reviewed_by": "Codex chemistry QA",
+        "reviewed_at": "2026-08-05",
+        "final_owner_approval_required": true
+      },
+      "review": {
+        "chemistry_status": "approved",
+        "reviewer": "Codex chemistry second-pass QA",
+        "reviewed_at": "2026-08-05",
+        "notes": "ตรวจหลักเคมี ความสอดคล้องกับบทเรียน ความเป็นงานต้นฉบับ ความลึกเฉลย และคำนวณย้อนด้วย audit-final-six-banks.mjs"
+      },
+      "choices": [
+        "ทดสอบ selection rule หลาย peak และพิจารณาองค์ประกอบกับตำแหน่ง peak ร่วมกัน",
+        "normalize sin²θ แล้วใช้ d กับ hkl คำนวณ a จากหลาย reflection",
+        "นับจำนวน host particles ก่อนคูณอัตราส่วนช่องว่าง",
+        "คูณจำนวนตำแหน่งด้วยสัดส่วนการแชร์ทีละชนิดแล้วรวมเป็น Z"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

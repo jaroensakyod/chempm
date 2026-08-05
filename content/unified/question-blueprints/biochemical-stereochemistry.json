@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "unit_id": "biochemical-stereochemistry",
+  "title": "Blueprint คลังโจทย์สเตอริโอเคมีของชีวโมเลกุล",
+  "target_questions": 120,
+  "copyright_policy": "โจทย์ ตัวเลข ตัวเลือก ตารางสถานการณ์ และเฉลยเขียนใหม่ทั้งหมดสำหรับ CHEM P'M ใช้เอกสารอ้างอิงเพียงกำหนดขอบเขตทักษะ ไม่คัดลอกโจทย์ ภาพ หรือตารางต้นฉบับ",
+  "subtopic_quotas": [
+    {
+      "id": "chirality-relations",
+      "label": "chirality, enantiomer และ diastereomer",
+      "target": 12
+    },
+    {
+      "id": "fischer-rules",
+      "label": "กติกา Fischer projection",
+      "target": 12
+    },
+    {
+      "id": "dl-sugars",
+      "label": "D/L ของน้ำตาล",
+      "target": 12
+    },
+    {
+      "id": "aldose-ketose",
+      "label": "aldose, ketose และจำนวน stereocenter",
+      "target": 12
+    },
+    {
+      "id": "epimer",
+      "label": "epimer และความสัมพันธ์ของน้ำตาล",
+      "target": 12
+    },
+    {
+      "id": "anomer-haworth",
+      "label": "การปิดวง Haworth และ anomer",
+      "target": 12
+    },
+    {
+      "id": "mutarotation",
+      "label": "mutarotation และน้ำตาลรีดิวซ์",
+      "target": 12
+    },
+    {
+      "id": "glycosidic-bond",
+      "label": "glycosidic bond",
+      "target": 12
+    },
+    {
+      "id": "amino-peptide",
+      "label": "กรดอะมิโนและพันธะเพปไทด์",
+      "target": 12
+    },
+    {
+      "id": "biomolecule-integration",
+      "label": "สเตอริโอเคมีกับโปรตีนและกรดนิวคลีอิก",
+      "target": 12
+    }
+  ],
+  "difficulty_quotas": [
+    {
+      "difficulty": 1,
+      "target": 10
+    },
+    {
+      "difficulty": 2,
+      "target": 20
+    },
+    {
+      "difficulty": 3,
+      "target": 30
+    },
+    {
+      "difficulty": 4,
+      "target": 40
+    },
+    {
+      "difficulty": 5,
+      "target": 20
+    }
+  ],
+  "response_type_quotas": [
+    {
+      "response_type": "multiple_choice",
+      "target": 40
+    },
+    {
+      "response_type": "numeric",
+      "target": 40
+    },
+    {
+      "response_type": "short_answer",
+      "target": 20
+    },
+    {
+      "response_type": "written_solution",
+      "target": 20
+    }
+  ],
+  "batch_plan": [
+    {
+      "batch": 1,
+      "range": "001-020",
+      "status": "created"
+    },
+    {
+      "batch": 2,
+      "range": "021-040",
+      "status": "created"
+    },
+    {
+      "batch": 3,
+      "range": "041-060",
+      "status": "created"
+    },
+    {
+      "batch": 4,
+      "range": "061-080",
+      "status": "created"
+    },
+    {
+      "batch": 5,
+      "range": "081-100",
+      "status": "created"
+    },
+    {
+      "batch": 6,
+      "range": "101-120",
+      "status": "created"
+    }
+  ]
+}
