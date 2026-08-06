@@ -3,9 +3,9 @@
   "pass": true,
   "summary": {
     "pdfs": 8,
-    "student_pages": 578,
-    "tutor_pages": 578,
-    "rendered_pages": 1156,
+    "student_pages": 593,
+    "tutor_pages": 593,
+    "rendered_pages": 1186,
     "paired_volumes_with_matching_geometry": 4,
     "near_blank_pages": 0
   },
@@ -16,59 +16,59 @@
       "editions": {
         "Student": {
           "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-1-Student.pdf",
-          "pages": 160,
-          "bytes": 2120531,
-          "rendered": 160,
+          "pages": 171,
+          "bytes": 2346915,
+          "rendered": 171,
           "empty_text_pages": [],
           "near_blank_pages": [],
           "dense_pages": [
             1
           ],
           "outer_edge_pages": [],
-          "ink_ratio_min": 0.01152,
-          "ink_ratio_max": 0.75973,
+          "ink_ratio_min": 0.00501,
+          "ink_ratio_max": 0.75972,
           "sample_pages": [
             1,
             2,
             3,
-            19,
-            36,
-            54,
-            72,
-            89,
-            107,
-            125,
-            142,
-            160
+            20,
+            39,
+            58,
+            77,
+            95,
+            114,
+            133,
+            152,
+            171
           ],
           "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-1-student-sample.jpg"
         },
         "Tutor": {
           "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-1-Tutor.pdf",
-          "pages": 160,
-          "bytes": 2184774,
-          "rendered": 160,
+          "pages": 171,
+          "bytes": 2411166,
+          "rendered": 171,
           "empty_text_pages": [],
           "near_blank_pages": [],
           "dense_pages": [
             1
           ],
           "outer_edge_pages": [],
-          "ink_ratio_min": 0.01148,
-          "ink_ratio_max": 0.75968,
+          "ink_ratio_min": 0.00496,
+          "ink_ratio_max": 0.75967,
           "sample_pages": [
             1,
             2,
             3,
-            19,
-            36,
-            54,
-            72,
-            89,
-            107,
-            125,
-            142,
-            160
+            20,
+            39,
+            58,
+            77,
+            95,
+            114,
+            133,
+            152,
+            171
           ],
           "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-1-tutor-sample.jpg"
         }
@@ -80,59 +80,59 @@
       "editions": {
         "Student": {
           "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-2-Student.pdf",
-          "pages": 150,
-          "bytes": 1812384,
-          "rendered": 150,
+          "pages": 154,
+          "bytes": 1867333,
+          "rendered": 154,
           "empty_text_pages": [],
           "near_blank_pages": [],
           "dense_pages": [
             1
           ],
           "outer_edge_pages": [],
-          "ink_ratio_min": 0.00757,
+          "ink_ratio_min": 0.00663,
           "ink_ratio_max": 0.75977,
           "sample_pages": [
             1,
             2,
             3,
             18,
-            34,
-            51,
-            67,
-            84,
-            100,
-            117,
-            133,
-            150
+            35,
+            52,
+            69,
+            86,
+            103,
+            120,
+            137,
+            154
           ],
           "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-2-student-sample.jpg"
         },
         "Tutor": {
           "pdf": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\output\\pdf\\CHEM-PM-High-School-Chemistry-Vol-2-Tutor.pdf",
-          "pages": 150,
-          "bytes": 1877404,
-          "rendered": 150,
+          "pages": 154,
+          "bytes": 1932037,
+          "rendered": 154,
           "empty_text_pages": [],
           "near_blank_pages": [],
           "dense_pages": [
             1
           ],
           "outer_edge_pages": [],
-          "ink_ratio_min": 0.00752,
+          "ink_ratio_min": 0.00658,
           "ink_ratio_max": 0.75972,
           "sample_pages": [
             1,
             2,
             3,
             18,
-            34,
-            51,
-            67,
-            84,
-            100,
-            117,
-            133,
-            150
+            35,
+            52,
+            69,
+            86,
+            103,
+            120,
+            137,
+            154
           ],
           "contact_sheet": "C:\\Users\\ASUS\\Desktop\\chem-pm-unified\\tmp\\pdfs\\final-contact-sheets\\volume-2-tutor-sample.jpg"
         }

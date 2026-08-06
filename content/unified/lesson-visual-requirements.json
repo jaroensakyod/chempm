@@ -1176,27 +1176,27 @@
       "sections": [
         {
           "section": 1,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch03/element-identification-grid.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 2,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch03/group-ia-iia-hydrogen.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 3,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch03/atomic-ionic-radius.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 4,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch03/periodic-trends-arrows.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 5,
@@ -1212,21 +1212,21 @@
         },
         {
           "section": 7,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch03/oxide-acid-base-trend.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 8,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch03/period3-melting-point-trend.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 9,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch03/diagonal-relationship.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 10,
@@ -1236,9 +1236,9 @@
         },
         {
           "section": 11,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch03/halogen-group-properties.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 12,
@@ -1248,9 +1248,9 @@
         },
         {
           "section": 13,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch03/transition-metal-complex.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 14,
@@ -1277,69 +1277,69 @@
       "sections": [
         {
           "section": 1,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/bond-type-spectrum-den.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 2,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/lattice-energy-coulomb-comparison.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 3,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/lewis-structure-steps.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 4,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/coordinate-bond-lewis-acidbase.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 5,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/formal-charge-resonance.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 6,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/bond-energy-deltaH-diagram.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 7,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/vsepr-shapes-reference-chart.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 8,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/dipole-vector-cancellation.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 9,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/imf-hierarchy-comparison.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 10,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/metallic-bonding-electron-sea.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 11,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch04/crystal-types-comparison-chart.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 12,
@@ -1366,9 +1366,9 @@
       "sections": [
         {
           "section": 1,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch05/mole-conversion-square.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 2,
@@ -1390,51 +1390,51 @@
         },
         {
           "section": 5,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch05/empirical-formula-steps.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 6,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch05/hydrate-heating-diagram.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 7,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch05/molarity-dilution-diagram.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 8,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch05/equation-balancing-steps.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 9,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch05/gas-volume-ratio-diagram.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 10,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch05/multistep-reaction-chain.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 11,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch05/reverse-atomic-mass-diagram.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 12,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch05/limiting-reagent-percent-yield.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 13,
@@ -1444,9 +1444,9 @@
         },
         {
           "section": 14,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch05/titration-mole-bridge-diagram.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 15,
@@ -1473,33 +1473,33 @@
       "sections": [
         {
           "section": 1,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/pressure-unit-conversion-chart.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 2,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/barometer-open-manometer-principle.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 3,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/closed-end-manometer-reading.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 4,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/boyle-law-pv-graph.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 5,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/charles-gaylussac-law-comparison.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 6,
@@ -1509,39 +1509,39 @@
         },
         {
           "section": 7,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/combined-gas-law-flowchart.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 8,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/ideal-gas-law-molar-mass-density.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 9,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/dalton-partial-pressure.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 10,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/graham-law-effusion.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 11,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/maxwell-boltzmann-speed-distribution.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 12,
-          "need": "recommended",
-          "asset": null,
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม"
+          "need": "required",
+          "asset": "/images/ch06/gas-stoichiometry-volume-ratio.svg",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง"
         },
         {
           "section": 13,

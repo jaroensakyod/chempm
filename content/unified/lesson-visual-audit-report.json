@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-05T07:02:48.883Z",
+  "generated_at": "2026-08-06T08:46:46.133Z",
   "policy": {
     "purpose": "บังคับตัดสินใจเรื่องภาพก่อนบทเรียนผ่านด่านคุณภาพ โดยใช้ภาพต้นฉบับที่วาดใหม่และไม่คัดลอกจากแหล่งอ้างอิง",
     "levels": {
@@ -1878,37 +1878,45 @@
         {
           "section": 1,
           "title": "1. การจัดตารางธาตุ: หมู่ คาบ และบล็อก s p d f",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch03/element-identification-grid.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 2,
           "title": "2. ตำแหน่งพิเศษของไฮโดรเจน",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch03/group-ia-iia-hydrogen.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 3,
           "title": "3. ขนาดอะตอมและขนาดไอออน",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch03/atomic-ionic-radius.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 4,
           "title": "4. พลังงานไอออไนเซชัน (Ionization Energy, IE)",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch03/periodic-trends-arrows.svg"
+          ],
           "status": "pass"
         },
         {
@@ -1932,28 +1940,34 @@
         {
           "section": 7,
           "title": "7. ความเป็นโลหะ–อโลหะ และภาพรวมแนวโน้มทั้งหมด",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch03/oxide-acid-base-trend.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 8,
           "title": "8. แนวโน้มจุดเดือด/จุดหลอมเหลว",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch03/period3-melting-point-trend.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 9,
           "title": "9. ความสัมพันธ์เชิงแนวทแยง (Diagonal Relationship)",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch03/diagonal-relationship.svg"
+          ],
           "status": "pass"
         },
         {
@@ -1968,10 +1982,12 @@
         {
           "section": 11,
           "title": "11. สมบัติของธาตุหมู่ VIIA (แฮโลเจน)",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch03/halogen-group-properties.svg"
+          ],
           "status": "pass"
         },
         {
@@ -1986,10 +2002,12 @@
         {
           "section": 13,
           "title": "13. ธาตุแทรนซิชันเบื้องต้น (บล็อก d)",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch03/transition-metal-complex.svg"
+          ],
           "status": "pass"
         },
         {
@@ -2028,100 +2046,122 @@
         {
           "section": 1,
           "title": "1. ภาพรวม: ทำไมอะตอมต้องสร้างพันธะ",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/bond-type-spectrum-den.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 2,
           "title": "2. พันธะไอออนิก",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/lattice-energy-coulomb-comparison.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 3,
           "title": "3. พันธะโคเวเลนต์และโครงสร้างลิวอิส",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/lewis-structure-steps.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 4,
           "title": "4. พันธะโคออร์ดิเนตโคเวเลนต์และกรด-เบสลิวอิส",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/coordinate-bond-lewis-acidbase.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 5,
           "title": "5. เรโซแนนซ์และประจุฟอร์มัล",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/formal-charge-resonance.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 6,
           "title": "6. ความยาวพันธะและพลังงานพันธะ",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/bond-energy-deltaH-diagram.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 7,
           "title": "7. รูปร่างโมเลกุล (ทฤษฎี VSEPR)",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/vsepr-shapes-reference-chart.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 8,
           "title": "8. สภาพขั้วของโมเลกุล",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/dipole-vector-cancellation.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 9,
           "title": "9. แรงยึดเหนี่ยวระหว่างโมเลกุล (IMF)",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/imf-hierarchy-comparison.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 10,
           "title": "10. พันธะโลหะ",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/metallic-bonding-electron-sea.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 11,
           "title": "11. เชื่อมชนิดพันธะกับสมบัติของสาร — สรุปภาพใหญ่",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch04/crystal-types-comparison-chart.svg"
+          ],
           "status": "pass"
         },
         {
@@ -2160,10 +2200,12 @@
         {
           "section": 1,
           "title": "1. โมลและเลขอาโวกาโดร — ศูนย์กลางของทุกอย่าง",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch05/mole-conversion-square.svg"
+          ],
           "status": "pass"
         },
         {
@@ -2196,73 +2238,89 @@
         {
           "section": 5,
           "title": "5. สูตรเอมพิริคัลและสูตรโมเลกุล",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch05/empirical-formula-steps.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 6,
           "title": "6. สูตรไฮเดรต (Hydrates)",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch05/hydrate-heating-diagram.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 7,
           "title": "7. ความเข้มข้นของสารละลาย",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch05/molarity-dilution-diagram.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 8,
           "title": "8. การดุลสมการเคมี",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch05/equation-balancing-steps.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 9,
           "title": "9. การคำนวณจากสมการเคมี",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch05/gas-volume-ratio-diagram.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 10,
           "title": "10. ปฏิกิริยาหลายขั้นตอนต่อเนื่อง",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch05/multistep-reaction-chain.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 11,
           "title": "11. หามวลอะตอม/มวลโมเลกุลย้อนกลับจากข้อมูลปฏิกิริยา",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch05/reverse-atomic-mass-diagram.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 12,
           "title": "12. สารกำหนดปริมาณ (Limiting Reagent)",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch05/limiting-reagent-percent-yield.svg"
+          ],
           "status": "pass"
         },
         {
@@ -2277,10 +2335,12 @@
         {
           "section": 14,
           "title": "14. การไทเทรตและการตกตะกอนเชิงปริมาณแบบรวมสูตร",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch05/titration-mole-bridge-diagram.svg"
+          ],
           "status": "pass"
         },
         {
@@ -2319,46 +2379,56 @@
         {
           "section": 1,
           "title": "1. ปูพื้นก่อนลุย: ตัวแปร 4 ตัวของแก๊สและหน่วยที่ต้องแม่น",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/pressure-unit-conversion-chart.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 2,
           "title": "2. บารอมิเตอร์และแมนอมิเตอร์: วัดความดันแก๊สยังไง",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/barometer-open-manometer-principle.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 3,
           "title": "3. หน่วยความดัน psi และการแปลงหน่วยความดันครบระบบ",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/closed-end-manometer-reading.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 4,
           "title": "4. กฎของบอยล์ (Boyle's Law): บีบให้เล็ก ความดันยิ่งพุ่ง",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/boyle-law-pv-graph.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 5,
           "title": "5. กฎของชาร์ล (Charles's Law): ร้อนขึ้น พองขึ้น",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/charles-gaylussac-law-comparison.svg"
+          ],
           "status": "pass"
         },
         {
@@ -2373,55 +2443,67 @@
         {
           "section": 7,
           "title": "7. กฎรวมแก๊ส (Combined Gas Law): เปลี่ยนทีเดียวสามตัวแปร",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/combined-gas-law-flowchart.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 8,
           "title": "8. กฎแก๊สอุดมคติ $PV = nRT$: สูตรครอบจักรวาล",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/ideal-gas-law-molar-mass-density.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 9,
           "title": "9. กฎความดันย่อยของดอลตัน: แก๊สผสมก็แค่บวกกัน",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/dalton-partial-pressure.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 10,
           "title": "10. กฎการแพร่ของแกรห์ม (Graham's Law): เบากว่า วิ่งไวกว่า",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/graham-law-effusion.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 11,
           "title": "11. ทฤษฎีจลน์ของแก๊ส และแก๊สจริง vs แก๊สอุดมคติ",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/maxwell-boltzmann-speed-distribution.svg"
+          ],
           "status": "pass"
         },
         {
           "section": 12,
           "title": "12. สโตอิจิโอเมตรีของแก๊ส: ผูกปฏิกิริยาเข้ากับปริมาตร",
-          "need": "recommended",
-          "reason": "ข้อความ สมการ และตารางสื่อสารแกนหลักได้ก่อน และสามารถเพิ่มภาพต้นฉบับเมื่อทำ proof รายเล่ม",
-          "image_count": 0,
-          "assets": [],
+          "need": "required",
+          "reason": "ภาพต้นฉบับในหัวข้อนี้ช่วยเชื่อมโครงสร้างระดับอนุภาค กราฟ หรือขั้นตอนคำนวณกับข้อความโดยตรง",
+          "image_count": 1,
+          "assets": [
+            "/images/ch06/gas-stoichiometry-volume-ratio.svg"
+          ],
           "status": "pass"
         },
         {
